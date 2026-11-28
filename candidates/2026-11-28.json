@@ -1,17 +1,17 @@
 {
  "date": "2026-11-28",
- "generatedAt": "2026-11-28T12:27:50+00:00",
+ "generatedAt": "2026-11-28T13:17:09+00:00",
  "window": [
-  "2026-11-28T12:27+00:00",
-  "2026-11-29T12:27+00:00"
+  "2026-11-28T13:17+00:00",
+  "2026-11-29T13:17+00:00"
  ],
  "rules": {
-  "n": 5094,
+  "n": 5097,
   "base": {
    "1/2": 0.0212,
    "2/1": 0.031
   },
-  "at": "2026-11-28T12:28:04+00:00",
+  "at": "2026-11-28T13:17:11+00:00",
   "rules": [
    {
     "id": "R1",
@@ -57,33 +57,33 @@
     "sel": 34,
     "any": 51,
     "both": true,
-    "base": 0.0581,
+    "base": 0.058,
     "lift": 0.98,
     "mult": 0.67
    },
    {
     "id": "R5",
     "name": "Gust raspored: kup ili Evropa oko utakmice",
-    "n": 178,
+    "n": 180,
     "hits": 5,
     "sel": 5,
     "any": 7,
     "both": false,
-    "base": 0.0296,
-    "lift": 0.95,
-    "mult": 0.88
+    "base": 0.0294,
+    "lift": 0.94,
+    "mult": 0.87
    },
    {
     "id": "R6",
     "name": "Svjež preokret + preokret kod druge ekipe",
-    "n": 41,
+    "n": 42,
     "hits": 1,
     "sel": 0,
     "any": 1,
     "both": true,
-    "base": 0.0621,
+    "base": 0.0615,
     "lift": 0.39,
-    "mult": 0.8
+    "mult": 0.79
    },
    {
     "id": "R7",
@@ -94,13 +94,13 @@
     "any": 5,
     "both": false,
     "base": 0.0307,
-    "lift": 2.71,
+    "lift": 2.72,
     "mult": 1.18
    }
   ]
  },
  "leagues": 93,
- "fixturesSeen": 286,
+ "fixturesSeen": 268,
  "analysed": 200,
  "upsetStats": {
   "n": 119,
@@ -189,21 +189,6 @@
    ]
   },
   {
-   "fixtureId": 5874295,
-   "utc": "2026-11-28T12:30+00:00",
-   "kickoff": "13:30",
-   "date": "2026-11-28",
-   "league": "Bugarska · Second Professional League",
-   "home": "Montana",
-   "away": "Sportist Svoge",
-   "pick": "1",
-   "estOdds": 1.98,
-   "both": false,
-   "why": [
-    "Montana dobio zadnja 2 međusobna kod kuće: 1:0 (01.09.2024); 2:0 (16.03.2024)"
-   ]
-  },
-  {
    "fixtureId": 5885616,
    "utc": "2026-11-28T16:00+00:00",
    "kickoff": "17:00",
@@ -264,6 +249,21 @@
    ]
   },
   {
+   "fixtureId": 6147840,
+   "utc": "2026-11-29T10:00+00:00",
+   "kickoff": "11:00",
+   "date": "2026-11-29",
+   "league": "Španija · Segunda Federación",
+   "home": "CD Guadalajara",
+   "away": "CD Atlético Paso",
+   "pick": "1",
+   "estOdds": 1.88,
+   "both": false,
+   "why": [
+    "CD Guadalajara dobio zadnja 2 međusobna kod kuće: 2:0 (01.09.2024); 3:1 (24.03.2024)"
+   ]
+  },
+  {
    "fixtureId": 5897686,
    "utc": "2026-11-29T12:00+00:00",
    "kickoff": "13:00",
@@ -318,6 +318,22 @@
    "dog": "Gateshead FC"
   },
   {
+   "fixtureId": 5884912,
+   "utc": "2026-11-29T10:45+00:00",
+   "kickoff": "11:45",
+   "date": "2026-11-29",
+   "league": "Španija · Segunda Federación",
+   "home": "Castellonense",
+   "away": "Elche Ilicitano",
+   "pick": "2",
+   "estOdds": 4.65,
+   "flag": true,
+   "why": [
+    "Castellonense slab kod kuće: 1,2 bod po meču u zadnjih 5"
+   ],
+   "dog": "Elche Ilicitano"
+  },
+  {
    "fixtureId": 5803681,
    "utc": "2026-11-29T06:00+00:00",
    "kickoff": "07:00",
@@ -350,6 +366,22 @@
    "dog": "Tokyo Verdy"
   },
   {
+   "fixtureId": 5884923,
+   "utc": "2026-11-29T10:30+00:00",
+   "kickoff": "11:30",
+   "date": "2026-11-29",
+   "league": "Španija · Segunda Federación",
+   "home": "CF Intercity",
+   "away": "Peña Dep. Santa Eulalia",
+   "pick": "2",
+   "estOdds": 4.42,
+   "flag": true,
+   "why": [
+    "CF Intercity slab kod kuće: 1,0 bod po meču u zadnjih 5"
+   ],
+   "dog": "Peña Dep. Santa Eulalia"
+  },
+  {
    "fixtureId": 5991543,
    "utc": "2026-11-28T16:30+00:00",
    "kickoff": "17:30",
@@ -366,22 +398,6 @@
    "dog": "Cosenza"
   },
   {
-   "fixtureId": 5832973,
-   "utc": "2026-11-29T11:15+00:00",
-   "kickoff": "12:15",
-   "date": "2026-11-29",
-   "league": "Holandija · Eerste Divisie",
-   "home": "FC Volendam",
-   "away": "FC Eindhoven",
-   "pick": "2",
-   "estOdds": 4.18,
-   "flag": true,
-   "why": [
-    "FC Eindhoven u usponu (+0,7), FC Volendam u padu (−0,7 boda po meču)"
-   ],
-   "dog": "FC Eindhoven"
-  },
-  {
    "fixtureId": 5837279,
    "utc": "2026-11-28T15:00+00:00",
    "kickoff": "16:00",
@@ -396,22 +412,6 @@
     "Wimbledon slab kod kuće: 1,0 bod po meču u zadnjih 5"
    ],
    "dog": "Barnsley"
-  },
-  {
-   "fixtureId": 5905992,
-   "utc": "2026-11-28T13:00+00:00",
-   "kickoff": "14:00",
-   "date": "2026-11-28",
-   "league": "Njemačka · 3. Liga",
-   "home": "Preussen Münster",
-   "away": "SC Verl",
-   "pick": "2",
-   "estOdds": 3.88,
-   "flag": true,
-   "why": [
-    "Preussen Münster slab kod kuće: 1,0 bod po meču u zadnjih 5"
-   ],
-   "dog": "SC Verl"
   },
   {
    "fixtureId": 5888123,
@@ -446,22 +446,6 @@
    "dog": "Ufa"
   },
   {
-   "fixtureId": 1000015774,
-   "utc": "2026-11-28T13:00+00:00",
-   "kickoff": "14:00",
-   "date": "2026-11-28",
-   "league": "Češka · FNL",
-   "home": "SK Prostějov",
-   "away": "Žižkov",
-   "pick": "2",
-   "estOdds": 3.88,
-   "flag": true,
-   "why": [
-    "SK Prostějov slab kod kuće: 1,0 bod po meču u zadnjih 5"
-   ],
-   "dog": "Žižkov"
-  },
-  {
    "fixtureId": 5884264,
    "utc": "2026-11-28T16:00+00:00",
    "kickoff": "17:00",
@@ -476,6 +460,22 @@
     "Coruxo FC slab kod kuće: 0,8 bod po meču u zadnjih 5"
    ],
    "dog": "RS Gimnástica"
+  },
+  {
+   "fixtureId": 5885613,
+   "utc": "2026-11-28T16:00+00:00",
+   "kickoff": "17:00",
+   "date": "2026-11-28",
+   "league": "Španija · Segunda Federación",
+   "home": "RSD Alcalá",
+   "away": "Real Ávila",
+   "pick": "2",
+   "estOdds": 3.88,
+   "flag": true,
+   "why": [
+    "RSD Alcalá slab kod kuće: 0,4 bod po meču u zadnjih 5"
+   ],
+   "dog": "Real Ávila"
   }
  ],
  "screened": [
@@ -564,13 +564,6 @@
    ""
   ],
   [
-   "28.11. 14:00",
-   "TUR Süper Lig",
-   "Samsunspor – Gençlerbirliği",
-   0,
-   ""
-  ],
-  [
    "28.11. 17:00",
    "TUR Süper Lig",
    "Gaziantep FK – Amed Sportif",
@@ -581,6 +574,13 @@
    "29.11. 11:30",
    "TUR Süper Lig",
    "Çorum FK – Kocaelispor",
+   0,
+   ""
+  ],
+  [
+   "29.11. 14:00",
+   "TUR Süper Lig",
+   "Eyüpspor – Başakşehir",
    0,
    ""
   ],
@@ -667,27 +667,6 @@
    "Incheon United – Gangwon FC",
    0,
    ""
-  ],
-  [
-   "28.11. 13:30",
-   "ENG Championship",
-   "Blackburn – Charlton",
-   0,
-   ""
-  ],
-  [
-   "28.11. 13:30",
-   "ENG Championship",
-   "Lincoln – Wolves",
-   0,
-   ""
-  ],
-  [
-   "28.11. 13:30",
-   "ENG Championship",
-   "Preston – Norwich",
-   7,
-   "1/2"
   ],
   [
    "28.11. 16:00",
@@ -879,13 +858,6 @@
    ""
   ],
   [
-   "28.11. 14:00",
-   "TUR 1. Lig",
-   "Van Spor Kulübü – Bursaspor",
-   0,
-   ""
-  ],
-  [
    "28.11. 17:00",
    "TUR 1. Lig",
    "Muğlaspor – Mardin 1969 Spor",
@@ -900,16 +872,16 @@
    ""
   ],
   [
-   "28.11. 13:30",
-   "ENG League One",
-   "MK Dons – Notts County",
+   "29.11. 14:00",
+   "TUR 1. Lig",
+   "Antalyaspor – Karagümrük",
    0,
    ""
   ],
   [
-   "28.11. 13:30",
-   "ENG League One",
-   "Peterborough – Cambridge",
+   "29.11. 14:00",
+   "TUR 1. Lig",
+   "Boluspor – Esenler Erokspor",
    0,
    ""
   ],
@@ -975,20 +947,6 @@
    "Wycombe – Bradford",
    9,
    "1/2"
-  ],
-  [
-   "28.11. 13:30",
-   "ENG League Two",
-   "Bristol Rovers – Tranmere",
-   0,
-   ""
-  ],
-  [
-   "28.11. 13:30",
-   "ENG League Two",
-   "Exeter – Crawley",
-   10,
-   "2/1"
   ],
   [
    "28.11. 16:00",
@@ -1061,20 +1019,6 @@
    ""
   ],
   [
-   "28.11. 13:30",
-   "ENG National League",
-   "AFC Fylde – Aldershot Town",
-   0,
-   ""
-  ],
-  [
-   "28.11. 13:30",
-   "ENG National League",
-   "Woking – Barrow",
-   10,
-   "2/1"
-  ],
-  [
    "28.11. 16:00",
    "ENG National League",
    "Altrincham – Worthing",
@@ -1138,46 +1082,18 @@
    "1/2 · 2/1"
   ],
   [
-   "28.11. 14:00",
-   "GER 3. Liga",
-   "Preussen Münster – SC Verl",
-   19,
-   "2/1 · 1/2"
-  ],
-  [
-   "28.11. 14:00",
-   "GER 3. Liga",
-   "RW Essen – Hoffenheim II",
-   6,
-   "2/1"
-  ],
-  [
-   "28.11. 14:00",
-   "GER 3. Liga",
-   "Saarbrücken – Alemannia Aachen",
-   0,
-   ""
-  ],
-  [
-   "28.11. 14:00",
-   "GER 3. Liga",
-   "Waldhof Mannheim – VfB Stuttgart II",
-   0,
-   ""
-  ],
-  [
-   "28.11. 14:00",
-   "GER 3. Liga",
-   "Würzburger Kickers – Düsseldorf",
-   0,
-   ""
-  ],
-  [
    "28.11. 16:30",
    "GER 3. Liga",
    "Sonnenhof Großaspach – MSV Duisburg",
    12,
    "1/2 · 2/1"
+  ],
+  [
+   "29.11. 13:30",
+   "GER 3. Liga",
+   "Viktoria Köln 1904 – Fortuna Köln",
+   0,
+   ""
   ],
   [
    "28.11. 14:30",
@@ -1404,13 +1320,6 @@
    "2/1 · 1/2"
   ],
   [
-   "29.11. 12:15",
-   "NED Eerste Divisie",
-   "FC Volendam – FC Eindhoven",
-   34,
-   "2/1 · 1/2"
-  ],
-  [
    "28.11. 16:00",
    "BEL First Division B",
    "Club Brugge NXT – K. Lierse SK",
@@ -1432,32 +1341,32 @@
    ""
   ],
   [
-   "28.11. 13:45",
-   "GRE Super League 2",
-   "GS Marko – PAOK Thessaloniki B",
-   0,
-   ""
-  ],
-  [
-   "28.11. 14:00",
-   "GRE Super League 2",
-   "Asteras Tripolis B – Niki Volou",
-   0,
-   ""
-  ],
-  [
-   "28.11. 14:00",
-   "GRE Super League 2",
-   "Panserraikos FC – Pyrgos AFC",
-   0,
-   ""
-  ],
-  [
    "29.11. 11:30",
    "GRE Super League 2",
    "Hellas Syros – AE Larissa",
    0,
    ""
+  ],
+  [
+   "29.11. 13:45",
+   "GRE Super League 2",
+   "Anagennisi Karditsas – Olympiacos B",
+   0,
+   ""
+  ],
+  [
+   "29.11. 14:00",
+   "GRE Super League 2",
+   "Kalamaria – Panthrakikos Komotini",
+   0,
+   ""
+  ],
+  [
+   "29.11. 14:00",
+   "GRE Super League 2",
+   "Panionios – Nestos Chrisoupolis",
+   8,
+   "2/1"
   ],
   [
    "29.11. 12:00",
@@ -1516,13 +1425,6 @@
    "2/1 · 1/2"
   ],
   [
-   "28.11. 14:00",
-   "CZE FNL",
-   "SK Prostějov – Žižkov",
-   0,
-   ""
-  ],
-  [
    "29.11. 10:15",
    "CZE FNL",
    "Slavia Prague B – Česká Lípa",
@@ -1530,16 +1432,30 @@
    ""
   ],
   [
-   "28.11. 13:30",
-   "BUL Second Professional League",
-   "Montana – Sportist Svoge",
+   "29.11. 13:30",
+   "CZE FNL",
+   "FC Vlašim – Karviná",
    0,
    ""
   ],
   [
-   "28.11. 13:30",
+   "29.11. 13:30",
    "BUL Second Professional League",
-   "Pirin Blagoevgrad – Dobrudzha Dobrich",
+   "Etar – Nesebar",
+   0,
+   ""
+  ],
+  [
+   "29.11. 13:30",
+   "BUL Second Professional League",
+   "Ludogorets Razgrad II – Rilski Sportist",
+   6,
+   "2/1"
+  ],
+  [
+   "29.11. 13:30",
+   "BUL Second Professional League",
+   "Spartak Pleven – Yantra",
    0,
    ""
   ],
@@ -1649,13 +1565,6 @@
    ""
   ],
   [
-   "28.11. 13:30",
-   "THA Thai League 2",
-   "Kanchanaburi Power – Chiangmai United",
-   0,
-   ""
-  ],
-  [
    "29.11. 12:00",
    "THA Thai League 2",
    "Nakhon Ratchasima FC – Uttaradit FC",
@@ -1701,6 +1610,13 @@
    "29.11. 00:00",
    "ARG Primera B Nacional",
    "Deportivo Madryn – Gimnasia Jujuy",
+   0,
+   ""
+  ],
+  [
+   "29.11. 13:30",
+   "KSA Saudi First Division",
+   "Damac FC – Al Jeel",
    0,
    ""
   ],
@@ -1878,15 +1794,99 @@
    "Peña Sport – Osasuna B",
    0,
    ""
+  ],
+  [
+   "28.11. 19:00",
+   "ESP Segunda Federación",
+   "Atletico Sanluqueño CF – CA Antoniano",
+   0,
+   ""
+  ],
+  [
+   "28.11. 19:00",
+   "ESP Segunda Federación",
+   "CD Badajoz – Mijas-Las Lagunas",
+   0,
+   ""
+  ],
+  [
+   "28.11. 20:00",
+   "ESP Segunda Federación",
+   "Alcoyano – Lorca Deportiva",
+   6,
+   "2/1"
+  ],
+  [
+   "29.11. 11:00",
+   "ESP Segunda Federación",
+   "CD Guadalajara – CD Atlético Paso",
+   27,
+   "2/1 · 1/2"
+  ],
+  [
+   "29.11. 11:30",
+   "ESP Segunda Federación",
+   "CF Intercity – Peña Dep. Santa Eulalia",
+   0,
+   ""
+  ],
+  [
+   "29.11. 11:30",
+   "ESP Segunda Federación",
+   "Deportiva Minera – Valencia B",
+   0,
+   ""
+  ],
+  [
+   "29.11. 11:30",
+   "ESP Segunda Federación",
+   "Sevilla Atletico – Don Benito",
+   0,
+   ""
+  ],
+  [
+   "29.11. 11:45",
+   "ESP Segunda Federación",
+   "Castellonense – Elche Ilicitano",
+   0,
+   ""
+  ],
+  [
+   "29.11. 12:00",
+   "ESP Segunda Federación",
+   "Real Valladolid B – Conquense",
+   0,
+   ""
+  ],
+  [
+   "29.11. 12:00",
+   "ESP Segunda Federación",
+   "Las Palmas B – CD Estepona",
+   0,
+   ""
+  ],
+  [
+   "29.11. 12:00",
+   "ESP Segunda Federación",
+   "Marbella FC – Recreativo Huelva",
+   0,
+   ""
+  ],
+  [
+   "29.11. 12:00",
+   "ESP Segunda Federación",
+   "Puente Genil – Tenerife B",
+   0,
+   ""
   ]
  ],
  "withData": 198,
  "candidates": 40,
  "tips": 9,
- "calls": 1321,
- "detailCalls": 887,
+ "calls": 301,
+ "detailCalls": 250,
  "errors": 0,
- "minutes": 4.7,
+ "minutes": 0.9,
  "notes": [],
  "matches": [
   {
@@ -2084,7 +2084,7 @@
     "sources": [
      "https://www.fotmob.com/matches/brechin-city-vs-boness-united/bdf5xjv#6528865"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2278,7 +2278,7 @@
     "sources": [
      "https://www.fotmob.com/matches/jeonbuk-hyundai-motors-fc-vs-ulsan-hd-fc/7fq2jyf#6503842"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2471,208 +2471,13 @@
     "sources": [
      "https://www.fotmob.com/matches/clyde-vs-east-kilbride/26akcnvv#6528864"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 6528864
     },
     "fixtureId": 6528864
-   }
-  },
-  {
-   "fixtureId": 5832973,
-   "docId": "2026-11-29_volendam_eindhoven",
-   "utc": "2026-11-29T11:15+00:00",
-   "league": "Holandija · Eerste Divisie",
-   "stage": "Eerste Divisie",
-   "home": "FC Volendam",
-   "away": "FC Eindhoven",
-   "score": 34,
-   "cand": {
-    "sel": "2/1",
-    "score": 34,
-    "alt": "1/2"
-   },
-   "htftTip": {
-    "sel": "2/1",
-    "score": 34,
-    "alt": "1/2"
-   },
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 2,
-      "away5": 0,
-      "last10": 2,
-      "last15": 2
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 0,
-      "away5": 1,
-      "last10": 1,
-      "last15": 1
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 6
-    }
-   },
-   "h2h": [
-    "2026-10-27 FC Eindhoven–FC Volendam 5:3 (PV 2:2)",
-    "2025-01-10 FC Eindhoven–FC Volendam 1:3 (PV 1:2)",
-    "2024-10-25 FC Volendam–FC Eindhoven 4:1 (PV 3:1)",
-    "2022-05-06 FC Volendam–FC Eindhoven 2:2 (PV 0:1)",
-    "2021-08-06 FC Eindhoven–FC Volendam 2:2 (PV 1:2)",
-    "2021-02-27 FC Eindhoven–FC Volendam 1:1 (PV 0:1)"
-   ],
-   "homeLast": [
-    "2026-11-20 FC Volendam–Jong Ajax 1:2 (PV 1:0)",
-    "2026-11-14 Roda JC Kerkrade–FC Volendam 3:1 (PV 1:1)",
-    "2026-11-06 Helmond Sport–FC Volendam 2:3 (PV 0:1)",
-    "2026-10-30 FC Volendam–De Graafschap 1:2 (PV 1:0)",
-    "2026-10-27 FC Eindhoven–FC Volendam 5:3 (PV 2:2)",
-    "2026-10-23 FC Volendam–Jong FC Utrecht 6:2 (PV 3:1)",
-    "2026-10-18 RKC Waalwijk–FC Volendam 1:1 (PV 0:1)",
-    "2026-10-09 FC Volendam–Vitesse 2:0 (PV 1:0)",
-    "2026-10-03 Almere City FC–FC Volendam 1:0 (PV 1:0)",
-    "2026-09-26 FC Volendam–VVV-Venlo 3:2 (PV 3:1)",
-    "2026-09-18 Jong AZ Alkmaar–FC Volendam 4:1 (PV 2:0)",
-    "2026-09-13 FC Volendam–FC Den Bosch 2:0 (PV 0:0)",
-    "2026-09-04 FC Emmen–FC Volendam 5:3 (PV 1:0)",
-    "2026-08-28 FC Volendam–FC Dordrecht 6:1 (PV 3:1)",
-    "2026-08-21 MVV Maastricht–FC Volendam 1:0 (PV 0:0)"
-   ],
-   "awayLast": [
-    "2026-11-21 FC Eindhoven–RKC Waalwijk 3:2 (PV 1:1)",
-    "2026-11-14 VVV-Venlo–FC Eindhoven 1:2 (PV 0:1)",
-    "2026-11-06 FC Eindhoven–Jong Ajax 0:3 (PV 0:1)",
-    "2026-10-30 Helmond Sport–FC Eindhoven 3:2 (PV 0:2)",
-    "2026-10-27 FC Eindhoven–FC Volendam 5:3 (PV 2:2)",
-    "2026-10-23 FC Eindhoven–Jong PSV 1:2 (PV 1:1)",
-    "2026-10-16 FC Eindhoven–Vitesse 0:1 (PV 0:1)",
-    "2026-10-09 Almere City FC–FC Eindhoven 3:0 (PV 2:0)",
-    "2026-10-03 FC Eindhoven–De Graafschap 2:2 (PV 1:0)",
-    "2026-09-26 NAC Breda–FC Eindhoven 4:2 (PV 1:0)",
-    "2026-09-18 FC Eindhoven–FC Emmen 3:1 (PV 1:0)",
-    "2026-09-11 FC Eindhoven–FC Dordrecht 2:1 (PV 1:1)",
-    "2026-09-07 Jong FC Utrecht–FC Eindhoven 0:0 (PV 0:0)",
-    "2026-08-30 FC Eindhoven–Heracles 1:3 (PV 0:1)",
-    "2026-08-21 FC Den Bosch–FC Eindhoven 5:2 (PV 3:1)"
-   ],
-   "doc": {
-    "date": "2026-11-29",
-    "kickoff": "12:15",
-    "league": "Holandija · Eerste Divisie",
-    "home": "FC Volendam",
-    "away": "FC Eindhoven",
-    "pairId": "eindhoven__volendam",
-    "venue": "Kras Stadion",
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "2/1",
-      "s": 3,
-      "conf": "V",
-      "note": "FC Volendam: 2 preokreta u zadnjih 15, 2 u zadnjih 5, zadnji meč preokret",
-      "src": [
-       "https://www.fotmob.com/matches/fc-eindhoven-vs-fc-volendam/1eg5da#5832973"
-      ],
-      "by": "korisnik",
-      "rule": "R4",
-      "both": true
-     },
-     {
-      "cat": "K7",
-      "dir": "2/1",
-      "s": 1,
-      "conf": "V",
-      "note": "FC Volendam preokret u zadnjem meču, FC Eindhoven 1× u zadnjih 10",
-      "src": [
-       "https://www.fotmob.com/matches/fc-eindhoven-vs-fc-volendam/1eg5da#5832973"
-      ],
-      "by": "korisnik",
-      "rule": "R6",
-      "both": true
-     },
-     {
-      "cat": "K7",
-      "dir": "2/1",
-      "s": 1,
-      "conf": "V",
-      "note": "FC Eindhoven: KNVB Cup za 3 dana (umor, rotacija)",
-      "src": [
-       "https://www.fotmob.com/matches/fc-eindhoven-vs-fc-volendam/1eg5da#5832973"
-      ],
-      "by": "korisnik",
-      "rule": "R5"
-     }
-    ],
-    "warnings": [
-     {
-      "team": "away",
-      "type": "rotacija",
-      "note": "KNVB Cup za 3 dana",
-      "impact": 1,
-      "src": [
-       "https://www.fotmob.com/matches/fc-eindhoven-vs-fc-volendam/1eg5da#5832973"
-      ]
-     }
-    ],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": {
-     "sel": "2/1",
-     "score": 34,
-     "alt": "1/2"
-    },
-    "cand": {
-     "sel": "2/1",
-     "score": 34,
-     "alt": "1/2"
-    },
-    "reasoning": "FC Volendam, preokreti: protiv Jong Ajax 1:2 (PV 1:0) 20.11.; protiv De Graafschap 1:2 (PV 1:0) 30.10. FC Eindhoven, preokreti: Helmond Sport–FC Eindhoven 3:2 (PV 0:2) 30.10. FC Eindhoven: KNVB Cup za 3 dana. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/fc-eindhoven-vs-fc-volendam/1eg5da#5832973"
-    ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 5832973
-    },
-    "fixtureId": 5832973
    }
   },
   {
@@ -2834,13 +2639,190 @@
     "sources": [
      "https://www.fotmob.com/matches/new-england-revolution-vs-philadelphia-union/915i9ls#6580845"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 6580845
     },
     "fixtureId": 6580845
+   }
+  },
+  {
+   "fixtureId": 6147840,
+   "docId": "2026-11-29_guadalajara_atletico-paso",
+   "utc": "2026-11-29T10:00+00:00",
+   "league": "Španija · Segunda Federación",
+   "stage": "Segunda Federacion - Group 5",
+   "home": "CD Guadalajara",
+   "away": "CD Atlético Paso",
+   "score": 27,
+   "cand": {
+    "sel": "2/1",
+    "score": 27,
+    "alt": "1/2"
+   },
+   "htftTip": {
+    "sel": "2/1",
+    "score": 27,
+    "alt": "1/2"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 2,
+      "away5": 1,
+      "last10": 2,
+      "last15": 3
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 12
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 13
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2025-01-12 CD Atlético Paso–CD Guadalajara 0:1 (PV 0:0)",
+    "2024-09-01 CD Guadalajara–CD Atlético Paso 2:0 (PV 1:0)",
+    "2024-03-24 CD Guadalajara–CD Atlético Paso 3:1 (PV 2:0)",
+    "2023-11-12 CD Atlético Paso–CD Guadalajara 2:0 (PV 0:0)",
+    "2023-03-05 CD Guadalajara–CD Atlético Paso 1:1 (PV 0:0)",
+    "2022-10-16 CD Atlético Paso–CD Guadalajara 1:0 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-11-22 Albacete B–CD Guadalajara 0:4 (PV 0:3)",
+    "2026-11-15 Conquense–CD Guadalajara 3:1 (PV 1:0)",
+    "2026-11-08 CD Guadalajara–Navalcarnero 2:2 (PV 1:1)",
+    "2026-11-01 CS Puertollano–CD Guadalajara 1:2 (PV 1:0)",
+    "2026-10-25 CD Guadalajara–Real Valladolid B 4:4 (PV 2:2)",
+    "2026-10-18 Atlético Tordesillas–CD Guadalajara 3:0 (PV 3:0)",
+    "2026-10-11 CD Guadalajara–Getafe B 4:1 (PV 0:1)",
+    "2026-10-07 Real Madrid C–CD Guadalajara 1:1 (PV 1:0)",
+    "2026-10-03 CD Guadalajara–Gimnástica Segoviana 3:3 (PV 0:2)",
+    "2026-09-27 Numancia–CD Guadalajara 1:0 (PV 0:0)",
+    "2026-09-13 CD Guadalajara–RSD Alcalá 2:1 (PV 0:1)",
+    "2026-09-06 CD Guadalajara–Salamanca CF UDS 2:3 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-11-22 CD Atlético Paso–Real Valladolid B 2:1 (PV 0:0)",
+    "2026-11-15 Atlético Tordesillas–CD Atlético Paso 3:2 (PV 1:1)",
+    "2026-11-08 CD Atlético Paso–RSD Alcalá 1:1 (PV 0:1)",
+    "2026-11-01 Navalcarnero–CD Atlético Paso 3:1 (PV 2:0)",
+    "2026-10-27 CD Atlético Paso–Córdoba 3:1 (PV 0:1)",
+    "2026-10-24 CD Atlético Paso–Real Ávila 3:0 (PV 0:0)",
+    "2026-10-18 Conquense–CD Atlético Paso 2:2 (PV 1:0)",
+    "2026-10-11 CF Talavera de la Reina–CD Atlético Paso 2:1 (PV 1:1)",
+    "2026-10-03 CD Atlético Paso–Real Madrid C 1:0 (PV 1:0)",
+    "2026-09-27 Albacete B–CD Atlético Paso 2:2 (PV 1:1)",
+    "2026-09-19 CD Atlético Paso–Atletico Madrid C 0:1 (PV 0:0)",
+    "2026-09-13 CS Puertollano–CD Atlético Paso 0:0 (PV 0:0)",
+    "2026-09-06 CD Atlético Paso–Numancia 0:2 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-11-29",
+    "kickoff": "11:00",
+    "league": "Španija · Segunda Federación",
+    "home": "CD Guadalajara",
+    "away": "CD Atlético Paso",
+    "pairId": "atletico-paso__guadalajara",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "CD Guadalajara: 4 preokreta u zadnjih 12",
+      "src": [
+       "https://www.fotmob.com/matches/cd-guadalajara-vs-cd-atletico-paso/fg6oj4m7#6147840"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "CD Atlético Paso: Copa del Rey za 4 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/cd-guadalajara-vs-cd-atletico-paso/fg6oj4m7#6147840"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "away",
+      "type": "rotacija",
+      "note": "Copa del Rey za 4 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/cd-guadalajara-vs-cd-atletico-paso/fg6oj4m7#6147840"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/1",
+     "score": 27,
+     "alt": "1/2"
+    },
+    "cand": {
+     "sel": "2/1",
+     "score": 27,
+     "alt": "1/2"
+    },
+    "reasoning": "CD Guadalajara, preokreti: CS Puertollano–CD Guadalajara 1:2 (PV 1:0) 01.11.; protiv Getafe B 4:1 (PV 0:1) 11.10.; protiv RSD Alcalá 2:1 (PV 0:1) 13.09. CD Atlético Paso: Copa del Rey za 4 dana. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/cd-guadalajara-vs-cd-atletico-paso/fg6oj4m7#6147840"
+    ],
+    "createdAt": "2026-11-28T13:17:09+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6147840
+    },
+    "fixtureId": 6147840
    }
   },
   {
@@ -3006,7 +2988,7 @@
     "sources": [
      "https://www.fotmob.com/matches/chicago-fire-fc-vs-charlotte-fc/bailzapa#6580841"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3186,7 +3168,7 @@
     "sources": [
      "https://www.fotmob.com/matches/barnsley-vs-afc-wimbledon/6diq3ci#5837279"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3368,7 +3350,7 @@
     "sources": [
      "https://www.fotmob.com/matches/barnet-vs-rochdale/2apphf#5838057"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3581,161 +3563,13 @@
     "sources": [
      "https://www.fotmob.com/matches/boston-united-vs-kidderminster-harriers/2yoobl#5906589"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 5906589
     },
     "fixtureId": 5906589
-   }
-  },
-  {
-   "fixtureId": 5905992,
-   "docId": "2026-11-28_preussen-munster_verl",
-   "utc": "2026-11-28T13:00+00:00",
-   "league": "Njemačka · 3. Liga",
-   "stage": "3. Liga",
-   "home": "Preussen Münster",
-   "away": "SC Verl",
-   "score": 19,
-   "cand": {
-    "sel": "2/1",
-    "score": 19,
-    "alt": "1/2"
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 0,
-      "away5": 1,
-      "last10": 1,
-      "last15": 2
-     },
-     "a": {
-      "home5": 1,
-      "away5": 0,
-      "last10": 1,
-      "last15": 1
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 0,
-      "away5": 1,
-      "last10": 1,
-      "last15": 3
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 2
-    }
-   },
-   "h2h": [
-    "2024-05-12 SC Verl–Preussen Münster 2:0 (PV 0:0)",
-    "2023-12-10 Preussen Münster–SC Verl 3:1 (PV 0:0)"
-   ],
-   "homeLast": [
-    "2026-11-21 Hoffenheim II–Preussen Münster 4:0 (PV 1:0)",
-    "2026-11-07 Preussen Münster–MSV Duisburg 1:2 (PV 0:0)",
-    "2026-11-01 Alemannia Aachen–Preussen Münster 2:1 (PV 2:0)",
-    "2026-10-25 Preussen Münster–Fortuna Köln 1:0 (PV 0:0)",
-    "2026-10-17 Sonnenhof Großaspach–Preussen Münster 3:2 (PV 0:2)",
-    "2026-10-14 Preussen Münster–Düsseldorf 1:2 (PV 0:0)",
-    "2026-10-09 Preussen Münster–RW Essen 3:3 (PV 2:0)",
-    "2026-09-20 Waldhof Mannheim–Preussen Münster 2:0 (PV 1:0)",
-    "2026-09-16 Preussen Münster–Saarbrücken 3:3 (PV 1:3)",
-    "2026-09-13 VfB Stuttgart II–Preussen Münster 1:2 (PV 1:1)",
-    "2026-09-05 Preussen Münster–TSV Havelse 2:1 (PV 1:1)",
-    "2026-08-30 Viktoria Köln 1904–Preussen Münster 4:1 (PV 3:1)",
-    "2026-08-21 Preussen Münster–Karlsruher SC 1:2 (PV 1:0)",
-    "2026-08-15 Preussen Münster–Ingolstadt 1:1 (PV 1:1)",
-    "2026-08-08 Wehen Wiesbaden–Preussen Münster 1:3 (PV 1:1)"
-   ],
-   "awayLast": [
-    "2026-11-21 SC Verl–RW Essen 0:3 (PV 0:1)",
-    "2026-11-08 VfB Stuttgart II–SC Verl 1:0 (PV 0:0)",
-    "2026-10-31 SC Verl–Wehen Wiesbaden 1:4 (PV 1:1)",
-    "2026-10-24 Viktoria Köln 1904–SC Verl 3:1 (PV 0:1)",
-    "2026-10-18 Hoffenheim II–SC Verl 2:1 (PV 2:1)",
-    "2026-10-14 SC Verl–Jahn Regensburg 2:2 (PV 0:2)",
-    "2026-10-11 Düsseldorf–SC Verl 2:2 (PV 1:1)",
-    "2026-09-18 SC Verl–Würzburger Kickers 2:1 (PV 2:0)",
-    "2026-09-15 Sonnenhof Großaspach–SC Verl 1:1 (PV 0:1)",
-    "2026-09-12 SC Verl–Meppen 2:1 (PV 0:1)",
-    "2026-09-05 Waldhof Mannheim–SC Verl 0:1 (PV 0:1)",
-    "2026-08-29 SC Verl–Fortuna Köln 1:2 (PV 0:0)",
-    "2026-08-24 SC Verl–Hamburger SV 0:3 (PV 0:1)",
-    "2026-08-15 SC Verl–MSV Duisburg 2:4 (PV 1:0)",
-    "2026-08-09 Alemannia Aachen–SC Verl 4:1 (PV 0:1)"
-   ],
-   "doc": {
-    "date": "2026-11-28",
-    "kickoff": "14:00",
-    "league": "Njemačka · 3. Liga",
-    "home": "Preussen Münster",
-    "away": "SC Verl",
-    "pairId": "preussen-munster__verl",
-    "venue": "LVM-Preußenstadion",
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "2/1",
-      "s": 3,
-      "conf": "V",
-      "note": "SC Verl: 4 preokreta u zadnjih 15",
-      "src": [
-       "https://www.fotmob.com/matches/sc-verl-vs-preussen-munster/23s2t2#5905992"
-      ],
-      "by": "korisnik",
-      "rule": "R4",
-      "both": true
-     }
-    ],
-    "warnings": [],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "2/1",
-     "score": 19,
-     "alt": "1/2"
-    },
-    "reasoning": "SC Verl, preokreti: Viktoria Köln 1904–SC Verl 3:1 (PV 0:1) 24.10.; protiv Meppen 2:1 (PV 0:1) 12.09.; protiv MSV Duisburg 2:4 (PV 1:0) 15.08. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/sc-verl-vs-preussen-munster/23s2t2#5905992"
-    ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 5905992
-    },
-    "fixtureId": 5905992
    }
   },
   {
@@ -3881,7 +3715,7 @@
     "sources": [
      "https://www.fotmob.com/matches/atletico-madrileno-vs-ud-ibiza/aj6kbnf3#5883757"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4041,7 +3875,7 @@
     "sources": [
      "https://www.fotmob.com/matches/farense-vs-uniao-de-leiria/2238t7#5888119"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4215,7 +4049,7 @@
     "sources": [
      "https://www.fotmob.com/matches/ruch-chorzow-vs-arka-gdynia/tbinc#5861998"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4409,7 +4243,7 @@
     "sources": [
      "https://www.fotmob.com/matches/polonia-warszawa-vs-odra-opole/v5ti4#5862002"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4596,7 +4430,7 @@
     "sources": [
      "https://www.fotmob.com/matches/kamaz-vs-fc-rotor-volgograd/dvhuky0#5897686"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4764,7 +4598,7 @@
     "sources": [
      "https://www.fotmob.com/matches/watford-vs-derby-county/3axjpz#5836960"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4932,7 +4766,7 @@
     "sources": [
      "https://www.fotmob.com/matches/spartans-fc-vs-queens-park/1u2a4j#6528871"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5083,7 +4917,7 @@
     "sources": [
      "https://www.fotmob.com/matches/real-zaragoza-vs-alcorcon/6ndskd6#5883748"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5254,7 +5088,7 @@
     "sources": [
      "https://www.fotmob.com/matches/fc-tokyo-vs-yokohama-fmarinos/zw9tb#5803684"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5428,7 +5262,7 @@
     "sources": [
      "https://www.fotmob.com/matches/termalica-nieciecza-vs-stal-rzeszow/swhpbpk#5862005"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5573,7 +5407,7 @@
     "sources": [
      "https://www.fotmob.com/matches/dumbarton-vs-johnstone-burgh/l3exsqx8#6542328"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5718,7 +5552,7 @@
     "sources": [
      "https://www.fotmob.com/matches/clachnacuddin-vs-stranraer/1m6jnk#6528869"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5872,7 +5706,7 @@
     "sources": [
      "https://www.fotmob.com/matches/getafe-b-vs-atletico-tordesillas/x220qel#5885617"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6043,7 +5877,7 @@
     "sources": [
      "https://www.fotmob.com/matches/hartlepool-united-vs-southend-united/2fgq6m#5906594"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6207,7 +6041,7 @@
     "sources": [
      "https://www.fotmob.com/matches/numancia-vs-albacete-b/91ubbe3#5885601"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6355,7 +6189,7 @@
     "sources": [
      "https://www.fotmob.com/matches/ts-podbeskidzie-bielsko-biaa-vs-pogon-grodzisk-mazowiecki/28xyogio#5862003"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6507,7 +6341,7 @@
     "sources": [
      "https://www.fotmob.com/matches/msv-duisburg-vs-sonnenhof-grossaspach/2g4m5ts#5905988"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6659,7 +6493,7 @@
     "sources": [
      "https://www.fotmob.com/matches/ourense-vs-sd-gernika/8yib563#5884261"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6821,7 +6655,7 @@
     "sources": [
      "https://www.fotmob.com/matches/universidad-catolica-vs-independiente-del-valle/lhxbgun#1000022041"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6973,7 +6807,7 @@
     "sources": [
      "https://www.fotmob.com/matches/csd-macara-vs-ldu-de-quito/1gwj58#1000022043"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -7125,13 +6959,1935 @@
     "sources": [
      "https://www.fotmob.com/matches/penafiel-vs-benfica-b/rbdax0s#5888123"
     ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
+    "createdAt": "2026-11-28T13:17:09+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 5888123
     },
     "fixtureId": 5888123
+   }
+  },
+  {
+   "fixtureId": 1000020043,
+   "docId": "2026-11-29_cheonan-city_daegu",
+   "utc": "2026-11-29T05:00+00:00",
+   "league": "Južna Koreja · K League 2",
+   "stage": "K League 2",
+   "home": "Cheonan City",
+   "away": "Daegu FC",
+   "score": 10,
+   "cand": {
+    "sel": "2/1",
+    "score": 10
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 2
+    }
+   },
+   "h2h": [
+    "2026-04-18 Daegu FC–Cheonan City 1:2 (PV 1:0)",
+    "2023-04-12 Daegu FC–Cheonan City 1:1 (PV 1:0)"
+   ],
+   "homeLast": [
+    "2026-11-22 Paju Frontier–Cheonan City 1:2 (PV 0:0)",
+    "2026-11-08 Cheonan City–Busan I'Park 1:0 (PV 1:0)",
+    "2026-11-01 Gimhae FC 2008–Cheonan City 3:3 (PV 0:2)",
+    "2026-10-25 Cheonan City–Ansan Greeners 3:1 (PV 2:0)",
+    "2026-10-10 Cheonan City–Gyeongnam FC 1:0 (PV 0:0)",
+    "2026-09-19 Chungnam Asan FC–Cheonan City 3:1 (PV 2:0)",
+    "2026-09-13 Suwon FC–Cheonan City 1:1 (PV 0:0)",
+    "2026-09-05 Cheonan City–Hwaseong FC 1:1 (PV 0:0)",
+    "2026-08-28 Jeonnam Dragons–Cheonan City 1:0 (PV 0:0)",
+    "2026-08-22 Cheonan City–Suwon Samsung Bluewings 0:1 (PV 0:0)",
+    "2026-08-16 Gimpo FC–Cheonan City 1:1 (PV 1:1)",
+    "2026-08-08 Seongnam FC–Cheonan City 3:2 (PV 2:1)",
+    "2026-08-01 Cheonan City–Yongin FC 2:2 (PV 1:1)",
+    "2026-07-24 Seoul E-Land FC–Cheonan City 4:3 (PV 1:1)",
+    "2026-07-19 Cheongju FC–Cheonan City 1:0 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-11-22 Daegu FC–Gimhae FC 2008 3:0 (PV 1:0)",
+    "2026-11-07 Seongnam FC–Daegu FC 0:1 (PV 0:0)",
+    "2026-10-31 Daegu FC–Suwon Samsung Bluewings 2:2 (PV 0:1)",
+    "2026-10-24 Jeonnam Dragons–Daegu FC 2:4 (PV 1:3)",
+    "2026-10-17 Daegu FC–Cheongju FC 3:1 (PV 1:1)",
+    "2026-09-19 Seoul E-Land FC–Daegu FC 2:1 (PV 1:1)",
+    "2026-09-12 Daegu FC–Yongin FC 3:1 (PV 1:0)",
+    "2026-09-04 Paju Frontier–Daegu FC 0:0 (PV 0:0)",
+    "2026-08-28 Ansan Greeners–Daegu FC 1:2 (PV 1:0)",
+    "2026-08-22 Daegu FC–Busan I'Park 1:1 (PV 0:0)",
+    "2026-08-16 Daegu FC–Chungnam Asan FC 2:0 (PV 0:0)",
+    "2026-08-07 Gyeongnam FC–Daegu FC 0:1 (PV 0:0)",
+    "2026-08-01 Hwaseong FC–Daegu FC 5:1 (PV 3:0)",
+    "2026-07-25 Daegu FC–Suwon FC 1:2 (PV 0:2)",
+    "2026-07-18 Gimpo FC–Daegu FC 1:1 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-11-29",
+    "kickoff": "06:00",
+    "league": "Južna Koreja · K League 2",
+    "home": "Cheonan City",
+    "away": "Daegu FC",
+    "pairId": "cheonan-city__daegu",
+    "venue": "Cheonan Baekseok Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Zadnji međusobni 1/2 (18.04.2026); u zadnjih 10: Daegu FC 1×",
+      "src": [
+       "https://www.fotmob.com/matches/daegu-fc-vs-cheonan-city/nsm6qzd#1000020043"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 10
+    },
+    "reasoning": "Međusobni 18.04.2026 kod gosta: Daegu FC–Cheonan City 1:2 (PV 1:0). Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/daegu-fc-vs-cheonan-city/nsm6qzd#1000020043"
+    ],
+    "createdAt": "2026-11-28T13:17:09+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000020043
+    },
+    "fixtureId": 1000020043
+   }
+  },
+  {
+   "fixtureId": 5837283,
+   "docId": "2026-11-28_luton_oxford-utd",
+   "utc": "2026-11-28T15:00+00:00",
+   "league": "Engleska · League One",
+   "stage": "League One",
+   "home": "Luton",
+   "away": "Oxford Utd",
+   "score": 9,
+   "cand": {
+    "sel": "1/2",
+    "score": 9,
+    "alt": "2/1"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2025-01-21 Oxford United–Luton Town 3:2 (PV 1:2)",
+    "2024-10-01 Luton Town–Oxford United 2:2 (PV 2:1)",
+    "2019-05-04 Luton Town–Oxford United 3:1 (PV 1:0)",
+    "2018-10-02 Oxford United–Luton Town 1:2 (PV 0:0)",
+    "2017-03-01 Luton Town–Oxford United 2:3 (PV 0:1)",
+    "2016-04-16 Oxford United–Luton Town 2:3 (PV 1:2)"
+   ],
+   "homeLast": [
+    "2026-11-21 Burton–Luton 1:2 (PV 1:1)",
+    "2026-11-17 Luton–Peterborough 3:0 (PV 2:0)",
+    "2026-11-07 Luton–Forest Green 2:0 (PV 2:0)",
+    "2026-11-03 Huddersfield–Luton 1:1 (PV 0:1)",
+    "2026-10-31 Peterborough–Luton 0:2 (PV 0:1)",
+    "2026-10-27 Luton–Doncaster 3:1 (PV 1:0)",
+    "2026-10-24 Luton–Leicester 2:1 (PV 1:0)",
+    "2026-10-20 Luton–Barnsley 2:1 (PV 2:0)",
+    "2026-10-17 MK Dons–Luton 2:1 (PV 1:0)",
+    "2026-10-10 Wycombe–Luton 1:4 (PV 0:2)",
+    "2026-10-03 Colchester–Luton 1:1 (PV 0:0)",
+    "2026-09-22 Luton–Ipswich Town U21 6:0 (PV 3:0)",
+    "2026-09-19 Luton–Bradford 0:1 (PV 0:1)",
+    "2026-09-10 Stevenage–Luton 2:1 (PV 1:0)",
+    "2026-09-05 Luton–Leyton Orient 1:1 (PV 1:1)"
+   ],
+   "awayLast": [
+    "2026-11-24 Oxford Utd–Tottenham Hotspur U21 2:1 (PV 1:1)",
+    "2026-11-21 Oxford Utd–Wycombe 4:3 (PV 0:1)",
+    "2026-11-10 Oxford Utd–Cheltenham 4:0 (PV 0:0)",
+    "2026-11-07 Oxford Utd–Stevenage 0:1 (PV 0:1)",
+    "2026-11-04 Oxford Utd–Reading 2:0 (PV 0:0)",
+    "2026-10-31 Barnsley–Oxford Utd 1:1 (PV 1:0)",
+    "2026-10-27 Oxford Utd–Stockport County 1:0 (PV 1:0)",
+    "2026-10-24 Oxford Utd–Bradford 0:0 (PV 0:0)",
+    "2026-10-20 Oxford Utd–Wigan 2:1 (PV 1:0)",
+    "2026-10-15 Mansfield–Oxford Utd 1:1 (PV 0:1)",
+    "2026-10-10 Notts County–Oxford Utd 1:2 (PV 0:1)",
+    "2026-10-06 Exeter–Oxford Utd 2:2 (PV 2:1)",
+    "2026-09-19 Oxford Utd–Cambridge 1:1 (PV 1:0)",
+    "2026-09-12 Oxford Utd–Burton 3:0 (PV 0:0)",
+    "2026-09-05 Leicester–Oxford Utd 0:4 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-11-28",
+    "kickoff": "16:00",
+    "league": "Engleska · League One",
+    "home": "Luton",
+    "away": "Oxford Utd",
+    "pairId": "luton__oxford-utd",
+    "venue": "Kenilworth Road",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Zadnji međusobni 2/1 (21.01.2025); u zadnjih 10: Oxford Utd 1×",
+      "src": [
+       "https://www.fotmob.com/matches/luton-town-vs-oxford-united/2e1515#5837283"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Oxford Utd: EFL Trophy prije 4 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/luton-town-vs-oxford-united/2e1515#5837283"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "EFL Trophy prije 4 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/luton-town-vs-oxford-united/2e1515#5837283"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 9,
+     "alt": "2/1"
+    },
+    "reasoning": "Oxford Utd: okrenut minus s PV (5 kod kuće) – protiv Wycombe 4:3 (PV 0:1) 21.11. Međusobni 21.01.2025 kod gosta: Oxford United–Luton Town 3:2 (PV 1:2). Oxford Utd: EFL Trophy prije 4 dana.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/luton-town-vs-oxford-united/2e1515#5837283"
+    ],
+    "createdAt": "2026-11-28T13:17:09+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5837283
+    },
+    "fixtureId": 5837283
+   }
+  },
+  {
+   "fixtureId": 5837290,
+   "docId": "2026-11-28_wycombe_bradford",
+   "utc": "2026-11-28T15:00+00:00",
+   "league": "Engleska · League One",
+   "stage": "League One",
+   "home": "Wycombe",
+   "away": "Bradford",
+   "score": 9,
+   "cand": {
+    "sel": "1/2",
+    "score": 9
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-04-06 Wycombe–Bradford 1:2 (PV 1:0)",
+    "2025-08-02 Bradford–Wycombe 2:1 (PV 2:0)",
+    "2024-02-21 Bradford City–Wycombe Wanderers 0:1 (PV 0:0)",
+    "2023-11-04 Bradford City–Wycombe Wanderers 1:2 (PV 0:2)",
+    "2019-02-02 Wycombe Wanderers–Bradford City 0:0 (PV 0:0)",
+    "2018-08-25 Bradford City–Wycombe Wanderers 1:2 (PV 0:1)"
+   ],
+   "homeLast": [
+    "2026-11-24 Bromley–Wycombe 1:1 (PV 0:0)",
+    "2026-11-21 Oxford Utd–Wycombe 4:3 (PV 0:1)",
+    "2026-11-07 Accrington–Wycombe 0:2 (PV 0:1)",
+    "2026-10-31 Wycombe–Burton 2:0 (PV 1:0)",
+    "2026-10-24 Wimbledon–Wycombe 1:1 (PV 1:0)",
+    "2026-10-20 Cambridge–Wycombe 2:2 (PV 0:1)",
+    "2026-10-17 Wycombe–Notts County 2:0 (PV 1:0)",
+    "2026-10-10 Wycombe–Luton 1:4 (PV 0:2)",
+    "2026-10-06 Wycombe–Bristol Rovers 4:1 (PV 3:0)",
+    "2026-09-26 Wycombe–Reading 2:2 (PV 0:0)",
+    "2026-09-19 Wigan–Wycombe 0:1 (PV 0:0)",
+    "2026-09-15 Wycombe–Chelsea U21 2:1 (PV 0:0)",
+    "2026-09-12 Leyton Orient–Wycombe 2:3 (PV 1:2)",
+    "2026-09-05 Wycombe–MK Dons 3:3 (PV 2:0)",
+    "2026-09-01 Wycombe–Sheff Wed 1:2 (PV 1:2)"
+   ],
+   "awayLast": [
+    "2026-11-24 Bradford–Barnsley 3:0 (PV 1:0)",
+    "2026-11-21 Bradford–Doncaster 2:2 (PV 0:0)",
+    "2026-11-10 Bradford–York City 4:0 (PV 1:0)",
+    "2026-11-07 Bradford–Marine 7:0 (PV 4:0)",
+    "2026-10-31 Bradford–Huddersfield 0:3 (PV 0:1)",
+    "2026-10-27 Bradford–Peterborough 2:0 (PV 1:0)",
+    "2026-10-24 Oxford Utd–Bradford 0:0 (PV 0:0)",
+    "2026-10-20 Burton–Bradford 0:0 (PV 0:0)",
+    "2026-10-17 Bradford–Stevenage 2:0 (PV 0:0)",
+    "2026-10-10 Bradford–Leyton Orient 0:0 (PV 0:0)",
+    "2026-10-06 Rotherham–Bradford 0:4 (PV 0:2)",
+    "2026-10-03 Reading–Bradford 1:1 (PV 0:1)",
+    "2026-09-22 Bradford–Newcastle United U21 2:1 (PV 0:1)",
+    "2026-09-19 Luton–Bradford 0:1 (PV 0:1)",
+    "2026-09-12 Notts County–Bradford 0:1 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-11-28",
+    "kickoff": "16:00",
+    "league": "Engleska · League One",
+    "home": "Wycombe",
+    "away": "Bradford",
+    "pairId": "bradford__wycombe",
+    "venue": "Adams Park",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Zadnji međusobni 1/2 (06.04.2026); u zadnjih 10: Wycombe 1×",
+      "src": [
+       "https://www.fotmob.com/matches/bradford-city-vs-wycombe-wanderers/2fo2vc#5837290"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/bradford-city-vs-wycombe-wanderers/2fo2vc#5837290"
+      ]
+     },
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/bradford-city-vs-wycombe-wanderers/2fo2vc#5837290"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 9
+    },
+    "reasoning": "Wycombe: ispušteno vodstvo s PV (5 u gostima) – Oxford Utd–Wycombe 4:3 (PV 0:1) 21.11. Bradford: okrenut minus s PV (zadnjih 15) – protiv Newcastle United U21 2:1 (PV 0:1) 22.09. Međusobni 06.04.2026 kod domaćina: Wycombe–Bradford 1:2 (PV 1:0).",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/bradford-city-vs-wycombe-wanderers/2fo2vc#5837290"
+    ],
+    "createdAt": "2026-11-28T13:17:09+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5837290
+    },
+    "fixtureId": 5837290
+   }
+  },
+  {
+   "fixtureId": 1000015521,
+   "docId": "2026-11-28_patro-eisden_gent-u23",
+   "utc": "2026-11-28T15:00+00:00",
+   "league": "Belgija · First Division B",
+   "stage": "First Division B",
+   "home": "Patro Eisden",
+   "away": "Gent U23",
+   "score": 9,
+   "cand": {
+    "sel": "1/2",
+    "score": 9
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 2
+    }
+   },
+   "h2h": [
+    "2026-02-27 Gent U23–Patro Eisden 2:1 (PV 0:1)",
+    "2025-11-29 Patro Eisden–Gent U23 2:1 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-11-21 RFC Seraing–Patro Eisden 1:1 (PV 1:1)",
+    "2026-11-06 Sporting Hasselt–Patro Eisden 1:2 (PV 1:2)",
+    "2026-10-31 Patro Eisden–KSC Lokeren 3:1 (PV 1:0)",
+    "2026-10-25 FC Liège–Patro Eisden 2:3 (PV 0:3)",
+    "2026-10-16 Westerlo–Patro Eisden 2:0 (PV 1:0)",
+    "2026-10-11 Patro Eisden–Genk U23 1:0 (PV 1:0)",
+    "2026-09-20 FCV Dender EH–Patro Eisden 1:0 (PV 0:0)",
+    "2026-09-13 Patro Eisden–Eupen 1:2 (PV 0:1)",
+    "2026-09-04 Beerschot–Patro Eisden 4:2 (PV 1:1)",
+    "2026-08-29 Patro Eisden–Club Brugge NXT 1:2 (PV 0:1)",
+    "2026-08-22 K. Lierse SK–Patro Eisden 2:1 (PV 0:0)",
+    "2026-08-15 Patro Eisden–Anderlecht Futures 2:1 (PV 0:1)",
+    "2026-04-27 Beerschot–Patro Eisden 2:2 (PV 1:0)",
+    "2026-04-23 Patro Eisden–Beerschot 1:1 (PV 1:0)",
+    "2026-04-17 Patro Eisden–Francs Borains 4:0 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-11-22 Gent U23–Francs Borains 2:0 (PV 0:0)",
+    "2026-11-06 Genk U23–Gent U23 1:1 (PV 0:0)",
+    "2026-10-30 Gent U23–K. Lierse SK 2:0 (PV 0:0)",
+    "2026-10-24 KSC Lokeren–Gent U23 2:0 (PV 1:0)",
+    "2026-10-11 Gent U23–RFC Seraing 3:2 (PV 1:2)",
+    "2026-09-18 Club Brugge NXT–Gent U23 2:2 (PV 1:1)",
+    "2026-09-11 Gent U23–FCV Dender EH 0:1 (PV 0:0)",
+    "2026-09-05 Gent U23–Anderlecht Futures 2:2 (PV 2:1)",
+    "2026-08-28 Sporting Hasselt–Gent U23 0:2 (PV 0:1)",
+    "2026-08-16 Beerschot–Gent U23 4:0 (PV 1:0)",
+    "2026-04-17 Genk U23–Gent U23 1:1 (PV 0:0)",
+    "2026-04-12 Gent U23–FC Liège 0:2 (PV 0:1)",
+    "2026-04-03 Kortrijk–Gent U23 2:0 (PV 0:0)",
+    "2026-03-21 Gent U23–Club Brugge NXT 3:2 (PV 0:0)",
+    "2026-03-15 KSC Lokeren–Gent U23 4:1 (PV 3:0)"
+   ],
+   "doc": {
+    "date": "2026-11-28",
+    "kickoff": "16:00",
+    "league": "Belgija · First Division B",
+    "home": "Patro Eisden",
+    "away": "Gent U23",
+    "pairId": "gent-u23__patro-eisden",
+    "venue": "Patrostadion",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Zadnji međusobni 2/1 (27.02.2026); u zadnjih 10: Gent U23 1×",
+      "src": [
+       "https://www.fotmob.com/matches/patro-eisden-vs-gent-u23/hg7mi02h#1000015521"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 9
+    },
+    "reasoning": "Gent U23: okrenut minus s PV (5 kod kuće) – protiv RFC Seraing 3:2 (PV 1:2) 11.10. Međusobni 27.02.2026 kod gosta: Gent U23–Patro Eisden 2:1 (PV 0:1).",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/patro-eisden-vs-gent-u23/hg7mi02h#1000015521"
+    ],
+    "createdAt": "2026-11-28T13:17:09+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000015521
+    },
+    "fixtureId": 1000015521
+   }
+  },
+  {
+   "fixtureId": 6140282,
+   "docId": "2026-11-29_panionios_nestos-chrisoupolis",
+   "utc": "2026-11-29T13:00+00:00",
+   "league": "Grčka · Super League 2",
+   "stage": "Super League 2",
+   "home": "Panionios",
+   "away": "Nestos Chrisoupolis",
+   "score": 8,
+   "cand": {
+    "sel": "2/1",
+    "score": 8
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 0
+    }
+   },
+   "h2h": [],
+   "homeLast": [
+    "2026-11-21 Panthrakikos Komotini–Panionios 0:0 (PV 0:0)",
+    "2026-11-16 Panionios–Olympiacos B 2:0 (PV 1:0)",
+    "2026-11-08 Athens Kallithea FC–Panionios 2:0 (PV 1:0)",
+    "2026-11-01 Panionios–Panserraikos FC 5:0 (PV 2:0)",
+    "2026-10-25 Panionios–GS Marko 0:4 (PV 0:2)",
+    "2026-10-19 Niki Volou–Panionios 1:1 (PV 1:0)",
+    "2026-10-12 Panionios–PAOK Thessaloniki B 3:0 (PV 2:0)",
+    "2026-10-04 Pyrgos AFC–Panionios 2:0 (PV 0:0)",
+    "2026-09-27 Panionios–Zakynthos APS 1:0 (PV 0:0)",
+    "2026-09-19 Anagennisi Karditsas–Panionios 0:0 (PV 0:0)",
+    "2026-09-14 Panionios–Kalamaria 1:0 (PV 1:0)",
+    "2026-09-06 Panionios–Asteras Tripolis B 2:0 (PV 2:0)",
+    "2026-08-19 Niki Volou–Panionios 0:0 (PV 0:0)",
+    "2026-03-21 Panionios–Olympiacos B 3:0 (PV 1:0)",
+    "2026-03-15 GS Marko–Panionios 2:1 (PV 1:1)"
+   ],
+   "awayLast": [
+    "2026-11-21 Nestos Chrisoupolis–Hellas Syros 2:0 (PV 0:0)",
+    "2026-11-14 AE Larissa–Nestos Chrisoupolis 0:0 (PV 0:0)",
+    "2026-11-08 Nestos Chrisoupolis–Asteras Tripolis B 1:2 (PV 0:1)",
+    "2026-10-31 Nestos Chrisoupolis–Panthrakikos Komotini 1:3 (PV 0:1)",
+    "2026-10-28 Nestos Chrisoupolis–Kalamata 0:2 (PV 0:0)",
+    "2026-10-24 Olympiacos B–Nestos Chrisoupolis 1:2 (PV 1:0)",
+    "2026-10-18 Nestos Chrisoupolis–Athens Kallithea FC 0:0 (PV 0:0)",
+    "2026-10-10 Panserraikos FC–Nestos Chrisoupolis 2:1 (PV 0:1)",
+    "2026-10-05 Nestos Chrisoupolis–GS Marko 1:2 (PV 0:1)",
+    "2026-09-27 Niki Volou–Nestos Chrisoupolis 2:0 (PV 0:0)",
+    "2026-09-21 PAOK Thessaloniki B–Nestos Chrisoupolis 2:1 (PV 1:0)",
+    "2026-09-13 Nestos Chrisoupolis–Pyrgos AFC 1:0 (PV 1:0)",
+    "2026-09-09 OFI Crete–Nestos Chrisoupolis 3:0 (PV 0:0)",
+    "2026-09-06 Nestos Chrisoupolis–Zakynthos APS 1:1 (PV 0:0)",
+    "2026-09-02 Nestos Chrisoupolis–AEK Athens 0:2 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-11-29",
+    "kickoff": "14:00",
+    "league": "Grčka · Super League 2",
+    "home": "Panionios",
+    "away": "Nestos Chrisoupolis",
+    "pairId": "nestos-chrisoupolis__panionios",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Nestos Chrisoupolis: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/panionios-vs-nestos-chrisoupolis/1kkyguoa#6140282"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Nestos Chrisoupolis: Cup Group Stage za 3 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/panionios-vs-nestos-chrisoupolis/1kkyguoa#6140282"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "away",
+      "type": "rotacija",
+      "note": "Cup Group Stage za 3 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/panionios-vs-nestos-chrisoupolis/1kkyguoa#6140282"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 8
+    },
+    "reasoning": "Nestos Chrisoupolis, preokreti: Olympiacos B–Nestos Chrisoupolis 1:2 (PV 1:0) 24.10.; Panserraikos FC–Nestos Chrisoupolis 2:1 (PV 0:1) 10.10. Nestos Chrisoupolis: Cup Group Stage za 3 dana. Malo golova u mečevima ovih ekipa, a tada je preokret upola rjeđi.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/panionios-vs-nestos-chrisoupolis/1kkyguoa#6140282"
+    ],
+    "createdAt": "2026-11-28T13:17:09+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6140282
+    },
+    "fixtureId": 6140282
+   }
+  },
+  {
+   "fixtureId": 5906593,
+   "docId": "2026-11-28_harrogate-town_yeovil",
+   "utc": "2026-11-28T15:00+00:00",
+   "league": "Engleska · National League",
+   "stage": "National League",
+   "home": "Harrogate Town",
+   "away": "Yeovil",
+   "score": 7,
+   "cand": {
+    "sel": "2/1",
+    "score": 7,
+    "alt": "1/2"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 2
+    }
+   },
+   "h2h": [
+    "2020-02-11 Harrogate Town–Yeovil Town 3:0 (PV 1:0)",
+    "2019-10-12 Yeovil Town–Harrogate Town 1:2 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-11-25 Harrogate Town–Kidderminster Harriers 3:1 (PV 0:1)",
+    "2026-11-21 Worthing–Harrogate Town 2:1 (PV 1:1)",
+    "2026-11-14 Harrogate Town–Altrincham 4:0 (PV 0:0)",
+    "2026-11-07 Harrogate Town–AFC Fylde 1:4 (PV 1:1)",
+    "2026-10-31 Forest Green–Harrogate Town 2:2 (PV 2:0)",
+    "2026-10-28 Carlisle–Harrogate Town 3:0 (PV 1:0)",
+    "2026-10-24 Harrogate Town–Sutton United 3:1 (PV 3:0)",
+    "2026-10-20 Harrogate Town–Bury 3:1 (PV 1:0)",
+    "2026-10-17 Bury–Harrogate Town 1:1 (PV 1:1)",
+    "2026-10-10 Woking–Harrogate Town 0:1 (PV 0:1)",
+    "2026-10-03 Harrogate Town–Hornchurch 3:0 (PV 1:0)",
+    "2026-09-29 Hartlepool United–Harrogate Town 0:1 (PV 0:0)",
+    "2026-09-26 Harrogate Town–Eastleigh 4:1 (PV 2:1)",
+    "2026-09-19 Boreham Wood–Harrogate Town 4:1 (PV 2:1)",
+    "2026-09-15 Harrogate Town–AFC Fylde 1:2 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-11-24 Eastleigh–Yeovil 1:3 (PV 0:1)",
+    "2026-11-21 Yeovil–Forest Green 3:2 (PV 0:1)",
+    "2026-11-14 Yeovil–Boreham Wood 2:2 (PV 2:1)",
+    "2026-11-07 Chesterfield–Yeovil 4:3 (PV 2:1)",
+    "2026-10-31 FC Halifax Town–Yeovil 2:0 (PV 0:0)",
+    "2026-10-27 Hornchurch–Yeovil 1:2 (PV 0:0)",
+    "2026-10-24 Yeovil–Altrincham 1:2 (PV 1:0)",
+    "2026-10-20 Yeovil–Leatherhead 5:2 (PV 3:1)",
+    "2026-10-17 Leatherhead–Yeovil 3:3 (PV 0:0)",
+    "2026-10-10 Wealdstone–Yeovil 0:6 (PV 0:1)",
+    "2026-10-03 Yeovil–Boston United 6:0 (PV 4:0)",
+    "2026-09-29 Yeovil–Worthing 1:1 (PV 0:1)",
+    "2026-09-26 Kidderminster Harriers–Yeovil 0:1 (PV 0:0)",
+    "2026-09-18 Yeovil–Solihull Moors 4:1 (PV 1:0)",
+    "2026-09-15 Aldershot Town–Yeovil 1:1 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-11-28",
+    "kickoff": "16:00",
+    "league": "Engleska · National League",
+    "home": "Harrogate Town",
+    "away": "Yeovil",
+    "pairId": "harrogate-town__yeovil",
+    "venue": "Marcy Fitness Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Yeovil: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/harrogate-town-vs-yeovil-town/2q0d4q#5906593"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Harrogate Town preokret u zadnjem meču, Yeovil 2× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/harrogate-town-vs-yeovil-town/2q0d4q#5906593"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/harrogate-town-vs-yeovil-town/2q0d4q#5906593"
+      ]
+     },
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/harrogate-town-vs-yeovil-town/2q0d4q#5906593"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 7,
+     "alt": "1/2"
+    },
+    "reasoning": "Harrogate Town, preokreti: protiv Kidderminster Harriers 3:1 (PV 0:1) 25.11. Yeovil, preokreti: protiv Forest Green 3:2 (PV 0:1) 21.11.; protiv Altrincham 1:2 (PV 1:0) 24.10. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/harrogate-town-vs-yeovil-town/2q0d4q#5906593"
+    ],
+    "createdAt": "2026-11-28T13:17:09+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5906593
+    },
+    "fixtureId": 5906593
+   }
+  },
+  {
+   "fixtureId": 5897685,
+   "docId": "2026-11-29_neftekhimik_nizhny-novgorod",
+   "utc": "2026-11-29T12:00+00:00",
+   "league": "Rusija · First League",
+   "stage": "First League",
+   "home": "Neftekhimik",
+   "away": "Nizhny Novgorod",
+   "score": 7,
+   "cand": {
+    "sel": "1/2",
+    "score": 7
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-08-08 Nizhny Novgorod–Neftekhimik 5:1 (PV 3:0)",
+    "2020-11-25 Neftekhimik–Nizhny Novgorod 0:1 (PV 0:0)",
+    "2020-08-16 Nizhny Novgorod–Neftekhimik 0:1 (PV 0:0)",
+    "2019-10-27 Nizhny Novgorod–Neftekhimik 0:1 (PV 0:0)",
+    "2019-07-13 Neftekhimik–Nizhny Novgorod 1:1 (PV 0:0)",
+    "2016-05-31 Nizhny Novgorod–Neftekhimik 1:1 (PV 1:0)"
+   ],
+   "homeLast": [
+    "2026-11-25 Neftekhimik–FC Rotor Volgograd 2:1 (PV 0:1)",
+    "2026-11-21 Shinnik Yaroslavl–Neftekhimik 1:1 (PV 0:0)",
+    "2026-11-07 Torpedo Moscow–Neftekhimik 1:0 (PV 0:0)",
+    "2026-10-31 Neftekhimik–SKA-Khabarovsk 0:2 (PV 0:1)",
+    "2026-10-25 Neftekhimik–Leningradets 1:1 (PV 0:0)",
+    "2026-10-17 KamAZ–Neftekhimik 2:1 (PV 0:1)",
+    "2026-10-09 Neftekhimik–FC Chelyabinsk 2:4 (PV 0:2)",
+    "2026-09-18 Neftekhimik–Ural 0:1 (PV 0:0)",
+    "2026-09-14 Spartak Kostroma–Neftekhimik 1:0 (PV 1:0)",
+    "2026-09-05 FC Yenisey Krasnoyarsk–Neftekhimik 0:2 (PV 0:0)",
+    "2026-08-28 Neftekhimik–Ufa 0:1 (PV 0:1)",
+    "2026-08-24 FC Rotor Volgograd–Neftekhimik 0:1 (PV 0:0)",
+    "2026-08-20 Neftekhimik–Sochi 1:2 (PV 0:2)",
+    "2026-08-14 Neftekhimik–Shinnik Yaroslavl 0:2 (PV 0:2)",
+    "2026-08-08 Nizhny Novgorod–Neftekhimik 5:1 (PV 3:0)"
+   ],
+   "awayLast": [
+    "2026-11-26 Nizhny Novgorod–Tekstilshchik 1:2 (PV 1:1)",
+    "2026-11-21 Nizhny Novgorod–Torpedo Moscow 3:0 (PV 0:0)",
+    "2026-11-08 Spartak Kostroma–Nizhny Novgorod 0:4 (PV 0:3)",
+    "2026-11-04 FC Yenisey Krasnoyarsk–Nizhny Novgorod 1:2 (PV 1:2)",
+    "2026-10-30 Nizhny Novgorod–Arsenal 4:0 (PV 2:0)",
+    "2026-10-24 Ufa–Nizhny Novgorod 0:1 (PV 0:0)",
+    "2026-10-18 Ural–Nizhny Novgorod 1:2 (PV 1:1)",
+    "2026-10-14 Nizhny Novgorod–Shinnik Yaroslavl 4:0 (PV 2:0)",
+    "2026-10-10 Nizhny Novgorod–FC Yenisey Krasnoyarsk 5:0 (PV 2:0)",
+    "2026-09-17 Nizhny Novgorod–Leningradets 6:0 (PV 1:0)",
+    "2026-09-13 Torpedo Moscow–Nizhny Novgorod 1:2 (PV 1:1)",
+    "2026-09-05 Sochi–Nizhny Novgorod 0:1 (PV 0:0)",
+    "2026-08-30 Nizhny Novgorod–Volga Ulyanovsk 2:2 (PV 2:1)",
+    "2026-08-24 Nizhny Novgorod–SKA-Khabarovsk 4:2 (PV 3:1)",
+    "2026-08-19 Veles Moscow–Nizhny Novgorod 3:2 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-11-29",
+    "kickoff": "13:00",
+    "league": "Rusija · First League",
+    "home": "Neftekhimik",
+    "away": "Nizhny Novgorod",
+    "pairId": "neftekhimik__nizhny-novgorod",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 2,
+      "conf": "V",
+      "note": "Neftekhimik: 2 preokreta u zadnjih 15, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/neftekhimik-vs-nizhny-novgorod/4o69yken#5897685"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/neftekhimik-vs-nizhny-novgorod/4o69yken#5897685"
+      ]
+     },
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/neftekhimik-vs-nizhny-novgorod/4o69yken#5897685"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 7
+    },
+    "reasoning": "Neftekhimik, preokreti: protiv FC Rotor Volgograd 2:1 (PV 0:1) 25.11.; KamAZ–Neftekhimik 2:1 (PV 0:1) 17.10. Malo golova u mečevima ovih ekipa, a tada je preokret upola rjeđi.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/neftekhimik-vs-nizhny-novgorod/4o69yken#5897685"
+    ],
+    "createdAt": "2026-11-28T13:17:09+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5897685
+    },
+    "fixtureId": 5897685
+   }
+  },
+  {
+   "fixtureId": 5884260,
+   "docId": "2026-11-28_amorebieta_llanera",
+   "utc": "2026-11-28T15:00+00:00",
+   "league": "Španija · Segunda Federación",
+   "stage": "Segunda Federacion - Group 1",
+   "home": "SD Amorebieta",
+   "away": "UD Llanera",
+   "score": 6,
+   "cand": {
+    "sel": "2/1",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 13
+     },
+     "h2h": 0
+    }
+   },
+   "h2h": [],
+   "homeLast": [
+    "2026-11-22 Sestao–SD Amorebieta 3:1 (PV 2:0)",
+    "2026-11-14 SD Amorebieta–Eibar B 1:1 (PV 1:0)",
+    "2026-11-10 SD Amorebieta–Logroñés 1:0 (PV 0:0)",
+    "2026-11-07 CD Basconia–SD Amorebieta 2:1 (PV 0:0)",
+    "2026-11-01 SD Amorebieta–RS Gimnástica 1:0 (PV 0:0)",
+    "2026-10-24 SD Amorebieta–Coruxo FC 2:1 (PV 1:1)",
+    "2026-10-17 SD Gernika–SD Amorebieta 1:2 (PV 1:0)",
+    "2026-10-10 SD Amorebieta–Portugalete 1:2 (PV 1:0)",
+    "2026-10-03 Atlético Astorga–SD Amorebieta 0:1 (PV 0:0)",
+    "2026-09-26 SD Amorebieta–Ourense 0:1 (PV 0:1)",
+    "2026-09-20 Rayo Cantabria–SD Amorebieta 0:2 (PV 0:1)",
+    "2026-09-13 Bergantiños CF–SD Amorebieta 1:0 (PV 1:0)",
+    "2026-09-06 SD Amorebieta–Arosa SC 2:2 (PV 1:1)",
+    "2026-05-03 UD Mutilvera–SD Amorebieta 0:2 (PV 0:2)",
+    "2026-04-26 SD Amorebieta–Sestao 1:1 (PV 1:1)"
+   ],
+   "awayLast": [
+    "2026-11-22 UD Llanera–Ourense 2:0 (PV 0:0)",
+    "2026-11-15 Coruxo FC–UD Llanera 3:1 (PV 2:1)",
+    "2026-11-08 UD Llanera–Bergantiños CF 4:3 (PV 1:1)",
+    "2026-10-31 Real Oviedo B–UD Llanera 2:1 (PV 1:0)",
+    "2026-10-27 UD Llanera–Ponferradina 1:1 (PV 0:1)",
+    "2026-10-24 UD Llanera–Compostela 1:3 (PV 0:2)",
+    "2026-10-18 Arosa SC–UD Llanera 4:1 (PV 2:0)",
+    "2026-10-10 UD Llanera–Marino Luanco 4:2 (PV 2:0)",
+    "2026-10-03 CD Basconia–UD Llanera 1:1 (PV 0:0)",
+    "2026-09-27 UD Llanera–Rayo Cantabria 2:1 (PV 1:1)",
+    "2026-09-20 SD Gernika–UD Llanera 4:0 (PV 0:0)",
+    "2026-09-13 UD Llanera–Deportivo Alavés B 1:2 (PV 1:1)",
+    "2026-09-05 RS Gimnástica–UD Llanera 2:1 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2026-11-28",
+    "kickoff": "16:00",
+    "league": "Španija · Segunda Federación",
+    "home": "SD Amorebieta",
+    "away": "UD Llanera",
+    "pairId": "amorebieta__llanera",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "SD Amorebieta: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/sd-amorebieta-vs-ud-llanera/5vxhwdlt#5884260"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 6
+    },
+    "reasoning": "SD Amorebieta, preokreti: SD Gernika–SD Amorebieta 1:2 (PV 1:0) 17.10.; protiv Portugalete 1:2 (PV 1:0) 10.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/sd-amorebieta-vs-ud-llanera/5vxhwdlt#5884260"
+    ],
+    "createdAt": "2026-11-28T13:17:09+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5884260
+    },
+    "fixtureId": 5884260
+   }
+  },
+  {
+   "fixtureId": 5973012,
+   "docId": "2026-11-28_noah_bkma",
+   "utc": "2026-11-28T16:00+00:00",
+   "league": "Armenija · Premier League",
+   "stage": "Premier League",
+   "home": "FC Noah",
+   "away": "BKMA",
+   "score": 6,
+   "cand": {
+    "sel": "2/1",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-08-23 BKMA–FC Noah 0:1 (PV 0:0)",
+    "2026-04-05 FC Noah–BKMA 2:0 (PV 1:0)",
+    "2026-03-08 BKMA–FC Noah 0:2 (PV 0:1)",
+    "2025-12-06 FC Noah–BKMA 2:3 (PV 1:3)",
+    "2025-04-13 BKMA–FC Noah 1:5 (PV 0:2)",
+    "2025-04-09 FC Noah–BKMA 3:0 (PV 2:0)"
+   ],
+   "homeLast": [
+    "2026-11-22 Alashkert FC–FC Noah 0:1 (PV 0:0)",
+    "2026-11-07 FC Noah–Shirak 1:0 (PV 1:0)",
+    "2026-11-01 Syunik–FC Noah 1:3 (PV 1:1)",
+    "2026-10-26 Ararat Armenia–FC Noah 2:1 (PV 2:0)",
+    "2026-10-18 FC Noah–Pyunik 1:1 (PV 0:1)",
+    "2026-10-11 Sardarapat–FC Noah 1:5 (PV 0:3)",
+    "2026-09-18 FC Noah–Van 2:0 (PV 0:0)",
+    "2026-09-12 Urartu FC–FC Noah 0:3 (PV 0:2)",
+    "2026-09-04 FC Noah–Gandzasar 3:2 (PV 2:2)",
+    "2026-08-30 FC Noah–Ararat 4:0 (PV 3:0)",
+    "2026-08-23 BKMA–FC Noah 0:1 (PV 0:0)",
+    "2026-08-17 FC Noah–Alashkert FC 1:0 (PV 0:0)",
+    "2026-08-13 Sion–FC Noah 2:1 (PV 0:1)",
+    "2026-08-09 Shirak–FC Noah 3:4 (PV 1:1)",
+    "2026-08-06 FC Noah–Sion 2:2 (PV 2:1)"
+   ],
+   "awayLast": [
+    "2026-11-21 Ararat–BKMA 1:1 (PV 1:0)",
+    "2026-11-06 BKMA–Alashkert FC 4:1 (PV 1:1)",
+    "2026-10-31 Shirak–BKMA 2:1 (PV 1:1)",
+    "2026-10-25 Syunik–BKMA 4:1 (PV 0:1)",
+    "2026-10-18 BKMA–Ararat Armenia 0:1 (PV 0:1)",
+    "2026-10-12 Pyunik–BKMA 5:0 (PV 3:0)",
+    "2026-09-19 BKMA–Sardarapat 1:1 (PV 0:0)",
+    "2026-09-11 Van–BKMA 2:1 (PV 0:1)",
+    "2026-09-06 BKMA–Urartu FC 2:1 (PV 1:0)",
+    "2026-08-30 Gandzasar–BKMA 0:3 (PV 0:0)",
+    "2026-08-23 BKMA–FC Noah 0:1 (PV 0:0)",
+    "2026-08-15 BKMA–Ararat 1:2 (PV 1:1)",
+    "2026-08-10 Alashkert FC–BKMA 3:0 (PV 2:0)",
+    "2026-08-01 BKMA–Shirak 0:0 (PV 0:0)",
+    "2026-05-26 Ararat–BKMA 1:1 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-11-28",
+    "kickoff": "17:00",
+    "league": "Armenija · Premier League",
+    "home": "FC Noah",
+    "away": "BKMA",
+    "pairId": "bkma__noah",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "BKMA: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/fc-noah-vs-bkma/o4iix80w#5973012"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 6
+    },
+    "reasoning": "BKMA, preokreti: Syunik–BKMA 4:1 (PV 0:1) 25.10.; Van–BKMA 2:1 (PV 0:1) 11.09.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/fc-noah-vs-bkma/o4iix80w#5973012"
+    ],
+    "createdAt": "2026-11-28T13:17:09+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5973012
+    },
+    "fixtureId": 5973012
+   }
+  },
+  {
+   "fixtureId": 5990572,
+   "docId": "2026-11-28_lumezzane_desenzano",
+   "utc": "2026-11-28T16:30+00:00",
+   "league": "Italija · Serie C",
+   "stage": "Serie C - Girone A",
+   "home": "Lumezzane",
+   "away": "Desenzano",
+   "score": 6,
+   "cand": {
+    "sel": "2/1",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 0
+    }
+   },
+   "h2h": [],
+   "homeLast": [
+    "2026-11-23 Lecco–Lumezzane 1:0 (PV 1:0)",
+    "2026-11-14 Lumezzane–Trento 1:2 (PV 0:1)",
+    "2026-11-06 Alcione Milano–Lumezzane 0:1 (PV 0:0)",
+    "2026-11-01 Lumezzane–Arzignano Valchiampo 1:1 (PV 1:1)",
+    "2026-10-25 Pergolettese–Lumezzane 2:1 (PV 0:1)",
+    "2026-10-17 Carpi–Lumezzane 3:1 (PV 0:1)",
+    "2026-10-13 Juventus Next Gen–Lumezzane 0:0 (PV 0:0)",
+    "2026-10-10 Lumezzane–AlbinoLeffe 3:2 (PV 2:1)",
+    "2026-09-26 Lumezzane–Folgore Caratese 1:2 (PV 1:2)",
+    "2026-09-21 Dolomiti Bellunesi–Lumezzane 1:2 (PV 1:1)",
+    "2026-09-17 Lumezzane–Novara 0:0 (PV 0:0)",
+    "2026-09-13 Lumezzane–Renate 2:2 (PV 1:1)",
+    "2026-09-06 Cittadella–Lumezzane 2:1 (PV 2:1)",
+    "2026-08-30 Lumezzane–Giana Erminio 1:0 (PV 1:0)",
+    "2026-08-22 Ospitaletto–Lumezzane 2:0 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-11-22 Desenzano–AlbinoLeffe 1:6 (PV 1:2)",
+    "2026-11-14 Renate–Desenzano 3:3 (PV 2:0)",
+    "2026-11-08 Desenzano–Ospitaletto 0:1 (PV 0:0)",
+    "2026-11-02 Novara–Desenzano 1:0 (PV 1:0)",
+    "2026-10-25 Desenzano–Giana Erminio 1:2 (PV 0:1)",
+    "2026-10-18 Alcione Milano–Desenzano 4:1 (PV 3:0)",
+    "2026-10-10 Desenzano–Dolomiti Bellunesi 2:0 (PV 1:0)",
+    "2026-10-03 Folgore Caratese–Desenzano 1:2 (PV 1:1)",
+    "2026-09-26 Desenzano–Juventus Next Gen 0:0 (PV 0:0)",
+    "2026-09-21 Treviso–Desenzano 0:0 (PV 0:0)",
+    "2026-09-17 Desenzano–Lecco 1:3 (PV 0:2)",
+    "2026-09-13 Arzignano Valchiampo–Desenzano 1:2 (PV 0:0)",
+    "2026-09-06 Union Brescia–Desenzano 1:0 (PV 1:0)",
+    "2026-08-31 Desenzano–Trento 0:0 (PV 0:0)",
+    "2026-08-23 Pro Vercelli–Desenzano 1:1 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-11-28",
+    "kickoff": "17:30",
+    "league": "Italija · Serie C",
+    "home": "Lumezzane",
+    "away": "Desenzano",
+    "pairId": "desenzano__lumezzane",
+    "venue": "Stadio Tullio Saleri",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Lumezzane: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/lumezzane-vs-desenzano/5y3nf44j#5990572"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 6
+    },
+    "reasoning": "Lumezzane, preokreti: Pergolettese–Lumezzane 2:1 (PV 0:1) 25.10.; Carpi–Lumezzane 3:1 (PV 0:1) 17.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/lumezzane-vs-desenzano/5y3nf44j#5990572"
+    ],
+    "createdAt": "2026-11-28T13:17:09+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5990572
+    },
+    "fixtureId": 5990572
+   }
+  },
+  {
+   "fixtureId": 5832973,
+   "docId": "2026-11-29_volendam_eindhoven",
+   "utc": "2026-11-29T11:15+00:00",
+   "league": "Holandija · Eerste Divisie",
+   "stage": "Eerste Divisie",
+   "home": "FC Volendam",
+   "away": "FC Eindhoven",
+   "score": 34,
+   "cand": {
+    "sel": "2/1",
+    "score": 34,
+    "alt": "1/2"
+   },
+   "htftTip": {
+    "sel": "2/1",
+    "score": 34,
+    "alt": "1/2"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 2,
+      "away5": 0,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-10-27 FC Eindhoven–FC Volendam 5:3 (PV 2:2)",
+    "2025-01-10 FC Eindhoven–FC Volendam 1:3 (PV 1:2)",
+    "2024-10-25 FC Volendam–FC Eindhoven 4:1 (PV 3:1)",
+    "2022-05-06 FC Volendam–FC Eindhoven 2:2 (PV 0:1)",
+    "2021-08-06 FC Eindhoven–FC Volendam 2:2 (PV 1:2)",
+    "2021-02-27 FC Eindhoven–FC Volendam 1:1 (PV 0:1)"
+   ],
+   "homeLast": [
+    "2026-11-20 FC Volendam–Jong Ajax 1:2 (PV 1:0)",
+    "2026-11-14 Roda JC Kerkrade–FC Volendam 3:1 (PV 1:1)",
+    "2026-11-06 Helmond Sport–FC Volendam 2:3 (PV 0:1)",
+    "2026-10-30 FC Volendam–De Graafschap 1:2 (PV 1:0)",
+    "2026-10-27 FC Eindhoven–FC Volendam 5:3 (PV 2:2)",
+    "2026-10-23 FC Volendam–Jong FC Utrecht 6:2 (PV 3:1)",
+    "2026-10-18 RKC Waalwijk–FC Volendam 1:1 (PV 0:1)",
+    "2026-10-09 FC Volendam–Vitesse 2:0 (PV 1:0)",
+    "2026-10-03 Almere City FC–FC Volendam 1:0 (PV 1:0)",
+    "2026-09-26 FC Volendam–VVV-Venlo 3:2 (PV 3:1)",
+    "2026-09-18 Jong AZ Alkmaar–FC Volendam 4:1 (PV 2:0)",
+    "2026-09-13 FC Volendam–FC Den Bosch 2:0 (PV 0:0)",
+    "2026-09-04 FC Emmen–FC Volendam 5:3 (PV 1:0)",
+    "2026-08-28 FC Volendam–FC Dordrecht 6:1 (PV 3:1)",
+    "2026-08-21 MVV Maastricht–FC Volendam 1:0 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-11-21 FC Eindhoven–RKC Waalwijk 3:2 (PV 1:1)",
+    "2026-11-14 VVV-Venlo–FC Eindhoven 1:2 (PV 0:1)",
+    "2026-11-06 FC Eindhoven–Jong Ajax 0:3 (PV 0:1)",
+    "2026-10-30 Helmond Sport–FC Eindhoven 3:2 (PV 0:2)",
+    "2026-10-27 FC Eindhoven–FC Volendam 5:3 (PV 2:2)",
+    "2026-10-23 FC Eindhoven–Jong PSV 1:2 (PV 1:1)",
+    "2026-10-16 FC Eindhoven–Vitesse 0:1 (PV 0:1)",
+    "2026-10-09 Almere City FC–FC Eindhoven 3:0 (PV 2:0)",
+    "2026-10-03 FC Eindhoven–De Graafschap 2:2 (PV 1:0)",
+    "2026-09-26 NAC Breda–FC Eindhoven 4:2 (PV 1:0)",
+    "2026-09-18 FC Eindhoven–FC Emmen 3:1 (PV 1:0)",
+    "2026-09-11 FC Eindhoven–FC Dordrecht 2:1 (PV 1:1)",
+    "2026-09-07 Jong FC Utrecht–FC Eindhoven 0:0 (PV 0:0)",
+    "2026-08-30 FC Eindhoven–Heracles 1:3 (PV 0:1)",
+    "2026-08-21 FC Den Bosch–FC Eindhoven 5:2 (PV 3:1)"
+   ],
+   "doc": {
+    "date": "2026-11-29",
+    "kickoff": "12:15",
+    "league": "Holandija · Eerste Divisie",
+    "home": "FC Volendam",
+    "away": "FC Eindhoven",
+    "pairId": "eindhoven__volendam",
+    "venue": "Kras Stadion",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "FC Volendam: 2 preokreta u zadnjih 15, 2 u zadnjih 5, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/fc-eindhoven-vs-fc-volendam/1eg5da#5832973"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "FC Volendam preokret u zadnjem meču, FC Eindhoven 1× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/fc-eindhoven-vs-fc-volendam/1eg5da#5832973"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "FC Eindhoven: KNVB Cup za 3 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/fc-eindhoven-vs-fc-volendam/1eg5da#5832973"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "away",
+      "type": "rotacija",
+      "note": "KNVB Cup za 3 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/fc-eindhoven-vs-fc-volendam/1eg5da#5832973"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/1",
+     "score": 34,
+     "alt": "1/2"
+    },
+    "cand": {
+     "sel": "2/1",
+     "score": 34,
+     "alt": "1/2"
+    },
+    "reasoning": "FC Volendam, preokreti: protiv Jong Ajax 1:2 (PV 1:0) 20.11.; protiv De Graafschap 1:2 (PV 1:0) 30.10. FC Eindhoven, preokreti: Helmond Sport–FC Eindhoven 3:2 (PV 0:2) 30.10. FC Eindhoven: KNVB Cup za 3 dana. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/fc-eindhoven-vs-fc-volendam/1eg5da#5832973"
+    ],
+    "createdAt": "2026-11-28T12:27:50+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5832973
+    },
+    "fixtureId": 5832973
+   }
+  },
+  {
+   "fixtureId": 5905992,
+   "docId": "2026-11-28_preussen-munster_verl",
+   "utc": "2026-11-28T13:00+00:00",
+   "league": "Njemačka · 3. Liga",
+   "stage": "3. Liga",
+   "home": "Preussen Münster",
+   "away": "SC Verl",
+   "score": 19,
+   "cand": {
+    "sel": "2/1",
+    "score": 19,
+    "alt": "1/2"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 2
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 3
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 2
+    }
+   },
+   "h2h": [
+    "2024-05-12 SC Verl–Preussen Münster 2:0 (PV 0:0)",
+    "2023-12-10 Preussen Münster–SC Verl 3:1 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-11-21 Hoffenheim II–Preussen Münster 4:0 (PV 1:0)",
+    "2026-11-07 Preussen Münster–MSV Duisburg 1:2 (PV 0:0)",
+    "2026-11-01 Alemannia Aachen–Preussen Münster 2:1 (PV 2:0)",
+    "2026-10-25 Preussen Münster–Fortuna Köln 1:0 (PV 0:0)",
+    "2026-10-17 Sonnenhof Großaspach–Preussen Münster 3:2 (PV 0:2)",
+    "2026-10-14 Preussen Münster–Düsseldorf 1:2 (PV 0:0)",
+    "2026-10-09 Preussen Münster–RW Essen 3:3 (PV 2:0)",
+    "2026-09-20 Waldhof Mannheim–Preussen Münster 2:0 (PV 1:0)",
+    "2026-09-16 Preussen Münster–Saarbrücken 3:3 (PV 1:3)",
+    "2026-09-13 VfB Stuttgart II–Preussen Münster 1:2 (PV 1:1)",
+    "2026-09-05 Preussen Münster–TSV Havelse 2:1 (PV 1:1)",
+    "2026-08-30 Viktoria Köln 1904–Preussen Münster 4:1 (PV 3:1)",
+    "2026-08-21 Preussen Münster–Karlsruher SC 1:2 (PV 1:0)",
+    "2026-08-15 Preussen Münster–Ingolstadt 1:1 (PV 1:1)",
+    "2026-08-08 Wehen Wiesbaden–Preussen Münster 1:3 (PV 1:1)"
+   ],
+   "awayLast": [
+    "2026-11-21 SC Verl–RW Essen 0:3 (PV 0:1)",
+    "2026-11-08 VfB Stuttgart II–SC Verl 1:0 (PV 0:0)",
+    "2026-10-31 SC Verl–Wehen Wiesbaden 1:4 (PV 1:1)",
+    "2026-10-24 Viktoria Köln 1904–SC Verl 3:1 (PV 0:1)",
+    "2026-10-18 Hoffenheim II–SC Verl 2:1 (PV 2:1)",
+    "2026-10-14 SC Verl–Jahn Regensburg 2:2 (PV 0:2)",
+    "2026-10-11 Düsseldorf–SC Verl 2:2 (PV 1:1)",
+    "2026-09-18 SC Verl–Würzburger Kickers 2:1 (PV 2:0)",
+    "2026-09-15 Sonnenhof Großaspach–SC Verl 1:1 (PV 0:1)",
+    "2026-09-12 SC Verl–Meppen 2:1 (PV 0:1)",
+    "2026-09-05 Waldhof Mannheim–SC Verl 0:1 (PV 0:1)",
+    "2026-08-29 SC Verl–Fortuna Köln 1:2 (PV 0:0)",
+    "2026-08-24 SC Verl–Hamburger SV 0:3 (PV 0:1)",
+    "2026-08-15 SC Verl–MSV Duisburg 2:4 (PV 1:0)",
+    "2026-08-09 Alemannia Aachen–SC Verl 4:1 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-11-28",
+    "kickoff": "14:00",
+    "league": "Njemačka · 3. Liga",
+    "home": "Preussen Münster",
+    "away": "SC Verl",
+    "pairId": "preussen-munster__verl",
+    "venue": "LVM-Preußenstadion",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "SC Verl: 4 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/sc-verl-vs-preussen-munster/23s2t2#5905992"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 19,
+     "alt": "1/2"
+    },
+    "reasoning": "SC Verl, preokreti: Viktoria Köln 1904–SC Verl 3:1 (PV 0:1) 24.10.; protiv Meppen 2:1 (PV 0:1) 12.09.; protiv MSV Duisburg 2:4 (PV 1:0) 15.08. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/sc-verl-vs-preussen-munster/23s2t2#5905992"
+    ],
+    "createdAt": "2026-11-28T12:27:50+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5905992
+    },
+    "fixtureId": 5905992
    }
   },
   {
@@ -7462,637 +9218,6 @@
    }
   },
   {
-   "fixtureId": 1000020043,
-   "docId": "2026-11-29_cheonan-city_daegu",
-   "utc": "2026-11-29T05:00+00:00",
-   "league": "Južna Koreja · K League 2",
-   "stage": "K League 2",
-   "home": "Cheonan City",
-   "away": "Daegu FC",
-   "score": 10,
-   "cand": {
-    "sel": "2/1",
-    "score": 10
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 0,
-      "away5": 1,
-      "last10": 1,
-      "last15": 1
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 2
-    }
-   },
-   "h2h": [
-    "2026-04-18 Daegu FC–Cheonan City 1:2 (PV 1:0)",
-    "2023-04-12 Daegu FC–Cheonan City 1:1 (PV 1:0)"
-   ],
-   "homeLast": [
-    "2026-11-22 Paju Frontier–Cheonan City 1:2 (PV 0:0)",
-    "2026-11-08 Cheonan City–Busan I'Park 1:0 (PV 1:0)",
-    "2026-11-01 Gimhae FC 2008–Cheonan City 3:3 (PV 0:2)",
-    "2026-10-25 Cheonan City–Ansan Greeners 3:1 (PV 2:0)",
-    "2026-10-10 Cheonan City–Gyeongnam FC 1:0 (PV 0:0)",
-    "2026-09-19 Chungnam Asan FC–Cheonan City 3:1 (PV 2:0)",
-    "2026-09-13 Suwon FC–Cheonan City 1:1 (PV 0:0)",
-    "2026-09-05 Cheonan City–Hwaseong FC 1:1 (PV 0:0)",
-    "2026-08-28 Jeonnam Dragons–Cheonan City 1:0 (PV 0:0)",
-    "2026-08-22 Cheonan City–Suwon Samsung Bluewings 0:1 (PV 0:0)",
-    "2026-08-16 Gimpo FC–Cheonan City 1:1 (PV 1:1)",
-    "2026-08-08 Seongnam FC–Cheonan City 3:2 (PV 2:1)",
-    "2026-08-01 Cheonan City–Yongin FC 2:2 (PV 1:1)",
-    "2026-07-24 Seoul E-Land FC–Cheonan City 4:3 (PV 1:1)",
-    "2026-07-19 Cheongju FC–Cheonan City 1:0 (PV 1:0)"
-   ],
-   "awayLast": [
-    "2026-11-22 Daegu FC–Gimhae FC 2008 3:0 (PV 1:0)",
-    "2026-11-07 Seongnam FC–Daegu FC 0:1 (PV 0:0)",
-    "2026-10-31 Daegu FC–Suwon Samsung Bluewings 2:2 (PV 0:1)",
-    "2026-10-24 Jeonnam Dragons–Daegu FC 2:4 (PV 1:3)",
-    "2026-10-17 Daegu FC–Cheongju FC 3:1 (PV 1:1)",
-    "2026-09-19 Seoul E-Land FC–Daegu FC 2:1 (PV 1:1)",
-    "2026-09-12 Daegu FC–Yongin FC 3:1 (PV 1:0)",
-    "2026-09-04 Paju Frontier–Daegu FC 0:0 (PV 0:0)",
-    "2026-08-28 Ansan Greeners–Daegu FC 1:2 (PV 1:0)",
-    "2026-08-22 Daegu FC–Busan I'Park 1:1 (PV 0:0)",
-    "2026-08-16 Daegu FC–Chungnam Asan FC 2:0 (PV 0:0)",
-    "2026-08-07 Gyeongnam FC–Daegu FC 0:1 (PV 0:0)",
-    "2026-08-01 Hwaseong FC–Daegu FC 5:1 (PV 3:0)",
-    "2026-07-25 Daegu FC–Suwon FC 1:2 (PV 0:2)",
-    "2026-07-18 Gimpo FC–Daegu FC 1:1 (PV 0:1)"
-   ],
-   "doc": {
-    "date": "2026-11-29",
-    "kickoff": "06:00",
-    "league": "Južna Koreja · K League 2",
-    "home": "Cheonan City",
-    "away": "Daegu FC",
-    "pairId": "cheonan-city__daegu",
-    "venue": "Cheonan Baekseok Stadium",
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "2/1",
-      "s": 1,
-      "conf": "V",
-      "note": "Zadnji međusobni 1/2 (18.04.2026); u zadnjih 10: Daegu FC 1×",
-      "src": [
-       "https://www.fotmob.com/matches/daegu-fc-vs-cheonan-city/nsm6qzd#1000020043"
-      ],
-      "by": "korisnik",
-      "rule": "R7"
-     }
-    ],
-    "warnings": [],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "2/1",
-     "score": 10
-    },
-    "reasoning": "Međusobni 18.04.2026 kod gosta: Daegu FC–Cheonan City 1:2 (PV 1:0). Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/daegu-fc-vs-cheonan-city/nsm6qzd#1000020043"
-    ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 1000020043
-    },
-    "fixtureId": 1000020043
-   }
-  },
-  {
-   "fixtureId": 5837283,
-   "docId": "2026-11-28_luton_oxford-utd",
-   "utc": "2026-11-28T15:00+00:00",
-   "league": "Engleska · League One",
-   "stage": "League One",
-   "home": "Luton",
-   "away": "Oxford Utd",
-   "score": 9,
-   "cand": {
-    "sel": "1/2",
-    "score": 9,
-    "alt": "2/1"
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 1,
-      "away5": 0,
-      "last10": 1,
-      "last15": 1
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 6
-    }
-   },
-   "h2h": [
-    "2025-01-21 Oxford United–Luton Town 3:2 (PV 1:2)",
-    "2024-10-01 Luton Town–Oxford United 2:2 (PV 2:1)",
-    "2019-05-04 Luton Town–Oxford United 3:1 (PV 1:0)",
-    "2018-10-02 Oxford United–Luton Town 1:2 (PV 0:0)",
-    "2017-03-01 Luton Town–Oxford United 2:3 (PV 0:1)",
-    "2016-04-16 Oxford United–Luton Town 2:3 (PV 1:2)"
-   ],
-   "homeLast": [
-    "2026-11-21 Burton–Luton 1:2 (PV 1:1)",
-    "2026-11-17 Luton–Peterborough 3:0 (PV 2:0)",
-    "2026-11-07 Luton–Forest Green 2:0 (PV 2:0)",
-    "2026-11-03 Huddersfield–Luton 1:1 (PV 0:1)",
-    "2026-10-31 Peterborough–Luton 0:2 (PV 0:1)",
-    "2026-10-27 Luton–Doncaster 3:1 (PV 1:0)",
-    "2026-10-24 Luton–Leicester 2:1 (PV 1:0)",
-    "2026-10-20 Luton–Barnsley 2:1 (PV 2:0)",
-    "2026-10-17 MK Dons–Luton 2:1 (PV 1:0)",
-    "2026-10-10 Wycombe–Luton 1:4 (PV 0:2)",
-    "2026-10-03 Colchester–Luton 1:1 (PV 0:0)",
-    "2026-09-22 Luton–Ipswich Town U21 6:0 (PV 3:0)",
-    "2026-09-19 Luton–Bradford 0:1 (PV 0:1)",
-    "2026-09-10 Stevenage–Luton 2:1 (PV 1:0)",
-    "2026-09-05 Luton–Leyton Orient 1:1 (PV 1:1)"
-   ],
-   "awayLast": [
-    "2026-11-24 Oxford Utd–Tottenham Hotspur U21 2:1 (PV 1:1)",
-    "2026-11-21 Oxford Utd–Wycombe 4:3 (PV 0:1)",
-    "2026-11-10 Oxford Utd–Cheltenham 4:0 (PV 0:0)",
-    "2026-11-07 Oxford Utd–Stevenage 0:1 (PV 0:1)",
-    "2026-11-04 Oxford Utd–Reading 2:0 (PV 0:0)",
-    "2026-10-31 Barnsley–Oxford Utd 1:1 (PV 1:0)",
-    "2026-10-27 Oxford Utd–Stockport County 1:0 (PV 1:0)",
-    "2026-10-24 Oxford Utd–Bradford 0:0 (PV 0:0)",
-    "2026-10-20 Oxford Utd–Wigan 2:1 (PV 1:0)",
-    "2026-10-15 Mansfield–Oxford Utd 1:1 (PV 0:1)",
-    "2026-10-10 Notts County–Oxford Utd 1:2 (PV 0:1)",
-    "2026-10-06 Exeter–Oxford Utd 2:2 (PV 2:1)",
-    "2026-09-19 Oxford Utd–Cambridge 1:1 (PV 1:0)",
-    "2026-09-12 Oxford Utd–Burton 3:0 (PV 0:0)",
-    "2026-09-05 Leicester–Oxford Utd 0:4 (PV 0:1)"
-   ],
-   "doc": {
-    "date": "2026-11-28",
-    "kickoff": "16:00",
-    "league": "Engleska · League One",
-    "home": "Luton",
-    "away": "Oxford Utd",
-    "pairId": "luton__oxford-utd",
-    "venue": "Kenilworth Road",
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 1,
-      "conf": "V",
-      "note": "Zadnji međusobni 2/1 (21.01.2025); u zadnjih 10: Oxford Utd 1×",
-      "src": [
-       "https://www.fotmob.com/matches/luton-town-vs-oxford-united/2e1515#5837283"
-      ],
-      "by": "korisnik",
-      "rule": "R7"
-     },
-     {
-      "cat": "K7",
-      "dir": "2/1",
-      "s": 1,
-      "conf": "V",
-      "note": "Oxford Utd: EFL Trophy prije 4 dana (umor, rotacija)",
-      "src": [
-       "https://www.fotmob.com/matches/luton-town-vs-oxford-united/2e1515#5837283"
-      ],
-      "by": "korisnik",
-      "rule": "R5"
-     }
-    ],
-    "warnings": [
-     {
-      "team": "away",
-      "type": "guzva",
-      "note": "EFL Trophy prije 4 dana",
-      "impact": 1,
-      "src": [
-       "https://www.fotmob.com/matches/luton-town-vs-oxford-united/2e1515#5837283"
-      ]
-     }
-    ],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "1/2",
-     "score": 9,
-     "alt": "2/1"
-    },
-    "reasoning": "Oxford Utd: okrenut minus s PV (5 kod kuće) – protiv Wycombe 4:3 (PV 0:1) 21.11. Međusobni 21.01.2025 kod gosta: Oxford United–Luton Town 3:2 (PV 1:2). Oxford Utd: EFL Trophy prije 4 dana.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/luton-town-vs-oxford-united/2e1515#5837283"
-    ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 5837283
-    },
-    "fixtureId": 5837283
-   }
-  },
-  {
-   "fixtureId": 5837290,
-   "docId": "2026-11-28_wycombe_bradford",
-   "utc": "2026-11-28T15:00+00:00",
-   "league": "Engleska · League One",
-   "stage": "League One",
-   "home": "Wycombe",
-   "away": "Bradford",
-   "score": 9,
-   "cand": {
-    "sel": "1/2",
-    "score": 9
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 0,
-      "away5": 1,
-      "last10": 1,
-      "last15": 1
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 1
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 6
-    }
-   },
-   "h2h": [
-    "2026-04-06 Wycombe–Bradford 1:2 (PV 1:0)",
-    "2025-08-02 Bradford–Wycombe 2:1 (PV 2:0)",
-    "2024-02-21 Bradford City–Wycombe Wanderers 0:1 (PV 0:0)",
-    "2023-11-04 Bradford City–Wycombe Wanderers 1:2 (PV 0:2)",
-    "2019-02-02 Wycombe Wanderers–Bradford City 0:0 (PV 0:0)",
-    "2018-08-25 Bradford City–Wycombe Wanderers 1:2 (PV 0:1)"
-   ],
-   "homeLast": [
-    "2026-11-24 Bromley–Wycombe 1:1 (PV 0:0)",
-    "2026-11-21 Oxford Utd–Wycombe 4:3 (PV 0:1)",
-    "2026-11-07 Accrington–Wycombe 0:2 (PV 0:1)",
-    "2026-10-31 Wycombe–Burton 2:0 (PV 1:0)",
-    "2026-10-24 Wimbledon–Wycombe 1:1 (PV 1:0)",
-    "2026-10-20 Cambridge–Wycombe 2:2 (PV 0:1)",
-    "2026-10-17 Wycombe–Notts County 2:0 (PV 1:0)",
-    "2026-10-10 Wycombe–Luton 1:4 (PV 0:2)",
-    "2026-10-06 Wycombe–Bristol Rovers 4:1 (PV 3:0)",
-    "2026-09-26 Wycombe–Reading 2:2 (PV 0:0)",
-    "2026-09-19 Wigan–Wycombe 0:1 (PV 0:0)",
-    "2026-09-15 Wycombe–Chelsea U21 2:1 (PV 0:0)",
-    "2026-09-12 Leyton Orient–Wycombe 2:3 (PV 1:2)",
-    "2026-09-05 Wycombe–MK Dons 3:3 (PV 2:0)",
-    "2026-09-01 Wycombe–Sheff Wed 1:2 (PV 1:2)"
-   ],
-   "awayLast": [
-    "2026-11-24 Bradford–Barnsley 3:0 (PV 1:0)",
-    "2026-11-21 Bradford–Doncaster 2:2 (PV 0:0)",
-    "2026-11-10 Bradford–York City 4:0 (PV 1:0)",
-    "2026-11-07 Bradford–Marine 7:0 (PV 4:0)",
-    "2026-10-31 Bradford–Huddersfield 0:3 (PV 0:1)",
-    "2026-10-27 Bradford–Peterborough 2:0 (PV 1:0)",
-    "2026-10-24 Oxford Utd–Bradford 0:0 (PV 0:0)",
-    "2026-10-20 Burton–Bradford 0:0 (PV 0:0)",
-    "2026-10-17 Bradford–Stevenage 2:0 (PV 0:0)",
-    "2026-10-10 Bradford–Leyton Orient 0:0 (PV 0:0)",
-    "2026-10-06 Rotherham–Bradford 0:4 (PV 0:2)",
-    "2026-10-03 Reading–Bradford 1:1 (PV 0:1)",
-    "2026-09-22 Bradford–Newcastle United U21 2:1 (PV 0:1)",
-    "2026-09-19 Luton–Bradford 0:1 (PV 0:1)",
-    "2026-09-12 Notts County–Bradford 0:1 (PV 0:0)"
-   ],
-   "doc": {
-    "date": "2026-11-28",
-    "kickoff": "16:00",
-    "league": "Engleska · League One",
-    "home": "Wycombe",
-    "away": "Bradford",
-    "pairId": "bradford__wycombe",
-    "venue": "Adams Park",
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 1,
-      "conf": "V",
-      "note": "Zadnji međusobni 1/2 (06.04.2026); u zadnjih 10: Wycombe 1×",
-      "src": [
-       "https://www.fotmob.com/matches/bradford-city-vs-wycombe-wanderers/2fo2vc#5837290"
-      ],
-      "by": "korisnik",
-      "rule": "R7"
-     }
-    ],
-    "warnings": [
-     {
-      "team": "home",
-      "type": "guzva",
-      "note": "treći meč u 8 dana",
-      "impact": 1,
-      "src": [
-       "https://www.fotmob.com/matches/bradford-city-vs-wycombe-wanderers/2fo2vc#5837290"
-      ]
-     },
-     {
-      "team": "away",
-      "type": "guzva",
-      "note": "treći meč u 8 dana",
-      "impact": 1,
-      "src": [
-       "https://www.fotmob.com/matches/bradford-city-vs-wycombe-wanderers/2fo2vc#5837290"
-      ]
-     }
-    ],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "1/2",
-     "score": 9
-    },
-    "reasoning": "Wycombe: ispušteno vodstvo s PV (5 u gostima) – Oxford Utd–Wycombe 4:3 (PV 0:1) 21.11. Bradford: okrenut minus s PV (zadnjih 15) – protiv Newcastle United U21 2:1 (PV 0:1) 22.09. Međusobni 06.04.2026 kod domaćina: Wycombe–Bradford 1:2 (PV 1:0).",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/bradford-city-vs-wycombe-wanderers/2fo2vc#5837290"
-    ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 5837290
-    },
-    "fixtureId": 5837290
-   }
-  },
-  {
-   "fixtureId": 1000015521,
-   "docId": "2026-11-28_patro-eisden_gent-u23",
-   "utc": "2026-11-28T15:00+00:00",
-   "league": "Belgija · First Division B",
-   "stage": "First Division B",
-   "home": "Patro Eisden",
-   "away": "Gent U23",
-   "score": 9,
-   "cand": {
-    "sel": "1/2",
-    "score": 9
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 1,
-      "away5": 0,
-      "last10": 1,
-      "last15": 1
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 1,
-      "away5": 0,
-      "last10": 0,
-      "last15": 1
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 2
-    }
-   },
-   "h2h": [
-    "2026-02-27 Gent U23–Patro Eisden 2:1 (PV 0:1)",
-    "2025-11-29 Patro Eisden–Gent U23 2:1 (PV 0:0)"
-   ],
-   "homeLast": [
-    "2026-11-21 RFC Seraing–Patro Eisden 1:1 (PV 1:1)",
-    "2026-11-06 Sporting Hasselt–Patro Eisden 1:2 (PV 1:2)",
-    "2026-10-31 Patro Eisden–KSC Lokeren 3:1 (PV 1:0)",
-    "2026-10-25 FC Liège–Patro Eisden 2:3 (PV 0:3)",
-    "2026-10-16 Westerlo–Patro Eisden 2:0 (PV 1:0)",
-    "2026-10-11 Patro Eisden–Genk U23 1:0 (PV 1:0)",
-    "2026-09-20 FCV Dender EH–Patro Eisden 1:0 (PV 0:0)",
-    "2026-09-13 Patro Eisden–Eupen 1:2 (PV 0:1)",
-    "2026-09-04 Beerschot–Patro Eisden 4:2 (PV 1:1)",
-    "2026-08-29 Patro Eisden–Club Brugge NXT 1:2 (PV 0:1)",
-    "2026-08-22 K. Lierse SK–Patro Eisden 2:1 (PV 0:0)",
-    "2026-08-15 Patro Eisden–Anderlecht Futures 2:1 (PV 0:1)",
-    "2026-04-27 Beerschot–Patro Eisden 2:2 (PV 1:0)",
-    "2026-04-23 Patro Eisden–Beerschot 1:1 (PV 1:0)",
-    "2026-04-17 Patro Eisden–Francs Borains 4:0 (PV 1:0)"
-   ],
-   "awayLast": [
-    "2026-11-22 Gent U23–Francs Borains 2:0 (PV 0:0)",
-    "2026-11-06 Genk U23–Gent U23 1:1 (PV 0:0)",
-    "2026-10-30 Gent U23–K. Lierse SK 2:0 (PV 0:0)",
-    "2026-10-24 KSC Lokeren–Gent U23 2:0 (PV 1:0)",
-    "2026-10-11 Gent U23–RFC Seraing 3:2 (PV 1:2)",
-    "2026-09-18 Club Brugge NXT–Gent U23 2:2 (PV 1:1)",
-    "2026-09-11 Gent U23–FCV Dender EH 0:1 (PV 0:0)",
-    "2026-09-05 Gent U23–Anderlecht Futures 2:2 (PV 2:1)",
-    "2026-08-28 Sporting Hasselt–Gent U23 0:2 (PV 0:1)",
-    "2026-08-16 Beerschot–Gent U23 4:0 (PV 1:0)",
-    "2026-04-17 Genk U23–Gent U23 1:1 (PV 0:0)",
-    "2026-04-12 Gent U23–FC Liège 0:2 (PV 0:1)",
-    "2026-04-03 Kortrijk–Gent U23 2:0 (PV 0:0)",
-    "2026-03-21 Gent U23–Club Brugge NXT 3:2 (PV 0:0)",
-    "2026-03-15 KSC Lokeren–Gent U23 4:1 (PV 3:0)"
-   ],
-   "doc": {
-    "date": "2026-11-28",
-    "kickoff": "16:00",
-    "league": "Belgija · First Division B",
-    "home": "Patro Eisden",
-    "away": "Gent U23",
-    "pairId": "gent-u23__patro-eisden",
-    "venue": "Patrostadion",
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 1,
-      "conf": "V",
-      "note": "Zadnji međusobni 2/1 (27.02.2026); u zadnjih 10: Gent U23 1×",
-      "src": [
-       "https://www.fotmob.com/matches/patro-eisden-vs-gent-u23/hg7mi02h#1000015521"
-      ],
-      "by": "korisnik",
-      "rule": "R7"
-     }
-    ],
-    "warnings": [],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "1/2",
-     "score": 9
-    },
-    "reasoning": "Gent U23: okrenut minus s PV (5 kod kuće) – protiv RFC Seraing 3:2 (PV 1:2) 11.10. Međusobni 27.02.2026 kod gosta: Gent U23–Patro Eisden 2:1 (PV 0:1).",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/patro-eisden-vs-gent-u23/hg7mi02h#1000015521"
-    ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 1000015521
-    },
-    "fixtureId": 1000015521
-   }
-  },
-  {
    "fixtureId": 5836963,
    "docId": "2026-11-28_preston_norwich",
    "utc": "2026-11-28T12:30+00:00",
@@ -8259,355 +9384,6 @@
      "fixtureId": 5836963
     },
     "fixtureId": 5836963
-   }
-  },
-  {
-   "fixtureId": 5906593,
-   "docId": "2026-11-28_harrogate-town_yeovil",
-   "utc": "2026-11-28T15:00+00:00",
-   "league": "Engleska · National League",
-   "stage": "National League",
-   "home": "Harrogate Town",
-   "away": "Yeovil",
-   "score": 7,
-   "cand": {
-    "sel": "2/1",
-    "score": 7,
-    "alt": "1/2"
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 1,
-      "away5": 0,
-      "last10": 1,
-      "last15": 1
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 1,
-      "away5": 0,
-      "last10": 1,
-      "last15": 1
-     },
-     "a": {
-      "home5": 1,
-      "away5": 0,
-      "last10": 1,
-      "last15": 1
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 2
-    }
-   },
-   "h2h": [
-    "2020-02-11 Harrogate Town–Yeovil Town 3:0 (PV 1:0)",
-    "2019-10-12 Yeovil Town–Harrogate Town 1:2 (PV 0:0)"
-   ],
-   "homeLast": [
-    "2026-11-25 Harrogate Town–Kidderminster Harriers 3:1 (PV 0:1)",
-    "2026-11-21 Worthing–Harrogate Town 2:1 (PV 1:1)",
-    "2026-11-14 Harrogate Town–Altrincham 4:0 (PV 0:0)",
-    "2026-11-07 Harrogate Town–AFC Fylde 1:4 (PV 1:1)",
-    "2026-10-31 Forest Green–Harrogate Town 2:2 (PV 2:0)",
-    "2026-10-28 Carlisle–Harrogate Town 3:0 (PV 1:0)",
-    "2026-10-24 Harrogate Town–Sutton United 3:1 (PV 3:0)",
-    "2026-10-20 Harrogate Town–Bury 3:1 (PV 1:0)",
-    "2026-10-17 Bury–Harrogate Town 1:1 (PV 1:1)",
-    "2026-10-10 Woking–Harrogate Town 0:1 (PV 0:1)",
-    "2026-10-03 Harrogate Town–Hornchurch 3:0 (PV 1:0)",
-    "2026-09-29 Hartlepool United–Harrogate Town 0:1 (PV 0:0)",
-    "2026-09-26 Harrogate Town–Eastleigh 4:1 (PV 2:1)",
-    "2026-09-19 Boreham Wood–Harrogate Town 4:1 (PV 2:1)",
-    "2026-09-15 Harrogate Town–AFC Fylde 1:2 (PV 0:0)"
-   ],
-   "awayLast": [
-    "2026-11-24 Eastleigh–Yeovil 1:3 (PV 0:1)",
-    "2026-11-21 Yeovil–Forest Green 3:2 (PV 0:1)",
-    "2026-11-14 Yeovil–Boreham Wood 2:2 (PV 2:1)",
-    "2026-11-07 Chesterfield–Yeovil 4:3 (PV 2:1)",
-    "2026-10-31 FC Halifax Town–Yeovil 2:0 (PV 0:0)",
-    "2026-10-27 Hornchurch–Yeovil 1:2 (PV 0:0)",
-    "2026-10-24 Yeovil–Altrincham 1:2 (PV 1:0)",
-    "2026-10-20 Yeovil–Leatherhead 5:2 (PV 3:1)",
-    "2026-10-17 Leatherhead–Yeovil 3:3 (PV 0:0)",
-    "2026-10-10 Wealdstone–Yeovil 0:6 (PV 0:1)",
-    "2026-10-03 Yeovil–Boston United 6:0 (PV 4:0)",
-    "2026-09-29 Yeovil–Worthing 1:1 (PV 0:1)",
-    "2026-09-26 Kidderminster Harriers–Yeovil 0:1 (PV 0:0)",
-    "2026-09-18 Yeovil–Solihull Moors 4:1 (PV 1:0)",
-    "2026-09-15 Aldershot Town–Yeovil 1:1 (PV 0:1)"
-   ],
-   "doc": {
-    "date": "2026-11-28",
-    "kickoff": "16:00",
-    "league": "Engleska · National League",
-    "home": "Harrogate Town",
-    "away": "Yeovil",
-    "pairId": "harrogate-town__yeovil",
-    "venue": "Marcy Fitness Stadium",
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 1,
-      "conf": "V",
-      "note": "Yeovil: 2 preokreta u zadnjih 15",
-      "src": [
-       "https://www.fotmob.com/matches/harrogate-town-vs-yeovil-town/2q0d4q#5906593"
-      ],
-      "by": "korisnik",
-      "rule": "R4",
-      "both": true
-     },
-     {
-      "cat": "K7",
-      "dir": "2/1",
-      "s": 1,
-      "conf": "V",
-      "note": "Harrogate Town preokret u zadnjem meču, Yeovil 2× u zadnjih 10",
-      "src": [
-       "https://www.fotmob.com/matches/harrogate-town-vs-yeovil-town/2q0d4q#5906593"
-      ],
-      "by": "korisnik",
-      "rule": "R6",
-      "both": true
-     }
-    ],
-    "warnings": [
-     {
-      "team": "home",
-      "type": "guzva",
-      "note": "treći meč u 8 dana",
-      "impact": 1,
-      "src": [
-       "https://www.fotmob.com/matches/harrogate-town-vs-yeovil-town/2q0d4q#5906593"
-      ]
-     },
-     {
-      "team": "away",
-      "type": "guzva",
-      "note": "treći meč u 8 dana",
-      "impact": 1,
-      "src": [
-       "https://www.fotmob.com/matches/harrogate-town-vs-yeovil-town/2q0d4q#5906593"
-      ]
-     }
-    ],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "2/1",
-     "score": 7,
-     "alt": "1/2"
-    },
-    "reasoning": "Harrogate Town, preokreti: protiv Kidderminster Harriers 3:1 (PV 0:1) 25.11. Yeovil, preokreti: protiv Forest Green 3:2 (PV 0:1) 21.11.; protiv Altrincham 1:2 (PV 1:0) 24.10. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/harrogate-town-vs-yeovil-town/2q0d4q#5906593"
-    ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 5906593
-    },
-    "fixtureId": 5906593
-   }
-  },
-  {
-   "fixtureId": 5897685,
-   "docId": "2026-11-29_neftekhimik_nizhny-novgorod",
-   "utc": "2026-11-29T12:00+00:00",
-   "league": "Rusija · First League",
-   "stage": "First League",
-   "home": "Neftekhimik",
-   "away": "Nizhny Novgorod",
-   "score": 7,
-   "cand": {
-    "sel": "1/2",
-    "score": 7
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 0,
-      "away5": 1,
-      "last10": 1,
-      "last15": 1
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 1,
-      "away5": 0,
-      "last10": 1,
-      "last15": 1
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 1
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 6
-    }
-   },
-   "h2h": [
-    "2026-08-08 Nizhny Novgorod–Neftekhimik 5:1 (PV 3:0)",
-    "2020-11-25 Neftekhimik–Nizhny Novgorod 0:1 (PV 0:0)",
-    "2020-08-16 Nizhny Novgorod–Neftekhimik 0:1 (PV 0:0)",
-    "2019-10-27 Nizhny Novgorod–Neftekhimik 0:1 (PV 0:0)",
-    "2019-07-13 Neftekhimik–Nizhny Novgorod 1:1 (PV 0:0)",
-    "2016-05-31 Nizhny Novgorod–Neftekhimik 1:1 (PV 1:0)"
-   ],
-   "homeLast": [
-    "2026-11-25 Neftekhimik–FC Rotor Volgograd 2:1 (PV 0:1)",
-    "2026-11-21 Shinnik Yaroslavl–Neftekhimik 1:1 (PV 0:0)",
-    "2026-11-07 Torpedo Moscow–Neftekhimik 1:0 (PV 0:0)",
-    "2026-10-31 Neftekhimik–SKA-Khabarovsk 0:2 (PV 0:1)",
-    "2026-10-25 Neftekhimik–Leningradets 1:1 (PV 0:0)",
-    "2026-10-17 KamAZ–Neftekhimik 2:1 (PV 0:1)",
-    "2026-10-09 Neftekhimik–FC Chelyabinsk 2:4 (PV 0:2)",
-    "2026-09-18 Neftekhimik–Ural 0:1 (PV 0:0)",
-    "2026-09-14 Spartak Kostroma–Neftekhimik 1:0 (PV 1:0)",
-    "2026-09-05 FC Yenisey Krasnoyarsk–Neftekhimik 0:2 (PV 0:0)",
-    "2026-08-28 Neftekhimik–Ufa 0:1 (PV 0:1)",
-    "2026-08-24 FC Rotor Volgograd–Neftekhimik 0:1 (PV 0:0)",
-    "2026-08-20 Neftekhimik–Sochi 1:2 (PV 0:2)",
-    "2026-08-14 Neftekhimik–Shinnik Yaroslavl 0:2 (PV 0:2)",
-    "2026-08-08 Nizhny Novgorod–Neftekhimik 5:1 (PV 3:0)"
-   ],
-   "awayLast": [
-    "2026-11-26 Nizhny Novgorod–Tekstilshchik 1:2 (PV 1:1)",
-    "2026-11-21 Nizhny Novgorod–Torpedo Moscow 3:0 (PV 0:0)",
-    "2026-11-08 Spartak Kostroma–Nizhny Novgorod 0:4 (PV 0:3)",
-    "2026-11-04 FC Yenisey Krasnoyarsk–Nizhny Novgorod 1:2 (PV 1:2)",
-    "2026-10-30 Nizhny Novgorod–Arsenal 4:0 (PV 2:0)",
-    "2026-10-24 Ufa–Nizhny Novgorod 0:1 (PV 0:0)",
-    "2026-10-18 Ural–Nizhny Novgorod 1:2 (PV 1:1)",
-    "2026-10-14 Nizhny Novgorod–Shinnik Yaroslavl 4:0 (PV 2:0)",
-    "2026-10-10 Nizhny Novgorod–FC Yenisey Krasnoyarsk 5:0 (PV 2:0)",
-    "2026-09-17 Nizhny Novgorod–Leningradets 6:0 (PV 1:0)",
-    "2026-09-13 Torpedo Moscow–Nizhny Novgorod 1:2 (PV 1:1)",
-    "2026-09-05 Sochi–Nizhny Novgorod 0:1 (PV 0:0)",
-    "2026-08-30 Nizhny Novgorod–Volga Ulyanovsk 2:2 (PV 2:1)",
-    "2026-08-24 Nizhny Novgorod–SKA-Khabarovsk 4:2 (PV 3:1)",
-    "2026-08-19 Veles Moscow–Nizhny Novgorod 3:2 (PV 0:1)"
-   ],
-   "doc": {
-    "date": "2026-11-29",
-    "kickoff": "13:00",
-    "league": "Rusija · First League",
-    "home": "Neftekhimik",
-    "away": "Nizhny Novgorod",
-    "pairId": "neftekhimik__nizhny-novgorod",
-    "venue": null,
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 2,
-      "conf": "V",
-      "note": "Neftekhimik: 2 preokreta u zadnjih 15, zadnji meč preokret",
-      "src": [
-       "https://www.fotmob.com/matches/neftekhimik-vs-nizhny-novgorod/4o69yken#5897685"
-      ],
-      "by": "korisnik",
-      "rule": "R4",
-      "both": true
-     }
-    ],
-    "warnings": [
-     {
-      "team": "home",
-      "type": "guzva",
-      "note": "treći meč u 8 dana",
-      "impact": 1,
-      "src": [
-       "https://www.fotmob.com/matches/neftekhimik-vs-nizhny-novgorod/4o69yken#5897685"
-      ]
-     },
-     {
-      "team": "away",
-      "type": "guzva",
-      "note": "treći meč u 8 dana",
-      "impact": 1,
-      "src": [
-       "https://www.fotmob.com/matches/neftekhimik-vs-nizhny-novgorod/4o69yken#5897685"
-      ]
-     }
-    ],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "1/2",
-     "score": 7
-    },
-    "reasoning": "Neftekhimik, preokreti: protiv FC Rotor Volgograd 2:1 (PV 0:1) 25.11.; KamAZ–Neftekhimik 2:1 (PV 0:1) 17.10. Malo golova u mečevima ovih ekipa, a tada je preokret upola rjeđi.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/neftekhimik-vs-nizhny-novgorod/4o69yken#5897685"
-    ],
-    "createdAt": "2026-11-28T12:27:50+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 5897685
-    },
-    "fixtureId": 5897685
    }
   }
  ]

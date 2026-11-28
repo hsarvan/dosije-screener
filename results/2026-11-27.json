@@ -1,6 +1,6 @@
 {
  "date": "2026-11-27",
- "updatedAt": "2026-11-28T12:27:50+00:00",
+ "updatedAt": "2026-11-28T13:17:09+00:00",
  "matches": [
   {
    "fixtureId": 5883362,
@@ -73,6 +73,14 @@
    "ht": "1-0",
    "ft": "2-0",
    "htft": "1/1"
+  },
+  {
+   "fixtureId": 5908717,
+   "docId": "2026-11-28_bandirmaspor_batman-petrolspor",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "1-4",
+   "htft": "2/2"
   },
   {
    "fixtureId": 6503958,
