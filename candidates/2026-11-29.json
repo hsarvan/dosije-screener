@@ -1,17 +1,17 @@
 {
  "date": "2026-11-29",
- "generatedAt": "2026-11-29T12:41:30+00:00",
+ "generatedAt": "2026-11-29T13:35:19+00:00",
  "window": [
-  "2026-11-29T12:41+00:00",
-  "2026-11-30T12:41+00:00"
+  "2026-11-29T13:35+00:00",
+  "2026-11-30T13:35+00:00"
  ],
  "rules": {
-  "n": 5315,
+  "n": 5332,
   "base": {
-   "1/2": 0.0211,
-   "2/1": 0.0307
+   "1/2": 0.0212,
+   "2/1": 0.0306
   },
-  "at": "2026-11-29T12:42:11+00:00",
+  "at": "2026-11-29T13:35:22+00:00",
   "rules": [
    {
     "id": "R1",
@@ -45,19 +45,19 @@
     "sel": 5,
     "any": 6,
     "both": false,
-    "base": 0.0299,
-    "lift": 1.26,
+    "base": 0.03,
+    "lift": 1.25,
     "mult": 0.99
    },
    {
     "id": "R4",
     "name": "Ekipa sklona preokretima (zadnjih 15)",
-    "n": 941,
+    "n": 942,
     "hits": 52,
     "sel": 35,
     "any": 52,
     "both": true,
-    "base": 0.0574,
+    "base": 0.0576,
     "lift": 0.96,
     "mult": 0.66
    },
@@ -69,7 +69,7 @@
     "sel": 5,
     "any": 7,
     "both": false,
-    "base": 0.0295,
+    "base": 0.0296,
     "lift": 0.89,
     "mult": 0.85
    },
@@ -81,7 +81,7 @@
     "sel": 0,
     "any": 1,
     "both": true,
-    "base": 0.0611,
+    "base": 0.061,
     "lift": 0.36,
     "mult": 0.77
    },
@@ -94,36 +94,20 @@
     "any": 5,
     "both": false,
     "base": 0.0298,
-    "lift": 2.31,
+    "lift": 2.32,
     "mult": 1.15
    }
   ]
  },
  "leagues": 93,
- "fixturesSeen": 68,
- "analysed": 68,
+ "fixturesSeen": 49,
+ "analysed": 49,
  "upsetStats": {
-  "n": 140,
+  "n": 144,
   "won": 24,
   "avgOdds": 3.97
  },
  "k2": [
-  {
-   "fixtureId": 5911638,
-   "utc": "2026-11-29T13:00+00:00",
-   "kickoff": "14:00",
-   "date": "2026-11-29",
-   "league": "Njemačka · Regionalliga",
-   "home": "Bayern München II",
-   "away": "Burghausen",
-   "pick": "1",
-   "estOdds": 1.83,
-   "both": true,
-   "why": [
-    "Bayern München II dobio zadnja 2 međusobna kod kuće: 3:0 (05.12.2025); 5:2 (02.11.2024)",
-    "Burghausen dobio zadnji kod sebe: 2:0 (31.07.2026), pravo 3 za 3"
-   ]
-  },
   {
    "fixtureId": 5888121,
    "utc": "2026-11-29T14:00+00:00",
@@ -238,22 +222,6 @@
  },
  "upsets": [
   {
-   "fixtureId": 5990570,
-   "utc": "2026-11-29T13:30+00:00",
-   "kickoff": "14:30",
-   "date": "2026-11-29",
-   "league": "Italija · Serie C",
-   "home": "Cittadella",
-   "away": "Pro Vercelli",
-   "pick": "2",
-   "estOdds": 5.08,
-   "flag": true,
-   "why": [
-    "Pro Vercelli u usponu (+0,6), Cittadella u padu (−1,1 boda po meču)"
-   ],
-   "dog": "Pro Vercelli"
-  },
-  {
    "fixtureId": 5991534,
    "utc": "2026-11-29T16:30+00:00",
    "kickoff": "17:30",
@@ -268,22 +236,6 @@
     "Savoia u usponu (+0,4), Bari u padu (−0,4 boda po meču)"
    ],
    "dog": "Savoia"
-  },
-  {
-   "fixtureId": 1000022449,
-   "utc": "2026-11-29T13:00+00:00",
-   "kickoff": "14:00",
-   "date": "2026-11-29",
-   "league": "Indija · Indian Football League",
-   "home": "Shillong Lajong",
-   "away": "Rajasthan United FC",
-   "pick": "2",
-   "estOdds": 4.42,
-   "flag": true,
-   "why": [
-    "Shillong Lajong slab kod kuće: 1,0 bod po meču u zadnjih 5"
-   ],
-   "dog": "Rajasthan United FC"
   },
   {
    "fixtureId": 1000015520,
@@ -373,13 +325,6 @@
    ""
   ],
   [
-   "29.11. 14:00",
-   "TUR Süper Lig",
-   "Eyüpspor – Başakşehir",
-   0,
-   ""
-  ],
-  [
    "29.11. 17:00",
    "TUR Süper Lig",
    "Fenerbahçe – Erzurumspor FK",
@@ -397,20 +342,6 @@
    "30.11. 12:00",
    "ARM Premier League",
    "Sardarapat – Ararat Armenia",
-   0,
-   ""
-  ],
-  [
-   "29.11. 14:00",
-   "TUR 1. Lig",
-   "Antalyaspor – Karagümrük",
-   0,
-   ""
-  ],
-  [
-   "29.11. 14:00",
-   "TUR 1. Lig",
-   "Boluspor – Esenler Erokspor",
    0,
    ""
   ],
@@ -434,48 +365,6 @@
    "Ingolstadt – Jahn Regensburg",
    0,
    ""
-  ],
-  [
-   "29.11. 14:30",
-   "ITA Serie C",
-   "Cittadella – Pro Vercelli",
-   0,
-   ""
-  ],
-  [
-   "29.11. 14:30",
-   "ITA Serie C",
-   "Juventus Next Gen – Dolomiti Bellunesi",
-   0,
-   ""
-  ],
-  [
-   "29.11. 14:30",
-   "ITA Serie C",
-   "Perugia – Livorno",
-   0,
-   ""
-  ],
-  [
-   "29.11. 14:30",
-   "ITA Serie C",
-   "Ravenna – Torres",
-   0,
-   ""
-  ],
-  [
-   "29.11. 14:30",
-   "ITA Serie C",
-   "Casarano – Catania",
-   0,
-   ""
-  ],
-  [
-   "29.11. 14:30",
-   "ITA Serie C",
-   "Potenza – Audace Cerignola",
-   6,
-   "2/1"
   ],
   [
    "29.11. 17:30",
@@ -576,25 +465,11 @@
    "2/1 · 1/2"
   ],
   [
-   "29.11. 13:45",
+   "30.11. 14:00",
    "GRE Super League 2",
-   "Anagennisi Karditsas – Olympiacos B",
+   "Athens Kallithea FC – Zakynthos APS",
    0,
    ""
-  ],
-  [
-   "29.11. 14:00",
-   "GRE Super League 2",
-   "Kalamaria – Panthrakikos Komotini",
-   0,
-   ""
-  ],
-  [
-   "29.11. 14:00",
-   "GRE Super League 2",
-   "Panionios – Nestos Chrisoupolis",
-   8,
-   "2/1"
   ],
   [
    "29.11. 15:00",
@@ -604,23 +479,9 @@
    "2/1"
   ],
   [
-   "29.11. 14:30",
-   "POL I Liga",
-   "ŁKS Łódź – Lechia Gdańsk",
-   0,
-   ""
-  ],
-  [
    "29.11. 17:00",
    "POL I Liga",
    "Puszcza Niepołomice – Stal Mielec",
-   0,
-   ""
-  ],
-  [
-   "29.11. 14:30",
-   "CZE FNL",
-   "Baník Ostrava B – Kladno",
    0,
    ""
   ],
@@ -688,6 +549,20 @@
    ""
   ],
   [
+   "30.11. 14:00",
+   "IRN Azadegan League",
+   "Foolad Khuzestan B – Saipa",
+   0,
+   ""
+  ],
+  [
+   "30.11. 14:00",
+   "IRN Azadegan League",
+   "Naft Bandar Abbas – Mes Kerman",
+   0,
+   ""
+  ],
+  [
    "29.11. 17:00",
    "ESP Segunda Federación",
    "Tudelano – Utebo",
@@ -709,65 +584,9 @@
    ""
   ],
   [
-   "29.11. 14:00",
-   "GER Regionalliga",
-   "Bayern München II – Burghausen",
-   0,
-   ""
-  ],
-  [
-   "29.11. 14:00",
-   "GER Regionalliga",
-   "1. FC Phönix Lübeck – Kickers Emden",
-   0,
-   ""
-  ],
-  [
-   "29.11. 14:00",
-   "GER Regionalliga",
-   "Tasmania Berlin – Magdeburg II",
-   0,
-   ""
-  ],
-  [
-   "29.11. 14:00",
-   "GER Regionalliga",
-   "Mainz 05 II – Homburg",
-   9,
-   "1/2"
-  ],
-  [
-   "29.11. 14:00",
-   "GER Regionalliga",
-   "Ulm – Stuttgarter Kickers",
-   0,
-   ""
-  ],
-  [
-   "29.11. 14:00",
-   "GER Regionalliga",
-   "VfR Mannheim – FSV Frankfurt",
-   0,
-   ""
-  ],
-  [
-   "29.11. 14:00",
-   "GER Regionalliga",
-   "SC Paderborn 07 II – Schalke 04 II",
-   0,
-   ""
-  ],
-  [
    "29.11. 15:30",
    "POL II Liga",
    "Resovia – Znicz Pruszków",
-   0,
-   ""
-  ],
-  [
-   "29.11. 14:00",
-   "DEN 1. Division",
-   "Hobro – Fredericia",
    0,
    ""
   ],
@@ -814,27 +633,27 @@
    ""
   ],
   [
-   "29.11. 14:00",
-   "IND Indian Football League",
-   "Shillong Lajong – Rajasthan United FC",
-   0,
-   ""
-  ],
-  [
    "30.11. 11:30",
    "IND Indian Football League",
    "Sreenidi Deccan FC – Gokulam FC",
    0,
    ""
+  ],
+  [
+   "30.11. 14:00",
+   "IND Indian Football League",
+   "Nagaland United – Dempo SC",
+   0,
+   ""
   ]
  ],
- "withData": 68,
- "candidates": 14,
+ "withData": 48,
+ "candidates": 11,
  "tips": 4,
- "calls": 634,
- "detailCalls": 470,
+ "calls": 85,
+ "detailCalls": 75,
  "errors": 0,
- "minutes": 2.3,
+ "minutes": 0.3,
  "notes": [],
  "matches": [
   {
@@ -1059,7 +878,7 @@
     "sources": [
      "https://www.fotmob.com/matches/de-graafschap-vs-roda-jc-kerkrade/2s0pu8#5832974"
     ],
-    "createdAt": "2026-11-29T12:41:30+00:00",
+    "createdAt": "2026-11-29T13:35:19+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1231,7 +1050,7 @@
     "sources": [
      "https://www.fotmob.com/matches/strongest-vs-aurora/mknmfg#1000022400"
     ],
-    "createdAt": "2026-11-29T12:41:30+00:00",
+    "createdAt": "2026-11-29T13:35:19+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1392,7 +1211,7 @@
     "sources": [
      "https://www.fotmob.com/matches/sporting-hasselt-vs-fc-liege/m5mza#1000015520"
     ],
-    "createdAt": "2026-11-29T12:41:30+00:00",
+    "createdAt": "2026-11-29T13:35:19+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1556,7 +1375,7 @@
     "sources": [
      "https://www.fotmob.com/matches/arsenal-sarandi-vs-deportivo-armenio/bhiyz5w#6735152"
     ],
-    "createdAt": "2026-11-29T12:41:30+00:00",
+    "createdAt": "2026-11-29T13:35:19+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1735,7 +1554,7 @@
     "sources": [
      "https://www.fotmob.com/matches/sant-andreu-vs-real-murcia/2a8xrn#5883754"
     ],
-    "createdAt": "2026-11-29T12:41:30+00:00",
+    "createdAt": "2026-11-29T13:35:19+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1926,7 +1745,7 @@
     "sources": [
      "https://www.fotmob.com/matches/fenerbahce-vs-erzurumspor-fk/jc7jyfm#5904818"
     ],
-    "createdAt": "2026-11-29T12:41:30+00:00",
+    "createdAt": "2026-11-29T13:35:19+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2090,7 +1909,7 @@
     "sources": [
      "https://www.fotmob.com/matches/cd-mirandes-vs-real-aviles-cf/8m0nkxr#5883367"
     ],
-    "createdAt": "2026-11-29T12:41:30+00:00",
+    "createdAt": "2026-11-29T13:35:19+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2251,13 +2070,449 @@
     "sources": [
      "https://www.fotmob.com/matches/spartak-kostroma-vs-fc-chelyabinsk/7m5j5q5#5897688"
     ],
-    "createdAt": "2026-11-29T12:41:30+00:00",
+    "createdAt": "2026-11-29T13:35:19+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 5897688
     },
     "fixtureId": 5897688
+   }
+  },
+  {
+   "fixtureId": 1000015519,
+   "docId": "2026-11-29_virton_fcv-dender-eh",
+   "utc": "2026-11-29T15:00+00:00",
+   "league": "Belgija · First Division B",
+   "stage": "First Division B",
+   "home": "Virton",
+   "away": "FCV Dender EH",
+   "score": 6,
+   "cand": {
+    "sel": "1/2",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 11
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 11
+     },
+     "h2h": 4
+    }
+   },
+   "h2h": [
+    "2023-04-16 Virton–FCV Dender EH 0:1 (PV 0:0)",
+    "2023-02-24 FCV Dender EH–Virton 2:1 (PV 2:1)",
+    "2023-01-21 FCV Dender EH–Virton 3:4 (PV 2:2)",
+    "2022-09-04 Virton–FCV Dender EH 1:1 (PV 1:0)"
+   ],
+   "homeLast": [
+    "2026-11-20 Club Brugge NXT–Virton 2:2 (PV 1:1)",
+    "2026-11-07 Virton–Beerschot 1:2 (PV 0:1)",
+    "2026-11-01 Eupen–Virton 1:2 (PV 1:0)",
+    "2026-10-24 RFC Seraing–Virton 3:1 (PV 1:1)",
+    "2026-10-17 Virton–Genk 0:2 (PV 0:2)",
+    "2026-10-10 Virton–Sporting Hasselt 3:4 (PV 2:1)",
+    "2026-09-20 KSC Lokeren–Virton 1:1 (PV 0:0)",
+    "2026-09-12 Virton–Genk U23 3:0 (PV 1:0)",
+    "2026-08-30 Virton–Francs Borains 0:1 (PV 0:0)",
+    "2026-08-21 Anderlecht Futures–Virton 0:1 (PV 0:1)",
+    "2026-08-15 Virton–K. Lierse SK 3:0 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-11-08 KSC Lokeren–FCV Dender EH 2:2 (PV 0:1)",
+    "2026-11-04 Francs Borains–FCV Dender EH 1:0 (PV 0:0)",
+    "2026-11-01 FCV Dender EH–Genk U23 1:1 (PV 0:1)",
+    "2026-10-16 Standard Liège–FCV Dender EH 2:0 (PV 1:0)",
+    "2026-10-09 FCV Dender EH–Club Brugge NXT 3:0 (PV 2:0)",
+    "2026-09-20 FCV Dender EH–Patro Eisden 1:0 (PV 0:0)",
+    "2026-09-11 Gent U23–FCV Dender EH 0:1 (PV 0:0)",
+    "2026-09-04 FCV Dender EH–RFC Seraing 2:0 (PV 1:0)",
+    "2026-08-29 FC Liège–FCV Dender EH 1:2 (PV 1:1)",
+    "2026-08-22 FCV Dender EH–Beerschot 2:0 (PV 1:0)",
+    "2026-08-14 Sporting Hasselt–FCV Dender EH 1:0 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2026-11-29",
+    "kickoff": "16:00",
+    "league": "Belgija · First Division B",
+    "home": "Virton",
+    "away": "FCV Dender EH",
+    "pairId": "fcv-dender-eh__virton",
+    "venue": "Stade Yvan Georges",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Virton: 2 preokreta u zadnjih 11",
+      "src": [
+       "https://www.fotmob.com/matches/fcv-dender-eh-vs-virton/25dhfn#1000015519"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 6
+    },
+    "reasoning": "Virton, preokreti: Eupen–Virton 1:2 (PV 1:0) 01.11.; protiv Sporting Hasselt 3:4 (PV 2:1) 10.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/fcv-dender-eh-vs-virton/25dhfn#1000015519"
+    ],
+    "createdAt": "2026-11-29T13:35:19+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000015519
+    },
+    "fixtureId": 1000015519
+   }
+  },
+  {
+   "fixtureId": 5991538,
+   "docId": "2026-11-29_crotone_az-picerno",
+   "utc": "2026-11-29T16:30+00:00",
+   "league": "Italija · Serie C",
+   "stage": "Serie C - Girone C",
+   "home": "Crotone",
+   "away": "AZ Picerno",
+   "score": 6,
+   "cand": {
+    "sel": "1/2",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-02-14 AZ Picerno–Crotone 3:1 (PV 2:1)",
+    "2025-10-04 Crotone–AZ Picerno 3:0 (PV 2:0)",
+    "2025-01-27 Crotone–AZ Picerno 0:0 (PV 0:0)",
+    "2024-09-22 AZ Picerno–Crotone 5:2 (PV 4:1)",
+    "2024-05-07 AZ Picerno–Crotone 2:0 (PV 1:0)",
+    "2024-02-15 AZ Picerno–Crotone 0:0 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-11-21 Crotone–Cosenza 0:1 (PV 0:1)",
+    "2026-11-15 Cavese–Crotone 1:0 (PV 0:0)",
+    "2026-11-07 Crotone–Giugliano 0:1 (PV 0:1)",
+    "2026-11-01 Potenza–Crotone 4:2 (PV 0:2)",
+    "2026-10-26 Crotone–Casarano 0:1 (PV 0:0)",
+    "2026-10-18 Bari–Crotone 0:0 (PV 0:0)",
+    "2026-10-10 Crotone–Audace Cerignola 2:3 (PV 1:3)",
+    "2026-10-03 Catania–Crotone 2:1 (PV 0:1)",
+    "2026-09-26 Crotone–Salernitana 2:1 (PV 2:1)",
+    "2026-09-20 Monopoli–Crotone 2:2 (PV 1:2)",
+    "2026-09-15 Crotone–Inter U23 0:2 (PV 0:0)",
+    "2026-09-12 Savoia–Crotone 1:1 (PV 1:0)",
+    "2026-09-05 Crotone–Barletta 2:2 (PV 0:0)",
+    "2026-08-29 Sorrento–Crotone 1:0 (PV 0:0)",
+    "2026-08-24 Crotone–Foggia 0:1 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-11-22 AZ Picerno–Giugliano 4:2 (PV 2:0)",
+    "2026-11-14 Casarano–AZ Picerno 3:1 (PV 1:1)",
+    "2026-11-09 AZ Picerno–Bari 1:1 (PV 0:0)",
+    "2026-10-31 Cavese–AZ Picerno 1:2 (PV 0:2)",
+    "2026-10-26 AZ Picerno–Salernitana 3:0 (PV 1:0)",
+    "2026-10-18 Barletta–AZ Picerno 1:0 (PV 0:0)",
+    "2026-10-12 AZ Picerno–Cosenza 1:2 (PV 1:1)",
+    "2026-10-04 Potenza–AZ Picerno 4:2 (PV 2:1)",
+    "2026-09-26 AZ Picerno–Audace Cerignola 2:1 (PV 2:0)",
+    "2026-09-19 Team Altamura–AZ Picerno 2:1 (PV 0:0)",
+    "2026-09-15 AZ Picerno–Catania 2:4 (PV 0:3)",
+    "2026-09-12 Sorrento–AZ Picerno 1:0 (PV 1:0)",
+    "2026-09-07 AZ Picerno–Inter U23 4:1 (PV 2:0)",
+    "2026-08-28 Scafatese–AZ Picerno 0:2 (PV 0:1)",
+    "2026-08-23 AZ Picerno–Savoia 3:2 (PV 1:1)"
+   ],
+   "doc": {
+    "date": "2026-11-29",
+    "kickoff": "17:30",
+    "league": "Italija · Serie C",
+    "home": "Crotone",
+    "away": "AZ Picerno",
+    "pairId": "az-picerno__crotone",
+    "venue": "Stadio Ezio Scida",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Crotone: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/crotone-vs-az-picerno/2zokfyfu#5991538"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 6
+    },
+    "reasoning": "Crotone, preokreti: Potenza–Crotone 4:2 (PV 0:2) 01.11.; Catania–Crotone 2:1 (PV 0:1) 03.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/crotone-vs-az-picerno/2zokfyfu#5991538"
+    ],
+    "createdAt": "2026-11-29T13:35:19+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5991538
+    },
+    "fixtureId": 5991538
+   }
+  },
+  {
+   "fixtureId": 6735153,
+   "docId": "2026-11-29_casd-camioneros_talleres-remedios-de-escalada",
+   "utc": "2026-11-29T20:00+00:00",
+   "league": "Argentina · Primera B Metropolitana & Torneo Federal A",
+   "stage": "Primera B Metropolitana Promotion Playoff",
+   "home": "CASD Camioneros",
+   "away": "CA Talleres Remedios de Escalada",
+   "score": 6,
+   "cand": {
+    "sel": "2/1",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 2
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 2
+    }
+   },
+   "h2h": [
+    "2026-10-09 CA Talleres Remedios de Escalada–CASD Camioneros 1:1 (PV 0:0)",
+    "2026-05-31 CASD Camioneros–CA Talleres Remedios de Escalada 1:4 (PV 0:1)"
+   ],
+   "homeLast": [
+    "2026-11-21 CASD Camioneros–Villa Dálmine 4:0 (PV 2:0)",
+    "2026-11-14 Villa Dálmine–CASD Camioneros 0:1 (PV 0:0)",
+    "2026-10-31 CASD Camioneros–Excursionistas 2:1 (PV 0:0)",
+    "2026-10-24 Arsenal Sarandi–CASD Camioneros 2:1 (PV 0:0)",
+    "2026-10-17 CASD Camioneros–Argentino de Merlo 3:2 (PV 1:1)",
+    "2026-10-09 CA Talleres Remedios de Escalada–CASD Camioneros 1:1 (PV 0:0)",
+    "2026-10-03 CASD Camioneros–Laferrere 1:2 (PV 1:0)",
+    "2026-09-26 Brown de Adrogué–CASD Camioneros 3:0 (PV 2:0)",
+    "2026-09-19 CASD Camioneros–Deportivo Armenio 1:2 (PV 0:1)",
+    "2026-09-13 Flandria–CASD Camioneros 2:1 (PV 0:1)",
+    "2026-09-06 CASD Camioneros–Argentino de Quilmes 1:0 (PV 0:0)",
+    "2026-08-29 CA Defensores Unidos–CASD Camioneros 0:0 (PV 0:0)",
+    "2026-08-26 CASD Camioneros–Comunicaciones 2:0 (PV 2:0)",
+    "2026-08-23 Dock Sud–CASD Camioneros 2:2 (PV 0:2)",
+    "2026-08-15 CASD Camioneros–Deportivo Merlo 0:0 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-11-21 CA Talleres Remedios de Escalada–Real Pilar 1:0 (PV 0:0)",
+    "2026-11-14 Real Pilar–CA Talleres Remedios de Escalada 2:1 (PV 0:1)",
+    "2026-11-02 Comunicaciones–CA Talleres Remedios de Escalada 1:0 (PV 1:0)",
+    "2026-10-25 CA Talleres Remedios de Escalada–Dock Sud 4:0 (PV 3:0)",
+    "2026-10-17 Deportivo Merlo–CA Talleres Remedios de Escalada 2:1 (PV 2:0)",
+    "2026-10-09 CA Talleres Remedios de Escalada–CASD Camioneros 1:1 (PV 0:0)",
+    "2026-10-04 Sportivo Italiano–CA Talleres Remedios de Escalada 2:0 (PV 0:0)",
+    "2026-09-26 CA Talleres Remedios de Escalada–San Martín Burzaco 3:2 (PV 1:1)",
+    "2026-09-20 Villa San Carlos–CA Talleres Remedios de Escalada 0:0 (PV 0:0)",
+    "2026-09-12 CA Talleres Remedios de Escalada–CS Deportivo Liniers 0:2 (PV 0:2)",
+    "2026-09-05 Real Pilar–CA Talleres Remedios de Escalada 0:2 (PV 0:1)",
+    "2026-08-29 CA Talleres Remedios de Escalada–CD UAI Urquiza 1:0 (PV 1:0)",
+    "2026-08-25 Villa Dálmine–CA Talleres Remedios de Escalada 0:0 (PV 0:0)",
+    "2026-08-22 CA Talleres Remedios de Escalada–Excursionistas 1:2 (PV 1:0)",
+    "2026-08-15 Arsenal Sarandi–CA Talleres Remedios de Escalada 0:1 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-11-29",
+    "kickoff": "21:00",
+    "league": "Argentina · Primera B Metropolitana & Torneo Federal A",
+    "home": "CASD Camioneros",
+    "away": "CA Talleres Remedios de Escalada",
+    "pairId": "casd-camioneros__talleres-remedios-de-escalada",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "CASD Camioneros: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/ca-talleres-remedios-de-escalada-vs-casd-camioneros/cuseixrr#6735153"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 6
+    },
+    "reasoning": "CASD Camioneros, preokreti: protiv Laferrere 1:2 (PV 1:0) 03.10.; Flandria–CASD Camioneros 2:1 (PV 0:1) 13.09.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/ca-talleres-remedios-de-escalada-vs-casd-camioneros/cuseixrr#6735153"
+    ],
+    "createdAt": "2026-11-29T13:35:19+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6735153
+    },
+    "fixtureId": 6735153
    }
   },
   {
@@ -2732,442 +2987,6 @@
      "fixtureId": 5991541
     },
     "fixtureId": 5991541
-   }
-  },
-  {
-   "fixtureId": 1000015519,
-   "docId": "2026-11-29_virton_fcv-dender-eh",
-   "utc": "2026-11-29T15:00+00:00",
-   "league": "Belgija · First Division B",
-   "stage": "First Division B",
-   "home": "Virton",
-   "away": "FCV Dender EH",
-   "score": 6,
-   "cand": {
-    "sel": "1/2",
-    "score": 6
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 1,
-      "away5": 0,
-      "last10": 1,
-      "last15": 1
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 0,
-      "away5": 1,
-      "last10": 1,
-      "last15": 1
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 11
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 11
-     },
-     "h2h": 4
-    }
-   },
-   "h2h": [
-    "2023-04-16 Virton–FCV Dender EH 0:1 (PV 0:0)",
-    "2023-02-24 FCV Dender EH–Virton 2:1 (PV 2:1)",
-    "2023-01-21 FCV Dender EH–Virton 3:4 (PV 2:2)",
-    "2022-09-04 Virton–FCV Dender EH 1:1 (PV 1:0)"
-   ],
-   "homeLast": [
-    "2026-11-20 Club Brugge NXT–Virton 2:2 (PV 1:1)",
-    "2026-11-07 Virton–Beerschot 1:2 (PV 0:1)",
-    "2026-11-01 Eupen–Virton 1:2 (PV 1:0)",
-    "2026-10-24 RFC Seraing–Virton 3:1 (PV 1:1)",
-    "2026-10-17 Virton–Genk 0:2 (PV 0:2)",
-    "2026-10-10 Virton–Sporting Hasselt 3:4 (PV 2:1)",
-    "2026-09-20 KSC Lokeren–Virton 1:1 (PV 0:0)",
-    "2026-09-12 Virton–Genk U23 3:0 (PV 1:0)",
-    "2026-08-30 Virton–Francs Borains 0:1 (PV 0:0)",
-    "2026-08-21 Anderlecht Futures–Virton 0:1 (PV 0:1)",
-    "2026-08-15 Virton–K. Lierse SK 3:0 (PV 1:0)"
-   ],
-   "awayLast": [
-    "2026-11-08 KSC Lokeren–FCV Dender EH 2:2 (PV 0:1)",
-    "2026-11-04 Francs Borains–FCV Dender EH 1:0 (PV 0:0)",
-    "2026-11-01 FCV Dender EH–Genk U23 1:1 (PV 0:1)",
-    "2026-10-16 Standard Liège–FCV Dender EH 2:0 (PV 1:0)",
-    "2026-10-09 FCV Dender EH–Club Brugge NXT 3:0 (PV 2:0)",
-    "2026-09-20 FCV Dender EH–Patro Eisden 1:0 (PV 0:0)",
-    "2026-09-11 Gent U23–FCV Dender EH 0:1 (PV 0:0)",
-    "2026-09-04 FCV Dender EH–RFC Seraing 2:0 (PV 1:0)",
-    "2026-08-29 FC Liège–FCV Dender EH 1:2 (PV 1:1)",
-    "2026-08-22 FCV Dender EH–Beerschot 2:0 (PV 1:0)",
-    "2026-08-14 Sporting Hasselt–FCV Dender EH 1:0 (PV 1:0)"
-   ],
-   "doc": {
-    "date": "2026-11-29",
-    "kickoff": "16:00",
-    "league": "Belgija · First Division B",
-    "home": "Virton",
-    "away": "FCV Dender EH",
-    "pairId": "fcv-dender-eh__virton",
-    "venue": "Stade Yvan Georges",
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 1,
-      "conf": "V",
-      "note": "Virton: 2 preokreta u zadnjih 11",
-      "src": [
-       "https://www.fotmob.com/matches/fcv-dender-eh-vs-virton/25dhfn#1000015519"
-      ],
-      "by": "korisnik",
-      "rule": "R4",
-      "both": true
-     }
-    ],
-    "warnings": [],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "1/2",
-     "score": 6
-    },
-    "reasoning": "Virton, preokreti: Eupen–Virton 1:2 (PV 1:0) 01.11.; protiv Sporting Hasselt 3:4 (PV 2:1) 10.10.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/fcv-dender-eh-vs-virton/25dhfn#1000015519"
-    ],
-    "createdAt": "2026-11-29T12:41:30+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 1000015519
-    },
-    "fixtureId": 1000015519
-   }
-  },
-  {
-   "fixtureId": 5991538,
-   "docId": "2026-11-29_crotone_az-picerno",
-   "utc": "2026-11-29T16:30+00:00",
-   "league": "Italija · Serie C",
-   "stage": "Serie C - Girone C",
-   "home": "Crotone",
-   "away": "AZ Picerno",
-   "score": 6,
-   "cand": {
-    "sel": "1/2",
-    "score": 6
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 0,
-      "away5": 2,
-      "last10": 2,
-      "last15": 2
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 6
-    }
-   },
-   "h2h": [
-    "2026-02-14 AZ Picerno–Crotone 3:1 (PV 2:1)",
-    "2025-10-04 Crotone–AZ Picerno 3:0 (PV 2:0)",
-    "2025-01-27 Crotone–AZ Picerno 0:0 (PV 0:0)",
-    "2024-09-22 AZ Picerno–Crotone 5:2 (PV 4:1)",
-    "2024-05-07 AZ Picerno–Crotone 2:0 (PV 1:0)",
-    "2024-02-15 AZ Picerno–Crotone 0:0 (PV 0:0)"
-   ],
-   "homeLast": [
-    "2026-11-21 Crotone–Cosenza 0:1 (PV 0:1)",
-    "2026-11-15 Cavese–Crotone 1:0 (PV 0:0)",
-    "2026-11-07 Crotone–Giugliano 0:1 (PV 0:1)",
-    "2026-11-01 Potenza–Crotone 4:2 (PV 0:2)",
-    "2026-10-26 Crotone–Casarano 0:1 (PV 0:0)",
-    "2026-10-18 Bari–Crotone 0:0 (PV 0:0)",
-    "2026-10-10 Crotone–Audace Cerignola 2:3 (PV 1:3)",
-    "2026-10-03 Catania–Crotone 2:1 (PV 0:1)",
-    "2026-09-26 Crotone–Salernitana 2:1 (PV 2:1)",
-    "2026-09-20 Monopoli–Crotone 2:2 (PV 1:2)",
-    "2026-09-15 Crotone–Inter U23 0:2 (PV 0:0)",
-    "2026-09-12 Savoia–Crotone 1:1 (PV 1:0)",
-    "2026-09-05 Crotone–Barletta 2:2 (PV 0:0)",
-    "2026-08-29 Sorrento–Crotone 1:0 (PV 0:0)",
-    "2026-08-24 Crotone–Foggia 0:1 (PV 0:1)"
-   ],
-   "awayLast": [
-    "2026-11-22 AZ Picerno–Giugliano 4:2 (PV 2:0)",
-    "2026-11-14 Casarano–AZ Picerno 3:1 (PV 1:1)",
-    "2026-11-09 AZ Picerno–Bari 1:1 (PV 0:0)",
-    "2026-10-31 Cavese–AZ Picerno 1:2 (PV 0:2)",
-    "2026-10-26 AZ Picerno–Salernitana 3:0 (PV 1:0)",
-    "2026-10-18 Barletta–AZ Picerno 1:0 (PV 0:0)",
-    "2026-10-12 AZ Picerno–Cosenza 1:2 (PV 1:1)",
-    "2026-10-04 Potenza–AZ Picerno 4:2 (PV 2:1)",
-    "2026-09-26 AZ Picerno–Audace Cerignola 2:1 (PV 2:0)",
-    "2026-09-19 Team Altamura–AZ Picerno 2:1 (PV 0:0)",
-    "2026-09-15 AZ Picerno–Catania 2:4 (PV 0:3)",
-    "2026-09-12 Sorrento–AZ Picerno 1:0 (PV 1:0)",
-    "2026-09-07 AZ Picerno–Inter U23 4:1 (PV 2:0)",
-    "2026-08-28 Scafatese–AZ Picerno 0:2 (PV 0:1)",
-    "2026-08-23 AZ Picerno–Savoia 3:2 (PV 1:1)"
-   ],
-   "doc": {
-    "date": "2026-11-29",
-    "kickoff": "17:30",
-    "league": "Italija · Serie C",
-    "home": "Crotone",
-    "away": "AZ Picerno",
-    "pairId": "az-picerno__crotone",
-    "venue": "Stadio Ezio Scida",
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 1,
-      "conf": "V",
-      "note": "Crotone: 2 preokreta u zadnjih 15",
-      "src": [
-       "https://www.fotmob.com/matches/crotone-vs-az-picerno/2zokfyfu#5991538"
-      ],
-      "by": "korisnik",
-      "rule": "R4",
-      "both": true
-     }
-    ],
-    "warnings": [],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "1/2",
-     "score": 6
-    },
-    "reasoning": "Crotone, preokreti: Potenza–Crotone 4:2 (PV 0:2) 01.11.; Catania–Crotone 2:1 (PV 0:1) 03.10.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/crotone-vs-az-picerno/2zokfyfu#5991538"
-    ],
-    "createdAt": "2026-11-29T12:41:30+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 5991538
-    },
-    "fixtureId": 5991538
-   }
-  },
-  {
-   "fixtureId": 6735153,
-   "docId": "2026-11-29_casd-camioneros_talleres-remedios-de-escalada",
-   "utc": "2026-11-29T20:00+00:00",
-   "league": "Argentina · Primera B Metropolitana & Torneo Federal A",
-   "stage": "Primera B Metropolitana Promotion Playoff",
-   "home": "CASD Camioneros",
-   "away": "CA Talleres Remedios de Escalada",
-   "score": 6,
-   "cand": {
-    "sel": "2/1",
-    "score": 6
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 1,
-      "away5": 1,
-      "last10": 2,
-      "last15": 2
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 0,
-      "away5": 1,
-      "last10": 1,
-      "last15": 2
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 2
-    }
-   },
-   "h2h": [
-    "2026-10-09 CA Talleres Remedios de Escalada–CASD Camioneros 1:1 (PV 0:0)",
-    "2026-05-31 CASD Camioneros–CA Talleres Remedios de Escalada 1:4 (PV 0:1)"
-   ],
-   "homeLast": [
-    "2026-11-21 CASD Camioneros–Villa Dálmine 4:0 (PV 2:0)",
-    "2026-11-14 Villa Dálmine–CASD Camioneros 0:1 (PV 0:0)",
-    "2026-10-31 CASD Camioneros–Excursionistas 2:1 (PV 0:0)",
-    "2026-10-24 Arsenal Sarandi–CASD Camioneros 2:1 (PV 0:0)",
-    "2026-10-17 CASD Camioneros–Argentino de Merlo 3:2 (PV 1:1)",
-    "2026-10-09 CA Talleres Remedios de Escalada–CASD Camioneros 1:1 (PV 0:0)",
-    "2026-10-03 CASD Camioneros–Laferrere 1:2 (PV 1:0)",
-    "2026-09-26 Brown de Adrogué–CASD Camioneros 3:0 (PV 2:0)",
-    "2026-09-19 CASD Camioneros–Deportivo Armenio 1:2 (PV 0:1)",
-    "2026-09-13 Flandria–CASD Camioneros 2:1 (PV 0:1)",
-    "2026-09-06 CASD Camioneros–Argentino de Quilmes 1:0 (PV 0:0)",
-    "2026-08-29 CA Defensores Unidos–CASD Camioneros 0:0 (PV 0:0)",
-    "2026-08-26 CASD Camioneros–Comunicaciones 2:0 (PV 2:0)",
-    "2026-08-23 Dock Sud–CASD Camioneros 2:2 (PV 0:2)",
-    "2026-08-15 CASD Camioneros–Deportivo Merlo 0:0 (PV 0:0)"
-   ],
-   "awayLast": [
-    "2026-11-21 CA Talleres Remedios de Escalada–Real Pilar 1:0 (PV 0:0)",
-    "2026-11-14 Real Pilar–CA Talleres Remedios de Escalada 2:1 (PV 0:1)",
-    "2026-11-02 Comunicaciones–CA Talleres Remedios de Escalada 1:0 (PV 1:0)",
-    "2026-10-25 CA Talleres Remedios de Escalada–Dock Sud 4:0 (PV 3:0)",
-    "2026-10-17 Deportivo Merlo–CA Talleres Remedios de Escalada 2:1 (PV 2:0)",
-    "2026-10-09 CA Talleres Remedios de Escalada–CASD Camioneros 1:1 (PV 0:0)",
-    "2026-10-04 Sportivo Italiano–CA Talleres Remedios de Escalada 2:0 (PV 0:0)",
-    "2026-09-26 CA Talleres Remedios de Escalada–San Martín Burzaco 3:2 (PV 1:1)",
-    "2026-09-20 Villa San Carlos–CA Talleres Remedios de Escalada 0:0 (PV 0:0)",
-    "2026-09-12 CA Talleres Remedios de Escalada–CS Deportivo Liniers 0:2 (PV 0:2)",
-    "2026-09-05 Real Pilar–CA Talleres Remedios de Escalada 0:2 (PV 0:1)",
-    "2026-08-29 CA Talleres Remedios de Escalada–CD UAI Urquiza 1:0 (PV 1:0)",
-    "2026-08-25 Villa Dálmine–CA Talleres Remedios de Escalada 0:0 (PV 0:0)",
-    "2026-08-22 CA Talleres Remedios de Escalada–Excursionistas 1:2 (PV 1:0)",
-    "2026-08-15 Arsenal Sarandi–CA Talleres Remedios de Escalada 0:1 (PV 0:0)"
-   ],
-   "doc": {
-    "date": "2026-11-29",
-    "kickoff": "21:00",
-    "league": "Argentina · Primera B Metropolitana & Torneo Federal A",
-    "home": "CASD Camioneros",
-    "away": "CA Talleres Remedios de Escalada",
-    "pairId": "casd-camioneros__talleres-remedios-de-escalada",
-    "venue": null,
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "2/1",
-      "s": 1,
-      "conf": "V",
-      "note": "CASD Camioneros: 2 preokreta u zadnjih 15",
-      "src": [
-       "https://www.fotmob.com/matches/ca-talleres-remedios-de-escalada-vs-casd-camioneros/cuseixrr#6735153"
-      ],
-      "by": "korisnik",
-      "rule": "R4",
-      "both": true
-     }
-    ],
-    "warnings": [],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "2/1",
-     "score": 6
-    },
-    "reasoning": "CASD Camioneros, preokreti: protiv Laferrere 1:2 (PV 1:0) 03.10.; Flandria–CASD Camioneros 2:1 (PV 0:1) 13.09.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/ca-talleres-remedios-de-escalada-vs-casd-camioneros/cuseixrr#6735153"
-    ],
-    "createdAt": "2026-11-29T12:41:30+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 6735153
-    },
-    "fixtureId": 6735153
    }
   }
  ]

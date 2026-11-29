@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "updatedAt": "2026-11-29T12:41:30+00:00",
+ "updatedAt": "2026-11-29T13:35:19+00:00",
  "matches": [
   {
    "fixtureId": 5883748,
@@ -305,6 +305,14 @@
    "ht": "1-0",
    "ft": "2-2",
    "htft": "1/X"
+  },
+  {
+   "fixtureId": 5888123,
+   "docId": "2026-11-29_penafiel_benfica-b",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
   },
   {
    "fixtureId": 6503842,
