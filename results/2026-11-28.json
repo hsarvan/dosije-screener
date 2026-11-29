@@ -1,0 +1,326 @@
+{
+ "date": "2026-11-28",
+ "updatedAt": "2026-11-29T12:41:30+00:00",
+ "matches": [
+  {
+   "fixtureId": 5883748,
+   "docId": "2026-11-28_alcorcon_real-zaragoza",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5884260,
+   "docId": "2026-11-28_amorebieta_llanera",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "2-1",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5861998,
+   "docId": "2026-11-28_arka-gdynia_ruch-chorzow",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "2-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5885617,
+   "docId": "2026-11-28_atletico-tordesillas_getafe-b",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "2-1",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 6528865,
+   "docId": "2026-11-28_bo-ness-united_brechin-city",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "1-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5906589,
+   "docId": "2026-11-28_boston-united_kidderminster-harriers",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "0-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 6580841,
+   "docId": "2026-11-28_charlotte_chicago",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 1000022043,
+   "docId": "2026-11-28_csd-macara_ldu-de-quito",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5836960,
+   "docId": "2026-11-28_derby_watford",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 6542328,
+   "docId": "2026-11-28_dumbarton_johnstone-burgh",
+   "status": "FT",
+   "ht": "1-4",
+   "ft": "3-4",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 6528864,
+   "docId": "2026-11-28_east-kilbride_clyde",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "4-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5838054,
+   "docId": "2026-11-28_exeter_crawley",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5888119,
+   "docId": "2026-11-28_farense_uniao-de-leiria",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5906593,
+   "docId": "2026-11-28_harrogate-town_yeovil",
+   "status": "VOID",
+   "ht": null,
+   "ft": null,
+   "htft": null
+  },
+  {
+   "fixtureId": 5906594,
+   "docId": "2026-11-28_hartlepool-united_southend",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "1-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5883757,
+   "docId": "2026-11-28_ibiza_atletico-madrileno",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "3-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5990572,
+   "docId": "2026-11-28_lumezzane_desenzano",
+   "status": "FT",
+   "ht": "2-0",
+   "ft": "2-2",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 5837283,
+   "docId": "2026-11-28_luton_oxford-utd",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "2-2",
+   "htft": "2/X"
+  },
+  {
+   "fixtureId": 5973012,
+   "docId": "2026-11-28_noah_bkma",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "4-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5885601,
+   "docId": "2026-11-28_numancia_albacete-b",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5862002,
+   "docId": "2026-11-28_odra-opole_polonia-warszawa",
+   "status": "FT",
+   "ht": "1-2",
+   "ft": "1-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5884261,
+   "docId": "2026-11-28_ourense_gernika",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "3-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 1000015521,
+   "docId": "2026-11-28_patro-eisden_gent-u23",
+   "status": "FT",
+   "ht": "3-0",
+   "ft": "7-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 6580845,
+   "docId": "2026-11-28_philadelphia_new-england",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5836963,
+   "docId": "2026-11-28_preston_norwich",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5905992,
+   "docId": "2026-11-28_preussen-munster_verl",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 6528871,
+   "docId": "2026-11-28_queen-s-park_spartans",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "4-1",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5838057,
+   "docId": "2026-11-28_rochdale_barnet",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "2-1",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5905988,
+   "docId": "2026-11-28_sonnenhof-grossaspach_msv-duisburg",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "1-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 6528869,
+   "docId": "2026-11-28_stranraer_clachnacuddin",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5862005,
+   "docId": "2026-11-28_termalica-nieciecza_stal-rzeszow",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5862003,
+   "docId": "2026-11-28_ts-podbeskidzie-bielsko-biala_pogon-grodzisk-mazowiecki",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "2-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 1000022041,
+   "docId": "2026-11-28_universidad-catolica_independiente-del-valle",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-1",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 5837279,
+   "docId": "2026-11-28_wimbledon_barnsley",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5906596,
+   "docId": "2026-11-28_woking_barrow",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-2",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 5837290,
+   "docId": "2026-11-28_wycombe_bradford",
+   "status": "FT",
+   "ht": "1-2",
+   "ft": "2-2",
+   "htft": "2/X"
+  },
+  {
+   "fixtureId": 1000020043,
+   "docId": "2026-11-29_cheonan-city_daegu",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "1-1",
+   "htft": "2/X"
+  },
+  {
+   "fixtureId": 6147840,
+   "docId": "2026-11-29_guadalajara_atletico-paso",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-2",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 6503842,
+   "docId": "2026-11-29_ulsan-hd_jeonbuk-hyundai-motors",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-2",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 5803684,
+   "docId": "2026-11-29_yokohama-f-marinos_tokyo",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-1",
+   "htft": "X/X"
+  }
+ ]
+}

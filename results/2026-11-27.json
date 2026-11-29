@@ -1,6 +1,6 @@
 {
  "date": "2026-11-27",
- "updatedAt": "2026-11-28T13:17:09+00:00",
+ "updatedAt": "2026-11-29T12:41:30+00:00",
  "matches": [
   {
    "fixtureId": 5883362,
@@ -107,12 +107,44 @@
    "htft": "1/1"
   },
   {
+   "fixtureId": 5883363,
+   "docId": "2026-11-28_coria_ponferradina",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "1-2",
+   "htft": "2/2"
+  },
+  {
    "fixtureId": 5976974,
    "docId": "2026-11-28_cs-dinamo-bucuresti_csc-dumbravita",
    "status": "FT",
    "ht": "0-1",
    "ft": "1-1",
    "htft": "2/X"
+  },
+  {
+   "fixtureId": 5916127,
+   "docId": "2026-11-28_eintracht-frankfurt-ii_hessen-kassel",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "4-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5838054,
+   "docId": "2026-11-28_exeter_crawley",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5862772,
+   "docId": "2026-11-28_gornik-leczna_swit-skolwin",
+   "status": "FT",
+   "ht": "2-0",
+   "ft": "3-1",
+   "htft": "1/1"
   },
   {
    "fixtureId": 5803675,
@@ -131,6 +163,30 @@
    "htft": "1/1"
   },
   {
+   "fixtureId": 5910952,
+   "docId": "2026-11-28_lokomotive-leipzig_fsv-luckenwalde",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "3-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5911982,
+   "docId": "2026-11-28_oldenburg_todesfelde",
+   "status": "VOID",
+   "ht": null,
+   "ft": null,
+   "htft": null
+  },
+  {
+   "fixtureId": 5862773,
+   "docId": "2026-11-28_olimpia-grudziadz_avia-swidnik",
+   "status": "VOID",
+   "ht": null,
+   "ft": null,
+   "htft": null
+  },
+  {
    "fixtureId": 6503959,
    "docId": "2026-11-28_pohang-steelers_gwangju",
    "status": "FT",
@@ -139,12 +195,76 @@
    "htft": "X/2"
   },
   {
+   "fixtureId": 5836963,
+   "docId": "2026-11-28_preston_norwich",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5905992,
+   "docId": "2026-11-28_preussen-munster_verl",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5910953,
+   "docId": "2026-11-28_rsv-eintracht-1949_bfc-preussen",
+   "status": "VOID",
+   "ht": null,
+   "ft": null,
+   "htft": null
+  },
+  {
+   "fixtureId": 5905993,
+   "docId": "2026-11-28_rw-essen_hoffenheim-ii",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-0",
+   "htft": "1/1"
+  },
+  {
    "fixtureId": 6503841,
    "docId": "2026-11-28_seoul_daejeon-hana-citizen",
    "status": "FT",
    "ht": "2-0",
    "ft": "4-1",
    "htft": "1/1"
+  },
+  {
+   "fixtureId": 5916128,
+   "docId": "2026-11-28_sgv-heilbronn-freiberg_kaiserslautern-ii",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-1",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5916132,
+   "docId": "2026-11-28_tsv-steinbach_sandhausen",
+   "status": "VOID",
+   "ht": null,
+   "ft": null,
+   "htft": null
+  },
+  {
+   "fixtureId": 5911277,
+   "docId": "2026-11-28_wattenscheid_bergisch-gladbach",
+   "status": "VOID",
+   "ht": null,
+   "ft": null,
+   "htft": null
+  },
+  {
+   "fixtureId": 5906596,
+   "docId": "2026-11-28_woking_barrow",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-2",
+   "htft": "X/2"
   }
  ]
 }
