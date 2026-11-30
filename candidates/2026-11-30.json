@@ -1,17 +1,17 @@
 {
  "date": "2026-11-30",
- "generatedAt": "2026-11-30T14:35:00+00:00",
+ "generatedAt": "2026-11-30T15:48:43+00:00",
  "window": [
-  "2026-11-30T14:35+00:00",
-  "2026-12-01T14:35+00:00"
+  "2026-11-30T15:48+00:00",
+  "2026-12-01T15:48+00:00"
  ],
  "rules": {
-  "n": 5404,
+  "n": 5411,
   "base": {
    "1/2": 0.0213,
    "2/1": 0.0305
   },
-  "at": "2026-11-30T14:35:17+00:00",
+  "at": "2026-11-30T15:48:45+00:00",
   "rules": [
    {
     "id": "R1",
@@ -22,7 +22,7 @@
     "any": 12,
     "both": false,
     "base": 0.0289,
-    "lift": 1.5,
+    "lift": 1.51,
     "mult": 0.9
    },
    {
@@ -71,7 +71,7 @@
     "both": false,
     "base": 0.0296,
     "lift": 0.86,
-    "mult": 0.83
+    "mult": 0.84
    },
    {
     "id": "R6",
@@ -100,8 +100,8 @@
   ]
  },
  "leagues": 93,
- "fixturesSeen": 25,
- "analysed": 25,
+ "fixturesSeen": 20,
+ "analysed": 20,
  "upsetStats": {
   "n": 151,
   "won": 25,
@@ -209,13 +209,6 @@
    ""
   ],
   [
-   "30.11. 16:00",
-   "ARM Premier League",
-   "Gandzasar – Alashkert FC",
-   0,
-   ""
-  ],
-  [
    "30.11. 21:30",
    "ECU Serie A",
    "Mushuc Runa – Técnico Universitario",
@@ -244,30 +237,9 @@
    "2/1"
   ],
   [
-   "30.11. 16:00",
-   "RUS First League",
-   "Tekstilshchik – FC Yenisey Krasnoyarsk",
-   0,
-   ""
-  ],
-  [
-   "30.11. 16:30",
-   "RUS First League",
-   "Arsenal – Sochi",
-   0,
-   ""
-  ],
-  [
    "30.11. 17:15",
    "POL I Liga",
    "Miedź Legnica – Polonia Bytom",
-   0,
-   ""
-  ],
-  [
-   "30.11. 16:15",
-   "KSA Saudi First Division",
-   "Al-Wehda – Al Najma",
    0,
    ""
   ],
@@ -328,13 +300,6 @@
    ""
   ],
   [
-   "30.11. 16:00",
-   "ROU Liga II",
-   "Chindia Târgoviște – Râmnicu Vâlcea",
-   0,
-   ""
-  ],
-  [
    "30.11. 20:15",
    "HUN NB II",
    "Kecskeméti TE – Soroksár SC",
@@ -370,13 +335,13 @@
    ""
   ]
  ],
- "withData": 23,
+ "withData": 18,
  "candidates": 4,
  "tips": 2,
- "calls": 230,
- "detailCalls": 165,
+ "calls": 31,
+ "detailCalls": 29,
  "errors": 0,
- "minutes": 1.0,
+ "minutes": 0.1,
  "notes": [],
  "matches": [
   {
@@ -586,7 +551,7 @@
     "sources": [
      "https://www.fotmob.com/matches/goztepe-vs-trabzonspor/14ll3f#5904816"
     ],
-    "createdAt": "2026-11-30T14:35:00+00:00",
+    "createdAt": "2026-11-30T15:48:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -758,7 +723,7 @@
     "sources": [
      "https://www.fotmob.com/matches/academica-vs-torreense/bfcis3i#5888116"
     ],
-    "createdAt": "2026-11-30T14:35:00+00:00",
+    "createdAt": "2026-11-30T15:48:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -910,7 +875,7 @@
     "sources": [
      "https://www.fotmob.com/matches/tecnico-universitario-vs-mushuc-runa/144p5k8x#1000022084"
     ],
-    "createdAt": "2026-11-30T14:35:00+00:00",
+    "createdAt": "2026-11-30T15:48:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1054,7 +1019,7 @@
     "sources": [
      "https://www.fotmob.com/matches/naft-masjed-soleyman-fc-vs-naft-gachsaran/4z2y8ig8#6561767"
     ],
-    "createdAt": "2026-11-30T14:35:00+00:00",
+    "createdAt": "2026-11-30T15:48:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
