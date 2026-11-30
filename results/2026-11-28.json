@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "updatedAt": "2026-11-29T13:35:19+00:00",
+ "updatedAt": "2026-11-30T14:35:00+00:00",
  "matches": [
   {
    "fixtureId": 5883748,
@@ -307,6 +307,22 @@
    "htft": "1/X"
   },
   {
+   "fixtureId": 5897685,
+   "docId": "2026-11-29_neftekhimik_nizhny-novgorod",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 6140282,
+   "docId": "2026-11-29_panionios_nestos-chrisoupolis",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "2-1",
+   "htft": "X/1"
+  },
+  {
    "fixtureId": 5888123,
    "docId": "2026-11-29_penafiel_benfica-b",
    "status": "FT",
@@ -315,12 +331,28 @@
    "htft": "X/X"
   },
   {
+   "fixtureId": 5897686,
+   "docId": "2026-11-29_rotor-volgograd_kamaz",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-0",
+   "htft": "1/1"
+  },
+  {
    "fixtureId": 6503842,
    "docId": "2026-11-29_ulsan-hd_jeonbuk-hyundai-motors",
    "status": "FT",
    "ht": "0-0",
    "ft": "1-2",
    "htft": "X/2"
+  },
+  {
+   "fixtureId": 5832973,
+   "docId": "2026-11-29_volendam_eindhoven",
+   "status": "VOID",
+   "ht": null,
+   "ft": null,
+   "htft": null
   },
   {
    "fixtureId": 5803684,

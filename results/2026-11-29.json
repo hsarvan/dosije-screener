@@ -1,0 +1,118 @@
+{
+ "date": "2026-11-29",
+ "updatedAt": "2026-11-30T14:35:00+00:00",
+ "matches": [
+  {
+   "fixtureId": 1000022400,
+   "docId": "2026-11-29_aurora_the-strongest",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "2-1",
+   "htft": "2/1"
+  },
+  {
+   "fixtureId": 6735153,
+   "docId": "2026-11-29_casd-camioneros_talleres-remedios-de-escalada",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5991538,
+   "docId": "2026-11-29_crotone_az-picerno",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "2-2",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 6735152,
+   "docId": "2026-11-29_deportivo-armenio_arsenal-sarandi",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5904818,
+   "docId": "2026-11-29_fenerbahce_erzurumspor",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "3-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5916131,
+   "docId": "2026-11-29_mainz-05-ii_homburg",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "0-4",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 6140282,
+   "docId": "2026-11-29_panionios_nestos-chrisoupolis",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "2-1",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5991541,
+   "docId": "2026-11-29_potenza_audace-cerignola",
+   "status": "FT",
+   "ht": "2-2",
+   "ft": "3-2",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5883367,
+   "docId": "2026-11-29_real-aviles_mirandes",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "0-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5883754,
+   "docId": "2026-11-29_real-murcia_sant-andreu",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-2",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 5832974,
+   "docId": "2026-11-29_roda-jc-kerkrade_de-graafschap",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "1-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5897688,
+   "docId": "2026-11-29_spartak-kostroma_chelyabinsk",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 1000015520,
+   "docId": "2026-11-29_sporting-hasselt_liege",
+   "status": "FT",
+   "ht": "4-0",
+   "ft": "5-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 1000015519,
+   "docId": "2026-11-29_virton_fcv-dender-eh",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-2",
+   "htft": "2/2"
+  }
+ ]
+}

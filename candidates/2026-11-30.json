@@ -1,0 +1,1067 @@
+{
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T14:35:00+00:00",
+ "window": [
+  "2026-11-30T14:35+00:00",
+  "2026-12-01T14:35+00:00"
+ ],
+ "rules": {
+  "n": 5404,
+  "base": {
+   "1/2": 0.0213,
+   "2/1": 0.0305
+  },
+  "at": "2026-11-30T14:35:17+00:00",
+  "rules": [
+   {
+    "id": "R1",
+    "name": "Preokreti ekipe + isti preokret u međusobnom",
+    "n": 138,
+    "hits": 6,
+    "sel": 6,
+    "any": 12,
+    "both": false,
+    "base": 0.0289,
+    "lift": 1.5,
+    "mult": 0.9
+   },
+   {
+    "id": "R2",
+    "name": "Ponovljeni preokret iz zadnjeg međusobnog",
+    "n": 24,
+    "hits": 1,
+    "sel": 1,
+    "any": 1,
+    "both": false,
+    "base": 0.0302,
+    "lift": 1.38,
+    "mult": 1.01
+   },
+   {
+    "id": "R3",
+    "name": "Zbir preokreta obje ekipe (zadnjih 10)",
+    "n": 135,
+    "hits": 5,
+    "sel": 5,
+    "any": 6,
+    "both": false,
+    "base": 0.03,
+    "lift": 1.23,
+    "mult": 0.99
+   },
+   {
+    "id": "R4",
+    "name": "Ekipa sklona preokretima (zadnjih 15)",
+    "n": 959,
+    "hits": 54,
+    "sel": 36,
+    "any": 54,
+    "both": true,
+    "base": 0.0578,
+    "lift": 0.97,
+    "mult": 0.67
+   },
+   {
+    "id": "R5",
+    "name": "Gust raspored: kup ili Evropa oko utakmice",
+    "n": 197,
+    "hits": 5,
+    "sel": 5,
+    "any": 7,
+    "both": false,
+    "base": 0.0296,
+    "lift": 0.86,
+    "mult": 0.83
+   },
+   {
+    "id": "R6",
+    "name": "Svjež preokret + preokret kod druge ekipe",
+    "n": 49,
+    "hits": 1,
+    "sel": 0,
+    "any": 1,
+    "both": true,
+    "base": 0.0612,
+    "lift": 0.33,
+    "mult": 0.76
+   },
+   {
+    "id": "R7",
+    "name": "Zadnji međusobni preokret + preokret ekipe u zadnjih 10",
+    "n": 61,
+    "hits": 4,
+    "sel": 4,
+    "any": 5,
+    "both": false,
+    "base": 0.03,
+    "lift": 2.19,
+    "mult": 1.13
+   }
+  ]
+ },
+ "leagues": 93,
+ "fixturesSeen": 25,
+ "analysed": 25,
+ "upsetStats": {
+  "n": 151,
+  "won": 25,
+  "avgOdds": 3.98
+ },
+ "k2": [
+  {
+   "fixtureId": 1000022084,
+   "utc": "2026-11-30T20:30+00:00",
+   "kickoff": "21:30",
+   "date": "2026-11-30",
+   "league": "Ekvador · Serie A",
+   "home": "Mushuc Runa",
+   "away": "Técnico Universitario",
+   "pick": "1",
+   "estOdds": 1.83,
+   "both": true,
+   "why": [
+    "Mushuc Runa dobio zadnja 2 međusobna kod kuće: 1:0 (18.04.2026); 1:0 (22.11.2025)",
+    "Técnico Universitario dobio zadnji kod sebe: 3:0 (26.10.2026), pravo 3 za 3"
+   ]
+  },
+  {
+   "fixtureId": 6561765,
+   "utc": "2026-12-01T11:30+00:00",
+   "kickoff": "12:30",
+   "date": "2026-12-01",
+   "league": "Iran · Azadegan League",
+   "home": "Ario Islamshahr",
+   "away": "Niroye Zamini",
+   "pick": "1",
+   "estOdds": 1.65,
+   "both": false,
+   "why": [
+    "Ario Islamshahr dobio zadnja 2 međusobna kod kuće: 1:0 (08.11.2025); 1:0 (16.10.2024)"
+   ]
+  },
+  {
+   "fixtureId": 6561768,
+   "utc": "2026-12-01T13:00+00:00",
+   "kickoff": "14:00",
+   "date": "2026-12-01",
+   "league": "Iran · Azadegan League",
+   "home": "Pars Jonoubi",
+   "away": "Kara Gostar",
+   "pick": "1",
+   "estOdds": 1.72,
+   "both": false,
+   "why": [
+    "Pars Jonoubi dobio zadnja 2 međusobna kod kuće: 5:0 (02.02.2026); 2:0 (18.05.2025)"
+   ]
+  }
+ ],
+ "k2Stats": {
+  "n": 131,
+  "won": 68
+ },
+ "upsets": [
+  {
+   "fixtureId": 1000022453,
+   "utc": "2026-12-01T13:00+00:00",
+   "kickoff": "14:00",
+   "date": "2026-12-01",
+   "league": "Indija · Indian Football League",
+   "home": "Chanmari FC",
+   "away": "Mohammedan SC",
+   "pick": "2",
+   "estOdds": 4.42,
+   "flag": true,
+   "why": [
+    "Chanmari FC slab kod kuće: 1,0 bod po meču u zadnjih 5"
+   ],
+   "dog": "Mohammedan SC"
+  },
+  {
+   "fixtureId": 5862000,
+   "utc": "2026-11-30T16:15+00:00",
+   "kickoff": "17:15",
+   "date": "2026-11-30",
+   "league": "Poljska · I Liga",
+   "home": "Miedź Legnica",
+   "away": "Polonia Bytom",
+   "pick": "2",
+   "estOdds": 3.88,
+   "flag": true,
+   "why": [
+    "Miedź Legnica slab kod kuće: 1,2 bod po meču u zadnjih 5"
+   ],
+   "dog": "Polonia Bytom"
+  }
+ ],
+ "screened": [
+  [
+   "30.11. 17:00",
+   "TUR Süper Lig",
+   "Göztepe – Trabzonspor",
+   24,
+   "1/2 · 2/1"
+  ],
+  [
+   "30.11. 19:00",
+   "TUR Süper Lig",
+   "Beşiktaş – Galatasaray",
+   0,
+   ""
+  ],
+  [
+   "30.11. 16:00",
+   "ARM Premier League",
+   "Gandzasar – Alashkert FC",
+   0,
+   ""
+  ],
+  [
+   "30.11. 21:30",
+   "ECU Serie A",
+   "Mushuc Runa – Técnico Universitario",
+   11,
+   "2/1 · 1/2"
+  ],
+  [
+   "30.11. 20:30",
+   "ITA Serie C",
+   "Latina – Grosseto",
+   0,
+   ""
+  ],
+  [
+   "30.11. 20:45",
+   "ITA Serie C",
+   "Reggiana – Ostia Mare",
+   0,
+   ""
+  ],
+  [
+   "30.11. 19:00",
+   "POR Liga Portugal 2",
+   "Académica – Torreense",
+   22,
+   "2/1"
+  ],
+  [
+   "30.11. 16:00",
+   "RUS First League",
+   "Tekstilshchik – FC Yenisey Krasnoyarsk",
+   0,
+   ""
+  ],
+  [
+   "30.11. 16:30",
+   "RUS First League",
+   "Arsenal – Sochi",
+   0,
+   ""
+  ],
+  [
+   "30.11. 17:15",
+   "POL I Liga",
+   "Miedź Legnica – Polonia Bytom",
+   0,
+   ""
+  ],
+  [
+   "30.11. 16:15",
+   "KSA Saudi First Division",
+   "Al-Wehda – Al Najma",
+   0,
+   ""
+  ],
+  [
+   "01.12. 13:20",
+   "KSA Saudi First Division",
+   "Al Bukayriyah – Al-Ula FC",
+   0,
+   ""
+  ],
+  [
+   "01.12. 13:20",
+   "KSA Saudi First Division",
+   "Al Taee – Al Jabalain",
+   0,
+   ""
+  ],
+  [
+   "01.12. 13:25",
+   "KSA Saudi First Division",
+   "Al-Jandal – Jeddah",
+   0,
+   ""
+  ],
+  [
+   "01.12. 15:30",
+   "KSA Saudi First Division",
+   "Al-Adalah – Al-Raed",
+   0,
+   ""
+  ],
+  [
+   "01.12. 12:30",
+   "IRN Azadegan League",
+   "Ario Islamshahr – Niroye Zamini",
+   0,
+   ""
+  ],
+  [
+   "01.12. 12:30",
+   "IRN Azadegan League",
+   "Mes Rafsanjan – FC Fard",
+   0,
+   ""
+  ],
+  [
+   "01.12. 14:00",
+   "IRN Azadegan League",
+   "Naft Gachsaran – Naft MIS",
+   7,
+   "2/1"
+  ],
+  [
+   "01.12. 14:00",
+   "IRN Azadegan League",
+   "Pars Jonoubi – Kara Gostar",
+   0,
+   ""
+  ],
+  [
+   "30.11. 16:00",
+   "ROU Liga II",
+   "Chindia Târgoviște – Râmnicu Vâlcea",
+   0,
+   ""
+  ],
+  [
+   "30.11. 20:15",
+   "HUN NB II",
+   "Kecskeméti TE – Soroksár SC",
+   0,
+   ""
+  ],
+  [
+   "01.12. 11:30",
+   "IND Indian Football League",
+   "Real Kashmir FC – Samaleswari SC",
+   0,
+   ""
+  ],
+  [
+   "01.12. 14:00",
+   "IND Indian Football League",
+   "Chanmari FC – Mohammedan SC",
+   0,
+   ""
+  ],
+  [
+   "30.11. 17:30",
+   "QAT Second Division",
+   "Al-Gharafa II – Al-Waab SC",
+   0,
+   ""
+  ],
+  [
+   "01.12. 15:15",
+   "QAT Second Division",
+   "Al-Shamal II – Umm Salal",
+   0,
+   ""
+  ]
+ ],
+ "withData": 23,
+ "candidates": 4,
+ "tips": 2,
+ "calls": 230,
+ "detailCalls": 165,
+ "errors": 0,
+ "minutes": 1.0,
+ "notes": [],
+ "matches": [
+  {
+   "fixtureId": 5904816,
+   "docId": "2026-11-30_goztepe_trabzonspor",
+   "utc": "2026-11-30T16:00+00:00",
+   "league": "Turska · Süper Lig",
+   "stage": "Süper Lig",
+   "home": "Göztepe",
+   "away": "Trabzonspor",
+   "score": 24,
+   "cand": {
+    "sel": "1/2",
+    "score": 24,
+    "alt": "2/1"
+   },
+   "htftTip": {
+    "sel": "1/2",
+    "score": 24,
+    "alt": "2/1"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-05-02 Trabzonspor–Göztepe 1:1 (PV 0:1)",
+    "2025-12-07 Göztepe–Trabzonspor 1:2 (PV 0:0)",
+    "2025-04-24 Trabzonspor–Göztepe 2:0 (PV 0:0)",
+    "2025-03-29 Trabzonspor–Göztepe 1:1 (PV 1:1)",
+    "2024-10-26 Göztepe–Trabzonspor 2:1 (PV 0:0)",
+    "2022-03-12 Trabzonspor–Göztepe 4:2 (PV 2:2)"
+   ],
+   "homeLast": [
+    "2026-11-22 Erzurumspor FK–Göztepe 0:1 (PV 0:0)",
+    "2026-11-07 Göztepe–Başakşehir 1:2 (PV 1:1)",
+    "2026-10-31 Fenerbahçe–Göztepe 1:2 (PV 1:0)",
+    "2026-10-25 Göztepe–Çorum FK 2:0 (PV 2:0)",
+    "2026-10-18 Kocaelispor–Göztepe 1:2 (PV 0:1)",
+    "2026-10-12 Eyüpspor–Göztepe 0:4 (PV 0:1)",
+    "2026-09-20 Göztepe–Rizespor 2:2 (PV 1:0)",
+    "2026-09-12 Alanyaspor–Göztepe 2:2 (PV 0:1)",
+    "2026-09-07 Göztepe–Gaziantep FK 2:4 (PV 0:4)",
+    "2026-08-29 Galatasaray–Göztepe 3:2 (PV 1:1)",
+    "2026-08-23 Göztepe–Gençlerbirliği 0:1 (PV 0:0)",
+    "2026-08-17 Samsunspor–Göztepe 3:3 (PV 2:1)",
+    "2026-05-16 Samsunspor–Göztepe 3:0 (PV 1:0)",
+    "2026-05-09 Göztepe–Gaziantep FK 2:1 (PV 1:0)",
+    "2026-05-02 Trabzonspor–Göztepe 1:1 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-11-26 CSKA Sofia–Trabzonspor 1:2 (PV 1:0)",
+    "2026-11-22 Trabzonspor–Eyüpspor 1:0 (PV 1:0)",
+    "2026-11-08 Alanyaspor–Trabzonspor 0:2 (PV 0:2)",
+    "2026-11-05 Trabzonspor–Freiburg 0:1 (PV 0:1)",
+    "2026-11-01 Trabzonspor–Gaziantep FK 2:0 (PV 1:0)",
+    "2026-10-26 Rizespor–Trabzonspor 3:4 (PV 2:0)",
+    "2026-10-22 Trabzonspor–Hearts 2:0 (PV 1:0)",
+    "2026-10-19 Trabzonspor–Beşiktaş 2:0 (PV 1:0)",
+    "2026-10-15 KuPS–Trabzonspor 2:4 (PV 0:2)",
+    "2026-10-10 Samsunspor–Trabzonspor 0:3 (PV 0:3)",
+    "2026-09-19 Trabzonspor–Galatasaray 4:0 (PV 3:0)",
+    "2026-09-12 Konyaspor–Trabzonspor 1:0 (PV 1:0)",
+    "2026-09-06 Trabzonspor–Gençlerbirliği 5:0 (PV 3:0)",
+    "2026-08-31 Amed Sportif–Trabzonspor 2:1 (PV 1:1)",
+    "2026-08-27 Ferencváros–Trabzonspor 4:0 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2026-11-30",
+    "kickoff": "17:00",
+    "league": "Turska · Süper Lig",
+    "home": "Göztepe",
+    "away": "Trabzonspor",
+    "pairId": "goztepe__trabzonspor",
+    "venue": "ISONEM Park Gürsel Aksel Stadyumu",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 2,
+      "conf": "V",
+      "note": "Trabzonspor: 2 preokreta u zadnjih 15, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/goztepe-vs-trabzonspor/14ll3f#5904816"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Trabzonspor preokret u zadnjem meču, Göztepe 1× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/goztepe-vs-trabzonspor/14ll3f#5904816"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Göztepe: Cup Qualification za 3 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/goztepe-vs-trabzonspor/14ll3f#5904816"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Trabzonspor: Conference League prije 4 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/goztepe-vs-trabzonspor/14ll3f#5904816"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "rotacija",
+      "note": "Cup Qualification za 3 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/goztepe-vs-trabzonspor/14ll3f#5904816"
+      ]
+     },
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "Conference League prije 4 dana",
+      "impact": 2,
+      "src": [
+       "https://www.fotmob.com/matches/goztepe-vs-trabzonspor/14ll3f#5904816"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "1/2",
+     "score": 24,
+     "alt": "2/1"
+    },
+    "cand": {
+     "sel": "1/2",
+     "score": 24,
+     "alt": "2/1"
+    },
+    "reasoning": "Göztepe, preokreti: Fenerbahçe–Göztepe 1:2 (PV 1:0) 31.10. Trabzonspor, preokreti: CSKA Sofia–Trabzonspor 1:2 (PV 1:0) 26.11.; Rizespor–Trabzonspor 3:4 (PV 2:0) 26.10. Göztepe: Cup Qualification za 3 dana. Trabzonspor: Conference League prije 4 dana.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/goztepe-vs-trabzonspor/14ll3f#5904816"
+    ],
+    "createdAt": "2026-11-30T14:35:00+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5904816
+    },
+    "fixtureId": 5904816
+   }
+  },
+  {
+   "fixtureId": 5888116,
+   "docId": "2026-11-30_academica_torreense",
+   "utc": "2026-11-30T18:00+00:00",
+   "league": "Portugal · Liga Portugal 2",
+   "stage": "Liga Portugal 2",
+   "home": "Académica",
+   "away": "Torreense",
+   "score": 22,
+   "cand": {
+    "sel": "2/1",
+    "score": 22
+   },
+   "htftTip": {
+    "sel": "2/1",
+    "score": 22
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 14
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 1
+    }
+   },
+   "h2h": [
+    "2024-09-21 Académica–Torreense 0:0 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-11-22 Sanjoanense–Académica 1:2 (PV 1:1)",
+    "2026-11-15 Portimonense–Académica 0:0 (PV 0:0)",
+    "2026-11-07 Académica–Amarante FC 1:1 (PV 1:0)",
+    "2026-11-01 Vizela–Académica 2:1 (PV 1:0)",
+    "2026-10-24 Académica–Leixões 4:0 (PV 2:0)",
+    "2026-10-17 Académica–Amarante FC 3:2 (PV 1:1)",
+    "2026-10-11 União de Leiria–Académica 0:2 (PV 0:1)",
+    "2026-09-18 Real SC–Académica 1:4 (PV 0:2)",
+    "2026-09-11 Académica–Benfica B 0:3 (PV 0:2)",
+    "2026-09-05 Penafiel–Académica 4:1 (PV 2:0)",
+    "2026-08-29 Académica–Lusitânia Lourosa 0:2 (PV 0:1)",
+    "2026-08-21 Tondela–Académica 0:2 (PV 0:1)",
+    "2026-08-14 Académica–Feirense 1:0 (PV 1:0)",
+    "2026-08-08 Chaves–Académica 1:4 (PV 0:2)"
+   ],
+   "awayLast": [
+    "2026-11-26 Torreense–Celtic 1:2 (PV 1:1)",
+    "2026-11-22 Torreense–Benfica 1:3 (PV 0:1)",
+    "2026-11-09 Torreense–União de Leiria 2:3 (PV 1:0)",
+    "2026-11-05 Torreense–Ararat Armenia 3:2 (PV 1:1)",
+    "2026-10-31 Portimonense–Torreense 0:0 (PV 0:0)",
+    "2026-10-26 Torreense–Amarante FC 1:0 (PV 1:0)",
+    "2026-10-22 Ferencváros–Torreense 4:1 (PV 1:1)",
+    "2026-10-15 Torreense–Sunderland 1:2 (PV 1:0)",
+    "2026-10-10 Tondela–Torreense 1:0 (PV 0:0)",
+    "2026-09-17 Lillestrøm–Torreense 1:2 (PV 0:1)",
+    "2026-09-11 Torreense–Leixões 0:0 (PV 0:0)",
+    "2026-09-05 Benfica B–Torreense 0:2 (PV 0:1)",
+    "2026-08-29 Torreense–Vizela 0:3 (PV 0:2)",
+    "2026-08-22 Lusitânia Lourosa–Torreense 2:2 (PV 1:0)",
+    "2026-08-15 Torreense–Penafiel 2:2 (PV 0:2)"
+   ],
+   "doc": {
+    "date": "2026-11-30",
+    "kickoff": "19:00",
+    "league": "Portugal · Liga Portugal 2",
+    "home": "Académica",
+    "away": "Torreense",
+    "pairId": "academica__torreense",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Torreense: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/academica-vs-torreense/bfcis3i#5888116"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Torreense: Europa League prije 4 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/academica-vs-torreense/bfcis3i#5888116"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "Europa League prije 4 dana",
+      "impact": 2,
+      "src": [
+       "https://www.fotmob.com/matches/academica-vs-torreense/bfcis3i#5888116"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/1",
+     "score": 22
+    },
+    "cand": {
+     "sel": "2/1",
+     "score": 22
+    },
+    "reasoning": "Torreense, preokreti: protiv União de Leiria 2:3 (PV 1:0) 09.11.; protiv Sunderland 1:2 (PV 1:0) 15.10. Torreense: Europa League prije 4 dana.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/academica-vs-torreense/bfcis3i#5888116"
+    ],
+    "createdAt": "2026-11-30T14:35:00+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5888116
+    },
+    "fixtureId": 5888116
+   }
+  },
+  {
+   "fixtureId": 1000022084,
+   "docId": "2026-11-30_mushuc-runa_tecnico-universitario",
+   "utc": "2026-11-30T20:30+00:00",
+   "league": "Ekvador · Serie A",
+   "stage": "Serie A - Relegation Round",
+   "home": "Mushuc Runa",
+   "away": "Técnico Universitario",
+   "score": 11,
+   "cand": {
+    "sel": "2/1",
+    "score": 11,
+    "alt": "1/2"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 2,
+      "away5": 0,
+      "last10": 2,
+      "last15": 3
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 7
+    }
+   },
+   "h2h": [
+    "2026-10-26 Técnico Universitario–Mushuc Runa 3:0 (PV 2:0)",
+    "2026-08-10 Técnico Universitario–Mushuc Runa 0:3 (PV 0:2)",
+    "2026-04-18 Mushuc Runa–Técnico Universitario 1:0 (PV 0:0)",
+    "2025-11-22 Mushuc Runa–Técnico Universitario 1:0 (PV 1:0)",
+    "2025-11-01 Técnico Universitario–Mushuc Runa 0:0 (PV 0:0)",
+    "2025-07-27 Mushuc Runa–Técnico Universitario 0:1 (PV 0:1)"
+   ],
+   "homeLast": [
+    "2026-11-22 Orense–Mushuc Runa 2:3 (PV 1:3)",
+    "2026-11-09 Mushuc Runa–Delfín 2:1 (PV 0:0)",
+    "2026-11-03 Mushuc Runa–Manta 2:3 (PV 1:1)",
+    "2026-10-26 Técnico Universitario–Mushuc Runa 3:0 (PV 2:0)",
+    "2026-10-19 Mushuc Runa–Orense 1:1 (PV 1:1)",
+    "2026-10-09 Delfín–Mushuc Runa 3:2 (PV 2:2)",
+    "2026-09-20 Deportivo Cuenca–Mushuc Runa 1:1 (PV 0:0)",
+    "2026-09-12 Guayaquil City–Mushuc Runa 3:1 (PV 1:0)",
+    "2026-09-08 Mushuc Runa–Leones del Norte 1:1 (PV 1:1)",
+    "2026-09-02 LDU de Quito–Mushuc Runa 0:0 (PV 0:0)",
+    "2026-08-28 Mushuc Runa–Delfín 1:0 (PV 0:0)",
+    "2026-08-22 Deportivo Cuenca–Mushuc Runa 0:0 (PV 0:0)",
+    "2026-08-16 Mushuc Runa–Barcelona SC 0:0 (PV 0:0)",
+    "2026-08-10 Técnico Universitario–Mushuc Runa 0:3 (PV 0:2)",
+    "2026-08-01 Manta–Mushuc Runa 1:2 (PV 1:2)"
+   ],
+   "awayLast": [
+    "2026-11-21 Técnico Universitario–Deportivo Cuenca 2:0 (PV 0:0)",
+    "2026-11-09 Técnico Universitario–Manta 1:2 (PV 1:0)",
+    "2026-11-02 Orense–Técnico Universitario 1:1 (PV 0:0)",
+    "2026-10-26 Técnico Universitario–Mushuc Runa 3:0 (PV 2:0)",
+    "2026-10-16 Deportivo Cuenca–Técnico Universitario 2:1 (PV 1:1)",
+    "2026-10-10 Manta–Técnico Universitario 1:0 (PV 1:0)",
+    "2026-09-20 Técnico Universitario–Delfín 1:1 (PV 1:0)",
+    "2026-09-13 Leones del Norte–Técnico Universitario 0:1 (PV 0:1)",
+    "2026-09-05 Técnico Universitario–LDU de Quito 1:3 (PV 1:0)",
+    "2026-09-01 Delfín–Técnico Universitario 1:0 (PV 1:0)",
+    "2026-08-29 Técnico Universitario–Deportivo Cuenca 3:1 (PV 2:1)",
+    "2026-08-22 Técnico Universitario–Guayaquil City 2:3 (PV 1:0)",
+    "2026-08-16 Emelec–Técnico Universitario 2:1 (PV 2:0)",
+    "2026-08-10 Técnico Universitario–Mushuc Runa 0:3 (PV 0:2)",
+    "2026-08-01 Universidad Católica–Técnico Universitario 5:0 (PV 3:0)"
+   ],
+   "doc": {
+    "date": "2026-11-30",
+    "kickoff": "21:30",
+    "league": "Ekvador · Serie A",
+    "home": "Mushuc Runa",
+    "away": "Técnico Universitario",
+    "pairId": "mushuc-runa__tecnico-universitario",
+    "venue": "Estadio Mushuc Runa Cooperativa de Ahorro y Crédito",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Técnico Universitario: 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/tecnico-universitario-vs-mushuc-runa/144p5k8x#1000022084"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 11,
+     "alt": "1/2"
+    },
+    "reasoning": "Técnico Universitario, preokreti: protiv Manta 1:2 (PV 1:0) 09.11.; protiv LDU de Quito 1:3 (PV 1:0) 05.09.; protiv Guayaquil City 2:3 (PV 1:0) 22.08.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/tecnico-universitario-vs-mushuc-runa/144p5k8x#1000022084"
+    ],
+    "createdAt": "2026-11-30T14:35:00+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000022084
+    },
+    "fixtureId": 1000022084
+   }
+  },
+  {
+   "fixtureId": 6561767,
+   "docId": "2026-12-01_naft-gachsaran_naft-mis",
+   "utc": "2026-12-01T13:00+00:00",
+   "league": "Iran · Azadegan League",
+   "stage": "Azadegan League",
+   "home": "Naft Gachsaran",
+   "away": "Naft MIS",
+   "score": 7,
+   "cand": {
+    "sel": "2/1",
+    "score": 7
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 11
+     },
+     "h2h": 4
+    }
+   },
+   "h2h": [
+    "2025-02-19 Naft Masjed Soleyman FC–Naft Gachsaran 0:2 (PV 0:1)",
+    "2024-10-03 Naft Gachsaran–Naft Masjed Soleyman FC 1:0 (PV 1:0)",
+    "2024-05-16 Naft Gachsaran–Naft Masjed Soleyman FC 1:1 (PV 0:0)",
+    "2023-11-28 Naft Masjed Soleyman FC–Naft Gachsaran 3:1 (PV 1:0)"
+   ],
+   "homeLast": [
+    "2026-11-23 Qeshm Island–Naft Gachsaran 1:1 (PV 0:0)",
+    "2026-11-16 Naft Gachsaran–Niroye Zamini 1:0 (PV 1:0)",
+    "2026-11-09 Kara Gostar–Naft Gachsaran 2:1 (PV 1:1)",
+    "2026-11-02 Naft Gachsaran–Mes Kerman 2:1 (PV 2:0)",
+    "2026-10-27 Saipa–Naft Gachsaran 0:1 (PV 0:0)",
+    "2026-10-19 Naft Gachsaran–FC Fard 4:2 (PV 2:1)",
+    "2026-10-12 Pars Jonoubi–Naft Gachsaran 1:0 (PV 0:0)",
+    "2026-10-04 Naft Gachsaran–Foolad Khuzestan B 1:1 (PV 1:0)",
+    "2026-09-28 Naft Bandar Abbas–Naft Gachsaran 0:0 (PV 0:0)",
+    "2026-09-22 Naft Gachsaran–Ario Islamshahr 0:1 (PV 0:0)",
+    "2026-09-16 Beasat Kermanshah–Naft Gachsaran 0:0 (PV 0:0)",
+    "2026-07-16 Naft Gachsaran–Mes Shahr Babak 0:2 (PV 0:0)",
+    "2026-07-11 Havadar SC–Naft Gachsaran 2:2 (PV 2:1)",
+    "2026-07-03 Naft Gachsaran–Kara Gostar 0:1 (PV 0:0)",
+    "2026-06-27 Naft Gachsaran–Nassaji 0:3 (PV 0:2)"
+   ],
+   "awayLast": [
+    "2026-11-24 Shahin Bandar Ameri–Naft MIS 2:1 (PV 1:1)",
+    "2026-11-16 Naft MIS–Qeshm Island 3:2 (PV 2:0)",
+    "2026-11-08 Mes Kerman–Naft MIS 2:1 (PV 0:1)",
+    "2026-11-01 Naft MIS–Niroye Zamini 2:0 (PV 0:0)",
+    "2026-10-26 Kara Gostar–Naft MIS 2:1 (PV 0:1)",
+    "2026-10-19 Naft MIS–Saipa 1:1 (PV 1:1)",
+    "2026-10-11 Foolad Khuzestan B–Naft MIS 1:1 (PV 0:0)",
+    "2026-10-04 Naft MIS–FC Fard 1:0 (PV 1:0)",
+    "2026-09-28 Pars Jonoubi–Naft MIS 3:2 (PV 2:1)",
+    "2026-09-22 Naft MIS–Naft Bandar Abbas 0:1 (PV 0:1)",
+    "2026-09-16 Ario Islamshahr–Naft MIS 0:3 (PV 0:2)"
+   ],
+   "doc": {
+    "date": "2026-12-01",
+    "kickoff": "14:00",
+    "league": "Iran · Azadegan League",
+    "home": "Naft Gachsaran",
+    "away": "Naft MIS",
+    "pairId": "naft-gachsaran__naft-mis",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Naft MIS: 2 preokreta u zadnjih 11, 2 u zadnjih 5",
+      "src": [
+       "https://www.fotmob.com/matches/naft-masjed-soleyman-fc-vs-naft-gachsaran/4z2y8ig8#6561767"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 7
+    },
+    "reasoning": "Naft MIS, preokreti: Mes Kerman–Naft MIS 2:1 (PV 0:1) 08.11.; Kara Gostar–Naft MIS 2:1 (PV 0:1) 26.10. Malo golova u mečevima ovih ekipa, a tada je preokret upola rjeđi.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/naft-masjed-soleyman-fc-vs-naft-gachsaran/4z2y8ig8#6561767"
+    ],
+    "createdAt": "2026-11-30T14:35:00+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6561767
+    },
+    "fixtureId": 6561767
+   }
+  }
+ ]
+}
