@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T14:17:23+00:00",
+ "window": [
+  "2026-12-07T14:17+00:00",
+  "2026-12-08T14:17+00:00"
+ ],
+ "calls": 3,
+ "detailCalls": 14,
+ "errors": 0,
+ "minutes": 0.0,
+ "notes": [
+  "FotMob je odbio pristup (401)"
+ ],
+ "matches": []
+}
