@@ -1,9 +1,9 @@
 {
  "date": "2026-12-08",
- "generatedAt": "2026-12-08T16:37:57+00:00",
+ "generatedAt": "2026-12-08T16:43:58+00:00",
  "window": [
-  "2026-12-08T16:37+00:00",
-  "2026-12-09T16:37+00:00"
+  "2026-12-08T16:43+00:00",
+  "2026-12-09T16:43+00:00"
  ],
  "rules": {
   "n": 5427,
@@ -11,7 +11,7 @@
    "1/2": 0.0212,
    "2/1": 0.0304
   },
-  "at": "2026-12-08T16:38:06+00:00",
+  "at": "2026-12-08T16:43:58+00:00",
   "rules": [
    {
     "id": "R1",
@@ -836,10 +836,10 @@
  "withData": 63,
  "candidates": 18,
  "tips": 8,
- "calls": 669,
- "detailCalls": 439,
+ "calls": 65,
+ "detailCalls": 65,
  "errors": 0,
- "minutes": 5.3,
+ "minutes": 0.4,
  "notes": [],
  "matches": [
   {
@@ -1055,7 +1055,7 @@
     "sources": [
      "https://www.fotmob.com/matches/roasso-kumamoto-vs-renofa-yamaguchi/3ul47vas#5987296"
     ],
-    "createdAt": "2026-12-08T16:37:57+00:00",
+    "createdAt": "2026-12-08T16:43:58+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1270,7 +1270,7 @@
     "sources": [
      "https://www.fotmob.com/matches/sanfrecce-hiroshima-vs-kyoto-sanga-fc/1swymv#6446386"
     ],
-    "createdAt": "2026-12-08T16:37:57+00:00",
+    "createdAt": "2026-12-08T16:43:58+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1498,7 +1498,7 @@
     "sources": [
      "https://www.fotmob.com/matches/kawasaki-frontale-vs-yokohama-fmarinos/1dfi7w#6446385"
     ],
-    "createdAt": "2026-12-08T16:37:57+00:00",
+    "createdAt": "2026-12-08T16:43:58+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1700,7 +1700,7 @@
     "sources": [
      "https://www.fotmob.com/matches/boreham-wood-vs-sutton-united/5xtmbte#5906618"
     ],
-    "createdAt": "2026-12-08T16:37:57+00:00",
+    "createdAt": "2026-12-08T16:43:58+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1879,7 +1879,7 @@
     "sources": [
      "https://www.fotmob.com/matches/darlington-vs-worksop-town/2tt1ho#5907217"
     ],
-    "createdAt": "2026-12-08T16:37:57+00:00",
+    "createdAt": "2026-12-08T16:43:58+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2089,7 +2089,7 @@
     "sources": [
      "https://www.fotmob.com/matches/carlisle-united-vs-kidderminster-harriers/3gvd4c#5906613"
     ],
-    "createdAt": "2026-12-08T16:37:57+00:00",
+    "createdAt": "2026-12-08T16:43:58+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2291,7 +2291,7 @@
     "sources": [
      "https://www.fotmob.com/matches/maidenhead-united-vs-truro-city/beg66sh#5907732"
     ],
-    "createdAt": "2026-12-08T16:37:57+00:00",
+    "createdAt": "2026-12-08T16:43:58+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2469,7 +2469,7 @@
     "sources": [
      "https://www.fotmob.com/matches/milton-keynes-dons-vs-chelsea-u21/3wklcbze#1000024696"
     ],
-    "createdAt": "2026-12-08T16:37:57+00:00",
+    "createdAt": "2026-12-08T16:43:58+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2627,7 +2627,7 @@
     "sources": [
      "https://www.fotmob.com/matches/albirex-niigata-ladies-vs-inac-kobe-leonessa/98bc33u3#1000015939"
     ],
-    "createdAt": "2026-12-08T16:37:57+00:00",
+    "createdAt": "2026-12-08T16:43:58+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2817,7 +2817,7 @@
     "sources": [
      "https://www.fotmob.com/matches/hornchurch-vs-eastleigh/6bgarny#5906610"
     ],
-    "createdAt": "2026-12-08T16:37:57+00:00",
+    "createdAt": "2026-12-08T16:43:58+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2970,7 +2970,7 @@
     "sources": [
      "https://www.fotmob.com/matches/pss-sleman-vs-psim-yogyakarta/8rcfit0j#6011943"
     ],
-    "createdAt": "2026-12-08T16:37:57+00:00",
+    "createdAt": "2026-12-08T16:43:58+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3165,7 +3165,7 @@
     "sources": [
      "https://www.fotmob.com/matches/oldham-athletic-vs-chesterfield/3616q0#1000024701"
     ],
-    "createdAt": "2026-12-08T16:37:57+00:00",
+    "createdAt": "2026-12-08T16:43:58+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3359,7 +3359,7 @@
     "sources": [
      "https://www.fotmob.com/matches/boston-united-vs-southend-united/2h31h3#5906616"
     ],
-    "createdAt": "2026-12-08T16:37:57+00:00",
+    "createdAt": "2026-12-08T16:43:58+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3554,7 +3554,7 @@
     "sources": [
      "https://www.fotmob.com/matches/slough-town-vs-ebbsfleet-united/26dx2t#5907729"
     ],
-    "createdAt": "2026-12-08T16:37:57+00:00",
+    "createdAt": "2026-12-08T16:43:58+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3749,7 +3749,7 @@
     "sources": [
      "https://www.fotmob.com/matches/scarborough-athletic-vs-south-shields/dbz3zqnc#5907214"
     ],
-    "createdAt": "2026-12-08T16:37:57+00:00",
+    "createdAt": "2026-12-08T16:43:58+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3901,7 +3901,7 @@
     "sources": [
      "https://www.fotmob.com/matches/birmingham-city-vs-watford/2tmayz#5836982"
     ],
-    "createdAt": "2026-12-08T16:37:57+00:00",
+    "createdAt": "2026-12-08T16:43:58+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4070,7 +4070,7 @@
     "sources": [
      "https://www.fotmob.com/matches/huddersfield-town-vs-newcastle-united-u21/4u3femg7#1000024704"
     ],
-    "createdAt": "2026-12-08T16:37:57+00:00",
+    "createdAt": "2026-12-08T16:43:58+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4244,7 +4244,7 @@
     "sources": [
      "https://www.fotmob.com/matches/dagenham-redbridge-vs-dorking-wanderers/27jc90qh#5907727"
     ],
-    "createdAt": "2026-12-08T16:37:57+00:00",
+    "createdAt": "2026-12-08T16:43:58+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
