@@ -99,22 +99,41 @@ def jsave(path, obj, pretty=False):
             json.dump(obj, f, ensure_ascii=False, separators=(",", ":"))
 
 
+PAGES = {"leagues": "/leagues/{id}/fixtures/x", "teams": "/teams/{id}/fixtures/x", "matchDetails": "/match/{matchId}"}
+NEXT_RE = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
+
+
 def get(path, **params):
-    """Jedan FotMob poziv s pauzom i ponovnim pokušajima. 404/greška -> None."""
+    """Jedan FotMob poziv s pauzom i ponovnim pokušajima. 404/greška -> None.
+
+    Od 12/2026 FotMob API traži potpisan zahtjev (401), pa podatke čitamo iz javnih stranica:
+    svaka stranica nosi isti JSON (__NEXT_DATA__ -> pageProps) koji je ranije vraćao API.
+    """
     if ABORT:
         raise Blocked(ABORT[0])
-    url = f"{FM}/{path}" + ("?" + urllib.parse.urlencode(params) if params else "")
-    hdr = {"User-Agent": UA, "Accept": "application/json", "Accept-Encoding": "gzip",
-           "Referer": WEB + "/", "Origin": WEB}
+    if path not in PAGES:
+        return None
+    url = WEB + PAGES[path].format(**params)
+    if params.get("season"):
+        url += "?" + urllib.parse.urlencode({"season": params["season"]})
+    hdr = {"User-Agent": UA, "Accept": "text/html,application/xhtml+xml", "Accept-Encoding": "gzip",
+           "Accept-Language": "en"}
     for attempt in range(4):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=hdr), timeout=45) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=hdr), timeout=60) as r:
                 raw = r.read()
             STATS["calls"] += 1
             if raw[:2] == b"\x1f\x8b":
                 raw = gzip.decompress(raw)
             time.sleep(CFG.get("pause", 0.3))
-            return json.loads(raw.decode("utf-8"))
+            m = NEXT_RE.search(raw.decode("utf-8", "replace"))
+            if not m:
+                STATS["errors"] += 1
+                return None
+            pp = (json.loads(m.group(1)).get("props") or {}).get("pageProps") or {}
+            if path == "teams":
+                pp = (pp.get("fallback") or {}).get(f"team-{params['id']}") or pp
+            return pp
         except urllib.error.HTTPError as e:
             STATS["calls"] += 1
             if e.code == 404:
@@ -999,24 +1018,23 @@ def settle(now):
 
 # ---------- pregled ----------
 def fixtures_for(days, by_id, keep):
+    """Utakmice za zadane dane iz rasporeda liga (dnevni API FotMob više ne daje)."""
+    want = {d.isoformat() for d in days}
+    now = dt.datetime.now(UTC)
     out = {}
-    for d in days:
-        js = get("matches", date=d.strftime("%Y%m%d"))
-        for lg in (js or {}).get("leagues", []):
-            lid = as_int(lg.get("primaryId")) or as_int(lg.get("id"))
-            if lid not in by_id:
+    pools = pmap(league_pool, list(by_id.values()))
+    for lg, pool in zip(by_id.values(), pools):
+        for m in pool or []:
+            t = parse_utc(m.get("t"))
+            if not t or t.date().isoformat() not in want:
                 continue
-            for m in lg.get("matches", []):
-                st = m.get("status") or {}
-                t = parse_utc(st.get("utcTime"))
-                if not t or not keep(st, t):
-                    continue
-                fid = as_int(m.get("id"))
-                h, a = as_int((m.get("home") or {}).get("id")), as_int((m.get("away") or {}).get("id"))
-                if fid and h and a:
-                    out[fid] = {"id": fid, "lid": lid, "utc": t, "t": t.strftime("%Y-%m-%dT%H:%M"),
-                                "h": h, "hn": tname(m.get("home")), "a": a, "an": tname(m.get("away")),
-                                "stage": lg.get("name")}
+            st = {"finished": m.get("fin"), "cancelled": m.get("can"), "awarded": False,
+                  "started": bool(m.get("fin")) or t <= now}
+            if not keep(st, t):
+                continue
+            out[m["id"]] = {"id": m["id"], "lid": lg["id"], "utc": t, "t": t.strftime("%Y-%m-%dT%H:%M"),
+                            "h": m["h"], "hn": m["hn"], "a": m["a"], "an": m["an"], "stage": lg["name"],
+                            "url": m.get("url")}
     return out
 
 
