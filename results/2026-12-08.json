@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-08",
+ "updatedAt": "2026-12-09T15:48:35+00:00",
+ "matches": [
+  {
+   "fixtureId": 5836982,
+   "docId": "2026-12-08_birmingham_watford",
+   "status": "FT",
+   "ht": "2-0",
+   "ft": "3-3",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 5906618,
+   "docId": "2026-12-08_boreham-wood_sutton-united",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-2",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 1000024701,
+   "docId": "2026-12-08_chesterfield_oldham",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-1",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5907727,
+   "docId": "2026-12-08_dagenham-redbridge_dorking-wanderers",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "0-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5906610,
+   "docId": "2026-12-08_eastleigh_hornchurch",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5907729,
+   "docId": "2026-12-08_ebbsfleet-united_slough-town",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 1000024704,
+   "docId": "2026-12-08_huddersfield_newcastle-united-u21",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "3-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5906613,
+   "docId": "2026-12-08_kidderminster-harriers_carlisle",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-3",
+   "htft": "1/2"
+  },
+  {
+   "fixtureId": 5907732,
+   "docId": "2026-12-08_maidenhead-united_truro-city",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "1-6",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 1000024696,
+   "docId": "2026-12-08_mk-dons_chelsea-u21",
+   "status": "FT",
+   "ht": "3-1",
+   "ft": "4-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5907214,
+   "docId": "2026-12-08_south-shields_scarborough-athletic",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-1",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5906616,
+   "docId": "2026-12-08_southend_boston-united",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "3-2",
+   "htft": "2/1"
+  },
+  {
+   "fixtureId": 5907217,
+   "docId": "2026-12-08_worksop-town_darlington",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "1-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 1000015939,
+   "docId": "2026-12-09_inac-kobe-leonessa-w_albirex-niigata-ladies-w",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 6446385,
+   "docId": "2026-12-09_kawasaki-frontale_yokohama-f-marinos",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "0-4",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 6446386,
+   "docId": "2026-12-09_kyoto-sanga_sanfrecce-hiroshima",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "1-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 6011943,
+   "docId": "2026-12-09_psim-yogyakarta_pss-sleman",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5987296,
+   "docId": "2026-12-09_renofa-yamaguchi_roasso-kumamoto",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "3-1",
+   "htft": "1/1"
+  }
+ ]
+}

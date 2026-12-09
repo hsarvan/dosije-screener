@@ -1,0 +1,1078 @@
+{
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09T15:48:35+00:00",
+ "window": [
+  "2026-12-09T15:48+00:00",
+  "2026-12-10T15:48+00:00"
+ ],
+ "rules": {
+  "n": 5491,
+  "base": {
+   "1/2": 0.0217,
+   "2/1": 0.0306
+  },
+  "at": "2026-12-09T15:48:59+00:00",
+  "rules": [
+   {
+    "id": "R1",
+    "name": "Preokreti ekipe + isti preokret u međusobnom",
+    "n": 141,
+    "hits": 6,
+    "sel": 6,
+    "any": 12,
+    "both": false,
+    "base": 0.0295,
+    "lift": 1.44,
+    "mult": 0.89
+   },
+   {
+    "id": "R2",
+    "name": "Ponovljeni preokret iz zadnjeg međusobnog",
+    "n": 25,
+    "hits": 1,
+    "sel": 1,
+    "any": 1,
+    "both": false,
+    "base": 0.0298,
+    "lift": 1.34,
+    "mult": 1.01
+   },
+   {
+    "id": "R3",
+    "name": "Zbir preokreta obje ekipe (zadnjih 10)",
+    "n": 139,
+    "hits": 6,
+    "sel": 6,
+    "any": 7,
+    "both": false,
+    "base": 0.0305,
+    "lift": 1.41,
+    "mult": 1.04
+   },
+   {
+    "id": "R4",
+    "name": "Ekipa sklona preokretima (zadnjih 15)",
+    "n": 979,
+    "hits": 56,
+    "sel": 38,
+    "any": 56,
+    "both": true,
+    "base": 0.059,
+    "lift": 0.97,
+    "mult": 0.66
+   },
+   {
+    "id": "R5",
+    "name": "Gust raspored: kup ili Evropa oko utakmice",
+    "n": 222,
+    "hits": 7,
+    "sel": 7,
+    "any": 11,
+    "both": false,
+    "base": 0.0312,
+    "lift": 1.01,
+    "mult": 0.88
+   },
+   {
+    "id": "R6",
+    "name": "Svjež preokret + preokret kod druge ekipe",
+    "n": 53,
+    "hits": 1,
+    "sel": 0,
+    "any": 1,
+    "both": true,
+    "base": 0.063,
+    "lift": 0.3,
+    "mult": 0.73
+   },
+   {
+    "id": "R7",
+    "name": "Zadnji međusobni preokret + preokret ekipe u zadnjih 10",
+    "n": 61,
+    "hits": 4,
+    "sel": 4,
+    "any": 5,
+    "both": false,
+    "base": 0.0305,
+    "lift": 2.15,
+    "mult": 1.13
+   }
+  ]
+ },
+ "leagues": 93,
+ "fixturesSeen": 20,
+ "analysed": 20,
+ "upsetStats": {
+  "n": 160,
+  "won": 27,
+  "avgOdds": 4.0
+ },
+ "k2": [
+  {
+   "fixtureId": 5836992,
+   "utc": "2026-12-09T19:45+00:00",
+   "kickoff": "20:45",
+   "date": "2026-12-09",
+   "league": "Engleska · Championship",
+   "home": "Preston",
+   "away": "Portsmouth",
+   "pick": "1",
+   "estOdds": 2.31,
+   "both": true,
+   "why": [
+    "Preston dobio zadnja 2 međusobna kod kuće: 1:0 (07.02.2026); 2:1 (15.03.2025)",
+    "Portsmouth dobio zadnji kod sebe: 1:0 (30.08.2025), pravo 3 za 3"
+   ]
+  },
+  {
+   "fixtureId": 5908659,
+   "utc": "2026-12-10T12:30+00:00",
+   "kickoff": "13:30",
+   "date": "2026-12-10",
+   "league": "Turska · 1. Lig",
+   "home": "Ümraniyespor",
+   "away": "Boluspor",
+   "pick": "1",
+   "estOdds": 1.48,
+   "both": false,
+   "why": [
+    "Ümraniyespor dobio zadnja 2 međusobna kod kuće: 4:2 (17.02.2026); 1:0 (15.03.2025)"
+   ]
+  }
+ ],
+ "k2Stats": {
+  "n": 142,
+  "won": 74
+ },
+ "upsets": [
+  {
+   "fixtureId": 5906617,
+   "utc": "2026-12-09T19:45+00:00",
+   "kickoff": "20:45",
+   "date": "2026-12-09",
+   "league": "Engleska · National League",
+   "home": "Barrow",
+   "away": "Tamworth",
+   "pick": "2",
+   "estOdds": 5.08,
+   "flag": true,
+   "why": [
+    "Barrow slab kod kuće: 1,2 bod po meču u zadnjih 5"
+   ],
+   "dog": "Tamworth"
+  }
+ ],
+ "screened": [
+  [
+   "10.12. 13:00",
+   "IDN Super League",
+   "Persijap Jepara – Persita",
+   23,
+   "1/2"
+  ],
+  [
+   "09.12. 19:00",
+   "EGY Premier League",
+   "Modern Sport FC – Olympic El Qanah FC",
+   0,
+   ""
+  ],
+  [
+   "09.12. 19:00",
+   "EGY Premier League",
+   "Zamalek SC – Al Masry SC",
+   0,
+   ""
+  ],
+  [
+   "10.12. 16:00",
+   "EGY Premier League",
+   "Asyut Petroleum – ZED FC",
+   0,
+   ""
+  ],
+  [
+   "10.12. 16:00",
+   "EGY Premier League",
+   "Petrojet-Suez – Pyramids FC",
+   0,
+   ""
+  ],
+  [
+   "09.12. 20:00",
+   "ENG EFL Trophy",
+   "Plymouth – Peterborough",
+   0,
+   ""
+  ],
+  [
+   "09.12. 20:45",
+   "ENG Championship",
+   "Derby – Bristol City",
+   0,
+   ""
+  ],
+  [
+   "09.12. 20:45",
+   "ENG Championship",
+   "Lincoln – Stoke",
+   0,
+   ""
+  ],
+  [
+   "09.12. 20:45",
+   "ENG Championship",
+   "Preston – Portsmouth",
+   0,
+   ""
+  ],
+  [
+   "09.12. 21:00",
+   "ENG Championship",
+   "Southampton – Burnley",
+   0,
+   ""
+  ],
+  [
+   "10.12. 13:30",
+   "TUR 1. Lig",
+   "Ümraniyespor – Boluspor",
+   0,
+   ""
+  ],
+  [
+   "09.12. 20:45",
+   "ENG National League",
+   "Barrow – Tamworth",
+   0,
+   ""
+  ],
+  [
+   "09.12. 20:45",
+   "ENG National League",
+   "Gateshead FC – FC Halifax Town",
+   58,
+   "1/2 · 2/1"
+  ],
+  [
+   "09.12. 20:45",
+   "ENG National League",
+   "Scunthorpe – AFC Fylde",
+   0,
+   ""
+  ],
+  [
+   "09.12. 20:45",
+   "ENG National League",
+   "Yeovil – Wealdstone",
+   16,
+   "2/1 · 1/2"
+  ],
+  [
+   "10.12. 00:00",
+   "CHI Liga de Ascenso",
+   "Antofagasta – San Luis",
+   0,
+   ""
+  ],
+  [
+   "10.12. 14:00",
+   "QAT Second Division",
+   "Al-Gharafa II – Al-Rayyan II",
+   0,
+   ""
+  ],
+  [
+   "09.12. 18:00",
+   "ESP Liga F",
+   "Deportivo de A Coruña (W) – Real Sociedad (W)",
+   15,
+   "1/2"
+  ],
+  [
+   "09.12. 19:00",
+   "ESP Liga F",
+   "Eibar (W) – Logroño United (W)",
+   0,
+   ""
+  ],
+  [
+   "09.12. 20:00",
+   "ESP Liga F",
+   "Sevilla (W) – Granada (W)",
+   0,
+   ""
+  ]
+ ],
+ "withData": 20,
+ "candidates": 4,
+ "tips": 2,
+ "calls": 299,
+ "detailCalls": 166,
+ "errors": 0,
+ "minutes": 2.1,
+ "notes": [],
+ "matches": [
+  {
+   "fixtureId": 5906619,
+   "docId": "2026-12-09_gateshead_halifax-town",
+   "utc": "2026-12-09T19:45+00:00",
+   "league": "Engleska · National League",
+   "stage": "National League",
+   "home": "Gateshead FC",
+   "away": "FC Halifax Town",
+   "score": 58,
+   "cand": {
+    "sel": "1/2",
+    "score": 58,
+    "alt": "2/1"
+   },
+   "htftTip": {
+    "sel": "1/2",
+    "score": 58,
+    "alt": "2/1"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 3
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 7
+    }
+   },
+   "h2h": [
+    "2026-10-10 FC Halifax Town–Gateshead FC 4:1 (PV 0:1)",
+    "2026-02-17 FC Halifax Town–Gateshead FC 1:2 (PV 0:1)",
+    "2025-09-20 Gateshead FC–FC Halifax Town 1:2 (PV 1:1)",
+    "2025-01-14 Gateshead FC–FC Halifax Town 1:3 (PV 0:2)",
+    "2024-08-20 FC Halifax Town–Gateshead FC 1:1 (PV 0:0)",
+    "2023-12-16 Gateshead FC–FC Halifax Town 0:2 (PV 0:1)"
+   ],
+   "homeLast": [
+    "2026-12-05 Gateshead FC–Hornchurch 3:2 (PV 0:1)",
+    "2026-11-28 Boreham Wood–Gateshead FC 3:1 (PV 0:1)",
+    "2026-11-24 Scunthorpe–Gateshead FC 1:2 (PV 1:1)",
+    "2026-11-21 Gateshead FC–Hartlepool United 1:2 (PV 0:0)",
+    "2026-11-14 Gateshead FC–Barrow 0:3 (PV 0:1)",
+    "2026-11-03 Gateshead FC–Stoke City U21 3:1 (PV 1:0)",
+    "2026-10-31 Aldershot Town–Gateshead FC 1:0 (PV 1:0)",
+    "2026-10-27 Boston United–Gateshead FC 2:1 (PV 0:1)",
+    "2026-10-20 Stafford Rangers–Gateshead FC 5:0 (PV 2:0)",
+    "2026-10-17 Gateshead FC–Stafford Rangers 1:1 (PV 1:1)",
+    "2026-10-13 Gateshead FC–Wolverhampton Wanderers U21 0:0 (PV 0:0)",
+    "2026-10-10 FC Halifax Town–Gateshead FC 4:1 (PV 0:1)",
+    "2026-10-03 Gateshead FC–Worthing 1:2 (PV 1:1)",
+    "2026-09-29 Gateshead FC–Altrincham 0:1 (PV 0:1)",
+    "2026-09-26 Wealdstone–Gateshead FC 4:0 (PV 2:0)"
+   ],
+   "awayLast": [
+    "2026-11-28 Eastleigh–FC Halifax Town 3:1 (PV 0:0)",
+    "2026-11-24 AFC Fylde–FC Halifax Town 0:2 (PV 0:0)",
+    "2026-11-21 FC Halifax Town–Woking 5:0 (PV 2:0)",
+    "2026-11-14 Kidderminster Harriers–FC Halifax Town 1:1 (PV 0:0)",
+    "2026-11-07 Cheltenham–FC Halifax Town 2:0 (PV 1:0)",
+    "2026-11-03 FC Halifax Town–Nottingham Forest U21 3:4 (PV 1:2)",
+    "2026-10-31 FC Halifax Town–Yeovil 2:0 (PV 0:0)",
+    "2026-10-27 FC Halifax Town–Barrow 2:3 (PV 1:0)",
+    "2026-10-24 Southend–FC Halifax Town 2:2 (PV 1:1)",
+    "2026-10-17 FC Halifax Town–South Shields 3:2 (PV 3:0)",
+    "2026-10-13 FC Halifax Town–Stoke City U21 4:2 (PV 2:1)",
+    "2026-10-10 FC Halifax Town–Gateshead FC 4:1 (PV 0:1)",
+    "2026-10-03 Solihull Moors–FC Halifax Town 0:2 (PV 0:0)",
+    "2026-09-29 FC Halifax Town–Boston United 1:1 (PV 0:1)",
+    "2026-09-26 Worthing–FC Halifax Town 2:1 (PV 2:1)"
+   ],
+   "doc": {
+    "date": "2026-12-09",
+    "kickoff": "20:45",
+    "league": "Engleska · National League",
+    "home": "Gateshead FC",
+    "away": "FC Halifax Town",
+    "pairId": "gateshead__halifax-town",
+    "venue": "Gateshead International Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 3,
+      "conf": "V",
+      "note": "Gateshead FC 3× ispušteno vodstvo s PV (zadnjih 15); međusobni 10.10.2026 2/1",
+      "src": [
+       "https://www.fotmob.com/matches/gateshead-fc-vs-fc-halifax-town/27x25p#5906619"
+      ],
+      "by": "korisnik",
+      "rule": "R1"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Zadnji međusobni 2/1 (10.10.2026); Gateshead FC u zadnjem meču 2/1",
+      "src": [
+       "https://www.fotmob.com/matches/gateshead-fc-vs-fc-halifax-town/27x25p#5906619"
+      ],
+      "by": "korisnik",
+      "rule": "R2"
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 3,
+      "conf": "V",
+      "note": "Gateshead FC: 4 preokreta u zadnjih 15, 2 u zadnja 3, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/gateshead-fc-vs-fc-halifax-town/27x25p#5906619"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Gateshead FC preokret u zadnjem meču, FC Halifax Town 1× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/gateshead-fc-vs-fc-halifax-town/27x25p#5906619"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Gateshead FC: FA Trophy za 3 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/gateshead-fc-vs-fc-halifax-town/27x25p#5906619"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "FC Halifax Town: FA Trophy za 3 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/gateshead-fc-vs-fc-halifax-town/27x25p#5906619"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "rotacija",
+      "note": "FA Trophy za 3 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/gateshead-fc-vs-fc-halifax-town/27x25p#5906619"
+      ]
+     },
+     {
+      "team": "away",
+      "type": "rotacija",
+      "note": "FA Trophy za 3 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/gateshead-fc-vs-fc-halifax-town/27x25p#5906619"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "1/2",
+     "score": 58,
+     "alt": "2/1"
+    },
+    "cand": {
+     "sel": "1/2",
+     "score": 58,
+     "alt": "2/1"
+    },
+    "reasoning": "Gateshead FC, preokreti: protiv Hornchurch 3:2 (PV 0:1) 05.12.; Boreham Wood–Gateshead FC 3:1 (PV 0:1) 28.11.; Boston United–Gateshead FC 2:1 (PV 0:1) 27.10. FC Halifax Town, preokreti: protiv Barrow 2:3 (PV 1:0) 27.10. Međusobni 10.10.2026 kod gosta: FC Halifax Town–Gateshead FC 4:1 (PV 0:1). Gateshead FC: FA Trophy za 3 dana. FC Halifax Town: FA Trophy za 3 dana. Puno golo….",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/gateshead-fc-vs-fc-halifax-town/27x25p#5906619"
+    ],
+    "createdAt": "2026-12-09T15:48:35+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5906619
+    },
+    "fixtureId": 5906619
+   }
+  },
+  {
+   "fixtureId": 6011944,
+   "docId": "2026-12-10_persijap-jepara_persita",
+   "utc": "2026-12-10T12:00+00:00",
+   "league": "Indonezija · Super League",
+   "stage": "Super League",
+   "home": "Persijap Jepara",
+   "away": "Persita",
+   "score": 23,
+   "cand": {
+    "sel": "1/2",
+    "score": 23
+   },
+   "htftTip": {
+    "sel": "1/2",
+    "score": 23
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 2
+    }
+   },
+   "h2h": [
+    "2026-05-10 Persita–Persijap Jepara 0:3 (PV 0:1)",
+    "2025-09-21 Persijap Jepara–Persita 1:2 (PV 1:0)"
+   ],
+   "homeLast": [
+    "2026-12-05 Persijap Jepara–Arema 2:4 (PV 2:1)",
+    "2026-11-28 PSIM Yogyakarta–Persijap Jepara 2:1 (PV 1:0)",
+    "2026-11-21 Bhayangkara Presisi Lampung FC–Persijap Jepara 1:0 (PV 1:0)",
+    "2026-11-07 Persijap Jepara–Garudayaksa FC 1:2 (PV 0:1)",
+    "2026-10-30 Persebaya Surabaya–Persijap Jepara 1:1 (PV 0:0)",
+    "2026-10-24 Persijap Jepara–Java United F.C. 1:1 (PV 0:1)",
+    "2026-10-20 Dewa United FC–Persijap Jepara 2:0 (PV 0:0)",
+    "2026-10-16 Persijap Jepara–Isenmulang Kalteng 0:1 (PV 0:1)",
+    "2026-10-10 Bali United FC–Persijap Jepara 6:1 (PV 2:0)",
+    "2026-09-20 Persijap Jepara–Persib Bandung 1:2 (PV 1:1)",
+    "2026-09-12 Persijap Jepara–Borneo Samarinda 0:1 (PV 0:1)",
+    "2026-09-06 Madura United–Persijap Jepara 2:0 (PV 0:0)",
+    "2026-05-23 Persib Bandung–Persijap Jepara 0:0 (PV 0:0)",
+    "2026-05-17 Persijap Jepara–Borneo Samarinda 0:0 (PV 0:0)",
+    "2026-05-10 Persita–Persijap Jepara 0:3 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-06 PSS Sleman–Persita 3:2 (PV 1:2)",
+    "2026-11-29 Persita–Persib Bandung 2:1 (PV 1:1)",
+    "2026-11-26 Borneo Samarinda–Persita 2:3 (PV 1:1)",
+    "2026-11-20 Dewa United FC–Persita 0:1 (PV 0:0)",
+    "2026-11-07 Persita–Isenmulang Kalteng 0:1 (PV 0:0)",
+    "2026-10-31 Persik–Persita 1:5 (PV 0:2)",
+    "2026-10-25 Persita–Bali United FC 1:1 (PV 0:1)",
+    "2026-10-17 Persita–Persija Jakarta 3:2 (PV 1:1)",
+    "2026-10-10 Persita–Garudayaksa FC 2:1 (PV 0:0)",
+    "2026-09-19 PSM Makassar–Persita 2:2 (PV 0:1)",
+    "2026-09-13 Persita–Java United F.C. 3:2 (PV 1:2)",
+    "2026-09-05 PSIM Yogyakarta–Persita 1:1 (PV 0:0)",
+    "2026-05-23 Persita–Persis Solo 1:3 (PV 0:1)",
+    "2026-05-16 Java United F.C.–Persita 1:1 (PV 1:1)",
+    "2026-05-10 Persita–Persijap Jepara 0:3 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-10",
+    "kickoff": "13:00",
+    "league": "Indonezija · Super League",
+    "home": "Persijap Jepara",
+    "away": "Persita",
+    "pairId": "persijap-jepara__persita",
+    "venue": "Gelora Bumi Kartini Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Persijap Jepara preokret u zadnjem meču, Persita 1× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/persijap-jepara-vs-persita/p2oyheu#6011944"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 2,
+      "conf": "V",
+      "note": "Raniji međusobni 1/2 (21.09.2025); u zadnjih 10: Persijap Jepara 1×, Persita 1×",
+      "src": [
+       "https://www.fotmob.com/matches/persijap-jepara-vs-persita/p2oyheu#6011944"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "1/2",
+     "score": 23
+    },
+    "cand": {
+     "sel": "1/2",
+     "score": 23
+    },
+    "reasoning": "Persijap Jepara, preokreti: protiv Arema 2:4 (PV 2:1) 05.12. Persita, preokreti: PSS Sleman–Persita 3:2 (PV 1:2) 06.12. Međusobni 21.09.2025 kod domaćina: Persijap Jepara–Persita 1:2 (PV 1:0).",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/persijap-jepara-vs-persita/p2oyheu#6011944"
+    ],
+    "createdAt": "2026-12-09T15:48:35+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6011944
+    },
+    "fixtureId": 6011944
+   }
+  },
+  {
+   "fixtureId": 5906620,
+   "docId": "2026-12-09_yeovil_wealdstone",
+   "utc": "2026-12-09T19:45+00:00",
+   "league": "Engleska · National League",
+   "stage": "National League",
+   "home": "Yeovil",
+   "away": "Wealdstone",
+   "score": 16,
+   "cand": {
+    "sel": "2/1",
+    "score": 16,
+    "alt": "1/2"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 7
+    }
+   },
+   "h2h": [
+    "2026-10-10 Wealdstone–Yeovil 0:6 (PV 0:1)",
+    "2026-03-25 Wealdstone–Yeovil 0:2 (PV 0:1)",
+    "2025-11-04 Yeovil–Wealdstone 0:2 (PV 0:0)",
+    "2025-02-15 Yeovil Town–Wealdstone 1:2 (PV 1:1)",
+    "2024-10-19 Wealdstone–Yeovil Town 0:3 (PV 0:1)",
+    "2023-01-31 Yeovil Town–Wealdstone 0:0 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-05 Yeovil–Hartlepool United 0:3 (PV 0:1)",
+    "2026-11-24 Eastleigh–Yeovil 1:3 (PV 0:1)",
+    "2026-11-21 Yeovil–Forest Green 3:2 (PV 0:1)",
+    "2026-11-14 Yeovil–Boreham Wood 2:2 (PV 2:1)",
+    "2026-11-07 Chesterfield–Yeovil 4:3 (PV 2:1)",
+    "2026-10-31 FC Halifax Town–Yeovil 2:0 (PV 0:0)",
+    "2026-10-27 Hornchurch–Yeovil 1:2 (PV 0:0)",
+    "2026-10-24 Yeovil–Altrincham 1:2 (PV 1:0)",
+    "2026-10-20 Yeovil–Leatherhead 5:2 (PV 3:1)",
+    "2026-10-17 Leatherhead–Yeovil 3:3 (PV 0:0)",
+    "2026-10-10 Wealdstone–Yeovil 0:6 (PV 0:1)",
+    "2026-10-03 Yeovil–Boston United 6:0 (PV 4:0)",
+    "2026-09-29 Yeovil–Worthing 1:1 (PV 0:1)",
+    "2026-09-26 Kidderminster Harriers–Yeovil 0:1 (PV 0:0)",
+    "2026-09-18 Yeovil–Solihull Moors 4:1 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-04 Wealdstone–Woking 2:1 (PV 1:1)",
+    "2026-11-27 Scunthorpe–Wealdstone 4:1 (PV 1:1)",
+    "2026-11-24 Altrincham–Wealdstone 3:0 (PV 0:0)",
+    "2026-11-21 Wealdstone–Hornchurch 4:0 (PV 1:0)",
+    "2026-11-14 Hartlepool United–Wealdstone 1:1 (PV 0:0)",
+    "2026-11-07 Dover–Wealdstone 2:0 (PV 2:0)",
+    "2026-11-03 Wealdstone–Derby County U21 2:2 (PV 0:0)",
+    "2026-10-31 Wealdstone–Southend 3:2 (PV 1:2)",
+    "2026-10-27 Wealdstone–Solihull Moors 2:3 (PV 0:2)",
+    "2026-10-24 Aldershot Town–Wealdstone 0:1 (PV 0:0)",
+    "2026-10-20 Wealdstone–Nottingham Forest U21 1:0 (PV 0:0)",
+    "2026-10-17 Wealdstone–Worthing 3:0 (PV 0:0)",
+    "2026-10-10 Wealdstone–Yeovil 0:6 (PV 0:1)",
+    "2026-10-03 Barrow–Wealdstone 2:1 (PV 1:1)",
+    "2026-09-29 Forest Green–Wealdstone 1:1 (PV 1:1)"
+   ],
+   "doc": {
+    "date": "2026-12-09",
+    "kickoff": "20:45",
+    "league": "Engleska · National League",
+    "home": "Yeovil",
+    "away": "Wealdstone",
+    "pairId": "wealdstone__yeovil",
+    "venue": "Huish Park Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Yeovil: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/yeovil-town-vs-wealdstone/6sny2nv#5906620"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Yeovil: FA Trophy za 3 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/yeovil-town-vs-wealdstone/6sny2nv#5906620"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Wealdstone: FA Trophy za 3 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/yeovil-town-vs-wealdstone/6sny2nv#5906620"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "rotacija",
+      "note": "FA Trophy za 3 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/yeovil-town-vs-wealdstone/6sny2nv#5906620"
+      ]
+     },
+     {
+      "team": "away",
+      "type": "rotacija",
+      "note": "FA Trophy za 3 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/yeovil-town-vs-wealdstone/6sny2nv#5906620"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 16,
+     "alt": "1/2"
+    },
+    "reasoning": "Yeovil, preokreti: protiv Forest Green 3:2 (PV 0:1) 21.11.; protiv Altrincham 1:2 (PV 1:0) 24.10. Yeovil: FA Trophy za 3 dana. Wealdstone: FA Trophy za 3 dana. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/yeovil-town-vs-wealdstone/6sny2nv#5906620"
+    ],
+    "createdAt": "2026-12-09T15:48:35+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5906620
+    },
+    "fixtureId": 5906620
+   }
+  },
+  {
+   "fixtureId": 5882368,
+   "docId": "2026-12-09_deportivo-de-a-coruna-w_real-sociedad-w",
+   "utc": "2026-12-09T17:00+00:00",
+   "league": "Španija · Liga F",
+   "stage": "Liga F",
+   "home": "Deportivo de A Coruña (W)",
+   "away": "Real Sociedad (W)",
+   "score": 15,
+   "cand": {
+    "sel": "1/2",
+    "score": 15
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-05-03 Deportivo de A Coruña (W)–Real Sociedad (W) 1:2 (PV 1:0)",
+    "2025-12-21 Deportivo de A Coruña–Real Sociedad 1:4 (PV 0:1)",
+    "2025-12-14 Real Sociedad (W)–Deportivo de A Coruña (W) 3:0 (PV 0:0)",
+    "2025-02-08 Real Sociedad–Deportivo de A Coruña 1:2 (PV 1:0)",
+    "2024-12-22 Deportivo de A Coruña–Real Sociedad 0:1 (PV 0:0)",
+    "2024-11-10 Deportivo de A Coruña–Real Sociedad 0:1 (PV 0:1)"
+   ],
+   "homeLast": [
+    "2026-11-21 Levante Badalona (W)–Deportivo de A Coruña (W) 2:1 (PV 1:1)",
+    "2026-11-15 Deportivo de A Coruña (W)–Barcelona (W) 1:1 (PV 0:0)",
+    "2026-11-12 CE Europa (W)–Deportivo de A Coruña (W) 0:1 (PV 0:0)",
+    "2026-11-09 Deportivo de A Coruña (W)–Valencia (W) 0:2 (PV 0:0)",
+    "2026-10-31 Madrid CFF (W)–Deportivo de A Coruña (W) 2:1 (PV 0:1)",
+    "2026-10-25 Deportivo de A Coruña (W)–Deportivo Alavés (W) 2:1 (PV 0:1)",
+    "2026-10-18 Eibar (W)–Deportivo de A Coruña (W) 2:3 (PV 0:1)",
+    "2026-10-03 Deportivo de A Coruña (W)–Atlético Madrid (W) 1:2 (PV 0:1)",
+    "2026-09-27 Deportivo de A Coruña (W)–Espanyol (W) 1:1 (PV 0:1)",
+    "2026-09-20 Granada (W)–Deportivo de A Coruña (W) 0:3 (PV 0:2)",
+    "2026-09-11 Deportivo de A Coruña (W)–Real Madrid (W) 0:2 (PV 0:2)",
+    "2026-09-06 UD Tenerife (W)–Deportivo de A Coruña (W) 0:0 (PV 0:0)",
+    "2026-08-29 Deportivo de A Coruña (W)–Sevilla (W) 0:1 (PV 0:1)",
+    "2026-05-31 UD Tenerife (W)–Deportivo de A Coruña (W) 2:0 (PV 0:0)",
+    "2026-05-27 Deportivo de A Coruña (W)–Espanyol (W) 2:2 (PV 1:1)"
+   ],
+   "awayLast": [
+    "2026-11-22 Real Sociedad (W)–Sevilla (W) 1:0 (PV 0:0)",
+    "2026-11-15 Real Sociedad (W)–Athletic Club (W) 1:4 (PV 0:3)",
+    "2026-11-11 Fenerbahçe (W)–Real Sociedad (W) 0:2 (PV 0:2)",
+    "2026-11-07 Eibar (W)–Real Sociedad (W) 1:2 (PV 1:1)",
+    "2026-11-01 Deportivo Alavés (W)–Real Sociedad (W) 1:1 (PV 1:1)",
+    "2026-10-28 Real Sociedad (W)–Fenerbahçe (W) 2:0 (PV 0:0)",
+    "2026-10-24 Real Sociedad (W)–Espanyol (W) 1:1 (PV 1:1)",
+    "2026-10-18 Real Sociedad (W)–Barcelona (W) 2:1 (PV 2:1)",
+    "2026-10-04 Valencia (W)–Real Sociedad (W) 0:1 (PV 0:1)",
+    "2026-09-30 Real Sociedad (W)–Heart of Midlothian (W) 4:0 (PV 3:0)",
+    "2026-09-26 Real Sociedad (W)–Real Madrid (W) 3:5 (PV 1:1)",
+    "2026-09-23 Heart of Midlothian (W)–Real Sociedad (W) 0:0 (PV 0:0)",
+    "2026-09-19 Levante Badalona (W)–Real Sociedad (W) 0:0 (PV 0:0)",
+    "2026-09-13 Real Sociedad (W)–UD Tenerife (W) 1:1 (PV 0:0)",
+    "2026-09-07 Granada (W)–Real Sociedad (W) 3:2 (PV 2:2)"
+   ],
+   "doc": {
+    "date": "2026-12-09",
+    "kickoff": "18:00",
+    "league": "Španija · Liga F",
+    "home": "Deportivo de A Coruña (W)",
+    "away": "Real Sociedad (W)",
+    "pairId": "deportivo-de-a-coruna-w__real-sociedad-w",
+    "venue": "Dépor Training Center Campo Arsenio Iglesias",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Deportivo de A Coruña (W): 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/real-sociedad-vs-deportivo-de-coruna/nwqh2pg9#5882368"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Zadnji međusobni 1/2 (03.05.2026); u zadnjih 10: Deportivo de A Coruña (W) 2×",
+      "src": [
+       "https://www.fotmob.com/matches/real-sociedad-vs-deportivo-de-coruna/nwqh2pg9#5882368"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 15
+    },
+    "reasoning": "Deportivo de A Coruña (W), preokreti: Madrid CFF (W)–Deportivo de A Coruña (W) 2:1 (PV 0:1) 31.10.; protiv Deportivo Alavés (W) 2:1 (PV 0:1) 25.10. Međusobni 03.05.2026 kod domaćina: Deportivo de A Coruña (W)–Real Sociedad (W) 1:2 (PV 1:0).",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/real-sociedad-vs-deportivo-de-coruna/nwqh2pg9#5882368"
+    ],
+    "createdAt": "2026-12-09T15:48:35+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5882368
+    },
+    "fixtureId": 5882368
+   }
+  }
+ ]
+}
