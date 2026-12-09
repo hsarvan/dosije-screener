@@ -1,9 +1,9 @@
 {
  "date": "2026-12-09",
- "generatedAt": "2026-12-09T15:48:35+00:00",
+ "generatedAt": "2026-12-09T17:25:34+00:00",
  "window": [
-  "2026-12-09T15:48+00:00",
-  "2026-12-10T15:48+00:00"
+  "2026-12-09T17:25+00:00",
+  "2026-12-10T17:25+00:00"
  ],
  "rules": {
   "n": 5491,
@@ -11,7 +11,7 @@
    "1/2": 0.0217,
    "2/1": 0.0306
   },
-  "at": "2026-12-09T15:48:59+00:00",
+  "at": "2026-12-09T17:25:34+00:00",
   "rules": [
    {
     "id": "R1",
@@ -269,6 +269,13 @@
    "2/1 · 1/2"
   ],
   [
+   "10.12. 18:00",
+   "POL II Liga",
+   "Zawisza Bydgoszcz – GKS Tychy",
+   0,
+   ""
+  ],
+  [
    "10.12. 00:00",
    "CHI Liga de Ascenso",
    "Antofagasta – San Luis",
@@ -281,13 +288,6 @@
    "Al-Gharafa II – Al-Rayyan II",
    0,
    ""
-  ],
-  [
-   "09.12. 18:00",
-   "ESP Liga F",
-   "Deportivo de A Coruña (W) – Real Sociedad (W)",
-   15,
-   "1/2"
   ],
   [
    "09.12. 19:00",
@@ -305,12 +305,12 @@
   ]
  ],
  "withData": 20,
- "candidates": 4,
+ "candidates": 3,
  "tips": 2,
- "calls": 299,
- "detailCalls": 166,
+ "calls": 26,
+ "detailCalls": 24,
  "errors": 0,
- "minutes": 2.1,
+ "minutes": 0.2,
  "notes": [],
  "matches": [
   {
@@ -544,7 +544,7 @@
     "sources": [
      "https://www.fotmob.com/matches/gateshead-fc-vs-fc-halifax-town/27x25p#5906619"
     ],
-    "createdAt": "2026-12-09T15:48:35+00:00",
+    "createdAt": "2026-12-09T17:25:34+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -708,7 +708,7 @@
     "sources": [
      "https://www.fotmob.com/matches/persijap-jepara-vs-persita/p2oyheu#6011944"
     ],
-    "createdAt": "2026-12-09T15:48:35+00:00",
+    "createdAt": "2026-12-09T17:25:34+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -903,7 +903,7 @@
     "sources": [
      "https://www.fotmob.com/matches/yeovil-town-vs-wealdstone/6sny2nv#5906620"
     ],
-    "createdAt": "2026-12-09T15:48:35+00:00",
+    "createdAt": "2026-12-09T17:25:34+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
