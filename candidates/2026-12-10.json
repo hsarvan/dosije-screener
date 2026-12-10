@@ -1,0 +1,1306 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T18:58:35+00:00",
+ "window": [
+  "2026-12-10T18:58+00:00",
+  "2026-12-11T18:58+00:00"
+ ],
+ "rules": {
+  "n": 5510,
+  "base": {
+   "1/2": 0.0216,
+   "2/1": 0.0307
+  },
+  "at": "2026-12-10T18:58:44+00:00",
+  "rules": [
+   {
+    "id": "R1",
+    "name": "Preokreti ekipe + isti preokret u međusobnom",
+    "n": 142,
+    "hits": 6,
+    "sel": 6,
+    "any": 12,
+    "both": false,
+    "base": 0.0296,
+    "lift": 1.43,
+    "mult": 0.88
+   },
+   {
+    "id": "R2",
+    "name": "Ponovljeni preokret iz zadnjeg međusobnog",
+    "n": 26,
+    "hits": 1,
+    "sel": 1,
+    "any": 1,
+    "both": false,
+    "base": 0.0314,
+    "lift": 1.23,
+    "mult": 1.0
+   },
+   {
+    "id": "R3",
+    "name": "Zbir preokreta obje ekipe (zadnjih 10)",
+    "n": 139,
+    "hits": 6,
+    "sel": 6,
+    "any": 7,
+    "both": false,
+    "base": 0.0304,
+    "lift": 1.42,
+    "mult": 1.04
+   },
+   {
+    "id": "R4",
+    "name": "Ekipa sklona preokretima (zadnjih 15)",
+    "n": 982,
+    "hits": 56,
+    "sel": 38,
+    "any": 56,
+    "both": true,
+    "base": 0.0591,
+    "lift": 0.96,
+    "mult": 0.66
+   },
+   {
+    "id": "R5",
+    "name": "Gust raspored: kup ili Evropa oko utakmice",
+    "n": 226,
+    "hits": 7,
+    "sel": 7,
+    "any": 11,
+    "both": false,
+    "base": 0.0315,
+    "lift": 0.98,
+    "mult": 0.87
+   },
+   {
+    "id": "R6",
+    "name": "Svjež preokret + preokret kod druge ekipe",
+    "n": 55,
+    "hits": 1,
+    "sel": 0,
+    "any": 1,
+    "both": true,
+    "base": 0.0632,
+    "lift": 0.29,
+    "mult": 0.72
+   },
+   {
+    "id": "R7",
+    "name": "Zadnji međusobni preokret + preokret ekipe u zadnjih 10",
+    "n": 63,
+    "hits": 4,
+    "sel": 4,
+    "any": 5,
+    "both": false,
+    "base": 0.03,
+    "lift": 2.11,
+    "mult": 1.13
+   }
+  ]
+ },
+ "leagues": 93,
+ "fixturesSeen": 31,
+ "analysed": 31,
+ "upsetStats": {
+  "n": 161,
+  "won": 27,
+  "avgOdds": 4.0
+ },
+ "k2": [
+  {
+   "fixtureId": 5837307,
+   "utc": "2026-12-10T20:00+00:00",
+   "kickoff": "21:00",
+   "date": "2026-12-10",
+   "league": "Engleska · League One",
+   "home": "Leicester",
+   "away": "Sheff Wed",
+   "pick": "1",
+   "estOdds": 1.65,
+   "both": false,
+   "why": [
+    "Leicester dobio zadnja 2 međusobna kod kuće: 2:1 (10.08.2025); 2:0 (13.02.2024)"
+   ]
+  },
+  {
+   "fixtureId": 5875045,
+   "utc": "2026-12-11T17:30+00:00",
+   "kickoff": "18:30",
+   "date": "2026-12-11",
+   "league": "Austrija · 2. Liga",
+   "home": "Admira Wacker",
+   "away": "Floridsdorfer AC",
+   "pick": "1",
+   "estOdds": 1.88,
+   "both": false,
+   "why": [
+    "Admira Wacker dobio zadnja 2 međusobna kod kuće: 1:0 (14.05.2026); 2:1 (20.09.2024)"
+   ]
+  },
+  {
+   "fixtureId": 5875050,
+   "utc": "2026-12-11T17:30+00:00",
+   "kickoff": "18:30",
+   "date": "2026-12-11",
+   "league": "Austrija · 2. Liga",
+   "home": "First Vienna FC",
+   "away": "Rapid Wien II",
+   "pick": "1",
+   "estOdds": 1.48,
+   "both": false,
+   "why": [
+    "First Vienna FC dobio zadnja 2 međusobna kod kuće: 2:0 (21.11.2025); 3:1 (20.09.2024)"
+   ]
+  },
+  {
+   "fixtureId": 5875046,
+   "utc": "2026-12-11T17:30+00:00",
+   "kickoff": "18:30",
+   "date": "2026-12-11",
+   "league": "Austrija · 2. Liga",
+   "home": "SKU Amstetten",
+   "away": "Kapfenberger SV",
+   "pick": "1",
+   "estOdds": 1.83,
+   "both": false,
+   "why": [
+    "SKU Amstetten dobio zadnja 2 međusobna kod kuće: 3:0 (21.09.2025); 3:0 (04.10.2024)"
+   ]
+  },
+  {
+   "fixtureId": 5934578,
+   "utc": "2026-12-11T17:30+00:00",
+   "kickoff": "18:30",
+   "date": "2026-12-11",
+   "league": "Njemačka · Frauen-Bundesliga",
+   "home": "Bayern München (W)",
+   "away": "Nürnberg (W)",
+   "pick": "1",
+   "estOdds": 1.48,
+   "both": false,
+   "why": [
+    "Bayern München (W) dobio zadnja 2 međusobna kod kuće: 2:0 (28.03.2026); 4:0 (12.05.2024)"
+   ]
+  }
+ ],
+ "k2Stats": {
+  "n": 144,
+  "won": 75
+ },
+ "upsets": [
+  {
+   "fixtureId": 5911976,
+   "utc": "2026-12-11T18:30+00:00",
+   "kickoff": "19:30",
+   "date": "2026-12-11",
+   "league": "Njemačka · Regionalliga",
+   "home": "SV Drochtersen/Assel",
+   "away": "Hamburger SV II",
+   "pick": "2",
+   "estOdds": 5.08,
+   "flag": true,
+   "why": [
+    "Hamburger SV II u usponu (+0,4), SV Drochtersen/Assel u padu (−0,5 boda po meču)"
+   ],
+   "dog": "Hamburger SV II"
+  },
+  {
+   "fixtureId": 5875046,
+   "utc": "2026-12-11T17:30+00:00",
+   "kickoff": "18:30",
+   "date": "2026-12-11",
+   "league": "Austrija · 2. Liga",
+   "home": "SKU Amstetten",
+   "away": "Kapfenberger SV",
+   "pick": "2",
+   "estOdds": 4.18,
+   "flag": true,
+   "why": [
+    "Kapfenberger SV u usponu (+0,5), SKU Amstetten u padu (−0,6 boda po meču)"
+   ],
+   "dog": "Kapfenberger SV"
+  },
+  {
+   "fixtureId": 5910966,
+   "utc": "2026-12-11T17:00+00:00",
+   "kickoff": "18:00",
+   "date": "2026-12-11",
+   "league": "Njemačka · Regionalliga",
+   "home": "BFC Dynamo",
+   "away": "Erzgebirge Aue",
+   "pick": "2",
+   "estOdds": 3.58,
+   "flag": true,
+   "why": [
+    "Erzgebirge Aue u usponu (+1,3), BFC Dynamo u padu (−0,5 boda po meču)"
+   ],
+   "dog": "Erzgebirge Aue"
+  },
+  {
+   "fixtureId": 5911292,
+   "utc": "2026-12-11T18:30+00:00",
+   "kickoff": "19:30",
+   "date": "2026-12-11",
+   "league": "Njemačka · Regionalliga",
+   "home": "Sportfreunde Lotte",
+   "away": "Bonner SC",
+   "pick": "1",
+   "estOdds": 3.58,
+   "flag": true,
+   "why": [
+    "Bonner SC slab u gostima: 1,0 bod po meču u zadnjih 5"
+   ],
+   "dog": "Sportfreunde Lotte"
+  },
+  {
+   "fixtureId": 1000020341,
+   "utc": "2026-12-11T05:50+00:00",
+   "kickoff": "06:50",
+   "date": "2026-12-11",
+   "league": "Australija · A-League Women",
+   "home": "Adelaide United (W)",
+   "away": "Sydney FC (W)",
+   "pick": "2",
+   "estOdds": 3.58,
+   "flag": true,
+   "why": [
+    "Adelaide United (W) slab kod kuće: 0,8 bod po meču u zadnjih 5"
+   ],
+   "dog": "Sydney FC (W)"
+  },
+  {
+   "fixtureId": 1000020342,
+   "utc": "2026-12-11T08:00+00:00",
+   "kickoff": "09:00",
+   "date": "2026-12-11",
+   "league": "Australija · A-League Women",
+   "home": "Western Sydney Wanderers FC (W)",
+   "away": "Newcastle Jets (W)",
+   "pick": "2",
+   "estOdds": 3.58,
+   "flag": true,
+   "why": [
+    "Western Sydney Wanderers FC (W) slab kod kuće: 0,8 bod po meču u zadnjih 5"
+   ],
+   "dog": "Newcastle Jets (W)"
+  }
+ ],
+ "screened": [
+  [
+   "11.12. 09:40",
+   "AUS A-League",
+   "Adelaide United – Macarthur FC",
+   53,
+   "2/1 · 1/2"
+  ],
+  [
+   "11.12. 11:45",
+   "AUS A-League",
+   "Perth Glory – Melbourne City FC",
+   11,
+   "2/1 · 1/2"
+  ],
+  [
+   "11.12. 18:00",
+   "TUR Süper Lig",
+   "Çorum FK – Amed Sportif",
+   0,
+   ""
+  ],
+  [
+   "11.12. 09:30",
+   "AUS Australia Championship",
+   "Preston Lions – South Melbourne",
+   0,
+   ""
+  ],
+  [
+   "11.12. 18:00",
+   "TUR 1. Lig",
+   "Antalyaspor – Manisa Futbol Kulübü",
+   0,
+   ""
+  ],
+  [
+   "10.12. 21:00",
+   "ENG League One",
+   "Leicester – Sheff Wed",
+   0,
+   ""
+  ],
+  [
+   "11.12. 19:00",
+   "GER 3. Liga",
+   "Viktoria Köln 1904 – Düsseldorf",
+   0,
+   ""
+  ],
+  [
+   "11.12. 19:00",
+   "ESP Primera Federacion",
+   "Rayo Majadahonda – SD Huesca",
+   0,
+   ""
+  ],
+  [
+   "10.12. 20:45",
+   "FRA Ligue 3",
+   "Orléans – Caen",
+   0,
+   ""
+  ],
+  [
+   "11.12. 18:00",
+   "POL I Liga",
+   "TS Podbeskidzie Bielsko-Biała – Miedź Legnica",
+   6,
+   "1/2"
+  ],
+  [
+   "11.12. 13:10",
+   "KSA Saudi First Division",
+   "Al Anwar – Al Akhdoud",
+   0,
+   ""
+  ],
+  [
+   "11.12. 13:35",
+   "KSA Saudi First Division",
+   "Al-Ula FC – Al Jeel",
+   0,
+   ""
+  ],
+  [
+   "11.12. 15:35",
+   "KSA Saudi First Division",
+   "Hajer – Al-Orobah FC",
+   0,
+   ""
+  ],
+  [
+   "11.12. 18:00",
+   "GER Regionalliga",
+   "BFC Dynamo – Erzgebirge Aue",
+   0,
+   ""
+  ],
+  [
+   "11.12. 19:00",
+   "GER Regionalliga",
+   "Greifswalder FC – Hertha Berlin II",
+   0,
+   ""
+  ],
+  [
+   "11.12. 19:00",
+   "GER Regionalliga",
+   "Lokomotive Leipzig – BFC Preussen",
+   0,
+   ""
+  ],
+  [
+   "11.12. 19:00",
+   "GER Regionalliga",
+   "Sportfreunde Siegen – Schalke 04 II",
+   0,
+   ""
+  ],
+  [
+   "11.12. 19:30",
+   "GER Regionalliga",
+   "Borussia Dortmund II – Bergisch Gladbach",
+   8,
+   "2/1"
+  ],
+  [
+   "11.12. 19:30",
+   "GER Regionalliga",
+   "FSV Zwickau – Chemnitzer FC",
+   0,
+   ""
+  ],
+  [
+   "11.12. 19:30",
+   "GER Regionalliga",
+   "Sportfreunde Lotte – Bonner SC",
+   0,
+   ""
+  ],
+  [
+   "11.12. 19:30",
+   "GER Regionalliga",
+   "SV Drochtersen/Assel – Hamburger SV II",
+   0,
+   ""
+  ],
+  [
+   "11.12. 18:30",
+   "AUT 2. Liga",
+   "Admira Wacker – Floridsdorfer AC",
+   0,
+   ""
+  ],
+  [
+   "11.12. 18:30",
+   "AUT 2. Liga",
+   "First Vienna FC – Rapid Wien II",
+   0,
+   ""
+  ],
+  [
+   "11.12. 18:30",
+   "AUT 2. Liga",
+   "SKU Amstetten – Kapfenberger SV",
+   0,
+   ""
+  ],
+  [
+   "11.12. 16:00",
+   "ROU Liga II",
+   "CS Dinamo București – Cetatea Suceava",
+   11,
+   "1/2 · 2/1"
+  ],
+  [
+   "11.12. 18:00",
+   "CYP 2. Division",
+   "Doxa Katokopia – Ethnikos Achnas",
+   0,
+   ""
+  ],
+  [
+   "11.12. 14:00",
+   "QAT Second Division",
+   "Al-Bidda SC – Al-Waab SC",
+   0,
+   ""
+  ],
+  [
+   "11.12. 16:30",
+   "QAT Second Division",
+   "Al Mesaimeer – Al-Khor",
+   0,
+   ""
+  ],
+  [
+   "11.12. 18:30",
+   "GER Frauen-Bundesliga",
+   "Bayern München (W) – Nürnberg (W)",
+   0,
+   ""
+  ],
+  [
+   "11.12. 06:50",
+   "AUS A-League Women",
+   "Adelaide United (W) – Sydney FC (W)",
+   0,
+   ""
+  ],
+  [
+   "11.12. 09:00",
+   "AUS A-League Women",
+   "Western Sydney Wanderers FC (W) – Newcastle Jets (W)",
+   0,
+   ""
+  ]
+ ],
+ "withData": 31,
+ "candidates": 5,
+ "tips": 1,
+ "calls": 357,
+ "detailCalls": 202,
+ "errors": 0,
+ "minutes": 2.7,
+ "notes": [],
+ "matches": [
+  {
+   "fixtureId": 1000017591,
+   "docId": "2026-12-11_adelaide-united_macarthur",
+   "utc": "2026-12-11T08:40+00:00",
+   "league": "Australija · A-League",
+   "stage": "A-League",
+   "home": "Adelaide United",
+   "away": "Macarthur FC",
+   "score": 53,
+   "cand": {
+    "sel": "2/1",
+    "score": 53,
+    "alt": "1/2"
+   },
+   "htftTip": {
+    "sel": "2/1",
+    "score": 53,
+    "alt": "1/2"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-04-19 Adelaide United–Macarthur FC 3:1 (PV 0:1)",
+    "2026-01-30 Adelaide United–Macarthur FC 1:1 (PV 1:0)",
+    "2025-10-27 Macarthur FC–Adelaide United 2:1 (PV 1:1)",
+    "2025-03-14 Adelaide United–Macarthur FC 4:5 (PV 3:2)",
+    "2025-01-06 Macarthur FC–Adelaide United 1:2 (PV 0:0)",
+    "2024-04-12 Adelaide United–Macarthur FC 1:2 (PV 1:0)"
+   ],
+   "homeLast": [
+    "2026-12-06 Wellington Phoenix–Adelaide United 2:1 (PV 1:1)",
+    "2026-12-03 Adelaide United–BG Pathum United 1:2 (PV 0:2)",
+    "2026-11-26 Tai Po–Adelaide United 1:7 (PV 0:3)",
+    "2026-11-20 Western Sydney–Adelaide United 4:2 (PV 0:1)",
+    "2026-11-08 Adelaide United–Melbourne Victory 2:2 (PV 1:0)",
+    "2026-11-05 Lion City Sailors FC–Adelaide United 5:0 (PV 3:0)",
+    "2026-11-01 Perth Glory–Adelaide United 4:0 (PV 3:0)",
+    "2026-10-29 Adelaide United–Lion City Sailors FC 0:2 (PV 0:0)",
+    "2026-10-25 Sydney FC–Adelaide United 2:1 (PV 0:1)",
+    "2026-10-15 BG Pathum United–Adelaide United 1:2 (PV 1:1)",
+    "2026-09-17 Adelaide United–Tai Po 3:0 (PV 1:0)",
+    "2026-05-15 Adelaide United–Auckland FC 0:3 (PV 0:1)",
+    "2026-05-09 Auckland FC–Adelaide United 1:1 (PV 1:0)",
+    "2026-04-26 Melbourne City FC–Adelaide United 1:2 (PV 1:0)",
+    "2026-04-19 Adelaide United–Macarthur FC 3:1 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-11-27 Macarthur FC–Melbourne City FC 2:0 (PV 2:0)",
+    "2026-11-22 Wellington Phoenix–Macarthur FC 1:2 (PV 0:2)",
+    "2026-11-08 Macarthur FC–Brisbane Roar FC 1:2 (PV 0:0)",
+    "2026-10-31 Macarthur FC–Western Sydney 0:0 (PV 0:0)",
+    "2026-10-24 Newcastle Jets–Macarthur FC 1:1 (PV 1:0)",
+    "2026-10-17 Macarthur FC–Perth Glory 2:1 (PV 0:0)",
+    "2026-04-24 Macarthur FC–Wellington Phoenix 4:0 (PV 3:0)",
+    "2026-04-19 Adelaide United–Macarthur FC 3:1 (PV 0:1)",
+    "2026-04-12 Perth Glory–Macarthur FC 3:1 (PV 0:0)",
+    "2026-04-02 Macarthur FC–Newcastle Jets 3:2 (PV 2:2)",
+    "2026-03-21 Auckland FC–Macarthur FC 1:2 (PV 0:2)",
+    "2026-03-15 Melbourne Victory–Macarthur FC 4:1 (PV 2:1)",
+    "2026-03-04 Macarthur FC–Central Coast 1:3 (PV 0:1)",
+    "2026-02-28 Macarthur FC–Western Sydney 0:4 (PV 0:3)",
+    "2026-02-22 Newcastle Jets–Macarthur FC 1:0 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-12-11",
+    "kickoff": "09:40",
+    "league": "Australija · A-League",
+    "home": "Adelaide United",
+    "away": "Macarthur FC",
+    "pairId": "adelaide-united__macarthur",
+    "venue": "Coopers Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Adelaide United 2× okrenut minus s PV (zadnjih 15); međusobni 19.04.2026 2/1",
+      "src": [
+       "https://www.fotmob.com/matches/adelaide-united-vs-macarthur-fc/9gr0j5yj#1000017591"
+      ],
+      "by": "korisnik",
+      "rule": "R1"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Adelaide United: 4 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/adelaide-united-vs-macarthur-fc/9gr0j5yj#1000017591"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Zadnji međusobni 2/1 (19.04.2026); u zadnjih 10: Adelaide United 2×, Macarthur FC 1×",
+      "src": [
+       "https://www.fotmob.com/matches/adelaide-united-vs-macarthur-fc/9gr0j5yj#1000017591"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/adelaide-united-vs-macarthur-fc/9gr0j5yj#1000017591"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/1",
+     "score": 53,
+     "alt": "1/2"
+    },
+    "cand": {
+     "sel": "2/1",
+     "score": 53,
+     "alt": "1/2"
+    },
+    "reasoning": "Adelaide United, preokreti: Western Sydney–Adelaide United 4:2 (PV 0:1) 20.11.; Sydney FC–Adelaide United 2:1 (PV 0:1) 25.10.; Melbourne City FC–Adelaide United 1:2 (PV 1:0) 26.04. Međusobni 19.04.2026 kod domaćina: Adelaide United–Macarthur FC 3:1 (PV 0:1). Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/adelaide-united-vs-macarthur-fc/9gr0j5yj#1000017591"
+    ],
+    "createdAt": "2026-12-10T18:58:35+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000017591
+    },
+    "fixtureId": 1000017591
+   }
+  },
+  {
+   "fixtureId": 1000017592,
+   "docId": "2026-12-11_perth-glory_melbourne-city",
+   "utc": "2026-12-11T10:45+00:00",
+   "league": "Australija · A-League",
+   "stage": "A-League",
+   "home": "Perth Glory",
+   "away": "Melbourne City FC",
+   "score": 11,
+   "cand": {
+    "sel": "2/1",
+    "score": 11,
+    "alt": "1/2"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-03-22 Perth Glory–Melbourne City FC 1:1 (PV 0:1)",
+    "2025-12-28 Melbourne City FC–Perth Glory 1:3 (PV 0:2)",
+    "2025-10-25 Melbourne City FC–Perth Glory 4:0 (PV 2:0)",
+    "2025-02-15 Melbourne City FC–Perth Glory 1:0 (PV 1:0)",
+    "2024-11-10 Perth Glory–Melbourne City FC 0:5 (PV 0:2)",
+    "2024-08-03 Perth Glory–Melbourne City FC 4:4 (PV 1:1)"
+   ],
+   "homeLast": [
+    "2026-12-05 Western Sydney–Perth Glory 1:0 (PV 0:0)",
+    "2026-11-21 Central Coast–Perth Glory 0:0 (PV 0:0)",
+    "2026-11-07 Perth Glory–Newcastle Jets 2:1 (PV 1:0)",
+    "2026-11-01 Perth Glory–Adelaide United 4:0 (PV 3:0)",
+    "2026-10-23 Brisbane Roar FC–Perth Glory 2:1 (PV 2:0)",
+    "2026-10-17 Macarthur FC–Perth Glory 2:1 (PV 0:0)",
+    "2026-04-25 Perth Glory–Brisbane Roar FC 2:1 (PV 1:0)",
+    "2026-04-18 Sydney FC–Perth Glory 0:0 (PV 0:0)",
+    "2026-04-12 Perth Glory–Macarthur FC 3:1 (PV 0:0)",
+    "2026-04-04 Central Coast–Perth Glory 2:2 (PV 1:2)",
+    "2026-03-22 Perth Glory–Melbourne City FC 1:1 (PV 0:1)",
+    "2026-03-14 Wellington Phoenix–Perth Glory 2:0 (PV 0:0)",
+    "2026-03-08 Auckland FC–Perth Glory 2:2 (PV 1:1)",
+    "2026-02-28 Brisbane Roar FC–Perth Glory 1:1 (PV 1:1)",
+    "2026-02-20 Adelaide United–Perth Glory 4:0 (PV 2:0)"
+   ],
+   "awayLast": [
+    "2026-11-27 Macarthur FC–Melbourne City FC 2:0 (PV 2:0)",
+    "2026-11-07 Melbourne City FC–Western Sydney 2:1 (PV 1:1)",
+    "2026-10-31 Melbourne City FC–Sydney FC 2:1 (PV 0:1)",
+    "2026-10-24 Melbourne Victory–Melbourne City FC 1:1 (PV 1:0)",
+    "2026-10-17 Auckland FC–Melbourne City FC 3:1 (PV 1:1)",
+    "2026-05-02 Auckland FC–Melbourne City FC 1:1 (PV 1:0)",
+    "2026-04-26 Melbourne City FC–Adelaide United 1:2 (PV 1:0)",
+    "2026-04-18 Brisbane Roar FC–Melbourne City FC 2:3 (PV 1:0)",
+    "2026-04-12 Melbourne City FC–Wellington Phoenix 2:0 (PV 1:0)",
+    "2026-04-07 Melbourne City FC–Central Coast 2:1 (PV 1:0)",
+    "2026-04-04 Melbourne City FC–Western Sydney 3:0 (PV 2:0)",
+    "2026-03-22 Perth Glory–Melbourne City FC 1:1 (PV 0:1)",
+    "2026-03-17 Sydney FC–Melbourne City FC 0:1 (PV 0:0)",
+    "2026-02-28 Auckland FC–Melbourne City FC 3:0 (PV 1:0)",
+    "2026-02-21 Melbourne City FC–Melbourne Victory 1:3 (PV 1:1)"
+   ],
+   "doc": {
+    "date": "2026-12-11",
+    "kickoff": "11:45",
+    "league": "Australija · A-League",
+    "home": "Perth Glory",
+    "away": "Melbourne City FC",
+    "pairId": "melbourne-city__perth-glory",
+    "venue": "HBF Park",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Melbourne City FC: 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/perth-glory-vs-melbourne-city-fc/aa0xuz6#1000017592"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 11,
+     "alt": "1/2"
+    },
+    "reasoning": "Melbourne City FC, preokreti: protiv Sydney FC 2:1 (PV 0:1) 31.10.; protiv Adelaide United 1:2 (PV 1:0) 26.04.; Brisbane Roar FC–Melbourne City FC 2:3 (PV 1:0) 18.04.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/perth-glory-vs-melbourne-city-fc/aa0xuz6#1000017592"
+    ],
+    "createdAt": "2026-12-10T18:58:35+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000017592
+    },
+    "fixtureId": 1000017592
+   }
+  },
+  {
+   "fixtureId": 5976996,
+   "docId": "2026-12-11_cs-dinamo-bucuresti_cetatea-suceava",
+   "utc": "2026-12-11T15:00+00:00",
+   "league": "Rumunija · Liga II",
+   "stage": "Liga II",
+   "home": "CS Dinamo București",
+   "away": "Cetatea Suceava",
+   "score": 11,
+   "cand": {
+    "sel": "1/2",
+    "score": 11,
+    "alt": "2/1"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 0
+    }
+   },
+   "h2h": [],
+   "homeLast": [
+    "2026-12-05 CSM Reșița–CS Dinamo București 0:1 (PV 0:0)",
+    "2026-11-28 CS Dinamo București–CSC Dumbrăvița 1:1 (PV 0:1)",
+    "2026-11-21 FC Bacău–CS Dinamo București 7:1 (PV 3:1)",
+    "2026-11-09 CS Dinamo București–Râmnicu Vâlcea 2:3 (PV 1:3)",
+    "2026-10-30 Steaua București–CS Dinamo București 0:0 (PV 0:0)",
+    "2026-10-24 CS Dinamo București–Popești Leordeni 1:2 (PV 1:0)",
+    "2026-10-17 CSL Ștefănești–CS Dinamo București 1:4 (PV 0:3)",
+    "2026-10-10 CS Dinamo București–CSM Olimpia Satu Mare 2:2 (PV 1:2)",
+    "2026-09-22 ASA Târgu Mureș–CS Dinamo București 4:3 (PV 0:1)",
+    "2026-09-12 CS Dinamo București–Concordia Chiajna 2:5 (PV 2:3)",
+    "2026-09-05 FC Unirea Slobozia–CS Dinamo București 8:0 (PV 5:0)",
+    "2026-08-29 CS Dinamo București–Comunal Șelimbăr 0:1 (PV 0:1)",
+    "2026-08-21 Chindia Târgoviște–CS Dinamo București 1:2 (PV 1:0)",
+    "2026-08-15 CS Dinamo București–Metalul Buzău 0:1 (PV 0:1)",
+    "2026-08-08 CSM Slatina–CS Dinamo București 5:1 (PV 3:0)"
+   ],
+   "awayLast": [
+    "2026-12-05 Cetatea Suceava–CS Afumați 5:1 (PV 2:0)",
+    "2026-11-30 FC Metaloglobus București–Cetatea Suceava 1:2 (PV 0:0)",
+    "2026-11-21 Cetatea Suceava–ASU Politehnica Timișoara 0:1 (PV 0:1)",
+    "2026-11-07 Gloria Bistrița–Cetatea Suceava 3:1 (PV 2:0)",
+    "2026-10-31 Cetatea Suceava–FC Bihor Oradea 2:2 (PV 2:2)",
+    "2026-10-24 Cetatea Suceava–CSM Slatina 2:0 (PV 1:0)",
+    "2026-10-17 CSM Reșița–Cetatea Suceava 0:2 (PV 0:2)",
+    "2026-10-10 Cetatea Suceava–CSC Dumbrăvița 3:1 (PV 0:0)",
+    "2026-09-19 FC Bacău–Cetatea Suceava 2:2 (PV 1:0)",
+    "2026-09-12 Cetatea Suceava–Râmnicu Vâlcea 4:0 (PV 2:0)",
+    "2026-09-05 Steaua București–Cetatea Suceava 2:2 (PV 1:0)",
+    "2026-08-29 Cetatea Suceava–Popești Leordeni 1:1 (PV 0:1)",
+    "2026-08-22 CSL Ștefănești–Cetatea Suceava 3:1 (PV 2:1)",
+    "2026-08-15 Cetatea Suceava–CSM Olimpia Satu Mare 2:0 (PV 1:0)",
+    "2026-08-08 ASA Târgu Mureș–Cetatea Suceava 0:2 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-11",
+    "kickoff": "16:00",
+    "league": "Rumunija · Liga II",
+    "home": "CS Dinamo București",
+    "away": "Cetatea Suceava",
+    "pairId": "cetatea-suceava__cs-dinamo-bucuresti",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 2,
+      "conf": "V",
+      "note": "CS Dinamo București: 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/cetatea-suceava-vs-cs-dinamo-bucuresti/oww2sy3x#5976996"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 11,
+     "alt": "2/1"
+    },
+    "reasoning": "CS Dinamo București, preokreti: protiv Popești Leordeni 1:2 (PV 1:0) 24.10.; ASA Târgu Mureș–CS Dinamo București 4:3 (PV 0:1) 22.09.; Chindia Târgoviște–CS Dinamo București 1:2 (PV 1:0) 21.08.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/cetatea-suceava-vs-cs-dinamo-bucuresti/oww2sy3x#5976996"
+    ],
+    "createdAt": "2026-12-10T18:58:35+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5976996
+    },
+    "fixtureId": 5976996
+   }
+  },
+  {
+   "fixtureId": 5911290,
+   "docId": "2026-12-11_borussia-dortmund-ii_bergisch-gladbach",
+   "utc": "2026-12-11T18:30+00:00",
+   "league": "Njemačka · Regionalliga",
+   "stage": "Regionalliga",
+   "home": "Borussia Dortmund II",
+   "away": "Bergisch Gladbach",
+   "score": 8,
+   "cand": {
+    "sel": "2/1",
+    "score": 8
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 4
+    }
+   },
+   "h2h": [
+    "2026-08-14 Bergisch Gladbach–Borussia Dortmund II 1:3 (PV 1:0)",
+    "2021-06-01 Borussia Dortmund II–Bergisch Gladbach 3:1 (PV 1:0)",
+    "2020-11-29 Bergisch Gladbach–Borussia Dortmund II 0:3 (PV 0:0)",
+    "2019-11-30 Borussia Dortmund II–Bergisch Gladbach 4:0 (PV 3:0)"
+   ],
+   "homeLast": [
+    "2026-12-05 FC Köln II–Borussia Dortmund II 1:3 (PV 1:2)",
+    "2026-11-28 Borussia Dortmund II–Bochum II 2:1 (PV 1:0)",
+    "2026-11-20 Borussia Dortmund II–Sportfreunde Lotte 2:0 (PV 2:0)",
+    "2026-11-07 Oberhausen–Borussia Dortmund II 0:0 (PV 0:0)",
+    "2026-10-31 Borussia Dortmund II–FC Gütersloh 0:1 (PV 0:0)",
+    "2026-10-23 Borussia Dortmund II–Bonner SC 2:0 (PV 1:0)",
+    "2026-10-17 SC Wiedenbrück–Borussia Dortmund II 2:4 (PV 2:2)",
+    "2026-10-10 Borussia Dortmund II–Wattenscheid 3:2 (PV 2:1)",
+    "2026-10-04 Sportfreunde Siegen–Borussia Dortmund II 1:3 (PV 0:2)",
+    "2026-09-26 Borussia Dortmund II–FC Bocholt 4:2 (PV 3:2)",
+    "2026-09-21 SC Paderborn 07 II–Borussia Dortmund II 1:1 (PV 1:1)",
+    "2026-09-16 Borussia Dortmund II–Westfalia Rhynern 2:1 (PV 0:0)",
+    "2026-09-13 Borussia Dortmund II–SV Rödinghausen 3:2 (PV 1:0)",
+    "2026-09-05 Borussia Mönchengladbach II–Borussia Dortmund II 0:0 (PV 0:0)",
+    "2026-09-01 Borussia Dortmund II–Schalke 04 II 3:1 (PV 2:0)"
+   ],
+   "awayLast": [
+    "2026-12-05 Bergisch Gladbach–SC Wiedenbrück 2:0 (PV 2:0)",
+    "2026-11-21 Sportfreunde Siegen–Bergisch Gladbach 3:0 (PV 1:0)",
+    "2026-11-07 Bergisch Gladbach–FC Bocholt 4:5 (PV 3:0)",
+    "2026-10-31 SC Paderborn 07 II–Bergisch Gladbach 3:0 (PV 1:0)",
+    "2026-10-24 Bergisch Gladbach–SV Rödinghausen 1:1 (PV 0:0)",
+    "2026-10-17 Borussia Mönchengladbach II–Bergisch Gladbach 2:1 (PV 2:0)",
+    "2026-10-10 Bergisch Gladbach–Schalke 04 II 1:5 (PV 1:3)",
+    "2026-10-03 VfB Hilden–Bergisch Gladbach 4:2 (PV 2:2)",
+    "2026-09-26 Bergisch Gladbach–Westfalia Rhynern 4:2 (PV 1:1)",
+    "2026-09-19 Bonner SC–Bergisch Gladbach 3:2 (PV 0:0)",
+    "2026-09-13 FC Köln II–Bergisch Gladbach 1:2 (PV 1:0)",
+    "2026-09-06 Bergisch Gladbach–Bochum II 1:0 (PV 1:0)",
+    "2026-09-02 Sportfreunde Lotte–Bergisch Gladbach 0:2 (PV 0:1)",
+    "2026-08-29 Bergisch Gladbach–Oberhausen 0:4 (PV 0:3)",
+    "2026-08-22 FC Gütersloh–Bergisch Gladbach 3:1 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2026-12-11",
+    "kickoff": "19:30",
+    "league": "Njemačka · Regionalliga",
+    "home": "Borussia Dortmund II",
+    "away": "Bergisch Gladbach",
+    "pairId": "bergisch-gladbach__borussia-dortmund-ii",
+    "venue": "Stadion Rote Erde",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Zadnji međusobni 1/2 (14.08.2026); u zadnjih 10: Bergisch Gladbach 1×",
+      "src": [
+       "https://www.fotmob.com/matches/borussia-dortmund-ii-vs-bergisch-gladbach/2ghafgt#5911290"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 8
+    },
+    "reasoning": "Bergisch Gladbach: ispušteno vodstvo s PV (5 kod kuće) – protiv FC Bocholt 4:5 (PV 3:0) 07.11. Međusobni 14.08.2026 kod gosta: Bergisch Gladbach–Borussia Dortmund II 1:3 (PV 1:0).",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/borussia-dortmund-ii-vs-bergisch-gladbach/2ghafgt#5911290"
+    ],
+    "createdAt": "2026-12-10T18:58:35+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5911290
+    },
+    "fixtureId": 5911290
+   }
+  },
+  {
+   "fixtureId": 5862020,
+   "docId": "2026-12-11_ts-podbeskidzie-bielsko-biala_miedz-legnica",
+   "utc": "2026-12-11T17:00+00:00",
+   "league": "Poljska · I Liga",
+   "stage": "I Liga",
+   "home": "TS Podbeskidzie Bielsko-Biała",
+   "away": "Miedź Legnica",
+   "score": 6,
+   "cand": {
+    "sel": "1/2",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-07-27 Miedź Legnica–TS Podbeskidzie Bielsko-Biała 1:1 (PV 0:1)",
+    "2024-05-13 Miedź Legnica–TS Podbeskidzie Bielsko-Biała 6:1 (PV 4:1)",
+    "2023-11-12 TS Podbeskidzie Bielsko-Biała–Miedź Legnica 0:0 (PV 0:0)",
+    "2022-04-14 TS Podbeskidzie Bielsko-Biała–Miedź Legnica 1:1 (PV 0:1)",
+    "2021-10-01 Miedź Legnica–TS Podbeskidzie Bielsko-Biała 4:2 (PV 2:1)",
+    "2020-06-12 Miedź Legnica–TS Podbeskidzie Bielsko-Biała 2:2 (PV 1:1)"
+   ],
+   "homeLast": [
+    "2026-12-06 Polonia Warszawa–TS Podbeskidzie Bielsko-Biała 1:1 (PV 0:1)",
+    "2026-11-28 TS Podbeskidzie Bielsko-Biała–Pogoń Grodzisk Mazowiecki 2:0 (PV 0:0)",
+    "2026-11-23 TS Podbeskidzie Bielsko-Biała–Termalica Nieciecza 1:1 (PV 1:1)",
+    "2026-11-07 Arka Gdynia–TS Podbeskidzie Bielsko-Biała 3:1 (PV 0:1)",
+    "2026-10-31 TS Podbeskidzie Bielsko-Biała–Warta Poznań 1:1 (PV 0:1)",
+    "2026-10-25 TS Podbeskidzie Bielsko-Biała–Stal Rzeszów 2:1 (PV 0:1)",
+    "2026-10-18 ŁKS Łódź–TS Podbeskidzie Bielsko-Biała 1:0 (PV 0:0)",
+    "2026-10-09 TS Podbeskidzie Bielsko-Biała–Pogoń Siedlce 1:0 (PV 1:0)",
+    "2026-09-20 TS Podbeskidzie Bielsko-Biała–Skierniewice 1:1 (PV 0:0)",
+    "2026-09-12 Ruch Chorzów–TS Podbeskidzie Bielsko-Biała 3:3 (PV 1:1)",
+    "2026-09-06 Polonia Bytom–TS Podbeskidzie Bielsko-Biała 0:0 (PV 0:0)",
+    "2026-08-29 Puszcza Niepołomice–TS Podbeskidzie Bielsko-Biała 2:0 (PV 1:0)",
+    "2026-08-22 TS Podbeskidzie Bielsko-Biała–Odra Opole 1:1 (PV 0:1)",
+    "2026-08-15 Chrobry Głogów–TS Podbeskidzie Bielsko-Biała 1:1 (PV 1:0)",
+    "2026-08-08 TS Podbeskidzie Bielsko-Biała–Lechia Gdańsk 2:2 (PV 1:1)"
+   ],
+   "awayLast": [
+    "2026-12-04 Pogoń Siedlce–Miedź Legnica 0:2 (PV 0:2)",
+    "2026-11-30 Miedź Legnica–Polonia Bytom 2:1 (PV 2:0)",
+    "2026-11-20 Miedź Legnica–ŁKS Łódź 1:1 (PV 0:0)",
+    "2026-11-06 Puszcza Niepołomice–Miedź Legnica 1:1 (PV 0:1)",
+    "2026-10-31 Miedź Legnica–Termalica Nieciecza 1:1 (PV 0:1)",
+    "2026-10-23 Polonia Warszawa–Miedź Legnica 1:1 (PV 1:1)",
+    "2026-10-17 Miedź Legnica–Stal Mielec 3:0 (PV 1:0)",
+    "2026-10-11 Odra Opole–Miedź Legnica 1:0 (PV 0:0)",
+    "2026-09-19 Miedź Legnica–Stal Rzeszów 2:3 (PV 1:3)",
+    "2026-09-13 Lechia Gdańsk–Miedź Legnica 2:1 (PV 1:0)",
+    "2026-09-05 Miedź Legnica–Chrobry Głogów 1:1 (PV 0:0)",
+    "2026-08-30 Miedź Legnica–Warta Poznań 2:1 (PV 1:1)",
+    "2026-08-23 Miedź Legnica–Arka Gdynia 2:0 (PV 1:0)",
+    "2026-08-16 Skierniewice–Miedź Legnica 0:3 (PV 0:1)",
+    "2026-08-08 Miedź Legnica–Pogoń Grodzisk Mazowiecki 0:1 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-11",
+    "kickoff": "18:00",
+    "league": "Poljska · I Liga",
+    "home": "TS Podbeskidzie Bielsko-Biała",
+    "away": "Miedź Legnica",
+    "pairId": "miedz-legnica__ts-podbeskidzie-bielsko-biala",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "TS Podbeskidzie Bielsko-Biała: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/ts-podbeskidzie-bielsko-biaa-vs-miedz-legnica/24zodl#5862020"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 6
+    },
+    "reasoning": "TS Podbeskidzie Bielsko-Biała, preokreti: Arka Gdynia–TS Podbeskidzie Bielsko-Biała 3:1 (PV 0:1) 07.11.; protiv Stal Rzeszów 2:1 (PV 0:1) 25.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/ts-podbeskidzie-bielsko-biaa-vs-miedz-legnica/24zodl#5862020"
+    ],
+    "createdAt": "2026-12-10T18:58:35+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5862020
+    },
+    "fixtureId": 5862020
+   }
+  }
+ ]
+}

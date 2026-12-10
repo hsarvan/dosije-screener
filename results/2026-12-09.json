@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-09",
+ "updatedAt": "2026-12-10T18:58:35+00:00",
+ "matches": [
+  {
+   "fixtureId": 5882368,
+   "docId": "2026-12-09_deportivo-de-a-coruna-w_real-sociedad-w",
+   "status": "FT",
+   "ht": "2-0",
+   "ft": "2-2",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 5906619,
+   "docId": "2026-12-09_gateshead_halifax-town",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-1",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 5906620,
+   "docId": "2026-12-09_yeovil_wealdstone",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-1",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 6011944,
+   "docId": "2026-12-10_persijap-jepara_persita",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "0-3",
+   "htft": "2/2"
+  }
+ ]
+}
