@@ -1,17 +1,17 @@
 {
  "date": "2026-12-10",
- "generatedAt": "2026-12-10T18:58:35+00:00",
+ "generatedAt": "2026-12-10T19:54:41+00:00",
  "window": [
-  "2026-12-10T18:58+00:00",
-  "2026-12-11T18:58+00:00"
+  "2026-12-10T19:54+00:00",
+  "2026-12-11T19:54+00:00"
  ],
  "rules": {
-  "n": 5510,
+  "n": 5511,
   "base": {
    "1/2": 0.0216,
    "2/1": 0.0307
   },
-  "at": "2026-12-10T18:58:44+00:00",
+  "at": "2026-12-10T19:54:42+00:00",
   "rules": [
    {
     "id": "R1",
@@ -58,7 +58,7 @@
     "any": 56,
     "both": true,
     "base": 0.0591,
-    "lift": 0.96,
+    "lift": 0.97,
     "mult": 0.66
    },
    {
@@ -100,8 +100,8 @@
   ]
  },
  "leagues": 93,
- "fixturesSeen": 31,
- "analysed": 31,
+ "fixturesSeen": 51,
+ "analysed": 51,
  "upsetStats": {
   "n": 161,
   "won": 27,
@@ -182,6 +182,36 @@
    "why": [
     "Bayern München (W) dobio zadnja 2 međusobna kod kuće: 2:0 (28.03.2026); 4:0 (12.05.2024)"
    ]
+  },
+  {
+   "fixtureId": 5832994,
+   "utc": "2026-12-11T19:00+00:00",
+   "kickoff": "20:00",
+   "date": "2026-12-11",
+   "league": "Holandija · Eerste Divisie",
+   "home": "Vitesse",
+   "away": "Helmond Sport",
+   "pick": "1",
+   "estOdds": 2.2,
+   "both": false,
+   "why": [
+    "Vitesse dobio zadnja 2 međusobna kod kuće: 3:1 (20.09.2025); 2:1 (29.11.2024)"
+   ]
+  },
+  {
+   "fixtureId": 5862016,
+   "utc": "2026-12-11T19:30+00:00",
+   "kickoff": "20:30",
+   "date": "2026-12-11",
+   "league": "Poljska · I Liga",
+   "home": "Arka Gdynia",
+   "away": "Odra Opole",
+   "pick": "1",
+   "estOdds": 1.72,
+   "both": false,
+   "why": [
+    "Arka Gdynia dobio zadnja 2 međusobna kod kuće: 1:0 (19.04.2025); 4:2 (30.05.2024)"
+   ]
   }
  ],
  "k2Stats": {
@@ -204,6 +234,22 @@
     "Hamburger SV II u usponu (+0,4), SV Drochtersen/Assel u padu (−0,5 boda po meču)"
    ],
    "dog": "Hamburger SV II"
+  },
+  {
+   "fixtureId": 1000015530,
+   "utc": "2026-12-11T19:00+00:00",
+   "kickoff": "20:00",
+   "date": "2026-12-11",
+   "league": "Belgija · First Division B",
+   "home": "Virton",
+   "away": "FC Liège",
+   "pick": "2",
+   "estOdds": 4.42,
+   "flag": true,
+   "why": [
+    "Virton slab kod kuće: 0,6 bod po meču u zadnjih 5"
+   ],
+   "dog": "FC Liège"
   },
   {
    "fixtureId": 5875046,
@@ -252,6 +298,22 @@
     "Bonner SC slab u gostima: 1,0 bod po meču u zadnjih 5"
    ],
    "dog": "Sportfreunde Lotte"
+  },
+  {
+   "fixtureId": 5804632,
+   "utc": "2026-12-11T19:15+00:00",
+   "kickoff": "20:15",
+   "date": "2026-12-11",
+   "league": "Švicarska · Challenge League",
+   "home": "Etoile Carouge",
+   "away": "Stade Nyonnais",
+   "pick": "2",
+   "estOdds": 3.58,
+   "flag": true,
+   "why": [
+    "Etoile Carouge slab kod kuće: 0,4 bod po meču u zadnjih 5"
+   ],
+   "dog": "Stade Nyonnais"
   },
   {
    "fixtureId": 1000020341,
@@ -330,9 +392,30 @@
    ""
   ],
   [
+   "11.12. 20:30",
+   "SCO Championship",
+   "Arbroath – Partick Thistle",
+   0,
+   ""
+  ],
+  [
    "11.12. 19:00",
    "GER 3. Liga",
    "Viktoria Köln 1904 – Düsseldorf",
+   0,
+   ""
+  ],
+  [
+   "11.12. 20:30",
+   "ITA Serie C",
+   "Crotone – Scafatese",
+   6,
+   "1/2"
+  ],
+  [
+   "11.12. 20:30",
+   "ITA Serie C",
+   "Salernitana – Audace Cerignola",
    0,
    ""
   ],
@@ -344,11 +427,88 @@
    ""
   ],
   [
-   "10.12. 20:45",
-   "FRA Ligue 3",
-   "Orléans – Caen",
+   "11.12. 20:00",
+   "NED Eerste Divisie",
+   "Almere City FC – VVV-Venlo",
    0,
    ""
+  ],
+  [
+   "11.12. 20:00",
+   "NED Eerste Divisie",
+   "De Graafschap – FC Dordrecht",
+   6,
+   "2/1"
+  ],
+  [
+   "11.12. 20:00",
+   "NED Eerste Divisie",
+   "FC Emmen – Jong PSV",
+   38,
+   "2/1 · 1/2"
+  ],
+  [
+   "11.12. 20:00",
+   "NED Eerste Divisie",
+   "Heracles – FC Volendam",
+   13,
+   "2/1 · 1/2"
+  ],
+  [
+   "11.12. 20:00",
+   "NED Eerste Divisie",
+   "Jong AZ Alkmaar – NAC Breda",
+   0,
+   ""
+  ],
+  [
+   "11.12. 20:00",
+   "NED Eerste Divisie",
+   "Jong Ajax – MVV Maastricht",
+   0,
+   ""
+  ],
+  [
+   "11.12. 20:00",
+   "NED Eerste Divisie",
+   "Jong FC Utrecht – RKC Waalwijk",
+   29,
+   "1/2 · 2/1"
+  ],
+  [
+   "11.12. 20:00",
+   "NED Eerste Divisie",
+   "Roda JC Kerkrade – FC Den Bosch",
+   6,
+   "2/1"
+  ],
+  [
+   "11.12. 20:00",
+   "NED Eerste Divisie",
+   "TOP Oss – FC Eindhoven",
+   8,
+   "2/1"
+  ],
+  [
+   "11.12. 20:00",
+   "NED Eerste Divisie",
+   "Vitesse – Helmond Sport",
+   0,
+   ""
+  ],
+  [
+   "11.12. 20:00",
+   "BEL First Division B",
+   "Eupen – Gent U23",
+   33,
+   "2/1 · 1/2"
+  ],
+  [
+   "11.12. 20:00",
+   "BEL First Division B",
+   "Virton – FC Liège",
+   31,
+   "2/1 · 1/2"
   ],
   [
    "11.12. 18:00",
@@ -356,6 +516,13 @@
    "TS Podbeskidzie Bielsko-Biała – Miedź Legnica",
    6,
    "1/2"
+  ],
+  [
+   "11.12. 20:30",
+   "POL I Liga",
+   "Arka Gdynia – Odra Opole",
+   28,
+   "2/1 · 1/2"
   ],
   [
    "11.12. 13:10",
@@ -456,6 +623,27 @@
    ""
   ],
   [
+   "11.12. 20:30",
+   "AUT 2. Liga",
+   "Voitsberg – BW Linz",
+   0,
+   ""
+  ],
+  [
+   "11.12. 20:15",
+   "SUI Challenge League",
+   "Etoile Carouge – Stade Nyonnais",
+   0,
+   ""
+  ],
+  [
+   "11.12. 20:15",
+   "SUI Challenge League",
+   "FC Stade Lausanne-Ouchy – Aarau",
+   11,
+   "2/1 · 1/2"
+  ],
+  [
    "11.12. 16:00",
    "ROU Liga II",
    "CS Dinamo București – Cetatea Suceava",
@@ -484,6 +672,20 @@
    ""
   ],
   [
+   "11.12. 20:00",
+   "ENG WSL",
+   "Everton (W) – Arsenal (W)",
+   0,
+   ""
+  ],
+  [
+   "11.12. 20:00",
+   "ENG WSL",
+   "Tottenham Hotspur (W) – Charlton (W)",
+   0,
+   ""
+  ],
+  [
    "11.12. 18:30",
    "GER Frauen-Bundesliga",
    "Bayern München (W) – Nürnberg (W)",
@@ -505,13 +707,13 @@
    ""
   ]
  ],
- "withData": 31,
- "candidates": 5,
- "tips": 1,
- "calls": 357,
- "detailCalls": 202,
+ "withData": 51,
+ "candidates": 16,
+ "tips": 6,
+ "calls": 217,
+ "detailCalls": 175,
  "errors": 0,
- "minutes": 2.7,
+ "minutes": 1.7,
  "notes": [],
  "matches": [
   {
@@ -699,13 +901,1082 @@
     "sources": [
      "https://www.fotmob.com/matches/adelaide-united-vs-macarthur-fc/9gr0j5yj#1000017591"
     ],
-    "createdAt": "2026-12-10T18:58:35+00:00",
+    "createdAt": "2026-12-10T19:54:41+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 1000017591
     },
     "fixtureId": 1000017591
+   }
+  },
+  {
+   "fixtureId": 5832987,
+   "docId": "2026-12-11_emmen_jong-psv",
+   "utc": "2026-12-11T19:00+00:00",
+   "league": "Holandija · Eerste Divisie",
+   "stage": "Eerste Divisie",
+   "home": "FC Emmen",
+   "away": "Jong PSV",
+   "score": 38,
+   "cand": {
+    "sel": "2/1",
+    "score": 38,
+    "alt": "1/2"
+   },
+   "htftTip": {
+    "sel": "2/1",
+    "score": 38,
+    "alt": "1/2"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-02-20 FC Emmen–Jong PSV 2:3 (PV 1:3)",
+    "2025-08-11 Jong PSV–FC Emmen 3:1 (PV 1:0)",
+    "2025-01-31 FC Emmen–Jong PSV 4:2 (PV 0:1)",
+    "2024-11-04 Jong PSV–FC Emmen 2:3 (PV 0:2)",
+    "2024-02-09 Jong PSV–FC Emmen 3:0 (PV 2:0)",
+    "2023-11-27 FC Emmen–Jong PSV 1:0 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-06 Heracles–FC Emmen 7:0 (PV 4:0)",
+    "2026-12-03 FC Emmen–FC Utrecht 2:5 (PV 1:2)",
+    "2026-11-20 Jong FC Utrecht–FC Emmen 1:0 (PV 0:0)",
+    "2026-11-14 NAC Breda–FC Emmen 4:2 (PV 0:1)",
+    "2026-11-08 FC Emmen–MVV Maastricht 0:2 (PV 0:1)",
+    "2026-11-01 FC Emmen–FC Den Bosch 0:5 (PV 0:2)",
+    "2026-10-29 FC Groningen–FC Emmen 0:2 (PV 0:1)",
+    "2026-10-23 Vitesse–FC Emmen 0:2 (PV 0:0)",
+    "2026-10-17 FC Emmen–Almere City FC 2:1 (PV 2:0)",
+    "2026-10-09 FC Dordrecht–FC Emmen 0:3 (PV 0:2)",
+    "2026-10-03 RKC Waalwijk–FC Emmen 1:1 (PV 1:0)",
+    "2026-09-26 FC Emmen–TOP Oss 1:0 (PV 1:0)",
+    "2026-09-18 FC Eindhoven–FC Emmen 3:1 (PV 1:0)",
+    "2026-09-11 FC Emmen–De Graafschap 1:2 (PV 1:1)",
+    "2026-09-04 FC Emmen–FC Volendam 5:3 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-07 Jong PSV–De Graafschap 3:1 (PV 1:0)",
+    "2026-11-27 MVV Maastricht–Jong PSV 3:2 (PV 0:2)",
+    "2026-11-23 Jong PSV–Jong FC Utrecht 3:2 (PV 1:2)",
+    "2026-11-20 Heracles–Jong PSV 2:1 (PV 1:0)",
+    "2026-11-06 VVV-Venlo–Jong PSV 1:1 (PV 0:1)",
+    "2026-11-02 Jong PSV–NAC Breda 0:2 (PV 0:0)",
+    "2026-10-23 FC Eindhoven–Jong PSV 1:2 (PV 1:1)",
+    "2026-10-19 Jong PSV–FC Dordrecht 0:1 (PV 0:1)",
+    "2026-10-09 Roda JC Kerkrade–Jong PSV 1:1 (PV 0:0)",
+    "2026-09-19 Vitesse–Jong PSV 3:1 (PV 1:1)",
+    "2026-09-14 Jong PSV–Jong AZ Alkmaar 1:1 (PV 1:0)",
+    "2026-09-11 Helmond Sport–Jong PSV 3:1 (PV 1:1)",
+    "2026-09-07 Jong PSV–FC Den Bosch 3:1 (PV 0:0)",
+    "2026-08-31 Jong PSV–Jong Ajax 1:1 (PV 0:1)",
+    "2026-08-28 RKC Waalwijk–Jong PSV 2:2 (PV 2:1)"
+   ],
+   "doc": {
+    "date": "2026-12-11",
+    "kickoff": "20:00",
+    "league": "Holandija · Eerste Divisie",
+    "home": "FC Emmen",
+    "away": "Jong PSV",
+    "pairId": "emmen__jong-psv",
+    "venue": "De Oude Meerdijk",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Jong PSV: 2 preokreta u zadnjih 15, 2 u zadnja 3",
+      "src": [
+       "https://www.fotmob.com/matches/fc-emmen-vs-jong-psv/1d2614yj#5832987"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Raniji međusobni 2/1 (31.01.2025); u zadnjih 10: FC Emmen 1×, Jong PSV 2×",
+      "src": [
+       "https://www.fotmob.com/matches/fc-emmen-vs-jong-psv/1d2614yj#5832987"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/fc-emmen-vs-jong-psv/1d2614yj#5832987"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/1",
+     "score": 38,
+     "alt": "1/2"
+    },
+    "cand": {
+     "sel": "2/1",
+     "score": 38,
+     "alt": "1/2"
+    },
+    "reasoning": "Jong PSV, preokreti: MVV Maastricht–Jong PSV 3:2 (PV 0:2) 27.11.; protiv Jong FC Utrecht 3:2 (PV 1:2) 23.11. Međusobni 31.01.2025 kod domaćina: FC Emmen–Jong PSV 4:2 (PV 0:1). Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/fc-emmen-vs-jong-psv/1d2614yj#5832987"
+    ],
+    "createdAt": "2026-12-10T19:54:41+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5832987
+    },
+    "fixtureId": 5832987
+   }
+  },
+  {
+   "fixtureId": 1000015529,
+   "docId": "2026-12-11_eupen_gent-u23",
+   "utc": "2026-12-11T19:00+00:00",
+   "league": "Belgija · First Division B",
+   "stage": "First Division B",
+   "home": "Eupen",
+   "away": "Gent U23",
+   "score": 33,
+   "cand": {
+    "sel": "2/1",
+    "score": 33,
+    "alt": "1/2"
+   },
+   "htftTip": {
+    "sel": "2/1",
+    "score": 33,
+    "alt": "1/2"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 2
+    }
+   },
+   "h2h": [
+    "2026-03-06 Eupen–Gent U23 4:0 (PV 2:0)",
+    "2025-11-01 Gent U23–Eupen 2:1 (PV 1:0)"
+   ],
+   "homeLast": [
+    "2026-12-06 Eupen–RFC Seraing 3:2 (PV 0:1)",
+    "2026-11-27 Francs Borains–Eupen 2:2 (PV 2:2)",
+    "2026-11-21 Eupen–Sporting Hasselt 1:1 (PV 1:1)",
+    "2026-11-08 K. Lierse SK–Eupen 2:3 (PV 1:3)",
+    "2026-11-01 Eupen–Virton 1:2 (PV 1:0)",
+    "2026-10-25 Eupen–Beerschot 1:2 (PV 0:1)",
+    "2026-10-18 KV Mechelen–Eupen 5:1 (PV 2:1)",
+    "2026-10-09 Anderlecht Futures–Eupen 0:2 (PV 0:0)",
+    "2026-09-19 Eupen–FC Liège 3:1 (PV 2:0)",
+    "2026-09-13 Patro Eisden–Eupen 1:2 (PV 0:1)",
+    "2026-09-05 Club Brugge NXT–Eupen 0:1 (PV 0:0)",
+    "2026-08-21 KSC Lokeren–Eupen 2:1 (PV 1:0)",
+    "2026-08-15 Eupen–Genk U23 4:1 (PV 1:1)",
+    "2026-04-17 FC Liège–Eupen 2:1 (PV 1:1)",
+    "2026-04-10 Eupen–Beerschot 3:3 (PV 2:1)"
+   ],
+   "awayLast": [
+    "2026-12-04 Gent U23–Virton 2:3 (PV 2:0)",
+    "2026-11-28 Patro Eisden–Gent U23 7:0 (PV 3:0)",
+    "2026-11-22 Gent U23–Francs Borains 2:0 (PV 0:0)",
+    "2026-11-06 Genk U23–Gent U23 1:1 (PV 0:0)",
+    "2026-10-30 Gent U23–K. Lierse SK 2:0 (PV 0:0)",
+    "2026-10-24 KSC Lokeren–Gent U23 2:0 (PV 1:0)",
+    "2026-10-11 Gent U23–RFC Seraing 3:2 (PV 1:2)",
+    "2026-09-18 Club Brugge NXT–Gent U23 2:2 (PV 1:1)",
+    "2026-09-11 Gent U23–FCV Dender EH 0:1 (PV 0:0)",
+    "2026-09-05 Gent U23–Anderlecht Futures 2:2 (PV 2:1)",
+    "2026-08-28 Sporting Hasselt–Gent U23 0:2 (PV 0:1)",
+    "2026-08-16 Beerschot–Gent U23 4:0 (PV 1:0)",
+    "2026-04-17 Genk U23–Gent U23 1:1 (PV 0:0)",
+    "2026-04-12 Gent U23–FC Liège 0:2 (PV 0:1)",
+    "2026-04-03 Kortrijk–Gent U23 2:0 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-12-11",
+    "kickoff": "20:00",
+    "league": "Belgija · First Division B",
+    "home": "Eupen",
+    "away": "Gent U23",
+    "pairId": "eupen__gent-u23",
+    "venue": "Kehrwegstadion",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Eupen: 2 preokreta u zadnjih 15, 2 u zadnjih 5, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/eupen-vs-gent-u23/c8ybrzjp#1000015529"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Gent U23: 2 preokreta u zadnjih 15, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/eupen-vs-gent-u23/c8ybrzjp#1000015529"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Eupen preokret u zadnjem meču, Gent U23 2× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/eupen-vs-gent-u23/c8ybrzjp#1000015529"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/1",
+     "score": 33,
+     "alt": "1/2"
+    },
+    "cand": {
+     "sel": "2/1",
+     "score": 33,
+     "alt": "1/2"
+    },
+    "reasoning": "Eupen, preokreti: protiv RFC Seraing 3:2 (PV 0:1) 06.12.; protiv Virton 1:2 (PV 1:0) 01.11. Gent U23, preokreti: protiv Virton 2:3 (PV 2:0) 04.12.; protiv RFC Seraing 3:2 (PV 1:2) 11.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/eupen-vs-gent-u23/c8ybrzjp#1000015529"
+    ],
+    "createdAt": "2026-12-10T19:54:41+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000015529
+    },
+    "fixtureId": 1000015529
+   }
+  },
+  {
+   "fixtureId": 1000015530,
+   "docId": "2026-12-11_virton_liege",
+   "utc": "2026-12-11T19:00+00:00",
+   "league": "Belgija · First Division B",
+   "stage": "First Division B",
+   "home": "Virton",
+   "away": "FC Liège",
+   "score": 31,
+   "cand": {
+    "sel": "2/1",
+    "score": 31,
+    "alt": "1/2"
+   },
+   "htftTip": {
+    "sel": "2/1",
+    "score": 31,
+    "alt": "1/2"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 13
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 0
+    }
+   },
+   "h2h": [],
+   "homeLast": [
+    "2026-12-04 Gent U23–Virton 2:3 (PV 2:0)",
+    "2026-11-29 Virton–FCV Dender EH 0:2 (PV 0:1)",
+    "2026-11-20 Club Brugge NXT–Virton 2:2 (PV 1:1)",
+    "2026-11-07 Virton–Beerschot 1:2 (PV 0:1)",
+    "2026-11-01 Eupen–Virton 1:2 (PV 1:0)",
+    "2026-10-24 RFC Seraing–Virton 3:1 (PV 1:1)",
+    "2026-10-17 Virton–Genk 0:2 (PV 0:2)",
+    "2026-10-10 Virton–Sporting Hasselt 3:4 (PV 2:1)",
+    "2026-09-20 KSC Lokeren–Virton 1:1 (PV 0:0)",
+    "2026-09-12 Virton–Genk U23 3:0 (PV 1:0)",
+    "2026-08-30 Virton–Francs Borains 0:1 (PV 0:0)",
+    "2026-08-21 Anderlecht Futures–Virton 0:1 (PV 0:1)",
+    "2026-08-15 Virton–K. Lierse SK 3:0 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-04 FC Liège–KSC Lokeren 2:1 (PV 1:0)",
+    "2026-11-29 Sporting Hasselt–FC Liège 5:1 (PV 4:0)",
+    "2026-11-21 FC Liège–Anderlecht Futures 2:0 (PV 0:0)",
+    "2026-10-30 RFC Seraing–FC Liège 1:0 (PV 1:0)",
+    "2026-10-25 FC Liège–Patro Eisden 2:3 (PV 0:3)",
+    "2026-10-17 RAAL La Louvière–FC Liège 4:0 (PV 1:0)",
+    "2026-10-10 Beerschot–FC Liège 5:1 (PV 0:1)",
+    "2026-09-19 Eupen–FC Liège 3:1 (PV 2:0)",
+    "2026-09-13 FC Liège–Club Brugge NXT 4:4 (PV 2:2)",
+    "2026-09-06 K. Lierse SK–FC Liège 0:0 (PV 0:0)",
+    "2026-08-29 FC Liège–FCV Dender EH 1:2 (PV 1:1)",
+    "2026-08-23 Genk U23–FC Liège 2:3 (PV 1:2)",
+    "2026-08-17 FC Liège–Francs Borains 1:2 (PV 0:0)",
+    "2026-04-27 FC Liège–Lommel 1:2 (PV 1:2)",
+    "2026-04-23 Lommel–FC Liège 3:0 (PV 2:0)"
+   ],
+   "doc": {
+    "date": "2026-12-11",
+    "kickoff": "20:00",
+    "league": "Belgija · First Division B",
+    "home": "Virton",
+    "away": "FC Liège",
+    "pairId": "liege__virton",
+    "venue": "Stade Yvan Georges",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Preokreti 2/1 u zadnjih 10: Virton 2, FC Liège 1",
+      "src": [
+       "https://www.fotmob.com/matches/fc-liege-vs-virton/1qx1dn#1000015530"
+      ],
+      "by": "web",
+      "rule": "R3"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Virton: 3 preokreta u zadnjih 13, 2 u zadnjih 5, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/fc-liege-vs-virton/1qx1dn#1000015530"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Virton preokret u zadnjem meču, FC Liège 1× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/fc-liege-vs-virton/1qx1dn#1000015530"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/1",
+     "score": 31,
+     "alt": "1/2"
+    },
+    "cand": {
+     "sel": "2/1",
+     "score": 31,
+     "alt": "1/2"
+    },
+    "reasoning": "Virton, preokreti: Gent U23–Virton 2:3 (PV 2:0) 04.12.; Eupen–Virton 1:2 (PV 1:0) 01.11.; protiv Sporting Hasselt 3:4 (PV 2:1) 10.10. FC Liège, preokreti: Beerschot–FC Liège 5:1 (PV 0:1) 10.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/fc-liege-vs-virton/1qx1dn#1000015530"
+    ],
+    "createdAt": "2026-12-10T19:54:41+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000015530
+    },
+    "fixtureId": 1000015530
+   }
+  },
+  {
+   "fixtureId": 5832991,
+   "docId": "2026-12-11_jong-utrecht_rkc-waalwijk",
+   "utc": "2026-12-11T19:00+00:00",
+   "league": "Holandija · Eerste Divisie",
+   "stage": "Eerste Divisie",
+   "home": "Jong FC Utrecht",
+   "away": "RKC Waalwijk",
+   "score": 29,
+   "cand": {
+    "sel": "1/2",
+    "score": 29,
+    "alt": "2/1"
+   },
+   "htftTip": {
+    "sel": "1/2",
+    "score": 29,
+    "alt": "2/1"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 2,
+      "last10": 3,
+      "last15": 3
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-01-26 RKC Waalwijk–Jong FC Utrecht 2:2 (PV 2:0)",
+    "2025-09-12 Jong FC Utrecht–RKC Waalwijk 2:0 (PV 1:0)",
+    "2019-09-04 RKC Waalwijk–Jong FC Utrecht 3:4 (PV 1:3)",
+    "2019-01-28 Jong FC Utrecht–RKC Waalwijk 1:2 (PV 0:2)",
+    "2018-10-26 RKC Waalwijk–Jong FC Utrecht 3:2 (PV 2:1)",
+    "2018-02-09 Jong FC Utrecht–RKC Waalwijk 5:2 (PV 4:1)"
+   ],
+   "homeLast": [
+    "2026-12-07 Jong FC Utrecht–Almere City FC 3:1 (PV 1:1)",
+    "2026-12-04 Helmond Sport–Jong FC Utrecht 3:1 (PV 1:0)",
+    "2026-11-23 Jong PSV–Jong FC Utrecht 3:2 (PV 1:2)",
+    "2026-11-20 Jong FC Utrecht–FC Emmen 1:0 (PV 0:0)",
+    "2026-11-07 FC Den Bosch–Jong FC Utrecht 1:1 (PV 0:0)",
+    "2026-11-02 Jong FC Utrecht–FC Dordrecht 3:2 (PV 3:1)",
+    "2026-10-23 FC Volendam–Jong FC Utrecht 6:2 (PV 3:1)",
+    "2026-10-19 Jong FC Utrecht–Roda JC Kerkrade 1:2 (PV 1:0)",
+    "2026-10-09 De Graafschap–Jong FC Utrecht 2:1 (PV 0:1)",
+    "2026-09-18 Jong FC Utrecht–VVV-Venlo 1:3 (PV 1:2)",
+    "2026-09-14 Jong FC Utrecht–Jong Ajax 6:1 (PV 3:0)",
+    "2026-09-11 NAC Breda–Jong FC Utrecht 2:3 (PV 2:1)",
+    "2026-09-07 Jong FC Utrecht–FC Eindhoven 0:0 (PV 0:0)",
+    "2026-08-31 Jong AZ Alkmaar–Jong FC Utrecht 2:1 (PV 1:1)",
+    "2026-08-28 TOP Oss–Jong FC Utrecht 2:1 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-08 VVV-Venlo–RKC Waalwijk 0:3 (PV 0:1)",
+    "2026-12-04 RKC Waalwijk–Jong AZ Alkmaar 4:0 (PV 2:0)",
+    "2026-12-01 RKC Waalwijk–Cambuur 1:2 (PV 1:1)",
+    "2026-11-21 FC Eindhoven–RKC Waalwijk 3:2 (PV 1:1)",
+    "2026-11-14 RKC Waalwijk–FC Den Bosch 4:0 (PV 1:0)",
+    "2026-11-06 TOP Oss–RKC Waalwijk 1:1 (PV 1:0)",
+    "2026-10-30 RKC Waalwijk–Almere City FC 1:2 (PV 0:1)",
+    "2026-10-27 Barendrecht–RKC Waalwijk 1:1 (PV 0:0)",
+    "2026-10-23 De Graafschap–RKC Waalwijk 1:1 (PV 1:0)",
+    "2026-10-18 RKC Waalwijk–FC Volendam 1:1 (PV 0:1)",
+    "2026-10-09 Heracles–RKC Waalwijk 3:0 (PV 0:0)",
+    "2026-10-03 RKC Waalwijk–FC Emmen 1:1 (PV 1:0)",
+    "2026-09-26 Roda JC Kerkrade–RKC Waalwijk 2:0 (PV 1:0)",
+    "2026-09-18 RKC Waalwijk–MVV Maastricht 6:1 (PV 3:0)",
+    "2026-09-11 Jong Ajax–RKC Waalwijk 0:2 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-12-11",
+    "kickoff": "20:00",
+    "league": "Holandija · Eerste Divisie",
+    "home": "Jong FC Utrecht",
+    "away": "RKC Waalwijk",
+    "pairId": "jong-utrecht__rkc-waalwijk",
+    "venue": "Sportcomplex Zoudenbalch",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Preokreti 1/2 u zadnjih 10: Jong FC Utrecht 3, RKC Waalwijk 0",
+      "src": [
+       "https://www.fotmob.com/matches/rkc-waalwijk-vs-jong-fc-utrecht/j7i6n3e#5832991"
+      ],
+      "by": "web",
+      "rule": "R3"
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 3,
+      "conf": "V",
+      "note": "Jong FC Utrecht: 4 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/rkc-waalwijk-vs-jong-fc-utrecht/j7i6n3e#5832991"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/rkc-waalwijk-vs-jong-fc-utrecht/j7i6n3e#5832991"
+      ]
+     },
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/rkc-waalwijk-vs-jong-fc-utrecht/j7i6n3e#5832991"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "1/2",
+     "score": 29,
+     "alt": "2/1"
+    },
+    "cand": {
+     "sel": "1/2",
+     "score": 29,
+     "alt": "2/1"
+    },
+    "reasoning": "Jong FC Utrecht, preokreti: Jong PSV–Jong FC Utrecht 3:2 (PV 1:2) 23.11.; protiv Roda JC Kerkrade 1:2 (PV 1:0) 19.10.; De Graafschap–Jong FC Utrecht 2:1 (PV 0:1) 09.10. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/rkc-waalwijk-vs-jong-fc-utrecht/j7i6n3e#5832991"
+    ],
+    "createdAt": "2026-12-10T19:54:41+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5832991
+    },
+    "fixtureId": 5832991
+   }
+  },
+  {
+   "fixtureId": 5862016,
+   "docId": "2026-12-11_arka-gdynia_odra-opole",
+   "utc": "2026-12-11T19:30+00:00",
+   "league": "Poljska · I Liga",
+   "stage": "I Liga",
+   "home": "Arka Gdynia",
+   "away": "Odra Opole",
+   "score": 28,
+   "cand": {
+    "sel": "2/1",
+    "score": 28,
+    "alt": "1/2"
+   },
+   "htftTip": {
+    "sel": "2/1",
+    "score": 28,
+    "alt": "1/2"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-07-24 Odra Opole–Arka Gdynia 0:1 (PV 0:1)",
+    "2025-04-19 Arka Gdynia–Odra Opole 1:0 (PV 1:0)",
+    "2024-10-06 Odra Opole–Arka Gdynia 0:6 (PV 0:3)",
+    "2024-05-30 Arka Gdynia–Odra Opole 4:2 (PV 2:1)",
+    "2024-03-17 Arka Gdynia–Odra Opole 2:2 (PV 1:1)",
+    "2023-09-02 Odra Opole–Arka Gdynia 1:0 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-04 Stal Mielec–Arka Gdynia 2:2 (PV 1:1)",
+    "2026-11-28 Arka Gdynia–Ruch Chorzów 2:1 (PV 2:1)",
+    "2026-11-21 Pogoń Grodzisk Mazowiecki–Arka Gdynia 2:3 (PV 0:1)",
+    "2026-11-07 Arka Gdynia–TS Podbeskidzie Bielsko-Biała 3:1 (PV 0:1)",
+    "2026-11-03 Chrobry Głogów–Arka Gdynia 0:0 (PV 0:0)",
+    "2026-10-29 Arka Gdynia–Stal Rzeszów 1:2 (PV 1:0)",
+    "2026-10-24 Arka Gdynia–Termalica Nieciecza 3:1 (PV 3:0)",
+    "2026-10-18 Lechia Gdańsk–Arka Gdynia 2:1 (PV 1:0)",
+    "2026-10-10 Arka Gdynia–Polonia Warszawa 1:2 (PV 1:1)",
+    "2026-09-20 Pogoń Siedlce–Arka Gdynia 2:1 (PV 1:1)",
+    "2026-09-12 Warta Poznań–Arka Gdynia 3:0 (PV 1:0)",
+    "2026-09-06 Arka Gdynia–ŁKS Łódź 1:1 (PV 0:0)",
+    "2026-08-30 Arka Gdynia–Polonia Bytom 1:1 (PV 1:0)",
+    "2026-08-23 Miedź Legnica–Arka Gdynia 2:0 (PV 1:0)",
+    "2026-08-17 Arka Gdynia–Puszcza Niepołomice 3:0 (PV 3:0)"
+   ],
+   "awayLast": [
+    "2026-12-05 Pogoń Grodzisk Mazowiecki–Odra Opole 1:2 (PV 1:0)",
+    "2026-12-02 Odra Opole–Ruch Chorzów 1:1 (PV 0:1)",
+    "2026-11-28 Odra Opole–Polonia Warszawa 1:3 (PV 1:2)",
+    "2026-11-22 Lechia Gdańsk–Odra Opole 2:1 (PV 1:1)",
+    "2026-11-06 Odra Opole–Skierniewice 3:5 (PV 1:0)",
+    "2026-11-02 Polonia Bytom–Odra Opole 3:0 (PV 0:0)",
+    "2026-10-29 Odra Opole–Śląsk Wrocław 1:1 (PV 0:0)",
+    "2026-10-25 Odra Opole–Pogoń Siedlce 0:1 (PV 0:0)",
+    "2026-10-16 Ruch Chorzów–Odra Opole 3:0 (PV 1:0)",
+    "2026-10-11 Odra Opole–Miedź Legnica 1:0 (PV 0:0)",
+    "2026-09-19 Termalica Nieciecza–Odra Opole 1:0 (PV 1:0)",
+    "2026-09-13 Odra Opole–Stal Rzeszów 0:1 (PV 0:1)",
+    "2026-09-05 Stal Mielec–Odra Opole 1:1 (PV 0:1)",
+    "2026-08-28 Odra Opole–ŁKS Łódź 0:0 (PV 0:0)",
+    "2026-08-22 TS Podbeskidzie Bielsko-Biała–Odra Opole 1:1 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-11",
+    "kickoff": "20:30",
+    "league": "Poljska · I Liga",
+    "home": "Arka Gdynia",
+    "away": "Odra Opole",
+    "pairId": "arka-gdynia__odra-opole",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Arka Gdynia: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/odra-opole-vs-arka-gdynia/27ru97#5862016"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Odra Opole: 2 preokreta u zadnjih 15, 2 u zadnjih 5, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/odra-opole-vs-arka-gdynia/27ru97#5862016"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Odra Opole preokret u zadnjem meču, Arka Gdynia 2× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/odra-opole-vs-arka-gdynia/27ru97#5862016"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/1",
+     "score": 28,
+     "alt": "1/2"
+    },
+    "cand": {
+     "sel": "2/1",
+     "score": 28,
+     "alt": "1/2"
+    },
+    "reasoning": "Arka Gdynia, preokreti: protiv TS Podbeskidzie Bielsko-Biała 3:1 (PV 0:1) 07.11.; protiv Stal Rzeszów 1:2 (PV 1:0) 29.10. Odra Opole, preokreti: Pogoń Grodzisk Mazowiecki–Odra Opole 1:2 (PV 1:0) 05.12.; protiv Skierniewice 3:5 (PV 1:0) 06.11.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/odra-opole-vs-arka-gdynia/27ru97#5862016"
+    ],
+    "createdAt": "2026-12-10T19:54:41+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5862016
+    },
+    "fixtureId": 5862016
+   }
+  },
+  {
+   "fixtureId": 5832988,
+   "docId": "2026-12-11_heracles_volendam",
+   "utc": "2026-12-11T19:00+00:00",
+   "league": "Holandija · Eerste Divisie",
+   "stage": "Eerste Divisie",
+   "home": "Heracles",
+   "away": "FC Volendam",
+   "score": 13,
+   "cand": {
+    "sel": "2/1",
+    "score": 13,
+    "alt": "1/2"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     },
+     "a": {
+      "home5": 2,
+      "away5": 0,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-04-26 Heracles–FC Volendam 0:2 (PV 0:0)",
+    "2025-10-25 FC Volendam–Heracles 3:0 (PV 1:0)",
+    "2024-01-20 Heracles–FC Volendam 1:1 (PV 0:1)",
+    "2023-09-23 FC Volendam–Heracles 2:2 (PV 0:0)",
+    "2023-08-05 Heracles–FC Volendam 1:3 (PV 1:2)",
+    "2019-07-20 FC Volendam–Heracles 2:1 (PV 1:0)"
+   ],
+   "homeLast": [
+    "2026-12-06 Heracles–FC Emmen 7:0 (PV 4:0)",
+    "2026-11-27 Jong Ajax–Heracles 4:4 (PV 1:3)",
+    "2026-11-20 Heracles–Jong PSV 2:1 (PV 1:0)",
+    "2026-11-14 FC Dordrecht–Heracles 1:2 (PV 0:1)",
+    "2026-11-06 Heracles–Roda JC Kerkrade 5:1 (PV 3:1)",
+    "2026-11-02 Heracles–TOP Oss 2:0 (PV 1:0)",
+    "2026-10-29 De Treffers–Heracles 1:0 (PV 0:0)",
+    "2026-10-23 NAC Breda–Heracles 1:1 (PV 1:1)",
+    "2026-10-18 MVV Maastricht–Heracles 1:5 (PV 1:2)",
+    "2026-10-09 Heracles–RKC Waalwijk 3:0 (PV 0:0)",
+    "2026-10-02 Helmond Sport–Heracles 2:2 (PV 1:2)",
+    "2026-09-26 Heracles–Vitesse 2:0 (PV 2:0)",
+    "2026-09-18 Almere City FC–Heracles 1:0 (PV 0:0)",
+    "2026-09-11 Heracles–Jong AZ Alkmaar 3:2 (PV 1:2)",
+    "2026-09-04 Heracles–De Graafschap 5:0 (PV 2:0)"
+   ],
+   "awayLast": [
+    "2026-12-06 NAC Breda–FC Volendam 0:1 (PV 0:0)",
+    "2026-11-20 FC Volendam–Jong Ajax 1:2 (PV 1:0)",
+    "2026-11-14 Roda JC Kerkrade–FC Volendam 3:1 (PV 1:1)",
+    "2026-11-06 Helmond Sport–FC Volendam 2:3 (PV 0:1)",
+    "2026-10-30 FC Volendam–De Graafschap 1:2 (PV 1:0)",
+    "2026-10-27 FC Eindhoven–FC Volendam 5:3 (PV 2:2)",
+    "2026-10-23 FC Volendam–Jong FC Utrecht 6:2 (PV 3:1)",
+    "2026-10-18 RKC Waalwijk–FC Volendam 1:1 (PV 0:1)",
+    "2026-10-09 FC Volendam–Vitesse 2:0 (PV 1:0)",
+    "2026-10-03 Almere City FC–FC Volendam 1:0 (PV 1:0)",
+    "2026-09-26 FC Volendam–VVV-Venlo 3:2 (PV 3:1)",
+    "2026-09-18 Jong AZ Alkmaar–FC Volendam 4:1 (PV 2:0)",
+    "2026-09-13 FC Volendam–FC Den Bosch 2:0 (PV 0:0)",
+    "2026-09-04 FC Emmen–FC Volendam 5:3 (PV 1:0)",
+    "2026-08-28 FC Volendam–FC Dordrecht 6:1 (PV 3:1)"
+   ],
+   "doc": {
+    "date": "2026-12-11",
+    "kickoff": "20:00",
+    "league": "Holandija · Eerste Divisie",
+    "home": "Heracles",
+    "away": "FC Volendam",
+    "pairId": "heracles__volendam",
+    "venue": "Asito Stadion",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "FC Volendam: 2 preokreta u zadnjih 15, 2 u zadnjih 5",
+      "src": [
+       "https://www.fotmob.com/matches/fc-volendam-vs-heracles/27zy3n#5832988"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 13,
+     "alt": "1/2"
+    },
+    "reasoning": "FC Volendam, preokreti: protiv Jong Ajax 1:2 (PV 1:0) 20.11.; protiv De Graafschap 1:2 (PV 1:0) 30.10. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/fc-volendam-vs-heracles/27zy3n#5832988"
+    ],
+    "createdAt": "2026-12-10T19:54:41+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5832988
+    },
+    "fixtureId": 5832988
    }
   },
   {
@@ -851,7 +2122,7 @@
     "sources": [
      "https://www.fotmob.com/matches/perth-glory-vs-melbourne-city-fc/aa0xuz6#1000017592"
     ],
-    "createdAt": "2026-12-10T18:58:35+00:00",
+    "createdAt": "2026-12-10T19:54:41+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -996,13 +2267,165 @@
     "sources": [
      "https://www.fotmob.com/matches/cetatea-suceava-vs-cs-dinamo-bucuresti/oww2sy3x#5976996"
     ],
-    "createdAt": "2026-12-10T18:58:35+00:00",
+    "createdAt": "2026-12-10T19:54:41+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 5976996
     },
     "fixtureId": 5976996
+   }
+  },
+  {
+   "fixtureId": 5804633,
+   "docId": "2026-12-11_stade-lausanne-ouchy_aarau",
+   "utc": "2026-12-11T19:15+00:00",
+   "league": "Švicarska · Challenge League",
+   "stage": "Challenge League",
+   "home": "FC Stade Lausanne-Ouchy",
+   "away": "Aarau",
+   "score": 11,
+   "cand": {
+    "sel": "2/1",
+    "score": 11,
+    "alt": "1/2"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 2
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-08-01 Aarau–FC Stade Lausanne-Ouchy 1:1 (PV 1:0)",
+    "2026-04-22 Aarau–FC Stade Lausanne-Ouchy 3:0 (PV 0:0)",
+    "2026-02-13 FC Stade Lausanne-Ouchy–Aarau 4:2 (PV 3:2)",
+    "2025-10-17 FC Stade Lausanne-Ouchy–Aarau 1:2 (PV 1:1)",
+    "2025-08-25 Aarau–FC Stade Lausanne-Ouchy 3:0 (PV 1:0)",
+    "2025-04-04 Aarau–FC Stade Lausanne-Ouchy 2:2 (PV 0:2)"
+   ],
+   "homeLast": [
+    "2026-12-05 FC Stade Lausanne-Ouchy–Winterthur 0:2 (PV 0:0)",
+    "2026-12-02 FC Stade Lausanne-Ouchy–Sion 3:2 (PV 2:1)",
+    "2026-11-27 Etoile Carouge–FC Stade Lausanne-Ouchy 0:2 (PV 0:2)",
+    "2026-11-20 FC Stade Lausanne-Ouchy–Kriens 3:1 (PV 1:1)",
+    "2026-11-06 Stade Nyonnais–FC Stade Lausanne-Ouchy 1:5 (PV 0:2)",
+    "2026-10-30 FC Stade Lausanne-Ouchy–Yverdon 3:2 (PV 0:2)",
+    "2026-10-23 FC Stade Lausanne-Ouchy–Xamax 0:0 (PV 0:0)",
+    "2026-10-16 FC Stade Lausanne-Ouchy–Etoile Carouge 3:0 (PV 3:0)",
+    "2026-10-09 FC Rapperswil-Jona–FC Stade Lausanne-Ouchy 0:3 (PV 0:1)",
+    "2026-09-20 Yverdon–FC Stade Lausanne-Ouchy 0:0 (PV 0:0)",
+    "2026-09-11 FC Stade Lausanne-Ouchy–Wil 4:0 (PV 2:0)",
+    "2026-09-04 Kriens–FC Stade Lausanne-Ouchy 0:2 (PV 0:2)",
+    "2026-09-01 FC Stade Lausanne-Ouchy–Etoile Carouge 3:0 (PV 1:0)",
+    "2026-08-28 Winterthur–FC Stade Lausanne-Ouchy 1:1 (PV 0:1)",
+    "2026-08-21 Xamax–FC Stade Lausanne-Ouchy 1:2 (PV 0:2)"
+   ],
+   "awayLast": [
+    "2026-12-05 Aarau–Yverdon 0:1 (PV 0:1)",
+    "2026-12-01 SC Brühl–Aarau 1:0 (PV 1:0)",
+    "2026-11-27 Kriens–Aarau 0:2 (PV 0:0)",
+    "2026-11-20 FC Rapperswil-Jona–Aarau 2:1 (PV 1:0)",
+    "2026-11-06 Aarau–Wil 0:3 (PV 0:1)",
+    "2026-10-30 Xamax–Aarau 1:3 (PV 1:0)",
+    "2026-10-24 Aarau–Etoile Carouge 1:2 (PV 1:0)",
+    "2026-10-18 Aarau–FC Zürich 2:0 (PV 0:0)",
+    "2026-10-09 Stade Nyonnais–Aarau 2:1 (PV 0:0)",
+    "2026-09-18 Winterthur–Aarau 2:1 (PV 1:1)",
+    "2026-09-12 Aarau–Kriens 2:2 (PV 1:2)",
+    "2026-09-04 Aarau–FC Rapperswil-Jona 3:2 (PV 0:1)",
+    "2026-08-31 Wil–Aarau 2:2 (PV 0:2)",
+    "2026-08-28 Aarau–Xamax 2:1 (PV 0:0)",
+    "2026-08-23 Yverdon–Aarau 2:1 (PV 2:0)"
+   ],
+   "doc": {
+    "date": "2026-12-11",
+    "kickoff": "20:15",
+    "league": "Švicarska · Challenge League",
+    "home": "FC Stade Lausanne-Ouchy",
+    "away": "Aarau",
+    "pairId": "aarau__stade-lausanne-ouchy",
+    "venue": "Stade Olympique de la Pontaise",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Aarau: 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/aarau-vs-fc-stade-lausanne-ouchy/kkkmvyi#5804633"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 11,
+     "alt": "1/2"
+    },
+    "reasoning": "Aarau, preokreti: Xamax–Aarau 1:3 (PV 1:0) 30.10.; protiv Etoile Carouge 1:2 (PV 1:0) 24.10.; protiv FC Rapperswil-Jona 3:2 (PV 0:1) 04.09.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/aarau-vs-fc-stade-lausanne-ouchy/kkkmvyi#5804633"
+    ],
+    "createdAt": "2026-12-10T19:54:41+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5804633
+    },
+    "fixtureId": 5804633
    }
   },
   {
@@ -1143,13 +2566,172 @@
     "sources": [
      "https://www.fotmob.com/matches/borussia-dortmund-ii-vs-bergisch-gladbach/2ghafgt#5911290"
     ],
-    "createdAt": "2026-12-10T18:58:35+00:00",
+    "createdAt": "2026-12-10T19:54:41+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 5911290
     },
     "fixtureId": 5911290
+   }
+  },
+  {
+   "fixtureId": 5832992,
+   "docId": "2026-12-11_top-oss_eindhoven",
+   "utc": "2026-12-11T19:00+00:00",
+   "league": "Holandija · Eerste Divisie",
+   "stage": "Eerste Divisie",
+   "home": "TOP Oss",
+   "away": "FC Eindhoven",
+   "score": 8,
+   "cand": {
+    "sel": "2/1",
+    "score": 8
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-03-20 TOP Oss–FC Eindhoven 2:1 (PV 0:1)",
+    "2025-09-19 FC Eindhoven–TOP Oss 3:4 (PV 2:2)",
+    "2025-02-07 FC Eindhoven–TOP Oss 3:0 (PV 2:0)",
+    "2024-09-22 TOP Oss–FC Eindhoven 0:4 (PV 0:1)",
+    "2024-04-05 TOP Oss–FC Eindhoven 2:1 (PV 0:1)",
+    "2023-11-27 FC Eindhoven–TOP Oss 0:0 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-07 Jong AZ Alkmaar–TOP Oss 1:0 (PV 0:0)",
+    "2026-12-04 TOP Oss–Almere City FC 2:0 (PV 1:0)",
+    "2026-12-01 Go Ahead Eagles–TOP Oss 3:0 (PV 1:0)",
+    "2026-11-20 TOP Oss–Roda JC Kerkrade 1:0 (PV 1:0)",
+    "2026-11-14 De Graafschap–TOP Oss 1:2 (PV 0:1)",
+    "2026-11-06 TOP Oss–RKC Waalwijk 1:1 (PV 1:0)",
+    "2026-11-02 Heracles–TOP Oss 2:0 (PV 1:0)",
+    "2026-10-28 PEC Zwolle–TOP Oss 1:2 (PV 1:1)",
+    "2026-10-23 TOP Oss–Jong Ajax 3:3 (PV 0:2)",
+    "2026-10-16 FC Den Bosch–TOP Oss 2:1 (PV 2:0)",
+    "2026-10-09 TOP Oss–Helmond Sport 3:1 (PV 2:1)",
+    "2026-10-03 TOP Oss–MVV Maastricht 4:1 (PV 1:1)",
+    "2026-09-26 FC Emmen–TOP Oss 1:0 (PV 1:0)",
+    "2026-09-18 TOP Oss–FC Dordrecht 3:0 (PV 2:0)",
+    "2026-09-11 VVV-Venlo–TOP Oss 3:1 (PV 2:1)"
+   ],
+   "awayLast": [
+    "2026-12-06 FC Eindhoven–Roda JC Kerkrade 1:0 (PV 0:0)",
+    "2026-12-02 FC Eindhoven–Quick Boys 2:0 (PV 0:0)",
+    "2026-11-21 FC Eindhoven–RKC Waalwijk 3:2 (PV 1:1)",
+    "2026-11-14 VVV-Venlo–FC Eindhoven 1:2 (PV 0:1)",
+    "2026-11-06 FC Eindhoven–Jong Ajax 0:3 (PV 0:1)",
+    "2026-10-30 Helmond Sport–FC Eindhoven 3:2 (PV 0:2)",
+    "2026-10-27 FC Eindhoven–FC Volendam 5:3 (PV 2:2)",
+    "2026-10-23 FC Eindhoven–Jong PSV 1:2 (PV 1:1)",
+    "2026-10-16 FC Eindhoven–Vitesse 0:1 (PV 0:1)",
+    "2026-10-09 Almere City FC–FC Eindhoven 3:0 (PV 2:0)",
+    "2026-10-03 FC Eindhoven–De Graafschap 2:2 (PV 1:0)",
+    "2026-09-26 NAC Breda–FC Eindhoven 4:2 (PV 1:0)",
+    "2026-09-18 FC Eindhoven–FC Emmen 3:1 (PV 1:0)",
+    "2026-09-11 FC Eindhoven–FC Dordrecht 2:1 (PV 1:1)",
+    "2026-09-07 Jong FC Utrecht–FC Eindhoven 0:0 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-12-11",
+    "kickoff": "20:00",
+    "league": "Holandija · Eerste Divisie",
+    "home": "TOP Oss",
+    "away": "FC Eindhoven",
+    "pairId": "eindhoven__top-oss",
+    "venue": "Frans Heesen Stadion",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Zadnji međusobni 2/1 (20.03.2026); u zadnjih 10: FC Eindhoven 1×",
+      "src": [
+       "https://www.fotmob.com/matches/fc-eindhoven-vs-top-oss/1o0bto#5832992"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/fc-eindhoven-vs-top-oss/1o0bto#5832992"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 8
+    },
+    "reasoning": "FC Eindhoven: ispušteno vodstvo s PV (5 u gostima) – Helmond Sport–FC Eindhoven 3:2 (PV 0:2) 30.10. Međusobni 20.03.2026 kod domaćina: TOP Oss–FC Eindhoven 2:1 (PV 0:1).",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/fc-eindhoven-vs-top-oss/1o0bto#5832992"
+    ],
+    "createdAt": "2026-12-10T19:54:41+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5832992
+    },
+    "fixtureId": 5832992
    }
   },
   {
@@ -1293,13 +2875,485 @@
     "sources": [
      "https://www.fotmob.com/matches/ts-podbeskidzie-bielsko-biaa-vs-miedz-legnica/24zodl#5862020"
     ],
-    "createdAt": "2026-12-10T18:58:35+00:00",
+    "createdAt": "2026-12-10T19:54:41+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 5862020
     },
     "fixtureId": 5862020
+   }
+  },
+  {
+   "fixtureId": 5832986,
+   "docId": "2026-12-11_de-graafschap_dordrecht",
+   "utc": "2026-12-11T19:00+00:00",
+   "league": "Holandija · Eerste Divisie",
+   "stage": "Eerste Divisie",
+   "home": "De Graafschap",
+   "away": "FC Dordrecht",
+   "score": 6,
+   "cand": {
+    "sel": "2/1",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-03-14 De Graafschap–FC Dordrecht 2:1 (PV 1:0)",
+    "2025-09-26 FC Dordrecht–De Graafschap 1:1 (PV 0:1)",
+    "2025-05-17 FC Dordrecht–De Graafschap 2:0 (PV 0:0)",
+    "2025-05-13 De Graafschap–FC Dordrecht 0:0 (PV 0:0)",
+    "2025-01-31 FC Dordrecht–De Graafschap 1:1 (PV 1:1)",
+    "2024-11-01 De Graafschap–FC Dordrecht 4:1 (PV 2:1)"
+   ],
+   "homeLast": [
+    "2026-12-07 Jong PSV–De Graafschap 3:1 (PV 1:0)",
+    "2026-11-29 Roda JC Kerkrade–De Graafschap 1:2 (PV 0:1)",
+    "2026-11-23 Vitesse–De Graafschap 0:1 (PV 0:0)",
+    "2026-11-20 De Graafschap–MVV Maastricht 3:0 (PV 0:0)",
+    "2026-11-14 De Graafschap–TOP Oss 1:2 (PV 0:1)",
+    "2026-10-30 FC Volendam–De Graafschap 1:2 (PV 1:0)",
+    "2026-10-27 Roda JC Kerkrade–De Graafschap 1:0 (PV 0:0)",
+    "2026-10-23 De Graafschap–RKC Waalwijk 1:1 (PV 1:0)",
+    "2026-10-19 Jong Ajax–De Graafschap 2:1 (PV 1:1)",
+    "2026-10-09 De Graafschap–Jong FC Utrecht 2:1 (PV 0:1)",
+    "2026-10-03 FC Eindhoven–De Graafschap 2:2 (PV 1:0)",
+    "2026-09-27 De Graafschap–FC Den Bosch 1:0 (PV 1:0)",
+    "2026-09-20 De Graafschap–NAC Breda 1:2 (PV 1:2)",
+    "2026-09-11 FC Emmen–De Graafschap 1:2 (PV 1:1)",
+    "2026-09-04 Heracles–De Graafschap 5:0 (PV 2:0)"
+   ],
+   "awayLast": [
+    "2026-12-07 FC Dordrecht–Vitesse 2:1 (PV 1:0)",
+    "2026-12-04 MVV Maastricht–FC Dordrecht 0:2 (PV 0:2)",
+    "2026-11-20 Helmond Sport–FC Dordrecht 5:1 (PV 3:0)",
+    "2026-11-14 FC Dordrecht–Heracles 1:2 (PV 0:1)",
+    "2026-11-06 FC Dordrecht–NAC Breda 0:0 (PV 0:0)",
+    "2026-11-02 Jong FC Utrecht–FC Dordrecht 3:2 (PV 3:1)",
+    "2026-10-28 Genemuiden–FC Dordrecht 3:2 (PV 1:1)",
+    "2026-10-24 FC Dordrecht–VVV-Venlo 2:4 (PV 0:3)",
+    "2026-10-19 Jong PSV–FC Dordrecht 0:1 (PV 0:1)",
+    "2026-10-09 FC Dordrecht–FC Emmen 0:3 (PV 0:2)",
+    "2026-10-03 FC Den Bosch–FC Dordrecht 1:1 (PV 0:0)",
+    "2026-09-25 FC Dordrecht–Almere City FC 3:2 (PV 1:1)",
+    "2026-09-18 TOP Oss–FC Dordrecht 3:0 (PV 2:0)",
+    "2026-09-11 FC Eindhoven–FC Dordrecht 2:1 (PV 1:1)",
+    "2026-09-05 FC Dordrecht–Jong AZ Alkmaar 3:6 (PV 2:3)"
+   ],
+   "doc": {
+    "date": "2026-12-11",
+    "kickoff": "20:00",
+    "league": "Holandija · Eerste Divisie",
+    "home": "De Graafschap",
+    "away": "FC Dordrecht",
+    "pairId": "de-graafschap__dordrecht",
+    "venue": "Stadion De Vijverberg",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "De Graafschap: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/fc-dordrecht-vs-de-graafschap/1wecmd#5832986"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/fc-dordrecht-vs-de-graafschap/1wecmd#5832986"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 6
+    },
+    "reasoning": "De Graafschap, preokreti: FC Volendam–De Graafschap 1:2 (PV 1:0) 30.10.; protiv Jong FC Utrecht 2:1 (PV 0:1) 09.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/fc-dordrecht-vs-de-graafschap/1wecmd#5832986"
+    ],
+    "createdAt": "2026-12-10T19:54:41+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5832986
+    },
+    "fixtureId": 5832986
+   }
+  },
+  {
+   "fixtureId": 5832993,
+   "docId": "2026-12-11_roda-jc-kerkrade_den-bosch",
+   "utc": "2026-12-11T19:00+00:00",
+   "league": "Holandija · Eerste Divisie",
+   "stage": "Eerste Divisie",
+   "home": "Roda JC Kerkrade",
+   "away": "FC Den Bosch",
+   "score": 6,
+   "cand": {
+    "sel": "2/1",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-02-27 FC Den Bosch–Roda JC Kerkrade 2:2 (PV 2:0)",
+    "2025-10-17 Roda JC Kerkrade–FC Den Bosch 6:0 (PV 4:0)",
+    "2025-02-21 Roda JC Kerkrade–FC Den Bosch 0:0 (PV 0:0)",
+    "2024-11-02 FC Den Bosch–Roda JC Kerkrade 1:1 (PV 0:0)",
+    "2024-01-19 FC Den Bosch–Roda JC Kerkrade 0:0 (PV 0:0)",
+    "2023-09-22 Roda JC Kerkrade–FC Den Bosch 4:1 (PV 1:0)"
+   ],
+   "homeLast": [
+    "2026-12-06 FC Eindhoven–Roda JC Kerkrade 1:0 (PV 0:0)",
+    "2026-12-03 Roda JC Kerkrade–RKAV Volendam 2:2 (PV 1:1)",
+    "2026-11-29 Roda JC Kerkrade–De Graafschap 1:2 (PV 0:1)",
+    "2026-11-20 TOP Oss–Roda JC Kerkrade 1:0 (PV 1:0)",
+    "2026-11-14 Roda JC Kerkrade–FC Volendam 3:1 (PV 1:1)",
+    "2026-11-06 Heracles–Roda JC Kerkrade 5:1 (PV 3:1)",
+    "2026-10-30 Roda JC Kerkrade–Jong AZ Alkmaar 2:1 (PV 1:0)",
+    "2026-10-27 Roda JC Kerkrade–De Graafschap 1:0 (PV 0:0)",
+    "2026-10-23 Almere City FC–Roda JC Kerkrade 2:3 (PV 1:0)",
+    "2026-10-19 Jong FC Utrecht–Roda JC Kerkrade 1:2 (PV 1:0)",
+    "2026-10-09 Roda JC Kerkrade–Jong PSV 1:1 (PV 0:0)",
+    "2026-10-04 VVV-Venlo–Roda JC Kerkrade 2:0 (PV 0:0)",
+    "2026-09-26 Roda JC Kerkrade–RKC Waalwijk 2:0 (PV 1:0)",
+    "2026-09-18 Jong Ajax–Roda JC Kerkrade 0:0 (PV 0:0)",
+    "2026-09-12 Roda JC Kerkrade–Vitesse 1:0 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-06 FC Den Bosch–Jong Ajax 2:2 (PV 0:1)",
+    "2026-12-03 Ajax–FC Den Bosch 5:2 (PV 3:1)",
+    "2026-11-27 NAC Breda–FC Den Bosch 6:2 (PV 3:1)",
+    "2026-11-20 FC Den Bosch–VVV-Venlo 1:0 (PV 1:0)",
+    "2026-11-14 RKC Waalwijk–FC Den Bosch 4:0 (PV 1:0)",
+    "2026-11-07 FC Den Bosch–Jong FC Utrecht 1:1 (PV 0:0)",
+    "2026-11-01 FC Emmen–FC Den Bosch 0:5 (PV 0:2)",
+    "2026-10-27 Rijnsburgse Boys–FC Den Bosch 3:5 (PV 1:1)",
+    "2026-10-23 FC Den Bosch–MVV Maastricht 2:2 (PV 1:0)",
+    "2026-10-16 FC Den Bosch–TOP Oss 2:1 (PV 2:0)",
+    "2026-10-09 Jong AZ Alkmaar–FC Den Bosch 0:1 (PV 0:1)",
+    "2026-10-03 FC Den Bosch–FC Dordrecht 1:1 (PV 0:0)",
+    "2026-09-27 De Graafschap–FC Den Bosch 1:0 (PV 1:0)",
+    "2026-09-18 FC Den Bosch–Helmond Sport 2:1 (PV 2:1)",
+    "2026-09-13 FC Volendam–FC Den Bosch 2:0 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-12-11",
+    "kickoff": "20:00",
+    "league": "Holandija · Eerste Divisie",
+    "home": "Roda JC Kerkrade",
+    "away": "FC Den Bosch",
+    "pairId": "den-bosch__roda-jc-kerkrade",
+    "venue": "Parkstad Limburg Stadion",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Roda JC Kerkrade: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/roda-jc-kerkrade-vs-fc-den-bosch/36tcag#5832993"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/roda-jc-kerkrade-vs-fc-den-bosch/36tcag#5832993"
+      ]
+     },
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/roda-jc-kerkrade-vs-fc-den-bosch/36tcag#5832993"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 6
+    },
+    "reasoning": "Roda JC Kerkrade, preokreti: Almere City FC–Roda JC Kerkrade 2:3 (PV 1:0) 23.10.; Jong FC Utrecht–Roda JC Kerkrade 1:2 (PV 1:0) 19.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/roda-jc-kerkrade-vs-fc-den-bosch/36tcag#5832993"
+    ],
+    "createdAt": "2026-12-10T19:54:41+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5832993
+    },
+    "fixtureId": 5832993
+   }
+  },
+  {
+   "fixtureId": 5991558,
+   "docId": "2026-12-11_crotone_scafatese",
+   "utc": "2026-12-11T19:30+00:00",
+   "league": "Italija · Serie C",
+   "stage": "Serie C",
+   "home": "Crotone",
+   "away": "Scafatese",
+   "score": 6,
+   "cand": {
+    "sel": "1/2",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 0
+    }
+   },
+   "h2h": [],
+   "homeLast": [
+    "2026-12-05 Team Altamura–Crotone 1:0 (PV 0:0)",
+    "2026-11-29 Crotone–AZ Picerno 2:2 (PV 2:1)",
+    "2026-11-21 Crotone–Cosenza 0:1 (PV 0:1)",
+    "2026-11-15 Cavese–Crotone 1:0 (PV 0:0)",
+    "2026-11-07 Crotone–Giugliano 0:1 (PV 0:1)",
+    "2026-11-01 Potenza–Crotone 4:2 (PV 0:2)",
+    "2026-10-26 Crotone–Casarano 0:1 (PV 0:0)",
+    "2026-10-18 Bari–Crotone 0:0 (PV 0:0)",
+    "2026-10-10 Crotone–Audace Cerignola 2:3 (PV 1:3)",
+    "2026-10-03 Catania–Crotone 2:1 (PV 0:1)",
+    "2026-09-26 Crotone–Salernitana 2:1 (PV 2:1)",
+    "2026-09-20 Monopoli–Crotone 2:2 (PV 1:2)",
+    "2026-09-15 Crotone–Inter U23 0:2 (PV 0:0)",
+    "2026-09-12 Savoia–Crotone 1:1 (PV 1:0)",
+    "2026-09-05 Crotone–Barletta 2:2 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-12-06 Scafatese–Casarano 0:1 (PV 0:0)",
+    "2026-11-27 Cavese–Scafatese 3:3 (PV 1:1)",
+    "2026-11-22 Scafatese–Foggia 2:1 (PV 1:0)",
+    "2026-11-15 Potenza–Scafatese 4:0 (PV 1:0)",
+    "2026-11-07 Scafatese–Audace Cerignola 4:1 (PV 2:0)",
+    "2026-10-31 Bari–Scafatese 1:1 (PV 1:1)",
+    "2026-10-27 Inter U23–Scafatese 2:1 (PV 1:1)",
+    "2026-10-24 Scafatese–Barletta 1:0 (PV 1:0)",
+    "2026-10-17 Salernitana–Scafatese 2:2 (PV 0:1)",
+    "2026-10-11 Scafatese–Sorrento 3:2 (PV 3:0)",
+    "2026-09-27 Scafatese–Team Altamura 2:0 (PV 1:0)",
+    "2026-09-19 Cosenza–Scafatese 1:1 (PV 1:0)",
+    "2026-09-15 Scafatese–Monopoli 0:0 (PV 0:0)",
+    "2026-09-12 Catania–Scafatese 1:2 (PV 0:1)",
+    "2026-09-06 Casertana–Scafatese 2:2 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-11",
+    "kickoff": "20:30",
+    "league": "Italija · Serie C",
+    "home": "Crotone",
+    "away": "Scafatese",
+    "pairId": "crotone__scafatese",
+    "venue": "Stadio Ezio Scida",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Crotone: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/crotone-vs-scafatese/94qwl7z#5991558"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 6
+    },
+    "reasoning": "Crotone, preokreti: Potenza–Crotone 4:2 (PV 0:2) 01.11.; Catania–Crotone 2:1 (PV 0:1) 03.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/crotone-vs-scafatese/94qwl7z#5991558"
+    ],
+    "createdAt": "2026-12-10T19:54:41+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5991558
+    },
+    "fixtureId": 5991558
    }
   }
  ]
