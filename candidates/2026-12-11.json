@@ -1,17 +1,17 @@
 {
  "date": "2026-12-11",
- "generatedAt": "2026-12-11T20:11:59+00:00",
+ "generatedAt": "2026-12-11T21:06:06+00:00",
  "window": [
-  "2026-12-11T20:11+00:00",
-  "2026-12-12T20:11+00:00"
+  "2026-12-11T21:06+00:00",
+  "2026-12-12T21:06+00:00"
  ],
  "rules": {
-  "n": 5533,
+  "n": 5542,
   "base": {
    "1/2": 0.0215,
    "2/1": 0.0309
   },
-  "at": "2026-12-11T20:12:08+00:00",
+  "at": "2026-12-11T21:06:10+00:00",
   "rules": [
    {
     "id": "R1",
@@ -21,7 +21,7 @@
     "sel": 6,
     "any": 12,
     "both": false,
-    "base": 0.0298,
+    "base": 0.0297,
     "lift": 1.41,
     "mult": 0.88
    },
@@ -45,9 +45,9 @@
     "sel": 6,
     "any": 7,
     "both": false,
-    "base": 0.0304,
+    "base": 0.0303,
     "lift": 1.42,
-    "mult": 1.04
+    "mult": 1.05
    },
    {
     "id": "R4",
@@ -57,7 +57,7 @@
     "sel": 38,
     "any": 56,
     "both": true,
-    "base": 0.0591,
+    "base": 0.059,
     "lift": 0.96,
     "mult": 0.66
    },
@@ -81,30 +81,30 @@
     "sel": 0,
     "any": 1,
     "both": true,
-    "base": 0.0631,
+    "base": 0.063,
     "lift": 0.29,
     "mult": 0.72
    },
    {
     "id": "R7",
     "name": "Zadnji međusobni preokret + preokret ekipe u zadnjih 10",
-    "n": 64,
+    "n": 65,
     "hits": 4,
     "sel": 4,
     "any": 5,
     "both": false,
     "base": 0.0305,
-    "lift": 2.05,
-    "mult": 1.12
+    "lift": 2.02,
+    "mult": 1.11
    }
   ]
  },
  "leagues": 93,
- "fixturesSeen": 224,
+ "fixturesSeen": 222,
  "analysed": 200,
  "upsetStats": {
-  "n": 165,
-  "won": 29,
+  "n": 167,
+  "won": 30,
   "avgOdds": 4.0
  },
  "k2": [
@@ -186,21 +186,6 @@
    "why": [
     "Waldhof Mannheim dobio zadnja 2 međusobna kod kuće: 1:0 (09.05.2026); 3:1 (02.03.2024)",
     "Jahn Regensburg dobio zadnji kod sebe: 3:0 (14.12.2025), pravo 3 za 3"
-   ]
-  },
-  {
-   "fixtureId": 1000022089,
-   "utc": "2026-12-11T20:30+00:00",
-   "kickoff": "21:30",
-   "date": "2026-12-11",
-   "league": "Ekvador · Serie A",
-   "home": "Mushuc Runa",
-   "away": "Deportivo Cuenca",
-   "pick": "1",
-   "estOdds": 2.2,
-   "both": false,
-   "why": [
-    "Mushuc Runa dobio zadnja 2 međusobna kod kuće: 4:1 (25.04.2026); 3:1 (01.03.2025)"
    ]
   },
   {
@@ -291,6 +276,21 @@
    "both": false,
    "why": [
     "Wehen Wiesbaden dobio zadnja 2 međusobna kod kuće: 2:1 (07.03.2026); 2:0 (01.02.2025)"
+   ]
+  },
+  {
+   "fixtureId": 5838084,
+   "utc": "2026-12-12T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-12",
+   "league": "Engleska · League Two",
+   "home": "Salford",
+   "away": "Colchester",
+   "pick": "1",
+   "estOdds": 1.48,
+   "both": false,
+   "why": [
+    "Salford dobio zadnja 2 međusobna kod kuće: 4:3 (13.12.2025); 4:1 (26.04.2025)"
    ]
   }
  ],
@@ -604,13 +604,6 @@
    "Urartu FC – BKMA",
    6,
    "2/1"
-  ],
-  [
-   "11.12. 21:30",
-   "ECU Serie A",
-   "Mushuc Runa – Deportivo Cuenca",
-   0,
-   ""
   ],
   [
    "12.12. 06:00",
@@ -1341,13 +1334,6 @@
    ""
   ],
   [
-   "11.12. 21:15",
-   "ESP Primera Federacion",
-   "Sant Andreu – Alcorcón",
-   14,
-   "1/2 · 2/1"
-  ],
-  [
    "12.12. 13:00",
    "ESP Primera Federacion",
    "Cartagena – Atlético Madrileño",
@@ -1892,15 +1878,29 @@
    "Macclesfield – Worksop Town",
    32,
    "2/1 · 1/2"
+  ],
+  [
+   "12.12. 13:30",
+   "CYP 2. Division",
+   "Anagennisi Deryneia – Akritas Chlorakas",
+   0,
+   ""
+  ],
+  [
+   "12.12. 13:30",
+   "CYP 2. Division",
+   "ASIL Lysi – AEP Polemidion",
+   0,
+   ""
   ]
  ],
  "withData": 199,
  "candidates": 40,
  "tips": 22,
- "calls": 1680,
- "detailCalls": 1187,
+ "calls": 218,
+ "detailCalls": 214,
  "errors": 0,
- "minutes": 10.3,
+ "minutes": 0.6,
  "notes": [],
  "matches": [
   {
@@ -2122,7 +2122,7 @@
     "sources": [
      "https://www.fotmob.com/matches/gateshead-fc-vs-afc-telford-united/1ajtx3#6672096"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2291,7 +2291,7 @@
     "sources": [
      "https://www.fotmob.com/matches/sturm-graz-ii-vs-austria-salzburg/9xssza1#5875052"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2514,7 +2514,7 @@
     "sources": [
      "https://www.fotmob.com/matches/hornchurch-vs-kidderminster-harriers/1p57tl#6672099"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2686,7 +2686,7 @@
     "sources": [
      "https://www.fotmob.com/matches/fc-ryukyu-vs-nara-club/3vb19h2a#5987300"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2914,7 +2914,7 @@
     "sources": [
      "https://www.fotmob.com/matches/aldershot-town-vs-solihull-moors/6nq5muo#6672083"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3105,7 +3105,7 @@
     "sources": [
      "https://www.fotmob.com/matches/macclesfield-fc-vs-worksop-town/2ttfrd#5907153"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3287,7 +3287,7 @@
     "sources": [
      "https://www.fotmob.com/matches/oita-trinita-vs-tegevajaro-miyazaki/5pbknthu#5836423"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3472,7 +3472,7 @@
     "sources": [
      "https://www.fotmob.com/matches/rfc-seraing-vs-beerschot/3ficyrqc#1000015533"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3670,7 +3670,7 @@
     "sources": [
      "https://www.fotmob.com/matches/boreham-wood-vs-salisbury/7yomybaw#6672086"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3894,7 +3894,7 @@
     "sources": [
      "https://www.fotmob.com/matches/forest-green-rovers-vs-worthing/jlx7on6#6672113"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4074,7 +4074,7 @@
     "sources": [
      "https://www.fotmob.com/matches/lechia-gdansk-vs-pogon-grodzisk-mazowiecki/28xxmadu#5862018"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4264,7 +4264,7 @@
     "sources": [
      "https://www.fotmob.com/matches/southend-united-vs-dartford/6oacal9#6672107"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4460,7 +4460,7 @@
     "sources": [
      "https://www.fotmob.com/matches/boston-united-vs-marine/6oa1bzr#6672087"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4662,7 +4662,7 @@
     "sources": [
      "https://www.fotmob.com/matches/harrogate-town-vs-darlington/29hko6#6672093"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4865,7 +4865,7 @@
     "sources": [
      "https://www.fotmob.com/matches/eastbourne-borough-vs-oxford-city/6iock7v#6672103"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5033,7 +5033,7 @@
     "sources": [
      "https://www.fotmob.com/matches/greenock-morton-vs-raith-rovers/2ybpar#5794382"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5228,7 +5228,7 @@
     "sources": [
      "https://www.fotmob.com/matches/chesterfield-vs-grimsby-town/38lzpu#5838078"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5426,7 +5426,7 @@
     "sources": [
      "https://www.fotmob.com/matches/walton-hersham-vs-truro-city/7peqoq1#6672110"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5599,7 +5599,7 @@
     "sources": [
      "https://www.fotmob.com/matches/charlton-athletic-vs-swansea-city/2tdyps#5836997"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5771,7 +5771,7 @@
     "sources": [
      "https://www.fotmob.com/matches/feirense-vs-uniao-de-leiria/1kzm99#5888138"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5939,7 +5939,7 @@
     "sources": [
      "https://www.fotmob.com/matches/cd-basconia-vs-sd-gernika/x1e2yl5#5884303"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6111,7 +6111,7 @@
     "sources": [
      "https://www.fotmob.com/matches/farnborough-vs-maidstone-united/25122y#5907735"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6275,7 +6275,7 @@
     "sources": [
      "https://www.fotmob.com/matches/fc-liefering-vs-sw-bregenz/1kbviwg#5875049"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6428,7 +6428,7 @@
     "sources": [
      "https://www.fotmob.com/matches/sporting-hasselt-vs-anderlecht-futures/c5w6pot5#1000015534"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6575,7 +6575,7 @@
     "sources": [
      "https://www.fotmob.com/matches/jahn-regensburg-vs-waldhof-mannheim/2jies5#5906011"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6724,7 +6724,7 @@
     "sources": [
      "https://www.fotmob.com/matches/wycombe-wanderers-vs-mansfield-town/2tttyz#5837310"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6873,7 +6873,7 @@
     "sources": [
      "https://www.fotmob.com/matches/bodrum-fk-vs-igdr-fk/o11qqd5u#5908743"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -7061,7 +7061,7 @@
     "sources": [
      "https://www.fotmob.com/matches/eastleigh-vs-bromsgrove-sporting/7xrx5ovm#6672095"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -7252,7 +7252,7 @@
     "sources": [
      "https://www.fotmob.com/matches/yeovil-town-vs-tonbridge-angels/6snjbrp#6672109"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -7414,170 +7414,13 @@
     "sources": [
      "https://www.fotmob.com/matches/forfar-athletic-vs-stranraer/2p82oq#5794777"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 5794777
     },
     "fixtureId": 5794777
-   }
-  },
-  {
-   "fixtureId": 5883776,
-   "docId": "2026-12-11_sant-andreu_alcorcon",
-   "utc": "2026-12-11T20:15+00:00",
-   "league": "Španija · Primera Federacion",
-   "stage": "Primera Federacion",
-   "home": "Sant Andreu",
-   "away": "Alcorcón",
-   "score": 14,
-   "cand": {
-    "sel": "1/2",
-    "score": 14,
-    "alt": "2/1"
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 1,
-      "away5": 0,
-      "last10": 1,
-      "last15": 1
-     },
-     "a": {
-      "home5": 1,
-      "away5": 1,
-      "last10": 2,
-      "last15": 2
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 0
-    }
-   },
-   "h2h": [],
-   "homeLast": [
-    "2026-12-05 Sant Andreu–Algeciras 4:1 (PV 1:1)",
-    "2026-12-02 Sant Andreu–Eibar 3:0 (PV 2:0)",
-    "2026-11-29 Real Murcia–Sant Andreu 0:2 (PV 0:0)",
-    "2026-11-21 Sant Andreu–Atlético Madrileño 1:2 (PV 1:0)",
-    "2026-11-14 CE Europa–Sant Andreu 0:2 (PV 0:0)",
-    "2026-11-07 Cartagena–Sant Andreu 2:2 (PV 1:1)",
-    "2026-10-31 Sant Andreu–CD Teruel 2:0 (PV 0:0)",
-    "2026-10-27 CE Manresa–Sant Andreu 0:0 (PV 0:0)",
-    "2026-10-24 Rayo Majadahonda–Sant Andreu 2:1 (PV 1:0)",
-    "2026-10-18 Sant Andreu–Juventud Torremolinos CF 2:2 (PV 1:0)",
-    "2026-10-12 Hércules–Sant Andreu 1:0 (PV 1:0)",
-    "2026-10-04 Sant Andreu–Antequera 2:2 (PV 0:1)",
-    "2026-09-26 Gimnàstic–Sant Andreu 1:2 (PV 0:0)",
-    "2026-09-23 Sant Andreu–Real Madrid Castilla 1:1 (PV 1:1)",
-    "2026-09-12 UD Ibiza–Sant Andreu 2:0 (PV 1:0)"
-   ],
-   "awayLast": [
-    "2026-12-04 Villarreal B–Alcorcón 0:0 (PV 0:0)",
-    "2026-11-28 Alcorcón–Real Zaragoza 1:1 (PV 1:1)",
-    "2026-11-22 Alcorcón–Algeciras 1:0 (PV 1:0)",
-    "2026-11-15 Real Murcia–Alcorcón 1:2 (PV 1:0)",
-    "2026-11-07 Alcorcón–Real Jaén 4:3 (PV 1:2)",
-    "2026-10-30 Atlético Madrileño–Alcorcón 1:1 (PV 0:0)",
-    "2026-10-25 Alcorcón–UD Ibiza 3:3 (PV 2:1)",
-    "2026-10-16 Alcorcón–SD Huesca 1:1 (PV 0:0)",
-    "2026-10-10 CD Teruel–Alcorcón 1:0 (PV 1:0)",
-    "2026-10-03 Alcorcón–Juventud Torremolinos CF 5:0 (PV 4:0)",
-    "2026-09-27 Real Madrid Castilla–Alcorcón 1:2 (PV 1:2)",
-    "2026-09-20 Alcorcón–Gimnàstic 3:0 (PV 3:0)",
-    "2026-09-12 Antequera–Alcorcón 1:1 (PV 1:0)",
-    "2026-09-06 Alcorcón–CE Europa 0:0 (PV 0:0)",
-    "2026-08-30 CDA Águilas FC–Alcorcón 2:2 (PV 1:0)"
-   ],
-   "doc": {
-    "date": "2026-12-11",
-    "kickoff": "21:15",
-    "league": "Španija · Primera Federacion",
-    "home": "Sant Andreu",
-    "away": "Alcorcón",
-    "pairId": "alcorcon__sant-andreu",
-    "venue": null,
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 1,
-      "conf": "V",
-      "note": "Preokreti 1/2 u zadnjih 10: Sant Andreu 1, Alcorcón 2",
-      "src": [
-       "https://www.fotmob.com/matches/sant-andreu-vs-alcorcon/6mx34tr#5883776"
-      ],
-      "by": "web",
-      "rule": "R3"
-     },
-     {
-      "cat": "K7",
-      "dir": "2/1",
-      "s": 2,
-      "conf": "V",
-      "note": "Alcorcón: 2 preokreta u zadnjih 15, 2 u zadnjih 5",
-      "src": [
-       "https://www.fotmob.com/matches/sant-andreu-vs-alcorcon/6mx34tr#5883776"
-      ],
-      "by": "korisnik",
-      "rule": "R4",
-      "both": true
-     }
-    ],
-    "warnings": [],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "1/2",
-     "score": 14,
-     "alt": "2/1"
-    },
-    "reasoning": "Alcorcón, preokreti: Real Murcia–Alcorcón 1:2 (PV 1:0) 15.11.; protiv Real Jaén 4:3 (PV 1:2) 07.11.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/sant-andreu-vs-alcorcon/6mx34tr#5883776"
-    ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 5883776
-    },
-    "fixtureId": 5883776
    }
   },
   {
@@ -7766,7 +7609,7 @@
     "sources": [
      "https://www.fotmob.com/matches/billericay-vs-slough-town/mi2qf#6672106"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -7936,7 +7779,7 @@
     "sources": [
      "https://www.fotmob.com/matches/cartagena-vs-atletico-madrileno/6nux6k7#5883770"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -8103,7 +7946,7 @@
     "sources": [
      "https://www.fotmob.com/matches/carlisle-united-vs-southport/3ft94i#6672089"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -8277,7 +8120,7 @@
     "sources": [
      "https://www.fotmob.com/matches/barnsley-vs-peterborough-united/2dmy2t#5837313"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -8444,7 +8287,7 @@
     "sources": [
      "https://www.fotmob.com/matches/lusitania-lourosa-vs-tondela/wj1105i#5888140"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -8596,7 +8439,7 @@
     "sources": [
      "https://www.fotmob.com/matches/strongest-vs-guabira/35vzbka#1000025084"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -8748,7 +8591,7 @@
     "sources": [
      "https://www.fotmob.com/matches/sydney-fc-vs-auckland-fc/hf1kp7co#1000017593"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -8895,7 +8738,7 @@
     "sources": [
      "https://www.fotmob.com/matches/wattenscheid-vs-vfb-hilden/1f69gydh#5911295"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -9047,13 +8890,319 @@
     "sources": [
      "https://www.fotmob.com/matches/dumbarton-vs-kelty-hearts/2zib3r1k#5794775"
     ],
-    "createdAt": "2026-12-11T20:11:59+00:00",
+    "createdAt": "2026-12-11T21:06:06+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 5794775
     },
     "fixtureId": 5794775
+   }
+  },
+  {
+   "fixtureId": 5794774,
+   "docId": "2026-12-12_clyde_elgin-city",
+   "utc": "2026-12-12T15:00+00:00",
+   "league": "Škotska · League Two",
+   "stage": "League Two",
+   "home": "Clyde",
+   "away": "Elgin City",
+   "score": 10,
+   "cand": {
+    "sel": "1/2",
+    "score": 10
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 7
+    }
+   },
+   "h2h": [
+    "2026-10-03 Elgin City–Clyde 6:2 (PV 0:1)",
+    "2026-03-28 Elgin City–Clyde 2:0 (PV 1:0)",
+    "2026-02-10 Clyde–Elgin City 1:1 (PV 1:0)",
+    "2025-12-06 Elgin City–Clyde 1:1 (PV 0:1)",
+    "2025-08-30 Clyde–Elgin City 0:0 (PV 0:0)",
+    "2025-03-15 Elgin City–Clyde 2:0 (PV 2:0)"
+   ],
+   "homeLast": [
+    "2026-12-05 Forfar Athletic–Clyde 1:4 (PV 1:3)",
+    "2026-11-28 East Kilbride–Clyde 4:1 (PV 1:0)",
+    "2026-11-21 Clyde–Stirling Albion 4:3 (PV 3:2)",
+    "2026-11-14 Edinburgh City–Clyde 2:6 (PV 2:2)",
+    "2026-11-07 Clyde–Spartans FC 3:2 (PV 1:2)",
+    "2026-10-31 Stranraer–Clyde 0:0 (PV 0:0)",
+    "2026-10-27 Penicuik Athletic–Clyde 1:1 (PV 0:1)",
+    "2026-10-17 Clyde–Annan Athletic 4:1 (PV 1:0)",
+    "2026-10-13 Clyde–Clachnacuddin 5:1 (PV 2:0)",
+    "2026-10-10 Clyde–Dumbarton 2:1 (PV 2:0)",
+    "2026-10-03 Elgin City–Clyde 6:2 (PV 0:1)",
+    "2026-09-26 Cowdenbeath–Clyde 1:3 (PV 0:1)",
+    "2026-09-22 Clyde–Rangers B 1:2 (PV 1:1)",
+    "2026-09-19 Stirling Albion–Clyde 1:1 (PV 1:1)",
+    "2026-09-12 Clyde–Kelty Hearts 4:1 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-05 Elgin City–Annan Athletic 1:0 (PV 0:0)",
+    "2026-11-28 Elgin City–Partick Thistle 1:4 (PV 0:3)",
+    "2026-11-21 Stranraer–Elgin City 3:0 (PV 3:0)",
+    "2026-11-14 Stirling Albion–Elgin City 2:1 (PV 0:0)",
+    "2026-11-07 Elgin City–Dumbarton 0:2 (PV 0:1)",
+    "2026-11-03 Airdrieonians–Elgin City 5:0 (PV 2:0)",
+    "2026-10-31 Kelty Hearts–Elgin City 0:1 (PV 0:0)",
+    "2026-10-24 Stirling University FC–Elgin City 1:2 (PV 0:1)",
+    "2026-10-17 Elgin City–Edinburgh City 0:0 (PV 0:0)",
+    "2026-10-13 Elgin City–Aberdeen B 0:1 (PV 0:1)",
+    "2026-10-10 Forfar Athletic–Elgin City 1:2 (PV 0:1)",
+    "2026-10-03 Elgin City–Clyde 6:2 (PV 0:1)",
+    "2026-09-26 Peterhead–Elgin City 0:1 (PV 0:1)",
+    "2026-09-22 Elgin City–Dundee FC B 3:0 (PV 3:0)",
+    "2026-09-19 Elgin City–Stranraer 1:5 (PV 1:3)"
+   ],
+   "doc": {
+    "date": "2026-12-12",
+    "kickoff": "16:00",
+    "league": "Škotska · League Two",
+    "home": "Clyde",
+    "away": "Elgin City",
+    "pairId": "clyde__elgin-city",
+    "venue": "New Douglas Park",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Zadnji međusobni 2/1 (03.10.2026); u zadnjih 10: Clyde 1×",
+      "src": [
+       "https://www.fotmob.com/matches/clyde-vs-elgin-city/2ryd2w#5794774"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 10
+    },
+    "reasoning": "Clyde: ispušteno vodstvo s PV (zadnjih 15) – Elgin City–Clyde 6:2 (PV 0:1) 03.10. (međusobni). Elgin City: okrenut minus s PV (zadnjih 15) – protiv Clyde 6:2 (PV 0:1) 03.10. (međusobni). Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/clyde-vs-elgin-city/2ryd2w#5794774"
+    ],
+    "createdAt": "2026-12-11T21:06:06+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5794774
+    },
+    "fixtureId": 5794774
+   }
+  },
+  {
+   "fixtureId": 5883776,
+   "docId": "2026-12-11_sant-andreu_alcorcon",
+   "utc": "2026-12-11T20:15+00:00",
+   "league": "Španija · Primera Federacion",
+   "stage": "Primera Federacion",
+   "home": "Sant Andreu",
+   "away": "Alcorcón",
+   "score": 14,
+   "cand": {
+    "sel": "1/2",
+    "score": 14,
+    "alt": "2/1"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 0
+    }
+   },
+   "h2h": [],
+   "homeLast": [
+    "2026-12-05 Sant Andreu–Algeciras 4:1 (PV 1:1)",
+    "2026-12-02 Sant Andreu–Eibar 3:0 (PV 2:0)",
+    "2026-11-29 Real Murcia–Sant Andreu 0:2 (PV 0:0)",
+    "2026-11-21 Sant Andreu–Atlético Madrileño 1:2 (PV 1:0)",
+    "2026-11-14 CE Europa–Sant Andreu 0:2 (PV 0:0)",
+    "2026-11-07 Cartagena–Sant Andreu 2:2 (PV 1:1)",
+    "2026-10-31 Sant Andreu–CD Teruel 2:0 (PV 0:0)",
+    "2026-10-27 CE Manresa–Sant Andreu 0:0 (PV 0:0)",
+    "2026-10-24 Rayo Majadahonda–Sant Andreu 2:1 (PV 1:0)",
+    "2026-10-18 Sant Andreu–Juventud Torremolinos CF 2:2 (PV 1:0)",
+    "2026-10-12 Hércules–Sant Andreu 1:0 (PV 1:0)",
+    "2026-10-04 Sant Andreu–Antequera 2:2 (PV 0:1)",
+    "2026-09-26 Gimnàstic–Sant Andreu 1:2 (PV 0:0)",
+    "2026-09-23 Sant Andreu–Real Madrid Castilla 1:1 (PV 1:1)",
+    "2026-09-12 UD Ibiza–Sant Andreu 2:0 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-04 Villarreal B–Alcorcón 0:0 (PV 0:0)",
+    "2026-11-28 Alcorcón–Real Zaragoza 1:1 (PV 1:1)",
+    "2026-11-22 Alcorcón–Algeciras 1:0 (PV 1:0)",
+    "2026-11-15 Real Murcia–Alcorcón 1:2 (PV 1:0)",
+    "2026-11-07 Alcorcón–Real Jaén 4:3 (PV 1:2)",
+    "2026-10-30 Atlético Madrileño–Alcorcón 1:1 (PV 0:0)",
+    "2026-10-25 Alcorcón–UD Ibiza 3:3 (PV 2:1)",
+    "2026-10-16 Alcorcón–SD Huesca 1:1 (PV 0:0)",
+    "2026-10-10 CD Teruel–Alcorcón 1:0 (PV 1:0)",
+    "2026-10-03 Alcorcón–Juventud Torremolinos CF 5:0 (PV 4:0)",
+    "2026-09-27 Real Madrid Castilla–Alcorcón 1:2 (PV 1:2)",
+    "2026-09-20 Alcorcón–Gimnàstic 3:0 (PV 3:0)",
+    "2026-09-12 Antequera–Alcorcón 1:1 (PV 1:0)",
+    "2026-09-06 Alcorcón–CE Europa 0:0 (PV 0:0)",
+    "2026-08-30 CDA Águilas FC–Alcorcón 2:2 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2026-12-11",
+    "kickoff": "21:15",
+    "league": "Španija · Primera Federacion",
+    "home": "Sant Andreu",
+    "away": "Alcorcón",
+    "pairId": "alcorcon__sant-andreu",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Preokreti 1/2 u zadnjih 10: Sant Andreu 1, Alcorcón 2",
+      "src": [
+       "https://www.fotmob.com/matches/sant-andreu-vs-alcorcon/6mx34tr#5883776"
+      ],
+      "by": "web",
+      "rule": "R3"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Alcorcón: 2 preokreta u zadnjih 15, 2 u zadnjih 5",
+      "src": [
+       "https://www.fotmob.com/matches/sant-andreu-vs-alcorcon/6mx34tr#5883776"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 14,
+     "alt": "2/1"
+    },
+    "reasoning": "Alcorcón, preokreti: Real Murcia–Alcorcón 1:2 (PV 1:0) 15.11.; protiv Real Jaén 4:3 (PV 1:2) 07.11.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/sant-andreu-vs-alcorcon/6mx34tr#5883776"
+    ],
+    "createdAt": "2026-12-11T20:11:59+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5883776
+    },
+    "fixtureId": 5883776
    }
   }
  ]
