@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-10",
+ "updatedAt": "2026-12-11T20:11:59+00:00",
+ "matches": [
+  {
+   "fixtureId": 1000017591,
+   "docId": "2026-12-11_adelaide-united_macarthur",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-1",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5976996,
+   "docId": "2026-12-11_cs-dinamo-bucuresti_cetatea-suceava",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "2-2",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 1000017592,
+   "docId": "2026-12-11_perth-glory_melbourne-city",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-1",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 5862020,
+   "docId": "2026-12-11_ts-podbeskidzie-bielsko-biala_miedz-legnica",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-1",
+   "htft": "X/X"
+  }
+ ]
+}
