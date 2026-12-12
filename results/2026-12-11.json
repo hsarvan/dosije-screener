@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-11",
+ "updatedAt": "2026-12-12T18:58:46+00:00",
+ "matches": [
+  {
+   "fixtureId": 5883776,
+   "docId": "2026-12-11_sant-andreu_alcorcon",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "0-6",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 1000025084,
+   "docId": "2026-12-11_the-strongest_guabira",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-2",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 6672083,
+   "docId": "2026-12-12_aldershot-town_solihull-moors",
+   "status": "FT",
+   "ht": "2-0",
+   "ft": "2-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 1000017593,
+   "docId": "2026-12-12_auckland_sydney",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-1",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 5884303,
+   "docId": "2026-12-12_basconia_gernika",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "4-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5908743,
+   "docId": "2026-12-12_bodrum_igdir",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-2",
+   "htft": "1/2"
+  },
+  {
+   "fixtureId": 6672086,
+   "docId": "2026-12-12_boreham-wood_salisbury",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "5-1",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 6672087,
+   "docId": "2026-12-12_boston-united_marine",
+   "status": "FT",
+   "ht": "1-2",
+   "ft": "2-2",
+   "htft": "2/X"
+  },
+  {
+   "fixtureId": 6672089,
+   "docId": "2026-12-12_carlisle_southport",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "2-1",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5883770,
+   "docId": "2026-12-12_cartagena_atletico-madrileno",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5836997,
+   "docId": "2026-12-12_charlton_swansea",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-1",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 5838078,
+   "docId": "2026-12-12_chesterfield_grimsby",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5794774,
+   "docId": "2026-12-12_clyde_elgin-city",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "2-2",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 6672093,
+   "docId": "2026-12-12_darlington_harrogate-town",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "0-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5794775,
+   "docId": "2026-12-12_dumbarton_kelty-hearts",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-2",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 6672095,
+   "docId": "2026-12-12_eastleigh_bromsgrove-sporting",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5907735,
+   "docId": "2026-12-12_farnborough_maidstone-united",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "2-2",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5888138,
+   "docId": "2026-12-12_feirense_uniao-de-leiria",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 6672096,
+   "docId": "2026-12-12_gateshead_telford-united",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "2-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 6672099,
+   "docId": "2026-12-12_hornchurch_kidderminster-harriers",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5907153,
+   "docId": "2026-12-12_macclesfield_worksop-town",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5837310,
+   "docId": "2026-12-12_mansfield_wycombe",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-1",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5836423,
+   "docId": "2026-12-12_oita-trinita_tegevajaro-miyazaki",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 6672103,
+   "docId": "2026-12-12_oxford-city_eastbourne-borough",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-1",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5837313,
+   "docId": "2026-12-12_peterborough_barnsley",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5862018,
+   "docId": "2026-12-12_pogon-grodzisk-mazowiecki_lechia-gdansk",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "3-1",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5794382,
+   "docId": "2026-12-12_raith-rovers_greenock-morton",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "2-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 1000015533,
+   "docId": "2026-12-12_rfc-seraing_beerschot",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "1-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5987300,
+   "docId": "2026-12-12_ryukyu_nara",
+   "status": "FT",
+   "ht": "1-2",
+   "ft": "3-2",
+   "htft": "2/1"
+  },
+  {
+   "fixtureId": 6672106,
+   "docId": "2026-12-12_slough-town_billericay",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "2-2",
+   "htft": "2/X"
+  },
+  {
+   "fixtureId": 6672107,
+   "docId": "2026-12-12_southend_dartford",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 1000015534,
+   "docId": "2026-12-12_sporting-hasselt_anderlecht-futures",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "3-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5794777,
+   "docId": "2026-12-12_stranraer_forfar-athletic",
+   "status": "VOID",
+   "ht": null,
+   "ft": null,
+   "htft": null
+  },
+  {
+   "fixtureId": 5875052,
+   "docId": "2026-12-12_sturm-graz-ii_austria-salzburg",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5875049,
+   "docId": "2026-12-12_sw-bregenz_liefering",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "1-5",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 6672109,
+   "docId": "2026-12-12_tonbridge-angels_yeovil",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 6672110,
+   "docId": "2026-12-12_truro-city_walton-and-hersham",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5906011,
+   "docId": "2026-12-12_waldhof-mannheim_jahn-regensburg",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5911295,
+   "docId": "2026-12-12_wattenscheid_vfb-hilden",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "2-2",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 6672113,
+   "docId": "2026-12-12_worthing_forest-green",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "2-1",
+   "htft": "2/1"
+  }
+ ]
+}

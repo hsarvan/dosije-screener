@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updatedAt": "2026-12-11T21:06:06+00:00",
+ "updatedAt": "2026-12-12T18:58:46+00:00",
  "matches": [
   {
    "fixtureId": 1000017591,
@@ -11,12 +11,28 @@
    "htft": "2/2"
   },
   {
+   "fixtureId": 5862016,
+   "docId": "2026-12-11_arka-gdynia_odra-opole",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-2",
+   "htft": "X/2"
+  },
+  {
    "fixtureId": 5911290,
    "docId": "2026-12-11_borussia-dortmund-ii_bergisch-gladbach",
    "status": "FT",
    "ht": "1-0",
    "ft": "1-0",
    "htft": "1/1"
+  },
+  {
+   "fixtureId": 5991558,
+   "docId": "2026-12-11_crotone_scafatese",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "3-0",
+   "htft": "X/1"
   },
   {
    "fixtureId": 5976996,
@@ -27,6 +43,46 @@
    "htft": "X/X"
   },
   {
+   "fixtureId": 5832986,
+   "docId": "2026-12-11_de-graafschap_dordrecht",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5832987,
+   "docId": "2026-12-11_emmen_jong-psv",
+   "status": "FT",
+   "ht": "3-0",
+   "ft": "4-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 1000015529,
+   "docId": "2026-12-11_eupen_gent-u23",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "4-2",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5832988,
+   "docId": "2026-12-11_heracles_volendam",
+   "status": "FT",
+   "ht": "3-0",
+   "ft": "4-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5832991,
+   "docId": "2026-12-11_jong-utrecht_rkc-waalwijk",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "1-2",
+   "htft": "2/2"
+  },
+  {
    "fixtureId": 1000017592,
    "docId": "2026-12-11_perth-glory_melbourne-city",
    "status": "FT",
@@ -35,12 +91,44 @@
    "htft": "X/2"
   },
   {
+   "fixtureId": 5832993,
+   "docId": "2026-12-11_roda-jc-kerkrade_den-bosch",
+   "status": "FT",
+   "ht": "2-0",
+   "ft": "3-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5804633,
+   "docId": "2026-12-11_stade-lausanne-ouchy_aarau",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "3-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5832992,
+   "docId": "2026-12-11_top-oss_eindhoven",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-0",
+   "htft": "1/1"
+  },
+  {
    "fixtureId": 5862020,
    "docId": "2026-12-11_ts-podbeskidzie-bielsko-biala_miedz-legnica",
    "status": "FT",
    "ht": "0-0",
    "ft": "1-1",
    "htft": "X/X"
+  },
+  {
+   "fixtureId": 1000015530,
+   "docId": "2026-12-11_virton_liege",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-3",
+   "htft": "2/2"
   }
  ]
 }
