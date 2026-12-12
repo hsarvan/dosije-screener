@@ -1,17 +1,17 @@
 {
  "date": "2026-12-12",
- "generatedAt": "2026-12-12T18:58:46+00:00",
+ "generatedAt": "2026-12-12T19:51:49+00:00",
  "window": [
-  "2026-12-12T18:58+00:00",
-  "2026-12-13T18:58+00:00"
+  "2026-12-12T19:51+00:00",
+  "2026-12-13T19:51+00:00"
  ],
  "rules": {
-  "n": 5742,
+  "n": 5749,
   "base": {
-   "1/2": 0.0211,
-   "2/1": 0.0312
+   "1/2": 0.0212,
+   "2/1": 0.0311
   },
-  "at": "2026-12-12T18:59:58+00:00",
+  "at": "2026-12-12T19:51:52+00:00",
   "rules": [
    {
     "id": "R1",
@@ -57,7 +57,7 @@
     "sel": 40,
     "any": 60,
     "both": true,
-    "base": 0.0586,
+    "base": 0.0587,
     "lift": 0.98,
     "mult": 0.67
    },
@@ -81,7 +81,7 @@
     "sel": 1,
     "any": 2,
     "both": true,
-    "base": 0.0622,
+    "base": 0.0623,
     "lift": 0.47,
     "mult": 0.74
    },
@@ -93,18 +93,18 @@
     "sel": 4,
     "any": 5,
     "both": false,
-    "base": 0.0304,
+    "base": 0.0305,
     "lift": 1.82,
     "mult": 1.08
    }
   ]
  },
  "leagues": 93,
- "fixturesSeen": 144,
- "analysed": 144,
+ "fixturesSeen": 141,
+ "analysed": 141,
  "upsetStats": {
-  "n": 189,
-  "won": 36,
+  "n": 192,
+  "won": 37,
   "avgOdds": 4.01
  },
  "k2": [
@@ -154,6 +154,22 @@
    "why": [
     "Yverdon dobio zadnja 2 međusobna kod kuće: 3:1 (11.05.2026); 1:0 (21.12.2025)",
     "FC Rapperswil-Jona dobio zadnji kod sebe: 2:0 (11.09.2026), pravo 3 za 3"
+   ]
+  },
+  {
+   "fixtureId": 5883772,
+   "utc": "2026-12-13T19:30+00:00",
+   "kickoff": "20:30",
+   "date": "2026-12-13",
+   "league": "Španija · Primera Federacion",
+   "home": "Hércules",
+   "away": "UD Ibiza",
+   "pick": "1",
+   "estOdds": 2.53,
+   "both": true,
+   "why": [
+    "Hércules dobio zadnja 2 međusobna kod kuće: 2:1 (09.05.2026); 3:2 (30.03.2025)",
+    "UD Ibiza dobio zadnji kod sebe: 2:1 (06.09.2025), pravo 3 za 3"
    ]
   },
   {
@@ -245,11 +261,26 @@
    "why": [
     "KSC Lokeren dobio zadnja 2 međusobna kod kuće: 3:2 (22.11.2025); 2:1 (22.02.2025)"
    ]
+  },
+  {
+   "fixtureId": 1000022049,
+   "utc": "2026-12-13T19:00+00:00",
+   "kickoff": "20:00",
+   "date": "2026-12-13",
+   "league": "Ekvador · Serie A",
+   "home": "Independiente del Valle",
+   "away": "Barcelona SC",
+   "pick": "1",
+   "estOdds": 2.06,
+   "both": false,
+   "why": [
+    "Independiente del Valle dobio zadnja 2 međusobna kod kuće: 1:0 (10.05.2026); 1:0 (21.12.2025)"
+   ]
   }
  ],
  "k2Stats": {
-  "n": 165,
-  "won": 89
+  "n": 166,
+  "won": 90
  },
  "upsets": [
   {
@@ -428,27 +459,6 @@
    ""
   ],
   [
-   "12.12. 20:00",
-   "BOL Primera Division",
-   "ABB – Nacional Potosí",
-   0,
-   ""
-  ],
-  [
-   "12.12. 20:00",
-   "BOL Primera Division",
-   "GV San José – Independiente Petrolero",
-   0,
-   ""
-  ],
-  [
-   "12.12. 20:00",
-   "BOL Primera Division",
-   "Real Tomayapo – Universitario de Vinto",
-   0,
-   ""
-  ],
-  [
    "13.12. 00:30",
    "USA MLS",
    "New England – Charlotte FC",
@@ -517,6 +527,13 @@
    "Orense – Manta",
    0,
    ""
+  ],
+  [
+   "13.12. 20:00",
+   "ECU Serie A",
+   "Independiente del Valle – Barcelona SC",
+   40,
+   "1/2 · 2/1"
   ],
   [
    "13.12. 05:00",
@@ -771,6 +788,13 @@
    "2/1"
   ],
   [
+   "13.12. 20:30",
+   "ESP Primera Federacion",
+   "Hércules – UD Ibiza",
+   0,
+   ""
+  ],
+  [
    "13.12. 12:00",
    "POR Liga Portugal 2",
    "Farense – Amarante FC",
@@ -788,13 +812,6 @@
    "13.12. 15:00",
    "POR Liga Portugal 2",
    "AVS Futebol SAD – Portimonense",
-   0,
-   ""
-  ],
-  [
-   "12.12. 20:00",
-   "BEL First Division B",
-   "Francs Borains – Patro Eisden",
    0,
    ""
   ],
@@ -1310,13 +1327,6 @@
    ""
   ],
   [
-   "12.12. 20:30",
-   "ESP Liga F",
-   "Deportivo Alavés (W) – Real Madrid (W)",
-   10,
-   "1/2 · 2/1"
-  ],
-  [
    "13.12. 12:00",
    "ESP Liga F",
    "Granada (W) – Athletic Club (W)",
@@ -1408,13 +1418,13 @@
    ""
   ]
  ],
- "withData": 144,
+ "withData": 141,
  "candidates": 33,
- "tips": 8,
- "calls": 1204,
- "detailCalls": 823,
+ "tips": 9,
+ "calls": 160,
+ "detailCalls": 156,
  "errors": 0,
- "minutes": 8.3,
+ "minutes": 1.0,
  "notes": [],
  "matches": [
   {
@@ -1631,13 +1641,210 @@
     "sources": [
      "https://www.fotmob.com/matches/manchester-city-vs-crystal-palace/4kir857u#5981708"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 5981708
     },
     "fixtureId": 5981708
+   }
+  },
+  {
+   "fixtureId": 1000022049,
+   "docId": "2026-12-13_independiente-del-valle_barcelona",
+   "utc": "2026-12-13T19:00+00:00",
+   "league": "Ekvador · Serie A",
+   "stage": "Serie A",
+   "home": "Independiente del Valle",
+   "away": "Barcelona SC",
+   "score": 40,
+   "cand": {
+    "sel": "1/2",
+    "score": 40,
+    "alt": "2/1"
+   },
+   "htftTip": {
+    "sel": "1/2",
+    "score": 40,
+    "alt": "2/1"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 7
+    }
+   },
+   "h2h": [
+    "2026-11-26 Barcelona SC–Independiente del Valle 1:1 (PV 0:1)",
+    "2026-09-03 Barcelona SC–Independiente del Valle 2:1 (PV 0:1)",
+    "2026-05-10 Independiente del Valle–Barcelona SC 1:0 (PV 1:0)",
+    "2025-12-21 Independiente del Valle–Barcelona SC 1:0 (PV 1:0)",
+    "2025-10-05 Barcelona SC–Independiente del Valle 0:3 (PV 0:3)",
+    "2025-07-06 Independiente del Valle–Barcelona SC 1:1 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-05 LDU de Quito–Independiente del Valle 2:1 (PV 0:1)",
+    "2026-11-28 Universidad Católica–Independiente del Valle 1:1 (PV 1:0)",
+    "2026-11-26 Barcelona SC–Independiente del Valle 1:1 (PV 0:1)",
+    "2026-11-20 Independiente del Valle–CSD Macará 0:1 (PV 0:1)",
+    "2026-11-08 Aucas–Independiente del Valle 2:4 (PV 1:3)",
+    "2026-11-01 Independiente del Valle–LDU de Quito 2:0 (PV 0:0)",
+    "2026-10-23 Independiente del Valle–Universidad Católica 0:0 (PV 0:0)",
+    "2026-10-17 CSD Macará–Independiente del Valle 1:0 (PV 0:0)",
+    "2026-10-10 Independiente del Valle–Aucas 2:1 (PV 0:1)",
+    "2026-09-18 Flamengo–Independiente del Valle 1:1 (PV 0:1)",
+    "2026-09-13 Libertad–Independiente del Valle 2:3 (PV 1:2)",
+    "2026-09-11 Independiente del Valle–Flamengo 0:2 (PV 0:0)",
+    "2026-09-05 Independiente del Valle–CSD Macará 3:1 (PV 3:0)",
+    "2026-09-03 Barcelona SC–Independiente del Valle 2:1 (PV 0:1)",
+    "2026-08-29 Independiente del Valle–Universidad Católica 2:2 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-12-06 Barcelona SC–CSD Macará 2:1 (PV 2:0)",
+    "2026-11-28 Barcelona SC–Aucas 1:3 (PV 0:0)",
+    "2026-11-26 Barcelona SC–Independiente del Valle 1:1 (PV 0:1)",
+    "2026-11-21 Universidad Católica–Barcelona SC 0:1 (PV 0:0)",
+    "2026-11-08 Barcelona SC–LDU de Quito 1:1 (PV 1:1)",
+    "2026-10-31 CSD Macará–Barcelona SC 3:0 (PV 2:0)",
+    "2026-10-25 Aucas–Barcelona SC 0:4 (PV 0:1)",
+    "2026-10-18 Barcelona SC–Universidad Católica 1:1 (PV 0:0)",
+    "2026-10-11 LDU de Quito–Barcelona SC 2:1 (PV 0:1)",
+    "2026-09-13 Barcelona SC–Delfín 1:1 (PV 0:1)",
+    "2026-09-07 Aucas–Barcelona SC 1:1 (PV 1:0)",
+    "2026-09-03 Barcelona SC–Independiente del Valle 2:1 (PV 0:1)",
+    "2026-08-30 Manta–Barcelona SC 2:0 (PV 1:0)",
+    "2026-08-23 Barcelona SC–Orense 3:0 (PV 2:0)",
+    "2026-08-16 Mushuc Runa–Barcelona SC 0:0 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-12-13",
+    "kickoff": "20:00",
+    "league": "Ekvador · Serie A",
+    "home": "Independiente del Valle",
+    "away": "Barcelona SC",
+    "pairId": "barcelona__independiente-del-valle",
+    "venue": "Estadio Banco Guayaquil",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 3,
+      "conf": "V",
+      "note": "Independiente del Valle 2× ispušteno vodstvo s PV (zadnjih 15); međusobni 03.09.2026 2/1",
+      "src": [
+       "https://www.fotmob.com/matches/barcelona-sc-vs-independiente-del-valle/94jnv5x#1000022049"
+      ],
+      "by": "korisnik",
+      "rule": "R1"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Independiente del Valle: 3 preokreta u zadnjih 15, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/barcelona-sc-vs-independiente-del-valle/94jnv5x#1000022049"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Independiente del Valle preokret u zadnjem meču, Barcelona SC 1× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/barcelona-sc-vs-independiente-del-valle/94jnv5x#1000022049"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Raniji međusobni 2/1 (03.09.2026); u zadnjih 10: Independiente del Valle 2×, Barcelona SC ",
+      "src": [
+       "https://www.fotmob.com/matches/barcelona-sc-vs-independiente-del-valle/94jnv5x#1000022049"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "1/2",
+     "score": 40,
+     "alt": "2/1"
+    },
+    "cand": {
+     "sel": "1/2",
+     "score": 40,
+     "alt": "2/1"
+    },
+    "reasoning": "Independiente del Valle, preokreti: LDU de Quito–Independiente del Valle 2:1 (PV 0:1) 05.12.; protiv Aucas 2:1 (PV 0:1) 10.10.; Barcelona SC–Independiente del Valle 2:1 (PV 0:1) 03.09. (međusobni). Barcelona SC, preokreti: LDU de Quito–Barcelona SC 2:1 (PV 0:1) 11.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/barcelona-sc-vs-independiente-del-valle/94jnv5x#1000022049"
+    ],
+    "createdAt": "2026-12-12T19:51:49+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000022049
+    },
+    "fixtureId": 1000022049
    }
   },
   {
@@ -1858,7 +2065,7 @@
     "sources": [
      "https://www.fotmob.com/matches/fenerbahce-vs-trabzonspor/2tb828#5904836"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2043,7 +2250,7 @@
     "sources": [
      "https://www.fotmob.com/matches/vancouver-whitecaps-vs-st-louis-city/j7ylii40#6835106"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2217,7 +2424,7 @@
     "sources": [
      "https://www.fotmob.com/matches/cd-guadalajara-vs-real-avila/sdi241t#5885654"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2433,7 +2640,7 @@
     "sources": [
      "https://www.fotmob.com/matches/brighton-vs-manchester-united/8z1chmdj#5981705"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2588,7 +2795,7 @@
     "sources": [
      "https://www.fotmob.com/matches/giugliano-vs-potenza/17vffp#5991561"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2760,7 +2967,7 @@
     "sources": [
      "https://www.fotmob.com/matches/fc-gifu-vs-tochigi-sc/ojuxamu#5987306"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2963,7 +3170,7 @@
     "sources": [
      "https://www.fotmob.com/matches/borneo-samarinda-vs-persebaya-surabaya/eo63vqjx#6011948"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3112,7 +3319,7 @@
     "sources": [
      "https://www.fotmob.com/matches/sc-verl-vs-hansa-rostock/24yaxt#5906009"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3307,7 +3514,7 @@
     "sources": [
      "https://www.fotmob.com/matches/urawa-red-diamonds-vs-kawasaki-frontale/1avn6y#5803703"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3502,7 +3709,7 @@
     "sources": [
      "https://www.fotmob.com/matches/birmingham-city-vs-liverpool/1ph08uob#5981706"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3654,7 +3861,7 @@
     "sources": [
      "https://www.fotmob.com/matches/tecnico-universitario-vs-delfin/2jw87ydd#1000022090"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3806,7 +4013,7 @@
     "sources": [
      "https://www.fotmob.com/matches/wellington-phoenix-vs-western-sydney-wanderers-fc/118fuusr#1000017596"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3953,7 +4160,7 @@
     "sources": [
      "https://www.fotmob.com/matches/skierniewice-vs-stal-mielec/1cto5bav#5862023"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4105,183 +4312,13 @@
     "sources": [
      "https://www.fotmob.com/matches/ud-tenerife-vs-eibar/l0mxmgll#5882376"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 5882376
     },
     "fixtureId": 5882376
-   }
-  },
-  {
-   "fixtureId": 5882372,
-   "docId": "2026-12-12_deportivo-alaves-w_real-madrid-w",
-   "utc": "2026-12-12T19:30+00:00",
-   "league": "Španija · Liga F",
-   "stage": "Liga F",
-   "home": "Deportivo Alavés (W)",
-   "away": "Real Madrid (W)",
-   "score": 10,
-   "cand": {
-    "sel": "1/2",
-    "score": 10,
-    "alt": "2/1"
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 0,
-      "away5": 1,
-      "last10": 1,
-      "last15": 1
-     },
-     "a": {
-      "home5": 1,
-      "away5": 0,
-      "last10": 1,
-      "last15": 1
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 14
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 4
-    }
-   },
-   "h2h": [
-    "2023-01-25 Deportivo Alavés–Real Madrid 1:3 (PV 0:2)",
-    "2022-10-16 Real Madrid–Deportivo Alavés 7:1 (PV 0:1)",
-    "2022-04-17 Deportivo Alavés–Real Madrid 0:1 (PV 0:0)",
-    "2021-11-21 Real Madrid–Deportivo Alavés 1:1 (PV 1:1)"
-   ],
-   "homeLast": [
-    "2026-12-08 Athletic Club (W)–Deportivo Alavés (W) 2:2 (PV 0:0)",
-    "2026-11-21 Logroño United (W)–Deportivo Alavés (W) 3:1 (PV 1:1)",
-    "2026-11-18 Cacereño (W)–Deportivo Alavés (W) 1:1 (PV 1:0)",
-    "2026-11-14 Deportivo Alavés (W)–Eibar (W) 2:1 (PV 1:0)",
-    "2026-11-01 Deportivo Alavés (W)–Real Sociedad (W) 1:1 (PV 1:1)",
-    "2026-10-25 Deportivo de A Coruña (W)–Deportivo Alavés (W) 2:1 (PV 0:1)",
-    "2026-10-18 Deportivo Alavés (W)–Sevilla (W) 1:1 (PV 0:1)",
-    "2026-10-03 Espanyol (W)–Deportivo Alavés (W) 1:0 (PV 0:0)",
-    "2026-09-26 Madrid CFF (W)–Deportivo Alavés (W) 1:0 (PV 0:0)",
-    "2026-09-18 Deportivo Alavés (W)–Barcelona (W) 0:6 (PV 0:3)",
-    "2026-09-13 Deportivo Alavés (W)–Granada (W) 1:0 (PV 1:0)",
-    "2026-09-06 Atlético Madrid (W)–Deportivo Alavés (W) 1:0 (PV 0:0)",
-    "2026-08-30 Deportivo Alavés (W)–Valencia (W) 2:0 (PV 1:0)",
-    "2025-12-21 Deportivo Alavés (W)–Barcelona (W) 1:6 (PV 1:2)"
-   ],
-   "awayLast": [
-    "2026-12-08 Real Madrid (W)–Madrid CFF (W) 8:0 (PV 3:0)",
-    "2026-11-22 Granada (W)–Real Madrid (W) 1:5 (PV 1:2)",
-    "2026-11-18 Real Madrid (W)–Inter (W) 3:1 (PV 1:1)",
-    "2026-11-14 Real Madrid (W)–Levante Badalona (W) 3:3 (PV 0:1)",
-    "2026-11-10 Real Madrid (W)–Paris FC (W) 3:0 (PV 0:0)",
-    "2026-11-07 Athletic Club (W)–Real Madrid (W) 1:1 (PV 0:0)",
-    "2026-11-01 Sevilla (W)–Real Madrid (W) 1:3 (PV 1:1)",
-    "2026-10-28 Bayern München (W)–Real Madrid (W) 2:2 (PV 1:2)",
-    "2026-10-24 Real Madrid (W)–UD Tenerife (W) 3:2 (PV 0:1)",
-    "2026-10-17 Real Madrid (W)–Espanyol (W) 3:1 (PV 1:0)",
-    "2026-10-04 Barcelona (W)–Real Madrid (W) 7:0 (PV 5:0)",
-    "2026-10-01 Manchester City (W)–Real Madrid (W) 1:1 (PV 0:1)",
-    "2026-09-26 Real Sociedad (W)–Real Madrid (W) 3:5 (PV 1:1)",
-    "2026-09-22 Real Madrid (W)–Paris Saint Germain (W) 1:1 (PV 1:0)",
-    "2026-09-19 Real Madrid (W)–Valencia (W) 3:1 (PV 2:0)"
-   ],
-   "doc": {
-    "date": "2026-12-12",
-    "kickoff": "20:30",
-    "league": "Španija · Liga F",
-    "home": "Deportivo Alavés (W)",
-    "away": "Real Madrid (W)",
-    "pairId": "deportivo-alaves-w__real-madrid-w",
-    "venue": "Estadio de Mendizorroza",
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 1,
-      "conf": "V",
-      "note": "Raniji međusobni 2/1 (16.10.2022); u zadnjih 10: Deportivo Alavés (W) 1×, Real Madrid (W) ",
-      "src": [
-       "https://www.fotmob.com/matches/real-madrid-vs-deportivo-alaves/zi3srcjl#5882372"
-      ],
-      "by": "korisnik",
-      "rule": "R7"
-     },
-     {
-      "cat": "K7",
-      "dir": "2/1",
-      "s": 1,
-      "conf": "V",
-      "note": "Real Madrid (W): Women's Champions League za 4 dana (umor, rotacija)",
-      "src": [
-       "https://www.fotmob.com/matches/real-madrid-vs-deportivo-alaves/zi3srcjl#5882372"
-      ],
-      "by": "korisnik",
-      "rule": "R5"
-     }
-    ],
-    "warnings": [
-     {
-      "team": "away",
-      "type": "rotacija",
-      "note": "Women's Champions League za 4 dana",
-      "impact": 2,
-      "src": [
-       "https://www.fotmob.com/matches/real-madrid-vs-deportivo-alaves/zi3srcjl#5882372"
-      ]
-     }
-    ],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "1/2",
-     "score": 10,
-     "alt": "2/1"
-    },
-    "reasoning": "Deportivo Alavés (W): ispušteno vodstvo s PV (5 u gostima) – Deportivo de A Coruña (W)–Deportivo Alavés (W) 2:1 (PV 0:1) 25.10. Real Madrid (W): okrenut minus s PV (5 kod kuće) – protiv UD Tenerife (W) 3:2 (PV 0:1) 24.10. Međusobni 16.10.2022 kod gosta: Real Madrid–Deportivo Alavés 7:1 (PV 0:1). Real Madrid (W): Women's Champions League za 4 dana. Puno golova u mečevima ovih….",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/real-madrid-vs-deportivo-alaves/zi3srcjl#5882372"
-    ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 5882372
-    },
-    "fixtureId": 5882372
    }
   },
   {
@@ -4422,7 +4459,7 @@
     "sources": [
      "https://www.fotmob.com/matches/ksc-lokeren-vs-club-brugge-nxt/c9gj2j7y#1000015535"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4568,7 +4605,7 @@
     "sources": [
      "https://www.fotmob.com/matches/montedio-yamagata-vs-vanraure-hachinohe/3l2eztmo#5836422"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4713,7 +4750,7 @@
     "sources": [
      "https://www.fotmob.com/matches/arzignano-valchiampo-vs-dolomiti-bellunesi/mjqm33al#5990588"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4861,7 +4898,7 @@
     "sources": [
      "https://www.fotmob.com/matches/compostela-vs-rayo-cantabria/6lvhbio#5884301"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5034,7 +5071,7 @@
     "sources": [
      "https://www.fotmob.com/matches/yokohama-fmarinos-vs-v-varen-nagasaki/98qqod8#5803704"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5208,7 +5245,7 @@
     "sources": [
      "https://www.fotmob.com/matches/kyoto-sanga-fc-vs-jef-united-chiba/2rojqj#5803698"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5345,7 +5382,7 @@
     "sources": [
      "https://www.fotmob.com/matches/parma-calcio-1913-vs-calcio-como-1907/1kwp3ddxp#5977815"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5495,7 +5532,7 @@
     "sources": [
      "https://www.fotmob.com/matches/rangers-vs-hibernian/2x7pd8#6544725"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5645,7 +5682,7 @@
     "sources": [
      "https://www.fotmob.com/matches/roasso-kumamoto-vs-zweigen-kanazawa/t5abos1#5987302"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5791,7 +5828,7 @@
     "sources": [
      "https://www.fotmob.com/matches/renofa-yamaguchi-vs-kochi-united-sc/dw2hfw20#5987305"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5934,7 +5971,7 @@
     "sources": [
      "https://www.fotmob.com/matches/kayserispor-vs-bandrmaspor/6vxsxq6#5908737"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6076,7 +6113,7 @@
     "sources": [
      "https://www.fotmob.com/matches/getafe-b-vs-atletico-madrid-c/x1y6iaq#5885655"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6219,7 +6256,7 @@
     "sources": [
      "https://www.fotmob.com/matches/conquense-vs-numancia/1rui7a#5885653"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6362,7 +6399,7 @@
     "sources": [
      "https://www.fotmob.com/matches/elche-ilicitano-vs-poblense/x2cmx1r#5885015"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6512,7 +6549,7 @@
     "sources": [
      "https://www.fotmob.com/matches/ucam-murcia-vs-lorca-deportiva/4kiwskp0#5885003"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6658,7 +6695,7 @@
     "sources": [
      "https://www.fotmob.com/matches/merida-vs-real-aviles-cf/8zw3klt#5883388"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6806,13 +6843,183 @@
     "sources": [
      "https://www.fotmob.com/matches/logrono-united-vs-deportivo-de-coruna/ikcdm9al#5882374"
     ],
-    "createdAt": "2026-12-12T18:58:46+00:00",
+    "createdAt": "2026-12-12T19:51:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 5882374
     },
     "fixtureId": 5882374
+   }
+  },
+  {
+   "fixtureId": 5882372,
+   "docId": "2026-12-12_deportivo-alaves-w_real-madrid-w",
+   "utc": "2026-12-12T19:30+00:00",
+   "league": "Španija · Liga F",
+   "stage": "Liga F",
+   "home": "Deportivo Alavés (W)",
+   "away": "Real Madrid (W)",
+   "score": 10,
+   "cand": {
+    "sel": "1/2",
+    "score": 10,
+    "alt": "2/1"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 14
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 4
+    }
+   },
+   "h2h": [
+    "2023-01-25 Deportivo Alavés–Real Madrid 1:3 (PV 0:2)",
+    "2022-10-16 Real Madrid–Deportivo Alavés 7:1 (PV 0:1)",
+    "2022-04-17 Deportivo Alavés–Real Madrid 0:1 (PV 0:0)",
+    "2021-11-21 Real Madrid–Deportivo Alavés 1:1 (PV 1:1)"
+   ],
+   "homeLast": [
+    "2026-12-08 Athletic Club (W)–Deportivo Alavés (W) 2:2 (PV 0:0)",
+    "2026-11-21 Logroño United (W)–Deportivo Alavés (W) 3:1 (PV 1:1)",
+    "2026-11-18 Cacereño (W)–Deportivo Alavés (W) 1:1 (PV 1:0)",
+    "2026-11-14 Deportivo Alavés (W)–Eibar (W) 2:1 (PV 1:0)",
+    "2026-11-01 Deportivo Alavés (W)–Real Sociedad (W) 1:1 (PV 1:1)",
+    "2026-10-25 Deportivo de A Coruña (W)–Deportivo Alavés (W) 2:1 (PV 0:1)",
+    "2026-10-18 Deportivo Alavés (W)–Sevilla (W) 1:1 (PV 0:1)",
+    "2026-10-03 Espanyol (W)–Deportivo Alavés (W) 1:0 (PV 0:0)",
+    "2026-09-26 Madrid CFF (W)–Deportivo Alavés (W) 1:0 (PV 0:0)",
+    "2026-09-18 Deportivo Alavés (W)–Barcelona (W) 0:6 (PV 0:3)",
+    "2026-09-13 Deportivo Alavés (W)–Granada (W) 1:0 (PV 1:0)",
+    "2026-09-06 Atlético Madrid (W)–Deportivo Alavés (W) 1:0 (PV 0:0)",
+    "2026-08-30 Deportivo Alavés (W)–Valencia (W) 2:0 (PV 1:0)",
+    "2025-12-21 Deportivo Alavés (W)–Barcelona (W) 1:6 (PV 1:2)"
+   ],
+   "awayLast": [
+    "2026-12-08 Real Madrid (W)–Madrid CFF (W) 8:0 (PV 3:0)",
+    "2026-11-22 Granada (W)–Real Madrid (W) 1:5 (PV 1:2)",
+    "2026-11-18 Real Madrid (W)–Inter (W) 3:1 (PV 1:1)",
+    "2026-11-14 Real Madrid (W)–Levante Badalona (W) 3:3 (PV 0:1)",
+    "2026-11-10 Real Madrid (W)–Paris FC (W) 3:0 (PV 0:0)",
+    "2026-11-07 Athletic Club (W)–Real Madrid (W) 1:1 (PV 0:0)",
+    "2026-11-01 Sevilla (W)–Real Madrid (W) 1:3 (PV 1:1)",
+    "2026-10-28 Bayern München (W)–Real Madrid (W) 2:2 (PV 1:2)",
+    "2026-10-24 Real Madrid (W)–UD Tenerife (W) 3:2 (PV 0:1)",
+    "2026-10-17 Real Madrid (W)–Espanyol (W) 3:1 (PV 1:0)",
+    "2026-10-04 Barcelona (W)–Real Madrid (W) 7:0 (PV 5:0)",
+    "2026-10-01 Manchester City (W)–Real Madrid (W) 1:1 (PV 0:1)",
+    "2026-09-26 Real Sociedad (W)–Real Madrid (W) 3:5 (PV 1:1)",
+    "2026-09-22 Real Madrid (W)–Paris Saint Germain (W) 1:1 (PV 1:0)",
+    "2026-09-19 Real Madrid (W)–Valencia (W) 3:1 (PV 2:0)"
+   ],
+   "doc": {
+    "date": "2026-12-12",
+    "kickoff": "20:30",
+    "league": "Španija · Liga F",
+    "home": "Deportivo Alavés (W)",
+    "away": "Real Madrid (W)",
+    "pairId": "deportivo-alaves-w__real-madrid-w",
+    "venue": "Estadio de Mendizorroza",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Raniji međusobni 2/1 (16.10.2022); u zadnjih 10: Deportivo Alavés (W) 1×, Real Madrid (W) ",
+      "src": [
+       "https://www.fotmob.com/matches/real-madrid-vs-deportivo-alaves/zi3srcjl#5882372"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Real Madrid (W): Women's Champions League za 4 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/real-madrid-vs-deportivo-alaves/zi3srcjl#5882372"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "away",
+      "type": "rotacija",
+      "note": "Women's Champions League za 4 dana",
+      "impact": 2,
+      "src": [
+       "https://www.fotmob.com/matches/real-madrid-vs-deportivo-alaves/zi3srcjl#5882372"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 10,
+     "alt": "2/1"
+    },
+    "reasoning": "Deportivo Alavés (W): ispušteno vodstvo s PV (5 u gostima) – Deportivo de A Coruña (W)–Deportivo Alavés (W) 2:1 (PV 0:1) 25.10. Real Madrid (W): okrenut minus s PV (5 kod kuće) – protiv UD Tenerife (W) 3:2 (PV 0:1) 24.10. Međusobni 16.10.2022 kod gosta: Real Madrid–Deportivo Alavés 7:1 (PV 0:1). Real Madrid (W): Women's Champions League za 4 dana. Puno golova u mečevima ovih….",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/real-madrid-vs-deportivo-alaves/zi3srcjl#5882372"
+    ],
+    "createdAt": "2026-12-12T18:58:46+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5882372
+    },
+    "fixtureId": 5882372
    }
   }
  ]
