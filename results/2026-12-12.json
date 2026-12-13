@@ -1,0 +1,230 @@
+{
+ "date": "2026-12-12",
+ "updatedAt": "2026-12-13T18:32:51+00:00",
+ "matches": [
+  {
+   "fixtureId": 1000022090,
+   "docId": "2026-12-12_delfin_tecnico-universitario",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5882372,
+   "docId": "2026-12-12_deportivo-alaves-w_real-madrid-w",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "2-3",
+   "htft": "1/2"
+  },
+  {
+   "fixtureId": 5990588,
+   "docId": "2026-12-13_arzignano-valchiampo_dolomiti-bellunesi",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-2",
+   "htft": "1/2"
+  },
+  {
+   "fixtureId": 5908737,
+   "docId": "2026-12-13_bandirmaspor_kayserispor",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "2-4",
+   "htft": "1/2"
+  },
+  {
+   "fixtureId": 5981706,
+   "docId": "2026-12-13_birmingham-city-w_liverpool-w",
+   "status": "FT",
+   "ht": "0-4",
+   "ft": "2-4",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 6011948,
+   "docId": "2026-12-13_borneo-samarinda_persebaya-surabaya",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5977815,
+   "docId": "2026-12-13_calcio-como-1907-w_parma-calcio-1913-w",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5884301,
+   "docId": "2026-12-13_compostela_rayo-cantabria",
+   "status": "FT",
+   "ht": "2-0",
+   "ft": "3-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5981708,
+   "docId": "2026-12-13_crystal-palace-w_manchester-city-w",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "2-2",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5904836,
+   "docId": "2026-12-13_fenerbahce_trabzonspor",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "3-1",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5885655,
+   "docId": "2026-12-13_getafe-b_atletico-madrid-c",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "2-2",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5885654,
+   "docId": "2026-12-13_guadalajara_real-avila",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "3-3",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 6544725,
+   "docId": "2026-12-13_hibernian_rangers",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-3",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 5987305,
+   "docId": "2026-12-13_kochi-united_renofa-yamaguchi",
+   "status": "FT",
+   "ht": "1-2",
+   "ft": "2-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5803698,
+   "docId": "2026-12-13_kyoto-sanga_jef-united-chiba",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "1-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5885003,
+   "docId": "2026-12-13_lorca-deportiva_ucam-murcia",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "1-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5981705,
+   "docId": "2026-12-13_manchester-united-w_brighton-w",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-1",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 5836422,
+   "docId": "2026-12-13_montedio-yamagata_vanraure-hachinohe",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-1",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 5885653,
+   "docId": "2026-12-13_numancia_conquense",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "2-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5885015,
+   "docId": "2026-12-13_poblense_elche-ilicitano",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5991561,
+   "docId": "2026-12-13_potenza_giugliano",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "5-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5987302,
+   "docId": "2026-12-13_roasso-kumamoto_zweigen-kanazawa",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5862023,
+   "docId": "2026-12-13_stal-mielec_skierniewice",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5987306,
+   "docId": "2026-12-13_tochigi_gifu",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "3-3",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5803703,
+   "docId": "2026-12-13_urawa-red-diamonds_kawasaki-frontale",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 6835106,
+   "docId": "2026-12-13_vancouver_st-louis-city",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 1000017596,
+   "docId": "2026-12-13_western-sydney_wellington-phoenix",
+   "status": "FT",
+   "ht": "1-2",
+   "ft": "1-6",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5803704,
+   "docId": "2026-12-13_yokohama-f-marinos_v-varen-nagasaki",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-0",
+   "htft": "1/1"
+  }
+ ]
+}

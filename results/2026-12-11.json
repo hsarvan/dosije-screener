@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "updatedAt": "2026-12-12T18:58:46+00:00",
+ "updatedAt": "2026-12-13T18:32:51+00:00",
  "matches": [
   {
    "fixtureId": 5883776,
@@ -161,6 +161,14 @@
    "ht": "1-1",
    "ft": "1-1",
    "htft": "X/X"
+  },
+  {
+   "fixtureId": 5888140,
+   "docId": "2026-12-12_lusitania-lourosa_tondela",
+   "status": "FT",
+   "ht": "2-0",
+   "ft": "4-0",
+   "htft": "1/1"
   },
   {
    "fixtureId": 5907153,
