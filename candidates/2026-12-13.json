@@ -1,17 +1,17 @@
 {
  "date": "2026-12-13",
- "generatedAt": "2026-12-13T18:32:51+00:00",
+ "generatedAt": "2026-12-13T19:17:12+00:00",
  "window": [
-  "2026-12-13T18:32+00:00",
-  "2026-12-14T18:32+00:00"
+  "2026-12-13T19:17+00:00",
+  "2026-12-14T19:17+00:00"
  ],
  "rules": {
-  "n": 5884,
+  "n": 5891,
   "base": {
    "1/2": 0.0221,
-   "2/1": 0.0311
+   "2/1": 0.0312
   },
-  "at": "2026-12-13T18:33:47+00:00",
+  "at": "2026-12-13T19:17:17+00:00",
   "rules": [
    {
     "id": "R1",
@@ -23,7 +23,7 @@
     "both": false,
     "base": 0.0292,
     "lift": 1.36,
-    "mult": 0.87
+    "mult": 0.86
    },
    {
     "id": "R2",
@@ -34,7 +34,7 @@
     "any": 2,
     "both": false,
     "base": 0.0289,
-    "lift": 1.24,
+    "lift": 1.23,
     "mult": 1.0
    },
    {
@@ -52,12 +52,12 @@
    {
     "id": "R4",
     "name": "Ekipa sklona preokretima (zadnjih 15)",
-    "n": 1062,
+    "n": 1063,
     "hits": 60,
     "sel": 40,
     "any": 60,
     "both": true,
-    "base": 0.0594,
+    "base": 0.0595,
     "lift": 0.95,
     "mult": 0.65
    },
@@ -93,19 +93,19 @@
     "sel": 5,
     "any": 7,
     "both": false,
-    "base": 0.0304,
-    "lift": 2.11,
+    "base": 0.0305,
+    "lift": 2.1,
     "mult": 1.15
    }
   ]
  },
  "leagues": 93,
- "fixturesSeen": 30,
- "analysed": 30,
+ "fixturesSeen": 32,
+ "analysed": 32,
  "upsetStats": {
-  "n": 198,
+  "n": 199,
   "won": 38,
-  "avgOdds": 4.01
+  "avgOdds": 4.02
  },
  "k2": [
   {
@@ -122,21 +122,6 @@
    "why": [
     "Hércules dobio zadnja 2 međusobna kod kuće: 2:1 (09.05.2026); 3:2 (30.03.2025)",
     "UD Ibiza dobio zadnji kod sebe: 2:1 (06.09.2025), pravo 3 za 3"
-   ]
-  },
-  {
-   "fixtureId": 1000022049,
-   "utc": "2026-12-13T19:00+00:00",
-   "kickoff": "20:00",
-   "date": "2026-12-13",
-   "league": "Ekvador · Serie A",
-   "home": "Independiente del Valle",
-   "away": "Barcelona SC",
-   "pick": "1",
-   "estOdds": 1.98,
-   "both": false,
-   "why": [
-    "Independiente del Valle dobio zadnja 2 međusobna kod kuće: 1:0 (10.05.2026); 1:0 (21.12.2025)"
    ]
   },
   {
@@ -175,6 +160,38 @@
     "Aucas u usponu (+0,7), CSD Macará u padu (−0,5 boda po meču)"
    ],
    "dog": "Aucas"
+  },
+  {
+   "fixtureId": 5888139,
+   "utc": "2026-12-14T18:45+00:00",
+   "kickoff": "19:45",
+   "date": "2026-12-14",
+   "league": "Portugal · Liga Portugal 2",
+   "home": "Felgueiras 1932",
+   "away": "Torreense",
+   "pick": "2",
+   "estOdds": 3.58,
+   "flag": true,
+   "why": [
+    "Felgueiras 1932 slab kod kuće: 1,2 bod po meču u zadnjih 5"
+   ],
+   "dog": "Torreense"
+  },
+  {
+   "fixtureId": 5832972,
+   "utc": "2026-12-14T19:00+00:00",
+   "kickoff": "20:00",
+   "date": "2026-12-14",
+   "league": "Holandija · Eerste Divisie",
+   "home": "FC Emmen",
+   "away": "Helmond Sport",
+   "pick": "2",
+   "estOdds": 3.58,
+   "flag": true,
+   "why": [
+    "FC Emmen slab kod kuće: 1,2 bod po meču u zadnjih 5"
+   ],
+   "dog": "Helmond Sport"
   }
  ],
  "screened": [
@@ -242,13 +259,6 @@
    ""
   ],
   [
-   "13.12. 20:00",
-   "ECU Serie A",
-   "Independiente del Valle – Barcelona SC",
-   43,
-   "2/1 · 1/2"
-  ],
-  [
    "13.12. 22:30",
    "ECU Serie A",
    "CSD Macará – Aucas",
@@ -309,6 +319,27 @@
    "POR Liga Portugal 2",
    "Benfica B – Vizela",
    6,
+   "2/1"
+  ],
+  [
+   "14.12. 19:45",
+   "POR Liga Portugal 2",
+   "Felgueiras 1932 – Torreense",
+   31,
+   "2/1 · 1/2"
+  ],
+  [
+   "14.12. 20:00",
+   "NED Eerste Divisie",
+   "FC Emmen – Helmond Sport",
+   0,
+   ""
+  ],
+  [
+   "14.12. 20:00",
+   "NED Eerste Divisie",
+   "FC Volendam – FC Eindhoven",
+   7,
    "2/1"
   ],
   [
@@ -389,13 +420,13 @@
    "1/2 · 2/1"
   ]
  ],
- "withData": 29,
- "candidates": 7,
+ "withData": 31,
+ "candidates": 8,
  "tips": 2,
- "calls": 430,
- "detailCalls": 277,
+ "calls": 57,
+ "detailCalls": 51,
  "errors": 0,
- "minutes": 3.2,
+ "minutes": 0.3,
  "notes": [],
  "matches": [
   {
@@ -598,13 +629,1121 @@
     "sources": [
      "https://www.fotmob.com/matches/ldu-de-quito-vs-universidad-catolica/3amloqa#1000022048"
     ],
-    "createdAt": "2026-12-13T18:32:51+00:00",
+    "createdAt": "2026-12-13T19:17:12+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 1000022048
     },
     "fixtureId": 1000022048
+   }
+  },
+  {
+   "fixtureId": 5888139,
+   "docId": "2026-12-14_felgueiras-1932_torreense",
+   "utc": "2026-12-14T18:45+00:00",
+   "league": "Portugal · Liga Portugal 2",
+   "stage": "Liga Portugal 2",
+   "home": "Felgueiras 1932",
+   "away": "Torreense",
+   "score": 31,
+   "cand": {
+    "sel": "2/1",
+    "score": 31,
+    "alt": "1/2"
+   },
+   "htftTip": {
+    "sel": "2/1",
+    "score": 31,
+    "alt": "1/2"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 2,
+      "last15": 3
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-03-22 Felgueiras 1932–Torreense 0:3 (PV 0:1)",
+    "2025-11-04 Torreense–Felgueiras 1932 2:0 (PV 1:0)",
+    "2025-04-13 Torreense–Felgueiras 1932 1:1 (PV 0:0)",
+    "2024-11-30 Felgueiras 1932–Torreense 1:2 (PV 1:1)",
+    "2022-04-22 Felgueiras 1932–Torreense 3:1 (PV 1:0)",
+    "2022-04-02 Torreense–Felgueiras 1932 2:1 (PV 0:1)"
+   ],
+   "homeLast": [
+    "2026-12-06 Portimonense–Felgueiras 1932 0:0 (PV 0:0)",
+    "2026-11-29 Felgueiras 1932–FC Porto B 3:3 (PV 2:1)",
+    "2026-11-21 Estoril–Felgueiras 1932 2:3 (PV 0:1)",
+    "2026-11-15 Amarante FC–Felgueiras 1932 1:1 (PV 0:0)",
+    "2026-11-07 Felgueiras 1932–Leixões 3:3 (PV 2:1)",
+    "2026-11-01 Tondela–Felgueiras 1932 3:2 (PV 2:1)",
+    "2026-10-25 Felgueiras 1932–Lusitânia Lourosa 2:2 (PV 1:2)",
+    "2026-10-18 Felgueiras 1932–AD Fafe 1:0 (PV 0:0)",
+    "2026-10-12 Benfica B–Felgueiras 1932 1:0 (PV 1:0)",
+    "2026-09-19 Naval–Felgueiras 1932 0:2 (PV 0:1)",
+    "2026-09-12 Felgueiras 1932–Penafiel 1:2 (PV 0:1)",
+    "2026-09-06 Vizela–Felgueiras 1932 1:0 (PV 1:0)",
+    "2026-08-30 Felgueiras 1932–Chaves 2:1 (PV 1:0)",
+    "2026-08-24 Farense–Felgueiras 1932 1:1 (PV 0:1)",
+    "2026-08-17 Felgueiras 1932–AVS Futebol SAD 1:1 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-12-10 Real Sociedad–Torreense 3:2 (PV 0:1)",
+    "2026-12-06 Torreense–Sporting CP B 3:2 (PV 1:1)",
+    "2026-11-30 Académica–Torreense 0:0 (PV 0:0)",
+    "2026-11-26 Torreense–Celtic 1:2 (PV 1:1)",
+    "2026-11-22 Torreense–Benfica 1:3 (PV 0:1)",
+    "2026-11-09 Torreense–União de Leiria 2:3 (PV 1:0)",
+    "2026-11-05 Torreense–Ararat Armenia 3:2 (PV 1:1)",
+    "2026-10-31 Portimonense–Torreense 0:0 (PV 0:0)",
+    "2026-10-26 Torreense–Amarante FC 1:0 (PV 1:0)",
+    "2026-10-22 Ferencváros–Torreense 4:1 (PV 1:1)",
+    "2026-10-15 Torreense–Sunderland 1:2 (PV 1:0)",
+    "2026-10-10 Tondela–Torreense 1:0 (PV 0:0)",
+    "2026-09-17 Lillestrøm–Torreense 1:2 (PV 0:1)",
+    "2026-09-11 Torreense–Leixões 0:0 (PV 0:0)",
+    "2026-09-05 Benfica B–Torreense 0:2 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-14",
+    "kickoff": "19:45",
+    "league": "Portugal · Liga Portugal 2",
+    "home": "Felgueiras 1932",
+    "away": "Torreense",
+    "pairId": "felgueiras-1932__torreense",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Torreense: 3 preokreta u zadnjih 15, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/torreense-vs-felgueiras-1932/30gfaee5#5888139"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Torreense: Europa League prije 4 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/torreense-vs-felgueiras-1932/30gfaee5#5888139"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "Europa League prije 4 dana",
+      "impact": 2,
+      "src": [
+       "https://www.fotmob.com/matches/torreense-vs-felgueiras-1932/30gfaee5#5888139"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/1",
+     "score": 31,
+     "alt": "1/2"
+    },
+    "cand": {
+     "sel": "2/1",
+     "score": 31,
+     "alt": "1/2"
+    },
+    "reasoning": "Torreense, preokreti: Real Sociedad–Torreense 3:2 (PV 0:1) 10.12.; protiv União de Leiria 2:3 (PV 1:0) 09.11.; protiv Sunderland 1:2 (PV 1:0) 15.10. Torreense: Europa League prije 4 dana.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/torreense-vs-felgueiras-1932/30gfaee5#5888139"
+    ],
+    "createdAt": "2026-12-13T19:17:12+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5888139
+    },
+    "fixtureId": 5888139
+   }
+  },
+  {
+   "fixtureId": 6853481,
+   "docId": "2026-12-13_casd-camioneros_arsenal-sarandi",
+   "utc": "2026-12-13T20:00+00:00",
+   "league": "Argentina · Primera B Metropolitana & Torneo Federal A",
+   "stage": "Primera B Metropolitana & Torneo Federal A",
+   "home": "CASD Camioneros",
+   "away": "Arsenal Sarandi",
+   "score": 15,
+   "cand": {
+    "sel": "1/2",
+    "score": 15
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 2
+     },
+     "a": {
+      "home5": 2,
+      "away5": 0,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 2
+    }
+   },
+   "h2h": [
+    "2026-10-24 Arsenal Sarandi–CASD Camioneros 2:1 (PV 0:0)",
+    "2026-06-13 CASD Camioneros–Arsenal Sarandi 1:2 (PV 0:2)"
+   ],
+   "homeLast": [
+    "2026-12-05 CA Talleres Remedios de Escalada–CASD Camioneros 1:1 (PV 1:0)",
+    "2026-11-29 CASD Camioneros–CA Talleres Remedios de Escalada 1:0 (PV 0:0)",
+    "2026-11-21 CASD Camioneros–Villa Dálmine 4:0 (PV 2:0)",
+    "2026-11-14 Villa Dálmine–CASD Camioneros 0:1 (PV 0:0)",
+    "2026-10-31 CASD Camioneros–Excursionistas 2:1 (PV 0:0)",
+    "2026-10-24 Arsenal Sarandi–CASD Camioneros 2:1 (PV 0:0)",
+    "2026-10-17 CASD Camioneros–Argentino de Merlo 3:2 (PV 1:1)",
+    "2026-10-09 CA Talleres Remedios de Escalada–CASD Camioneros 1:1 (PV 0:0)",
+    "2026-10-03 CASD Camioneros–Laferrere 1:2 (PV 1:0)",
+    "2026-09-26 Brown de Adrogué–CASD Camioneros 3:0 (PV 2:0)",
+    "2026-09-19 CASD Camioneros–Deportivo Armenio 1:2 (PV 0:1)",
+    "2026-09-13 Flandria–CASD Camioneros 2:1 (PV 0:1)",
+    "2026-09-06 CASD Camioneros–Argentino de Quilmes 1:0 (PV 0:0)",
+    "2026-08-29 CA Defensores Unidos–CASD Camioneros 0:0 (PV 0:0)",
+    "2026-08-26 CASD Camioneros–Comunicaciones 2:0 (PV 2:0)"
+   ],
+   "awayLast": [
+    "2026-12-06 Arsenal Sarandi–Deportivo Armenio 0:0 (PV 0:0)",
+    "2026-11-29 Deportivo Armenio–Arsenal Sarandi 0:0 (PV 0:0)",
+    "2026-11-21 Arsenal Sarandi–Comunicaciones 3:2 (PV 0:1)",
+    "2026-11-14 Comunicaciones–Arsenal Sarandi 2:3 (PV 1:3)",
+    "2026-10-31 Deportivo Merlo–Arsenal Sarandi 1:1 (PV 1:1)",
+    "2026-10-24 Arsenal Sarandi–CASD Camioneros 2:1 (PV 0:0)",
+    "2026-10-17 Sportivo Italiano–Arsenal Sarandi 0:0 (PV 0:0)",
+    "2026-10-10 Arsenal Sarandi–San Martín Burzaco 3:1 (PV 0:1)",
+    "2026-10-03 Villa San Carlos–Arsenal Sarandi 1:0 (PV 0:0)",
+    "2026-09-26 Arsenal Sarandi–CS Deportivo Liniers 2:0 (PV 2:0)",
+    "2026-09-19 Real Pilar–Arsenal Sarandi 2:1 (PV 1:0)",
+    "2026-09-12 Arsenal Sarandi–CD UAI Urquiza 2:0 (PV 1:0)",
+    "2026-09-05 Villa Dálmine–Arsenal Sarandi 0:1 (PV 0:0)",
+    "2026-08-29 Arsenal Sarandi–Excursionistas 3:0 (PV 2:0)",
+    "2026-08-25 Arsenal Sarandi–Ituzaingó 2:0 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2026-12-13",
+    "kickoff": "21:00",
+    "league": "Argentina · Primera B Metropolitana & Torneo Federal A",
+    "home": "CASD Camioneros",
+    "away": "Arsenal Sarandi",
+    "pairId": "arsenal-sarandi__casd-camioneros",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Preokreti 1/2 u zadnjih 10: CASD Camioneros 1, Arsenal Sarandi 2",
+      "src": [
+       "https://www.fotmob.com/matches/arsenal-sarandi-vs-casd-camioneros/4l2ge8pr#6853481"
+      ],
+      "by": "web",
+      "rule": "R3"
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Arsenal Sarandi: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/arsenal-sarandi-vs-casd-camioneros/4l2ge8pr#6853481"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 15
+    },
+    "reasoning": "Arsenal Sarandi, preokreti: protiv Comunicaciones 3:2 (PV 0:1) 21.11.; protiv San Martín Burzaco 3:1 (PV 0:1) 10.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/arsenal-sarandi-vs-casd-camioneros/4l2ge8pr#6853481"
+    ],
+    "createdAt": "2026-12-13T19:17:12+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6853481
+    },
+    "fixtureId": 6853481
+   }
+  },
+  {
+   "fixtureId": 5934577,
+   "docId": "2026-12-14_bayer-leverkusen-w_koln-w",
+   "utc": "2026-12-14T17:00+00:00",
+   "league": "Njemačka · Frauen-Bundesliga",
+   "stage": "Frauen-Bundesliga",
+   "home": "Bayer Leverkusen (W)",
+   "away": "FC Köln (W)",
+   "score": 13,
+   "cand": {
+    "sel": "1/2",
+    "score": 13,
+    "alt": "2/1"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-02-13 Bayer Leverkusen (W)–FC Köln (W) 2:1 (PV 2:0)",
+    "2025-10-16 FC Köln (W)–Bayer Leverkusen (W) 2:2 (PV 0:0)",
+    "2025-04-14 Bayer Leverkusen–FC Köln 1:1 (PV 0:1)",
+    "2024-11-01 FC Köln–Bayer Leverkusen 1:2 (PV 1:2)",
+    "2024-03-18 Bayer Leverkusen–FC Köln 2:0 (PV 1:0)",
+    "2023-10-20 FC Köln–Bayer Leverkusen 0:1 (PV 0:1)"
+   ],
+   "homeLast": [
+    "2026-11-20 Union Berlin (W)–Bayer Leverkusen (W) 0:3 (PV 0:2)",
+    "2026-11-16 VfB Stuttgart (W)–Bayer Leverkusen (W) 2:3 (PV 0:1)",
+    "2026-11-07 Bayer Leverkusen (W)–Hamburger SV (W) 2:0 (PV 0:0)",
+    "2026-11-01 Bayern München (W)–Bayer Leverkusen (W) 1:0 (PV 0:0)",
+    "2026-10-25 Nürnberg (W)–Bayer Leverkusen (W) 2:0 (PV 0:0)",
+    "2026-10-17 Bayer Leverkusen (W)–Eintracht Frankfurt (W) 1:1 (PV 1:0)",
+    "2026-10-02 Bayer Leverkusen (W)–Werder Bremen (W) 3:2 (PV 0:2)",
+    "2026-09-27 Viktoria Berlin (W)–Bayer Leverkusen (W) 0:0 (PV 0:0)",
+    "2026-09-20 Freiburg (W)–Bayer Leverkusen (W) 1:2 (PV 1:0)",
+    "2026-09-14 Bayer Leverkusen (W)–Bayern München (W) 2:3 (PV 1:0)",
+    "2026-09-04 TSG 1899 Hoffenheim (W)–Bayer Leverkusen (W) 1:2 (PV 1:1)",
+    "2026-08-30 Bayer Leverkusen (W)–VfL Wolfsburg (W) 1:2 (PV 0:1)",
+    "2026-08-23 RB Leipzig (W)–Bayer Leverkusen (W) 0:2 (PV 0:0)",
+    "2026-05-17 Bayer Leverkusen (W)–Werder Bremen (W) 1:3 (PV 0:1)",
+    "2026-05-11 RB Leipzig (W)–Bayer Leverkusen (W) 1:3 (PV 1:2)"
+   ],
+   "awayLast": [
+    "2026-11-21 FC Köln (W)–Werder Bremen (W) 2:2 (PV 1:0)",
+    "2026-11-15 Nürnberg (W)–FC Köln (W) 0:1 (PV 0:1)",
+    "2026-11-09 FC Köln (W)–RB Leipzig (W) 3:1 (PV 2:1)",
+    "2026-10-31 FC Köln (W)–RB Leipzig (W) 1:0 (PV 1:0)",
+    "2026-10-24 VfL Wolfsburg (W)–FC Köln (W) 3:0 (PV 1:0)",
+    "2026-10-17 FC Köln (W)–Hamburger SV (W) 3:1 (PV 2:0)",
+    "2026-10-03 FC Köln (W)–Freiburg (W) 0:1 (PV 0:0)",
+    "2026-09-26 Hertha BSC (W)–FC Köln (W) 1:2 (PV 1:1)",
+    "2026-09-19 Bayern München (W)–FC Köln (W) 5:2 (PV 3:1)",
+    "2026-09-12 FC Köln (W)–Union Berlin (W) 3:0 (PV 1:0)",
+    "2026-09-05 Mainz 05 (W)–FC Köln (W) 0:4 (PV 0:3)",
+    "2026-08-28 FC Köln (W)–TSG 1899 Hoffenheim (W) 1:0 (PV 0:0)",
+    "2026-08-22 Eintracht Frankfurt (W)–FC Köln (W) 2:0 (PV 2:0)",
+    "2026-05-17 FC Carl Zeiss Jena (W)–FC Köln (W) 0:3 (PV 0:3)",
+    "2026-05-09 FC Köln (W)–Hamburger SV (W) 2:1 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2026-12-14",
+    "kickoff": "18:00",
+    "league": "Njemačka · Frauen-Bundesliga",
+    "home": "Bayer Leverkusen (W)",
+    "away": "FC Köln (W)",
+    "pairId": "bayer-leverkusen-w__koln-w",
+    "venue": "Ulrich-Haberland-Stadion",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 2,
+      "conf": "V",
+      "note": "Bayer Leverkusen (W): 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/fc-koln-vs-bayer-leverkusen/bnv519ze#5934577"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 13,
+     "alt": "2/1"
+    },
+    "reasoning": "Bayer Leverkusen (W), preokreti: protiv Werder Bremen (W) 3:2 (PV 0:2) 02.10.; Freiburg (W)–Bayer Leverkusen (W) 1:2 (PV 1:0) 20.09.; protiv Bayern München (W) 2:3 (PV 1:0) 14.09. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/fc-koln-vs-bayer-leverkusen/bnv519ze#5934577"
+    ],
+    "createdAt": "2026-12-13T19:17:12+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5934577
+    },
+    "fixtureId": 5934577
+   }
+  },
+  {
+   "fixtureId": 5832973,
+   "docId": "2026-12-14_volendam_eindhoven",
+   "utc": "2026-12-14T19:00+00:00",
+   "league": "Holandija · Eerste Divisie",
+   "stage": "Eerste Divisie",
+   "home": "FC Volendam",
+   "away": "FC Eindhoven",
+   "score": 7,
+   "cand": {
+    "sel": "2/1",
+    "score": 7
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 2,
+      "away5": 0,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-10-27 FC Eindhoven–FC Volendam 5:3 (PV 2:2)",
+    "2025-01-10 FC Eindhoven–FC Volendam 1:3 (PV 1:2)",
+    "2024-10-25 FC Volendam–FC Eindhoven 4:1 (PV 3:1)",
+    "2022-05-06 FC Volendam–FC Eindhoven 2:2 (PV 0:1)",
+    "2021-08-06 FC Eindhoven–FC Volendam 2:2 (PV 1:2)",
+    "2021-02-27 FC Eindhoven–FC Volendam 1:1 (PV 0:1)"
+   ],
+   "homeLast": [
+    "2026-12-11 Heracles–FC Volendam 4:0 (PV 3:0)",
+    "2026-12-06 NAC Breda–FC Volendam 0:1 (PV 0:0)",
+    "2026-11-20 FC Volendam–Jong Ajax 1:2 (PV 1:0)",
+    "2026-11-14 Roda JC Kerkrade–FC Volendam 3:1 (PV 1:1)",
+    "2026-11-06 Helmond Sport–FC Volendam 2:3 (PV 0:1)",
+    "2026-10-30 FC Volendam–De Graafschap 1:2 (PV 1:0)",
+    "2026-10-27 FC Eindhoven–FC Volendam 5:3 (PV 2:2)",
+    "2026-10-23 FC Volendam–Jong FC Utrecht 6:2 (PV 3:1)",
+    "2026-10-18 RKC Waalwijk–FC Volendam 1:1 (PV 0:1)",
+    "2026-10-09 FC Volendam–Vitesse 2:0 (PV 1:0)",
+    "2026-10-03 Almere City FC–FC Volendam 1:0 (PV 1:0)",
+    "2026-09-26 FC Volendam–VVV-Venlo 3:2 (PV 3:1)",
+    "2026-09-18 Jong AZ Alkmaar–FC Volendam 4:1 (PV 2:0)",
+    "2026-09-13 FC Volendam–FC Den Bosch 2:0 (PV 0:0)",
+    "2026-09-04 FC Emmen–FC Volendam 5:3 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-11 TOP Oss–FC Eindhoven 2:0 (PV 1:0)",
+    "2026-12-06 FC Eindhoven–Roda JC Kerkrade 1:0 (PV 0:0)",
+    "2026-12-02 FC Eindhoven–Quick Boys 2:0 (PV 0:0)",
+    "2026-11-21 FC Eindhoven–RKC Waalwijk 3:2 (PV 1:1)",
+    "2026-11-14 VVV-Venlo–FC Eindhoven 1:2 (PV 0:1)",
+    "2026-11-06 FC Eindhoven–Jong Ajax 0:3 (PV 0:1)",
+    "2026-10-30 Helmond Sport–FC Eindhoven 3:2 (PV 0:2)",
+    "2026-10-27 FC Eindhoven–FC Volendam 5:3 (PV 2:2)",
+    "2026-10-23 FC Eindhoven–Jong PSV 1:2 (PV 1:1)",
+    "2026-10-16 FC Eindhoven–Vitesse 0:1 (PV 0:1)",
+    "2026-10-09 Almere City FC–FC Eindhoven 3:0 (PV 2:0)",
+    "2026-10-03 FC Eindhoven–De Graafschap 2:2 (PV 1:0)",
+    "2026-09-26 NAC Breda–FC Eindhoven 4:2 (PV 1:0)",
+    "2026-09-18 FC Eindhoven–FC Emmen 3:1 (PV 1:0)",
+    "2026-09-11 FC Eindhoven–FC Dordrecht 2:1 (PV 1:1)"
+   ],
+   "doc": {
+    "date": "2026-12-14",
+    "kickoff": "20:00",
+    "league": "Holandija · Eerste Divisie",
+    "home": "FC Volendam",
+    "away": "FC Eindhoven",
+    "pairId": "eindhoven__volendam",
+    "venue": "Kras Stadion",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "FC Volendam: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/fc-eindhoven-vs-fc-volendam/1eg5da#5832973"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/fc-eindhoven-vs-fc-volendam/1eg5da#5832973"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 7
+    },
+    "reasoning": "FC Volendam, preokreti: protiv Jong Ajax 1:2 (PV 1:0) 20.11.; protiv De Graafschap 1:2 (PV 1:0) 30.10. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/fc-eindhoven-vs-fc-volendam/1eg5da#5832973"
+    ],
+    "createdAt": "2026-12-13T19:17:12+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5832973
+    },
+    "fixtureId": 5832973
+   }
+  },
+  {
+   "fixtureId": 6011953,
+   "docId": "2026-12-14_persik_persijap-jepara",
+   "utc": "2026-12-14T12:00+00:00",
+   "league": "Indonezija · Super League",
+   "stage": "Super League",
+   "home": "Persik",
+   "away": "Persijap Jepara",
+   "score": 6,
+   "cand": {
+    "sel": "2/1",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 2
+    }
+   },
+   "h2h": [
+    "2026-04-06 Persik–Persijap Jepara 0:0 (PV 0:0)",
+    "2025-09-27 Persijap Jepara–Persik 0:2 (PV 0:1)"
+   ],
+   "homeLast": [
+    "2026-12-08 PSM Makassar–Persik 2:1 (PV 0:0)",
+    "2026-12-04 Persik–Isenmulang Kalteng 4:2 (PV 3:0)",
+    "2026-11-29 Borneo Samarinda–Persik 3:2 (PV 0:1)",
+    "2026-11-21 Persik–PSIM Yogyakarta 2:2 (PV 0:0)",
+    "2026-11-08 Bali United FC–Persik 3:0 (PV 3:0)",
+    "2026-10-31 Persik–Persita 1:5 (PV 0:2)",
+    "2026-10-26 Persija Jakarta–Persik 2:1 (PV 0:1)",
+    "2026-10-22 Persik–PSS Sleman 2:1 (PV 2:1)",
+    "2026-10-18 Persib Bandung–Persik 1:0 (PV 0:0)",
+    "2026-10-09 Persik–Madura United 2:0 (PV 2:0)",
+    "2026-09-18 Arema–Persik 1:1 (PV 1:1)",
+    "2026-09-11 Garudayaksa FC–Persik 0:2 (PV 0:1)",
+    "2026-09-05 Persik–Dewa United FC 0:1 (PV 0:1)",
+    "2026-05-23 Persebaya Surabaya–Persik 5:0 (PV 2:0)",
+    "2026-05-16 Persik–Persija Jakarta 1:3 (PV 1:1)"
+   ],
+   "awayLast": [
+    "2026-12-10 Persijap Jepara–Persita 0:3 (PV 0:2)",
+    "2026-12-05 Persijap Jepara–Arema 2:4 (PV 2:1)",
+    "2026-11-28 PSIM Yogyakarta–Persijap Jepara 2:1 (PV 1:0)",
+    "2026-11-21 Bhayangkara Presisi Lampung FC–Persijap Jepara 1:0 (PV 1:0)",
+    "2026-11-07 Persijap Jepara–Garudayaksa FC 1:2 (PV 0:1)",
+    "2026-10-30 Persebaya Surabaya–Persijap Jepara 1:1 (PV 0:0)",
+    "2026-10-24 Persijap Jepara–Java United F.C. 1:1 (PV 0:1)",
+    "2026-10-20 Dewa United FC–Persijap Jepara 2:0 (PV 0:0)",
+    "2026-10-16 Persijap Jepara–Isenmulang Kalteng 0:1 (PV 0:1)",
+    "2026-10-10 Bali United FC–Persijap Jepara 6:1 (PV 2:0)",
+    "2026-09-20 Persijap Jepara–Persib Bandung 1:2 (PV 1:1)",
+    "2026-09-12 Persijap Jepara–Borneo Samarinda 0:1 (PV 0:1)",
+    "2026-09-06 Madura United–Persijap Jepara 2:0 (PV 0:0)",
+    "2026-05-23 Persib Bandung–Persijap Jepara 0:0 (PV 0:0)",
+    "2026-05-17 Persijap Jepara–Borneo Samarinda 0:0 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-12-14",
+    "kickoff": "13:00",
+    "league": "Indonezija · Super League",
+    "home": "Persik",
+    "away": "Persijap Jepara",
+    "pairId": "persijap-jepara__persik",
+    "venue": "Brawijaya Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Persik: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/persijap-jepara-vs-persik/p2n6qzl#6011953"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 6
+    },
+    "reasoning": "Persik, preokreti: Borneo Samarinda–Persik 3:2 (PV 0:1) 29.11.; Persija Jakarta–Persik 2:1 (PV 0:1) 26.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/persijap-jepara-vs-persik/p2n6qzl#6011953"
+    ],
+    "createdAt": "2026-12-13T19:17:12+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6011953
+    },
+    "fixtureId": 6011953
+   }
+  },
+  {
+   "fixtureId": 5862017,
+   "docId": "2026-12-14_chrobry-glogow_stal-rzeszow",
+   "utc": "2026-12-14T17:00+00:00",
+   "league": "Poljska · I Liga",
+   "stage": "I Liga",
+   "home": "Chrobry Głogów",
+   "away": "Stal Rzeszów",
+   "score": 6,
+   "cand": {
+    "sel": "1/2",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-07-25 Stal Rzeszów–Chrobry Głogów 1:5 (PV 0:1)",
+    "2026-02-09 Chrobry Głogów–Stal Rzeszów 1:1 (PV 1:1)",
+    "2025-08-02 Stal Rzeszów–Chrobry Głogów 2:2 (PV 0:1)",
+    "2025-03-09 Stal Rzeszów–Chrobry Głogów 0:0 (PV 0:0)",
+    "2024-08-20 Chrobry Głogów–Stal Rzeszów 1:3 (PV 0:1)",
+    "2024-03-09 Chrobry Głogów–Stal Rzeszów 2:1 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-05 Lechia Gdańsk–Chrobry Głogów 1:3 (PV 1:3)",
+    "2026-12-02 GKS Tychy–Chrobry Głogów 1:0 (PV 0:0)",
+    "2026-11-27 Chrobry Głogów–Skierniewice 0:2 (PV 0:0)",
+    "2026-11-20 Chrobry Głogów–Puszcza Niepołomice 0:2 (PV 0:1)",
+    "2026-11-07 Termalica Nieciecza–Chrobry Głogów 2:2 (PV 1:0)",
+    "2026-11-03 Chrobry Głogów–Arka Gdynia 0:0 (PV 0:0)",
+    "2026-10-29 Chrobry Głogów–Polonia Bytom 2:0 (PV 2:0)",
+    "2026-10-24 Stal Mielec–Chrobry Głogów 0:0 (PV 0:0)",
+    "2026-10-17 Polonia Bytom–Chrobry Głogów 3:2 (PV 3:0)",
+    "2026-10-10 Chrobry Głogów–Pogoń Grodzisk Mazowiecki 0:4 (PV 0:3)",
+    "2026-09-19 Polonia Warszawa–Chrobry Głogów 2:0 (PV 0:0)",
+    "2026-09-12 Chrobry Głogów–Pogoń Siedlce 0:0 (PV 0:0)",
+    "2026-09-05 Miedź Legnica–Chrobry Głogów 1:1 (PV 0:0)",
+    "2026-08-30 Chrobry Głogów–Ruch Chorzów 2:0 (PV 1:0)",
+    "2026-08-21 Chrobry Głogów–Warta Poznań 0:1 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-09 Siarka Tarnobrzeg–Stal Rzeszów 3:0 (PV 1:0)",
+    "2026-12-06 Stal Rzeszów–Warta Poznań 2:1 (PV 0:0)",
+    "2026-11-28 Termalica Nieciecza–Stal Rzeszów 1:0 (PV 1:0)",
+    "2026-11-22 Stal Rzeszów–Polonia Bytom 4:0 (PV 1:0)",
+    "2026-11-08 ŁKS Łódź–Stal Rzeszów 1:0 (PV 0:0)",
+    "2026-11-02 Stal Rzeszów–Puszcza Niepołomice 2:2 (PV 0:1)",
+    "2026-10-29 Arka Gdynia–Stal Rzeszów 1:2 (PV 1:0)",
+    "2026-10-25 TS Podbeskidzie Bielsko-Biała–Stal Rzeszów 2:1 (PV 0:1)",
+    "2026-10-18 Pogoń Siedlce–Stal Rzeszów 3:4 (PV 0:3)",
+    "2026-10-12 Stal Rzeszów–Lechia Gdańsk 1:2 (PV 0:2)",
+    "2026-09-19 Miedź Legnica–Stal Rzeszów 2:3 (PV 1:3)",
+    "2026-09-13 Odra Opole–Stal Rzeszów 0:1 (PV 0:1)",
+    "2026-09-05 Stal Rzeszów–Polonia Warszawa 2:1 (PV 2:0)",
+    "2026-08-28 Skierniewice–Stal Rzeszów 0:1 (PV 0:0)",
+    "2026-08-24 Stal Rzeszów–Ruch Chorzów 0:1 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-14",
+    "kickoff": "18:00",
+    "league": "Poljska · I Liga",
+    "home": "Chrobry Głogów",
+    "away": "Stal Rzeszów",
+    "pairId": "chrobry-glogow__stal-rzeszow",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Stal Rzeszów: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/stal-rzeszow-vs-chrobry-gogow/1ap3t6nl#5862017"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/stal-rzeszow-vs-chrobry-gogow/1ap3t6nl#5862017"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 6
+    },
+    "reasoning": "Stal Rzeszów, preokreti: Arka Gdynia–Stal Rzeszów 1:2 (PV 1:0) 29.10.; TS Podbeskidzie Bielsko-Biała–Stal Rzeszów 2:1 (PV 0:1) 25.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/stal-rzeszow-vs-chrobry-gogow/1ap3t6nl#5862017"
+    ],
+    "createdAt": "2026-12-13T19:17:12+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5862017
+    },
+    "fixtureId": 5862017
+   }
+  },
+  {
+   "fixtureId": 5888135,
+   "docId": "2026-12-14_benfica-b_vizela",
+   "utc": "2026-12-14T18:00+00:00",
+   "league": "Portugal · Liga Portugal 2",
+   "stage": "Liga Portugal 2",
+   "home": "Benfica B",
+   "away": "Vizela",
+   "score": 6,
+   "cand": {
+    "sel": "2/1",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-04-07 Vizela–Benfica B 1:2 (PV 0:2)",
+    "2025-11-08 Benfica B–Vizela 1:2 (PV 1:1)",
+    "2025-02-01 Vizela–Benfica B 1:0 (PV 0:0)",
+    "2024-08-25 Benfica B–Vizela 1:0 (PV 0:0)",
+    "2021-04-19 Vizela–Benfica B 1:0 (PV 0:0)",
+    "2020-12-20 Benfica B–Vizela 1:1 (PV 1:1)"
+   ],
+   "homeLast": [
+    "2026-12-06 Benfica B–Lusitânia Lourosa 2:2 (PV 1:0)",
+    "2026-12-02 Benfica B–AVS Futebol SAD 2:0 (PV 1:0)",
+    "2026-11-29 Penafiel–Benfica B 0:0 (PV 0:0)",
+    "2026-11-08 Farense–Benfica B 2:3 (PV 1:1)",
+    "2026-10-31 Benfica B–Chaves 3:1 (PV 1:1)",
+    "2026-10-24 Feirense–Benfica B 0:0 (PV 0:0)",
+    "2026-10-12 Benfica B–Felgueiras 1932 1:0 (PV 1:0)",
+    "2026-09-11 Académica–Benfica B 0:3 (PV 0:2)",
+    "2026-09-05 Benfica B–Torreense 0:2 (PV 0:1)",
+    "2026-08-30 Amarante FC–Benfica B 1:0 (PV 1:0)",
+    "2026-08-21 Benfica B–Portimonense 1:1 (PV 0:1)",
+    "2026-08-15 União de Leiria–Benfica B 1:2 (PV 1:1)",
+    "2026-08-10 Benfica B–Leixões 1:0 (PV 1:0)",
+    "2026-05-15 FC Porto B–Benfica B 2:0 (PV 0:0)",
+    "2026-05-09 Benfica B–Académico Viseu 0:2 (PV 0:2)"
+   ],
+   "awayLast": [
+    "2026-12-06 Vizela–Farense 0:1 (PV 0:0)",
+    "2026-11-28 Lusitânia Lourosa–Vizela 2:1 (PV 0:1)",
+    "2026-11-22 Vizela–Feirense 2:2 (PV 1:2)",
+    "2026-11-06 AVS Futebol SAD–Vizela 2:2 (PV 0:2)",
+    "2026-11-01 Vizela–Académica 2:1 (PV 1:0)",
+    "2026-10-23 Chaves–Vizela 2:1 (PV 0:1)",
+    "2026-10-17 Atlético–Vizela 1:0 (PV 0:0)",
+    "2026-10-10 Vizela–Sporting CP B 0:2 (PV 0:2)",
+    "2026-09-20 Bombarralense–Vizela 0:1 (PV 0:0)",
+    "2026-09-14 FC Porto B–Vizela 2:2 (PV 1:1)",
+    "2026-09-06 Vizela–Felgueiras 1932 1:0 (PV 1:0)",
+    "2026-08-29 Torreense–Vizela 0:3 (PV 0:2)",
+    "2026-08-22 Vizela–Amarante FC 0:0 (PV 0:0)",
+    "2026-08-16 Portimonense–Vizela 2:0 (PV 1:0)",
+    "2026-08-09 Vizela–União de Leiria 1:0 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2026-12-14",
+    "kickoff": "19:00",
+    "league": "Portugal · Liga Portugal 2",
+    "home": "Benfica B",
+    "away": "Vizela",
+    "pairId": "benfica-b__vizela",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Vizela: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/vizela-vs-benfica-b/qzwliws#5888135"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 6
+    },
+    "reasoning": "Vizela, preokreti: Lusitânia Lourosa–Vizela 2:1 (PV 0:1) 28.11.; Chaves–Vizela 2:1 (PV 0:1) 23.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/vizela-vs-benfica-b/qzwliws#5888135"
+    ],
+    "createdAt": "2026-12-13T19:17:12+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5888135
+    },
+    "fixtureId": 5888135
    }
   },
   {
@@ -814,772 +1953,6 @@
      "fixtureId": 1000022049
     },
     "fixtureId": 1000022049
-   }
-  },
-  {
-   "fixtureId": 6853481,
-   "docId": "2026-12-13_casd-camioneros_arsenal-sarandi",
-   "utc": "2026-12-13T20:00+00:00",
-   "league": "Argentina · Primera B Metropolitana & Torneo Federal A",
-   "stage": "Primera B Metropolitana & Torneo Federal A",
-   "home": "CASD Camioneros",
-   "away": "Arsenal Sarandi",
-   "score": 15,
-   "cand": {
-    "sel": "1/2",
-    "score": 15
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 1,
-      "away5": 0,
-      "last10": 1,
-      "last15": 2
-     },
-     "a": {
-      "home5": 2,
-      "away5": 0,
-      "last10": 2,
-      "last15": 2
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 2
-    }
-   },
-   "h2h": [
-    "2026-10-24 Arsenal Sarandi–CASD Camioneros 2:1 (PV 0:0)",
-    "2026-06-13 CASD Camioneros–Arsenal Sarandi 1:2 (PV 0:2)"
-   ],
-   "homeLast": [
-    "2026-12-05 CA Talleres Remedios de Escalada–CASD Camioneros 1:1 (PV 1:0)",
-    "2026-11-29 CASD Camioneros–CA Talleres Remedios de Escalada 1:0 (PV 0:0)",
-    "2026-11-21 CASD Camioneros–Villa Dálmine 4:0 (PV 2:0)",
-    "2026-11-14 Villa Dálmine–CASD Camioneros 0:1 (PV 0:0)",
-    "2026-10-31 CASD Camioneros–Excursionistas 2:1 (PV 0:0)",
-    "2026-10-24 Arsenal Sarandi–CASD Camioneros 2:1 (PV 0:0)",
-    "2026-10-17 CASD Camioneros–Argentino de Merlo 3:2 (PV 1:1)",
-    "2026-10-09 CA Talleres Remedios de Escalada–CASD Camioneros 1:1 (PV 0:0)",
-    "2026-10-03 CASD Camioneros–Laferrere 1:2 (PV 1:0)",
-    "2026-09-26 Brown de Adrogué–CASD Camioneros 3:0 (PV 2:0)",
-    "2026-09-19 CASD Camioneros–Deportivo Armenio 1:2 (PV 0:1)",
-    "2026-09-13 Flandria–CASD Camioneros 2:1 (PV 0:1)",
-    "2026-09-06 CASD Camioneros–Argentino de Quilmes 1:0 (PV 0:0)",
-    "2026-08-29 CA Defensores Unidos–CASD Camioneros 0:0 (PV 0:0)",
-    "2026-08-26 CASD Camioneros–Comunicaciones 2:0 (PV 2:0)"
-   ],
-   "awayLast": [
-    "2026-12-06 Arsenal Sarandi–Deportivo Armenio 0:0 (PV 0:0)",
-    "2026-11-29 Deportivo Armenio–Arsenal Sarandi 0:0 (PV 0:0)",
-    "2026-11-21 Arsenal Sarandi–Comunicaciones 3:2 (PV 0:1)",
-    "2026-11-14 Comunicaciones–Arsenal Sarandi 2:3 (PV 1:3)",
-    "2026-10-31 Deportivo Merlo–Arsenal Sarandi 1:1 (PV 1:1)",
-    "2026-10-24 Arsenal Sarandi–CASD Camioneros 2:1 (PV 0:0)",
-    "2026-10-17 Sportivo Italiano–Arsenal Sarandi 0:0 (PV 0:0)",
-    "2026-10-10 Arsenal Sarandi–San Martín Burzaco 3:1 (PV 0:1)",
-    "2026-10-03 Villa San Carlos–Arsenal Sarandi 1:0 (PV 0:0)",
-    "2026-09-26 Arsenal Sarandi–CS Deportivo Liniers 2:0 (PV 2:0)",
-    "2026-09-19 Real Pilar–Arsenal Sarandi 2:1 (PV 1:0)",
-    "2026-09-12 Arsenal Sarandi–CD UAI Urquiza 2:0 (PV 1:0)",
-    "2026-09-05 Villa Dálmine–Arsenal Sarandi 0:1 (PV 0:0)",
-    "2026-08-29 Arsenal Sarandi–Excursionistas 3:0 (PV 2:0)",
-    "2026-08-25 Arsenal Sarandi–Ituzaingó 2:0 (PV 1:0)"
-   ],
-   "doc": {
-    "date": "2026-12-13",
-    "kickoff": "21:00",
-    "league": "Argentina · Primera B Metropolitana & Torneo Federal A",
-    "home": "CASD Camioneros",
-    "away": "Arsenal Sarandi",
-    "pairId": "arsenal-sarandi__casd-camioneros",
-    "venue": null,
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 1,
-      "conf": "V",
-      "note": "Preokreti 1/2 u zadnjih 10: CASD Camioneros 1, Arsenal Sarandi 2",
-      "src": [
-       "https://www.fotmob.com/matches/arsenal-sarandi-vs-casd-camioneros/4l2ge8pr#6853481"
-      ],
-      "by": "web",
-      "rule": "R3"
-     },
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 1,
-      "conf": "V",
-      "note": "Arsenal Sarandi: 2 preokreta u zadnjih 15",
-      "src": [
-       "https://www.fotmob.com/matches/arsenal-sarandi-vs-casd-camioneros/4l2ge8pr#6853481"
-      ],
-      "by": "korisnik",
-      "rule": "R4",
-      "both": true
-     }
-    ],
-    "warnings": [],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "1/2",
-     "score": 15
-    },
-    "reasoning": "Arsenal Sarandi, preokreti: protiv Comunicaciones 3:2 (PV 0:1) 21.11.; protiv San Martín Burzaco 3:1 (PV 0:1) 10.10.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/arsenal-sarandi-vs-casd-camioneros/4l2ge8pr#6853481"
-    ],
-    "createdAt": "2026-12-13T18:32:51+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 6853481
-    },
-    "fixtureId": 6853481
-   }
-  },
-  {
-   "fixtureId": 5934577,
-   "docId": "2026-12-14_bayer-leverkusen-w_koln-w",
-   "utc": "2026-12-14T17:00+00:00",
-   "league": "Njemačka · Frauen-Bundesliga",
-   "stage": "Frauen-Bundesliga",
-   "home": "Bayer Leverkusen (W)",
-   "away": "FC Köln (W)",
-   "score": 13,
-   "cand": {
-    "sel": "1/2",
-    "score": 13,
-    "alt": "2/1"
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 1,
-      "away5": 0,
-      "last10": 1,
-      "last15": 1
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 1,
-      "away5": 0,
-      "last10": 2,
-      "last15": 2
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 6
-    }
-   },
-   "h2h": [
-    "2026-02-13 Bayer Leverkusen (W)–FC Köln (W) 2:1 (PV 2:0)",
-    "2025-10-16 FC Köln (W)–Bayer Leverkusen (W) 2:2 (PV 0:0)",
-    "2025-04-14 Bayer Leverkusen–FC Köln 1:1 (PV 0:1)",
-    "2024-11-01 FC Köln–Bayer Leverkusen 1:2 (PV 1:2)",
-    "2024-03-18 Bayer Leverkusen–FC Köln 2:0 (PV 1:0)",
-    "2023-10-20 FC Köln–Bayer Leverkusen 0:1 (PV 0:1)"
-   ],
-   "homeLast": [
-    "2026-11-20 Union Berlin (W)–Bayer Leverkusen (W) 0:3 (PV 0:2)",
-    "2026-11-16 VfB Stuttgart (W)–Bayer Leverkusen (W) 2:3 (PV 0:1)",
-    "2026-11-07 Bayer Leverkusen (W)–Hamburger SV (W) 2:0 (PV 0:0)",
-    "2026-11-01 Bayern München (W)–Bayer Leverkusen (W) 1:0 (PV 0:0)",
-    "2026-10-25 Nürnberg (W)–Bayer Leverkusen (W) 2:0 (PV 0:0)",
-    "2026-10-17 Bayer Leverkusen (W)–Eintracht Frankfurt (W) 1:1 (PV 1:0)",
-    "2026-10-02 Bayer Leverkusen (W)–Werder Bremen (W) 3:2 (PV 0:2)",
-    "2026-09-27 Viktoria Berlin (W)–Bayer Leverkusen (W) 0:0 (PV 0:0)",
-    "2026-09-20 Freiburg (W)–Bayer Leverkusen (W) 1:2 (PV 1:0)",
-    "2026-09-14 Bayer Leverkusen (W)–Bayern München (W) 2:3 (PV 1:0)",
-    "2026-09-04 TSG 1899 Hoffenheim (W)–Bayer Leverkusen (W) 1:2 (PV 1:1)",
-    "2026-08-30 Bayer Leverkusen (W)–VfL Wolfsburg (W) 1:2 (PV 0:1)",
-    "2026-08-23 RB Leipzig (W)–Bayer Leverkusen (W) 0:2 (PV 0:0)",
-    "2026-05-17 Bayer Leverkusen (W)–Werder Bremen (W) 1:3 (PV 0:1)",
-    "2026-05-11 RB Leipzig (W)–Bayer Leverkusen (W) 1:3 (PV 1:2)"
-   ],
-   "awayLast": [
-    "2026-11-21 FC Köln (W)–Werder Bremen (W) 2:2 (PV 1:0)",
-    "2026-11-15 Nürnberg (W)–FC Köln (W) 0:1 (PV 0:1)",
-    "2026-11-09 FC Köln (W)–RB Leipzig (W) 3:1 (PV 2:1)",
-    "2026-10-31 FC Köln (W)–RB Leipzig (W) 1:0 (PV 1:0)",
-    "2026-10-24 VfL Wolfsburg (W)–FC Köln (W) 3:0 (PV 1:0)",
-    "2026-10-17 FC Köln (W)–Hamburger SV (W) 3:1 (PV 2:0)",
-    "2026-10-03 FC Köln (W)–Freiburg (W) 0:1 (PV 0:0)",
-    "2026-09-26 Hertha BSC (W)–FC Köln (W) 1:2 (PV 1:1)",
-    "2026-09-19 Bayern München (W)–FC Köln (W) 5:2 (PV 3:1)",
-    "2026-09-12 FC Köln (W)–Union Berlin (W) 3:0 (PV 1:0)",
-    "2026-09-05 Mainz 05 (W)–FC Köln (W) 0:4 (PV 0:3)",
-    "2026-08-28 FC Köln (W)–TSG 1899 Hoffenheim (W) 1:0 (PV 0:0)",
-    "2026-08-22 Eintracht Frankfurt (W)–FC Köln (W) 2:0 (PV 2:0)",
-    "2026-05-17 FC Carl Zeiss Jena (W)–FC Köln (W) 0:3 (PV 0:3)",
-    "2026-05-09 FC Köln (W)–Hamburger SV (W) 2:1 (PV 1:0)"
-   ],
-   "doc": {
-    "date": "2026-12-14",
-    "kickoff": "18:00",
-    "league": "Njemačka · Frauen-Bundesliga",
-    "home": "Bayer Leverkusen (W)",
-    "away": "FC Köln (W)",
-    "pairId": "bayer-leverkusen-w__koln-w",
-    "venue": "Ulrich-Haberland-Stadion",
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 2,
-      "conf": "V",
-      "note": "Bayer Leverkusen (W): 3 preokreta u zadnjih 15",
-      "src": [
-       "https://www.fotmob.com/matches/fc-koln-vs-bayer-leverkusen/bnv519ze#5934577"
-      ],
-      "by": "korisnik",
-      "rule": "R4",
-      "both": true
-     }
-    ],
-    "warnings": [],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "1/2",
-     "score": 13,
-     "alt": "2/1"
-    },
-    "reasoning": "Bayer Leverkusen (W), preokreti: protiv Werder Bremen (W) 3:2 (PV 0:2) 02.10.; Freiburg (W)–Bayer Leverkusen (W) 1:2 (PV 1:0) 20.09.; protiv Bayern München (W) 2:3 (PV 1:0) 14.09. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/fc-koln-vs-bayer-leverkusen/bnv519ze#5934577"
-    ],
-    "createdAt": "2026-12-13T18:32:51+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 5934577
-    },
-    "fixtureId": 5934577
-   }
-  },
-  {
-   "fixtureId": 6011953,
-   "docId": "2026-12-14_persik_persijap-jepara",
-   "utc": "2026-12-14T12:00+00:00",
-   "league": "Indonezija · Super League",
-   "stage": "Super League",
-   "home": "Persik",
-   "away": "Persijap Jepara",
-   "score": 6,
-   "cand": {
-    "sel": "2/1",
-    "score": 6
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 0,
-      "away5": 2,
-      "last10": 2,
-      "last15": 2
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 1,
-      "away5": 0,
-      "last10": 1,
-      "last15": 1
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 2
-    }
-   },
-   "h2h": [
-    "2026-04-06 Persik–Persijap Jepara 0:0 (PV 0:0)",
-    "2025-09-27 Persijap Jepara–Persik 0:2 (PV 0:1)"
-   ],
-   "homeLast": [
-    "2026-12-08 PSM Makassar–Persik 2:1 (PV 0:0)",
-    "2026-12-04 Persik–Isenmulang Kalteng 4:2 (PV 3:0)",
-    "2026-11-29 Borneo Samarinda–Persik 3:2 (PV 0:1)",
-    "2026-11-21 Persik–PSIM Yogyakarta 2:2 (PV 0:0)",
-    "2026-11-08 Bali United FC–Persik 3:0 (PV 3:0)",
-    "2026-10-31 Persik–Persita 1:5 (PV 0:2)",
-    "2026-10-26 Persija Jakarta–Persik 2:1 (PV 0:1)",
-    "2026-10-22 Persik–PSS Sleman 2:1 (PV 2:1)",
-    "2026-10-18 Persib Bandung–Persik 1:0 (PV 0:0)",
-    "2026-10-09 Persik–Madura United 2:0 (PV 2:0)",
-    "2026-09-18 Arema–Persik 1:1 (PV 1:1)",
-    "2026-09-11 Garudayaksa FC–Persik 0:2 (PV 0:1)",
-    "2026-09-05 Persik–Dewa United FC 0:1 (PV 0:1)",
-    "2026-05-23 Persebaya Surabaya–Persik 5:0 (PV 2:0)",
-    "2026-05-16 Persik–Persija Jakarta 1:3 (PV 1:1)"
-   ],
-   "awayLast": [
-    "2026-12-10 Persijap Jepara–Persita 0:3 (PV 0:2)",
-    "2026-12-05 Persijap Jepara–Arema 2:4 (PV 2:1)",
-    "2026-11-28 PSIM Yogyakarta–Persijap Jepara 2:1 (PV 1:0)",
-    "2026-11-21 Bhayangkara Presisi Lampung FC–Persijap Jepara 1:0 (PV 1:0)",
-    "2026-11-07 Persijap Jepara–Garudayaksa FC 1:2 (PV 0:1)",
-    "2026-10-30 Persebaya Surabaya–Persijap Jepara 1:1 (PV 0:0)",
-    "2026-10-24 Persijap Jepara–Java United F.C. 1:1 (PV 0:1)",
-    "2026-10-20 Dewa United FC–Persijap Jepara 2:0 (PV 0:0)",
-    "2026-10-16 Persijap Jepara–Isenmulang Kalteng 0:1 (PV 0:1)",
-    "2026-10-10 Bali United FC–Persijap Jepara 6:1 (PV 2:0)",
-    "2026-09-20 Persijap Jepara–Persib Bandung 1:2 (PV 1:1)",
-    "2026-09-12 Persijap Jepara–Borneo Samarinda 0:1 (PV 0:1)",
-    "2026-09-06 Madura United–Persijap Jepara 2:0 (PV 0:0)",
-    "2026-05-23 Persib Bandung–Persijap Jepara 0:0 (PV 0:0)",
-    "2026-05-17 Persijap Jepara–Borneo Samarinda 0:0 (PV 0:0)"
-   ],
-   "doc": {
-    "date": "2026-12-14",
-    "kickoff": "13:00",
-    "league": "Indonezija · Super League",
-    "home": "Persik",
-    "away": "Persijap Jepara",
-    "pairId": "persijap-jepara__persik",
-    "venue": "Brawijaya Stadium",
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "2/1",
-      "s": 1,
-      "conf": "V",
-      "note": "Persik: 2 preokreta u zadnjih 15",
-      "src": [
-       "https://www.fotmob.com/matches/persijap-jepara-vs-persik/p2n6qzl#6011953"
-      ],
-      "by": "korisnik",
-      "rule": "R4",
-      "both": true
-     }
-    ],
-    "warnings": [],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "2/1",
-     "score": 6
-    },
-    "reasoning": "Persik, preokreti: Borneo Samarinda–Persik 3:2 (PV 0:1) 29.11.; Persija Jakarta–Persik 2:1 (PV 0:1) 26.10.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/persijap-jepara-vs-persik/p2n6qzl#6011953"
-    ],
-    "createdAt": "2026-12-13T18:32:51+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 6011953
-    },
-    "fixtureId": 6011953
-   }
-  },
-  {
-   "fixtureId": 5862017,
-   "docId": "2026-12-14_chrobry-glogow_stal-rzeszow",
-   "utc": "2026-12-14T17:00+00:00",
-   "league": "Poljska · I Liga",
-   "stage": "I Liga",
-   "home": "Chrobry Głogów",
-   "away": "Stal Rzeszów",
-   "score": 6,
-   "cand": {
-    "sel": "1/2",
-    "score": 6
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 0,
-      "away5": 1,
-      "last10": 1,
-      "last15": 1
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 0,
-      "away5": 1,
-      "last10": 1,
-      "last15": 1
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 6
-    }
-   },
-   "h2h": [
-    "2026-07-25 Stal Rzeszów–Chrobry Głogów 1:5 (PV 0:1)",
-    "2026-02-09 Chrobry Głogów–Stal Rzeszów 1:1 (PV 1:1)",
-    "2025-08-02 Stal Rzeszów–Chrobry Głogów 2:2 (PV 0:1)",
-    "2025-03-09 Stal Rzeszów–Chrobry Głogów 0:0 (PV 0:0)",
-    "2024-08-20 Chrobry Głogów–Stal Rzeszów 1:3 (PV 0:1)",
-    "2024-03-09 Chrobry Głogów–Stal Rzeszów 2:1 (PV 0:0)"
-   ],
-   "homeLast": [
-    "2026-12-05 Lechia Gdańsk–Chrobry Głogów 1:3 (PV 1:3)",
-    "2026-12-02 GKS Tychy–Chrobry Głogów 1:0 (PV 0:0)",
-    "2026-11-27 Chrobry Głogów–Skierniewice 0:2 (PV 0:0)",
-    "2026-11-20 Chrobry Głogów–Puszcza Niepołomice 0:2 (PV 0:1)",
-    "2026-11-07 Termalica Nieciecza–Chrobry Głogów 2:2 (PV 1:0)",
-    "2026-11-03 Chrobry Głogów–Arka Gdynia 0:0 (PV 0:0)",
-    "2026-10-29 Chrobry Głogów–Polonia Bytom 2:0 (PV 2:0)",
-    "2026-10-24 Stal Mielec–Chrobry Głogów 0:0 (PV 0:0)",
-    "2026-10-17 Polonia Bytom–Chrobry Głogów 3:2 (PV 3:0)",
-    "2026-10-10 Chrobry Głogów–Pogoń Grodzisk Mazowiecki 0:4 (PV 0:3)",
-    "2026-09-19 Polonia Warszawa–Chrobry Głogów 2:0 (PV 0:0)",
-    "2026-09-12 Chrobry Głogów–Pogoń Siedlce 0:0 (PV 0:0)",
-    "2026-09-05 Miedź Legnica–Chrobry Głogów 1:1 (PV 0:0)",
-    "2026-08-30 Chrobry Głogów–Ruch Chorzów 2:0 (PV 1:0)",
-    "2026-08-21 Chrobry Głogów–Warta Poznań 0:1 (PV 0:1)"
-   ],
-   "awayLast": [
-    "2026-12-09 Siarka Tarnobrzeg–Stal Rzeszów 3:0 (PV 1:0)",
-    "2026-12-06 Stal Rzeszów–Warta Poznań 2:1 (PV 0:0)",
-    "2026-11-28 Termalica Nieciecza–Stal Rzeszów 1:0 (PV 1:0)",
-    "2026-11-22 Stal Rzeszów–Polonia Bytom 4:0 (PV 1:0)",
-    "2026-11-08 ŁKS Łódź–Stal Rzeszów 1:0 (PV 0:0)",
-    "2026-11-02 Stal Rzeszów–Puszcza Niepołomice 2:2 (PV 0:1)",
-    "2026-10-29 Arka Gdynia–Stal Rzeszów 1:2 (PV 1:0)",
-    "2026-10-25 TS Podbeskidzie Bielsko-Biała–Stal Rzeszów 2:1 (PV 0:1)",
-    "2026-10-18 Pogoń Siedlce–Stal Rzeszów 3:4 (PV 0:3)",
-    "2026-10-12 Stal Rzeszów–Lechia Gdańsk 1:2 (PV 0:2)",
-    "2026-09-19 Miedź Legnica–Stal Rzeszów 2:3 (PV 1:3)",
-    "2026-09-13 Odra Opole–Stal Rzeszów 0:1 (PV 0:1)",
-    "2026-09-05 Stal Rzeszów–Polonia Warszawa 2:1 (PV 2:0)",
-    "2026-08-28 Skierniewice–Stal Rzeszów 0:1 (PV 0:0)",
-    "2026-08-24 Stal Rzeszów–Ruch Chorzów 0:1 (PV 0:1)"
-   ],
-   "doc": {
-    "date": "2026-12-14",
-    "kickoff": "18:00",
-    "league": "Poljska · I Liga",
-    "home": "Chrobry Głogów",
-    "away": "Stal Rzeszów",
-    "pairId": "chrobry-glogow__stal-rzeszow",
-    "venue": null,
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 1,
-      "conf": "V",
-      "note": "Stal Rzeszów: 2 preokreta u zadnjih 15",
-      "src": [
-       "https://www.fotmob.com/matches/stal-rzeszow-vs-chrobry-gogow/1ap3t6nl#5862017"
-      ],
-      "by": "korisnik",
-      "rule": "R4",
-      "both": true
-     }
-    ],
-    "warnings": [
-     {
-      "team": "away",
-      "type": "guzva",
-      "note": "treći meč u 8 dana",
-      "impact": 1,
-      "src": [
-       "https://www.fotmob.com/matches/stal-rzeszow-vs-chrobry-gogow/1ap3t6nl#5862017"
-      ]
-     }
-    ],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "1/2",
-     "score": 6
-    },
-    "reasoning": "Stal Rzeszów, preokreti: Arka Gdynia–Stal Rzeszów 1:2 (PV 1:0) 29.10.; TS Podbeskidzie Bielsko-Biała–Stal Rzeszów 2:1 (PV 0:1) 25.10.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/stal-rzeszow-vs-chrobry-gogow/1ap3t6nl#5862017"
-    ],
-    "createdAt": "2026-12-13T18:32:51+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 5862017
-    },
-    "fixtureId": 5862017
-   }
-  },
-  {
-   "fixtureId": 5888135,
-   "docId": "2026-12-14_benfica-b_vizela",
-   "utc": "2026-12-14T18:00+00:00",
-   "league": "Portugal · Liga Portugal 2",
-   "stage": "Liga Portugal 2",
-   "home": "Benfica B",
-   "away": "Vizela",
-   "score": 6,
-   "cand": {
-    "sel": "2/1",
-    "score": 6
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 0,
-      "away5": 2,
-      "last10": 2,
-      "last15": 2
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 6
-    }
-   },
-   "h2h": [
-    "2026-04-07 Vizela–Benfica B 1:2 (PV 0:2)",
-    "2025-11-08 Benfica B–Vizela 1:2 (PV 1:1)",
-    "2025-02-01 Vizela–Benfica B 1:0 (PV 0:0)",
-    "2024-08-25 Benfica B–Vizela 1:0 (PV 0:0)",
-    "2021-04-19 Vizela–Benfica B 1:0 (PV 0:0)",
-    "2020-12-20 Benfica B–Vizela 1:1 (PV 1:1)"
-   ],
-   "homeLast": [
-    "2026-12-06 Benfica B–Lusitânia Lourosa 2:2 (PV 1:0)",
-    "2026-12-02 Benfica B–AVS Futebol SAD 2:0 (PV 1:0)",
-    "2026-11-29 Penafiel–Benfica B 0:0 (PV 0:0)",
-    "2026-11-08 Farense–Benfica B 2:3 (PV 1:1)",
-    "2026-10-31 Benfica B–Chaves 3:1 (PV 1:1)",
-    "2026-10-24 Feirense–Benfica B 0:0 (PV 0:0)",
-    "2026-10-12 Benfica B–Felgueiras 1932 1:0 (PV 1:0)",
-    "2026-09-11 Académica–Benfica B 0:3 (PV 0:2)",
-    "2026-09-05 Benfica B–Torreense 0:2 (PV 0:1)",
-    "2026-08-30 Amarante FC–Benfica B 1:0 (PV 1:0)",
-    "2026-08-21 Benfica B–Portimonense 1:1 (PV 0:1)",
-    "2026-08-15 União de Leiria–Benfica B 1:2 (PV 1:1)",
-    "2026-08-10 Benfica B–Leixões 1:0 (PV 1:0)",
-    "2026-05-15 FC Porto B–Benfica B 2:0 (PV 0:0)",
-    "2026-05-09 Benfica B–Académico Viseu 0:2 (PV 0:2)"
-   ],
-   "awayLast": [
-    "2026-12-06 Vizela–Farense 0:1 (PV 0:0)",
-    "2026-11-28 Lusitânia Lourosa–Vizela 2:1 (PV 0:1)",
-    "2026-11-22 Vizela–Feirense 2:2 (PV 1:2)",
-    "2026-11-06 AVS Futebol SAD–Vizela 2:2 (PV 0:2)",
-    "2026-11-01 Vizela–Académica 2:1 (PV 1:0)",
-    "2026-10-23 Chaves–Vizela 2:1 (PV 0:1)",
-    "2026-10-17 Atlético–Vizela 1:0 (PV 0:0)",
-    "2026-10-10 Vizela–Sporting CP B 0:2 (PV 0:2)",
-    "2026-09-20 Bombarralense–Vizela 0:1 (PV 0:0)",
-    "2026-09-14 FC Porto B–Vizela 2:2 (PV 1:1)",
-    "2026-09-06 Vizela–Felgueiras 1932 1:0 (PV 1:0)",
-    "2026-08-29 Torreense–Vizela 0:3 (PV 0:2)",
-    "2026-08-22 Vizela–Amarante FC 0:0 (PV 0:0)",
-    "2026-08-16 Portimonense–Vizela 2:0 (PV 1:0)",
-    "2026-08-09 Vizela–União de Leiria 1:0 (PV 1:0)"
-   ],
-   "doc": {
-    "date": "2026-12-14",
-    "kickoff": "19:00",
-    "league": "Portugal · Liga Portugal 2",
-    "home": "Benfica B",
-    "away": "Vizela",
-    "pairId": "benfica-b__vizela",
-    "venue": null,
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "2/1",
-      "s": 1,
-      "conf": "V",
-      "note": "Vizela: 2 preokreta u zadnjih 15",
-      "src": [
-       "https://www.fotmob.com/matches/vizela-vs-benfica-b/qzwliws#5888135"
-      ],
-      "by": "korisnik",
-      "rule": "R4",
-      "both": true
-     }
-    ],
-    "warnings": [],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "2/1",
-     "score": 6
-    },
-    "reasoning": "Vizela, preokreti: Lusitânia Lourosa–Vizela 2:1 (PV 0:1) 28.11.; Chaves–Vizela 2:1 (PV 0:1) 23.10.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/vizela-vs-benfica-b/qzwliws#5888135"
-    ],
-    "createdAt": "2026-12-13T18:32:51+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 5888135
-    },
-    "fixtureId": 5888135
    }
   }
  ]

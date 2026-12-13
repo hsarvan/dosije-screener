@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "updatedAt": "2026-12-13T18:32:51+00:00",
+ "updatedAt": "2026-12-13T19:17:12+00:00",
  "matches": [
   {
    "fixtureId": 1000022090,
@@ -184,6 +184,14 @@
    "status": "FT",
    "ht": "1-1",
    "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5882376,
+   "docId": "2026-12-13_tenerife-w_eibar-w",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
    "htft": "X/X"
   },
   {
