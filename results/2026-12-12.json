@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "updatedAt": "2026-12-13T19:17:12+00:00",
+ "updatedAt": "2026-12-14T20:04:50+00:00",
  "matches": [
   {
    "fixtureId": 1000022090,
@@ -99,12 +99,28 @@
    "htft": "X/X"
   },
   {
+   "fixtureId": 5906009,
+   "docId": "2026-12-13_hansa-rostock_verl",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
    "fixtureId": 6544725,
    "docId": "2026-12-13_hibernian_rangers",
    "status": "FT",
    "ht": "1-1",
    "ft": "1-3",
    "htft": "X/2"
+  },
+  {
+   "fixtureId": 1000022049,
+   "docId": "2026-12-13_independiente-del-valle_barcelona",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-1",
+   "htft": "X/X"
   },
   {
    "fixtureId": 5987305,
@@ -115,12 +131,28 @@
    "htft": "2/2"
   },
   {
+   "fixtureId": 1000015535,
+   "docId": "2026-12-13_ksc-lokeren_brugge-nxt",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
    "fixtureId": 5803698,
    "docId": "2026-12-13_kyoto-sanga_jef-united-chiba",
    "status": "FT",
    "ht": "0-2",
    "ft": "1-3",
    "htft": "2/2"
+  },
+  {
+   "fixtureId": 5882374,
+   "docId": "2026-12-13_logrono-united-w_deportivo-de-a-coruna-w",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-2",
+   "htft": "1/X"
   },
   {
    "fixtureId": 5885003,
@@ -169,6 +201,14 @@
    "ht": "1-0",
    "ft": "5-0",
    "htft": "1/1"
+  },
+  {
+   "fixtureId": 5883388,
+   "docId": "2026-12-13_real-aviles_merida",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-1",
+   "htft": "2/2"
   },
   {
    "fixtureId": 5987302,

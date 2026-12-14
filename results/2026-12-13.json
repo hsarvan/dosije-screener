@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-13",
+ "updatedAt": "2026-12-14T20:04:50+00:00",
+ "matches": [
+  {
+   "fixtureId": 6853481,
+   "docId": "2026-12-13_casd-camioneros_arsenal-sarandi",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-1",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 1000022049,
+   "docId": "2026-12-13_independiente-del-valle_barcelona",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 1000022048,
+   "docId": "2026-12-13_universidad-catolica_ldu-de-quito",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "1-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5934577,
+   "docId": "2026-12-14_bayer-leverkusen-w_koln-w",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "1-1",
+   "htft": "2/X"
+  },
+  {
+   "fixtureId": 5862017,
+   "docId": "2026-12-14_chrobry-glogow_stal-rzeszow",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 6011953,
+   "docId": "2026-12-14_persik_persijap-jepara",
+   "status": "FT",
+   "ht": "3-0",
+   "ft": "4-1",
+   "htft": "1/1"
+  }
+ ]
+}
