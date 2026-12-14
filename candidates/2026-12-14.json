@@ -1,17 +1,17 @@
 {
  "date": "2026-12-14",
- "generatedAt": "2026-12-14T20:04:50+00:00",
+ "generatedAt": "2026-12-14T21:14:12+00:00",
  "window": [
-  "2026-12-14T20:04+00:00",
-  "2026-12-15T20:04+00:00"
+  "2026-12-14T21:14+00:00",
+  "2026-12-15T21:14+00:00"
  ],
  "rules": {
-  "n": 5926,
+  "n": 5929,
   "base": {
    "1/2": 0.0219,
    "2/1": 0.0312
   },
-  "at": "2026-12-14T20:05:04+00:00",
+  "at": "2026-12-14T21:14:14+00:00",
   "rules": [
    {
     "id": "R1",
@@ -52,7 +52,7 @@
    {
     "id": "R4",
     "name": "Ekipa sklona preokretima (zadnjih 15)",
-    "n": 1071,
+    "n": 1072,
     "hits": 60,
     "sel": 40,
     "any": 60,
@@ -100,8 +100,8 @@
   ]
  },
  "leagues": 93,
- "fixturesSeen": 22,
- "analysed": 22,
+ "fixturesSeen": 21,
+ "analysed": 21,
  "upsetStats": {
   "n": 202,
   "won": 40,
@@ -237,13 +237,6 @@
    "2/1 · 1/2"
   ],
   [
-   "14.12. 21:45",
-   "POR Liga Portugal 2",
-   "Chaves – FC Porto B",
-   6,
-   "2/1"
-  ],
-  [
    "15.12. 13:20",
    "KSA Saudi First Division",
    "Al Bukayriyah – Jeddah",
@@ -300,13 +293,13 @@
    ""
   ]
  ],
- "withData": 21,
- "candidates": 7,
+ "withData": 20,
+ "candidates": 6,
  "tips": 2,
- "calls": 294,
- "detailCalls": 157,
+ "calls": 24,
+ "detailCalls": 24,
  "errors": 0,
- "minutes": 2.1,
+ "minutes": 0.2,
  "notes": [],
  "matches": [
   {
@@ -422,7 +415,7 @@
     "home": "Barrow",
     "away": "Forest Green",
     "pairId": "barrow__forest-green",
-    "venue": "SO Legal Stadium",
+    "venue": "Holker Street",
     "neutral": false,
     "signals": [
      {
@@ -528,7 +521,7 @@
     "sources": [
      "https://www.fotmob.com/matches/barrow-vs-forest-green-rovers/25x90f#6895563"
     ],
-    "createdAt": "2026-12-14T20:04:50+00:00",
+    "createdAt": "2026-12-14T21:14:12+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -712,7 +705,7 @@
     "sources": [
      "https://www.fotmob.com/matches/adelaide-united-vs-brisbane-roar-fc/25f7lj#1000017562"
     ],
-    "createdAt": "2026-12-14T20:04:50+00:00",
+    "createdAt": "2026-12-14T21:14:12+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -873,7 +866,7 @@
     "sources": [
      "https://www.fotmob.com/matches/barnsley-vs-milton-keynes-dons/2dbbo5#5837184"
     ],
-    "createdAt": "2026-12-14T20:04:50+00:00",
+    "createdAt": "2026-12-14T21:14:12+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1025,7 +1018,7 @@
     "sources": [
      "https://www.fotmob.com/matches/spartans-fc-vs-dumbarton/1uttjq#5794766"
     ],
-    "createdAt": "2026-12-14T20:04:50+00:00",
+    "createdAt": "2026-12-14T21:14:12+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1206,13 +1199,162 @@
     "sources": [
      "https://www.fotmob.com/matches/dorking-wanderers-vs-salisbury/ic11iybt#5907672"
     ],
-    "createdAt": "2026-12-14T20:04:50+00:00",
+    "createdAt": "2026-12-14T21:14:12+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 5907672
     },
     "fixtureId": 5907672
+   }
+  },
+  {
+   "fixtureId": 5794369,
+   "docId": "2026-12-15_dunfermline-athletic_greenock-morton",
+   "utc": "2026-12-15T19:45+00:00",
+   "league": "Škotska · Championship",
+   "stage": "Championship",
+   "home": "Dunfermline Athletic",
+   "away": "Greenock Morton",
+   "score": 5,
+   "cand": {
+    "sel": "2/1",
+    "score": 5
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-09-19 Greenock Morton–Dunfermline Athletic 0:1 (PV 0:0)",
+    "2026-04-04 Dunfermline Athletic–Greenock Morton 3:1 (PV 0:1)",
+    "2026-02-17 Greenock Morton–Dunfermline Athletic 2:0 (PV 1:0)",
+    "2025-11-22 Dunfermline Athletic–Greenock Morton 1:0 (PV 1:0)",
+    "2025-08-02 Greenock Morton–Dunfermline Athletic 0:0 (PV 0:0)",
+    "2025-05-02 Greenock Morton–Dunfermline Athletic 2:0 (PV 2:0)"
+   ],
+   "homeLast": [
+    "2026-12-12 Dunfermline Athletic–Stenhousemuir 6:0 (PV 4:0)",
+    "2026-12-05 Partick Thistle–Dunfermline Athletic 1:1 (PV 0:1)",
+    "2026-12-01 Dunfermline Athletic–Arbroath 1:0 (PV 1:0)",
+    "2026-11-28 Queen of the South–Dunfermline Athletic 1:5 (PV 0:3)",
+    "2026-11-24 Dunfermline Athletic–Kelty Hearts 3:0 (PV 0:0)",
+    "2026-11-06 Raith Rovers–Dunfermline Athletic 0:0 (PV 0:0)",
+    "2026-11-03 Bonnyrigg Rose–Dunfermline Athletic 2:4 (PV 1:4)",
+    "2026-10-31 Dunfermline Athletic–Inverness 5:1 (PV 0:1)",
+    "2026-10-27 Stenhousemuir–Dunfermline Athletic 0:1 (PV 0:0)",
+    "2026-10-24 Queen's Park–Dunfermline Athletic 0:1 (PV 0:1)",
+    "2026-10-20 Dunfermline Athletic–Partick Thistle 1:1 (PV 1:1)",
+    "2026-10-17 Dunfermline Athletic–Livingston 0:0 (PV 0:0)",
+    "2026-10-10 Ayr United–Dunfermline Athletic 1:1 (PV 0:0)",
+    "2026-09-19 Greenock Morton–Dunfermline Athletic 0:1 (PV 0:0)",
+    "2026-09-12 Dunfermline Athletic–Queen's Park 2:0 (PV 2:0)"
+   ],
+   "awayLast": [
+    "2026-12-12 Raith Rovers–Greenock Morton 2:3 (PV 0:1)",
+    "2026-12-05 Greenock Morton–Inverness 1:2 (PV 0:0)",
+    "2026-11-28 Annan Athletic–Greenock Morton 0:3 (PV 0:0)",
+    "2026-11-14 Livingston–Greenock Morton 2:0 (PV 2:0)",
+    "2026-11-07 Greenock Morton–Stenhousemuir 4:3 (PV 2:2)",
+    "2026-11-03 Greenock Morton–Kelty Hearts 0:1 (PV 0:1)",
+    "2026-10-31 Partick Thistle–Greenock Morton 2:3 (PV 2:1)",
+    "2026-10-17 Greenock Morton–Queen's Park 2:0 (PV 2:0)",
+    "2026-10-10 Arbroath–Greenock Morton 1:2 (PV 0:1)",
+    "2026-10-03 Greenock Morton–Raith Rovers 1:2 (PV 0:1)",
+    "2026-09-25 Inverness–Greenock Morton 2:0 (PV 1:0)",
+    "2026-09-19 Greenock Morton–Dunfermline Athletic 0:1 (PV 0:0)",
+    "2026-09-11 Greenock Morton–Livingston 1:4 (PV 0:2)",
+    "2026-09-05 Queen's Park–Greenock Morton 2:1 (PV 1:1)",
+    "2026-08-29 Ayr United–Greenock Morton 1:1 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2026-12-15",
+    "kickoff": "20:45",
+    "league": "Škotska · Championship",
+    "home": "Dunfermline Athletic",
+    "away": "Greenock Morton",
+    "pairId": "dunfermline-athletic__greenock-morton",
+    "venue": "KDM Group East End Park",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Raniji međusobni 2/1 (04.04.2026); u zadnjih 10: Dunfermline Athletic 1×, Greenock Morton ",
+      "src": [
+       "https://www.fotmob.com/matches/dunfermline-athletic-vs-greenock-morton/2f3vr5#5794369"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 5
+    },
+    "reasoning": "Dunfermline Athletic: okrenut minus s PV (5 kod kuće) – protiv Inverness 5:1 (PV 0:1) 31.10. Međusobni 04.04.2026 kod domaćina: Dunfermline Athletic–Greenock Morton 3:1 (PV 0:1). Malo golova u mečevima ovih ekipa, a tada je preokret upola rjeđi.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/dunfermline-athletic-vs-greenock-morton/2f3vr5#5794369"
+    ],
+    "createdAt": "2026-12-14T21:14:12+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5794369
+    },
+    "fixtureId": 5794369
    }
   },
   {
@@ -1363,155 +1505,6 @@
      "fixtureId": 5888136
     },
     "fixtureId": 5888136
-   }
-  },
-  {
-   "fixtureId": 5794369,
-   "docId": "2026-12-15_dunfermline-athletic_greenock-morton",
-   "utc": "2026-12-15T19:45+00:00",
-   "league": "Škotska · Championship",
-   "stage": "Championship",
-   "home": "Dunfermline Athletic",
-   "away": "Greenock Morton",
-   "score": 5,
-   "cand": {
-    "sel": "2/1",
-    "score": 5
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 0,
-      "away5": 1,
-      "last10": 1,
-      "last15": 1
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 1,
-      "away5": 0,
-      "last10": 1,
-      "last15": 1
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 6
-    }
-   },
-   "h2h": [
-    "2026-09-19 Greenock Morton–Dunfermline Athletic 0:1 (PV 0:0)",
-    "2026-04-04 Dunfermline Athletic–Greenock Morton 3:1 (PV 0:1)",
-    "2026-02-17 Greenock Morton–Dunfermline Athletic 2:0 (PV 1:0)",
-    "2025-11-22 Dunfermline Athletic–Greenock Morton 1:0 (PV 1:0)",
-    "2025-08-02 Greenock Morton–Dunfermline Athletic 0:0 (PV 0:0)",
-    "2025-05-02 Greenock Morton–Dunfermline Athletic 2:0 (PV 2:0)"
-   ],
-   "homeLast": [
-    "2026-12-12 Dunfermline Athletic–Stenhousemuir 6:0 (PV 4:0)",
-    "2026-12-05 Partick Thistle–Dunfermline Athletic 1:1 (PV 0:1)",
-    "2026-12-01 Dunfermline Athletic–Arbroath 1:0 (PV 1:0)",
-    "2026-11-28 Queen of the South–Dunfermline Athletic 1:5 (PV 0:3)",
-    "2026-11-24 Dunfermline Athletic–Kelty Hearts 3:0 (PV 0:0)",
-    "2026-11-06 Raith Rovers–Dunfermline Athletic 0:0 (PV 0:0)",
-    "2026-11-03 Bonnyrigg Rose–Dunfermline Athletic 2:4 (PV 1:4)",
-    "2026-10-31 Dunfermline Athletic–Inverness 5:1 (PV 0:1)",
-    "2026-10-27 Stenhousemuir–Dunfermline Athletic 0:1 (PV 0:0)",
-    "2026-10-24 Queen's Park–Dunfermline Athletic 0:1 (PV 0:1)",
-    "2026-10-20 Dunfermline Athletic–Partick Thistle 1:1 (PV 1:1)",
-    "2026-10-17 Dunfermline Athletic–Livingston 0:0 (PV 0:0)",
-    "2026-10-10 Ayr United–Dunfermline Athletic 1:1 (PV 0:0)",
-    "2026-09-19 Greenock Morton–Dunfermline Athletic 0:1 (PV 0:0)",
-    "2026-09-12 Dunfermline Athletic–Queen's Park 2:0 (PV 2:0)"
-   ],
-   "awayLast": [
-    "2026-12-12 Raith Rovers–Greenock Morton 2:3 (PV 0:1)",
-    "2026-12-05 Greenock Morton–Inverness 1:2 (PV 0:0)",
-    "2026-11-28 Annan Athletic–Greenock Morton 0:3 (PV 0:0)",
-    "2026-11-14 Livingston–Greenock Morton 2:0 (PV 2:0)",
-    "2026-11-07 Greenock Morton–Stenhousemuir 4:3 (PV 2:2)",
-    "2026-11-03 Greenock Morton–Kelty Hearts 0:1 (PV 0:1)",
-    "2026-10-31 Partick Thistle–Greenock Morton 2:3 (PV 2:1)",
-    "2026-10-17 Greenock Morton–Queen's Park 2:0 (PV 2:0)",
-    "2026-10-10 Arbroath–Greenock Morton 1:2 (PV 0:1)",
-    "2026-10-03 Greenock Morton–Raith Rovers 1:2 (PV 0:1)",
-    "2026-09-25 Inverness–Greenock Morton 2:0 (PV 1:0)",
-    "2026-09-19 Greenock Morton–Dunfermline Athletic 0:1 (PV 0:0)",
-    "2026-09-11 Greenock Morton–Livingston 1:4 (PV 0:2)",
-    "2026-09-05 Queen's Park–Greenock Morton 2:1 (PV 1:1)",
-    "2026-08-29 Ayr United–Greenock Morton 1:1 (PV 1:0)"
-   ],
-   "doc": {
-    "date": "2026-12-15",
-    "kickoff": "20:45",
-    "league": "Škotska · Championship",
-    "home": "Dunfermline Athletic",
-    "away": "Greenock Morton",
-    "pairId": "dunfermline-athletic__greenock-morton",
-    "venue": "KDM Group East End Park",
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "2/1",
-      "s": 1,
-      "conf": "V",
-      "note": "Raniji međusobni 2/1 (04.04.2026); u zadnjih 10: Dunfermline Athletic 1×, Greenock Morton ",
-      "src": [
-       "https://www.fotmob.com/matches/dunfermline-athletic-vs-greenock-morton/2f3vr5#5794369"
-      ],
-      "by": "korisnik",
-      "rule": "R7"
-     }
-    ],
-    "warnings": [],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "2/1",
-     "score": 5
-    },
-    "reasoning": "Dunfermline Athletic: okrenut minus s PV (5 kod kuće) – protiv Inverness 5:1 (PV 0:1) 31.10. Međusobni 04.04.2026 kod domaćina: Dunfermline Athletic–Greenock Morton 3:1 (PV 0:1). Malo golova u mečevima ovih ekipa, a tada je preokret upola rjeđi.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/dunfermline-athletic-vs-greenock-morton/2f3vr5#5794369"
-    ],
-    "createdAt": "2026-12-14T20:04:50+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 5794369
-    },
-    "fixtureId": 5794369
    }
   }
  ]

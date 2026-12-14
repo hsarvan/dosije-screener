@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "updatedAt": "2026-12-14T20:04:50+00:00",
+ "updatedAt": "2026-12-14T21:14:12+00:00",
  "matches": [
   {
    "fixtureId": 6853481,
@@ -33,6 +33,14 @@
    "ht": "0-1",
    "ft": "1-1",
    "htft": "2/X"
+  },
+  {
+   "fixtureId": 5888135,
+   "docId": "2026-12-14_benfica-b_vizela",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "3-2",
+   "htft": "1/1"
   },
   {
    "fixtureId": 5862017,
