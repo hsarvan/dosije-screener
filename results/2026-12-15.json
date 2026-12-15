@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-15",
+ "updatedAt": "2026-12-15T23:53:36+00:00",
+ "matches": [
+  {
+   "fixtureId": 5837184,
+   "docId": "2026-12-15_barnsley_mk-dons",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5794369,
+   "docId": "2026-12-15_dunfermline-athletic_greenock-morton",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5794766,
+   "docId": "2026-12-15_spartans_dumbarton",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "3-2",
+   "htft": "2/1"
+  }
+ ]
+}
