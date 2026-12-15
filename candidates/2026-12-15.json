@@ -1,0 +1,1255 @@
+{
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T16:04:50+00:00",
+ "window": [
+  "2026-12-15T16:04+00:00",
+  "2026-12-16T16:04+00:00"
+ ],
+ "rules": {
+  "n": 5936,
+  "base": {
+   "1/2": 0.0219,
+   "2/1": 0.0312
+  },
+  "at": "2026-12-15T16:04:55+00:00",
+  "rules": [
+   {
+    "id": "R1",
+    "name": "Preokreti ekipe + isti preokret u međusobnom",
+    "n": 155,
+    "hits": 6,
+    "sel": 6,
+    "any": 13,
+    "both": false,
+    "base": 0.0289,
+    "lift": 1.34,
+    "mult": 0.86
+   },
+   {
+    "id": "R2",
+    "name": "Ponovljeni preokret iz zadnjeg međusobnog",
+    "n": 29,
+    "hits": 1,
+    "sel": 1,
+    "any": 2,
+    "both": false,
+    "base": 0.0293,
+    "lift": 1.18,
+    "mult": 0.99
+   },
+   {
+    "id": "R3",
+    "name": "Zbir preokreta obje ekipe (zadnjih 10)",
+    "n": 157,
+    "hits": 6,
+    "sel": 6,
+    "any": 7,
+    "both": false,
+    "base": 0.0305,
+    "lift": 1.25,
+    "mult": 0.99
+   },
+   {
+    "id": "R4",
+    "name": "Ekipa sklona preokretima (zadnjih 15)",
+    "n": 1074,
+    "hits": 60,
+    "sel": 40,
+    "any": 60,
+    "both": true,
+    "base": 0.0592,
+    "lift": 0.94,
+    "mult": 0.65
+   },
+   {
+    "id": "R5",
+    "name": "Gust raspored: kup ili Evropa oko utakmice",
+    "n": 273,
+    "hits": 8,
+    "sel": 8,
+    "any": 14,
+    "both": false,
+    "base": 0.031,
+    "lift": 0.95,
+    "mult": 0.85
+   },
+   {
+    "id": "R6",
+    "name": "Svjež preokret + preokret kod druge ekipe",
+    "n": 76,
+    "hits": 3,
+    "sel": 2,
+    "any": 3,
+    "both": true,
+    "base": 0.0622,
+    "lift": 0.63,
+    "mult": 0.78
+   },
+   {
+    "id": "R7",
+    "name": "Zadnji međusobni preokret + preokret ekipe u zadnjih 10",
+    "n": 82,
+    "hits": 5,
+    "sel": 5,
+    "any": 7,
+    "both": false,
+    "base": 0.0309,
+    "lift": 1.97,
+    "mult": 1.12
+   }
+  ]
+ },
+ "leagues": 93,
+ "fixturesSeen": 30,
+ "analysed": 30,
+ "upsetStats": {
+  "n": 204,
+  "won": 41,
+  "avgOdds": 4.01
+ },
+ "k2": [
+  {
+   "fixtureId": 5794369,
+   "utc": "2026-12-15T19:45+00:00",
+   "kickoff": "20:45",
+   "date": "2026-12-15",
+   "league": "Škotska · Championship",
+   "home": "Dunfermline Athletic",
+   "away": "Greenock Morton",
+   "pick": "1",
+   "estOdds": 1.48,
+   "both": false,
+   "why": [
+    "Dunfermline Athletic dobio zadnja 2 međusobna kod kuće: 3:1 (04.04.2026); 1:0 (22.11.2025)"
+   ]
+  },
+  {
+   "fixtureId": 5907674,
+   "utc": "2026-12-15T19:45+00:00",
+   "kickoff": "20:45",
+   "date": "2026-12-15",
+   "league": "Engleska · National North & South",
+   "home": "Torquay United",
+   "away": "Dover",
+   "pick": "1",
+   "estOdds": 2.2,
+   "both": false,
+   "why": [
+    "Torquay United dobio zadnja 2 međusobna kod kuće: 3:2 (25.08.2025); 1:0 (20.01.2024)"
+   ]
+  },
+  {
+   "fixtureId": 6011954,
+   "utc": "2026-12-16T08:30+00:00",
+   "kickoff": "09:30",
+   "date": "2026-12-16",
+   "league": "Indonezija · Super League",
+   "home": "Persija Jakarta",
+   "away": "Madura United",
+   "pick": "1",
+   "estOdds": 1.72,
+   "both": false,
+   "why": [
+    "Persija Jakarta dobio zadnja 2 međusobna kod kuće: 2:0 (23.01.2026); 4:1 (06.11.2024)"
+   ]
+  }
+ ],
+ "k2Stats": {
+  "n": 178,
+  "won": 96
+ },
+ "upsets": [
+  {
+   "fixtureId": 1000018541,
+   "utc": "2026-12-16T12:40+00:00",
+   "kickoff": "13:40",
+   "date": "2026-12-16",
+   "league": "Saudijska Arabija · Saudi First Division",
+   "home": "Al Akhdoud",
+   "away": "Al Jeel",
+   "pick": "2",
+   "estOdds": 4.18,
+   "flag": true,
+   "why": [
+    "Al Akhdoud slab kod kuće: 0,8 bod po meču u zadnjih 5"
+   ],
+   "dog": "Al Jeel"
+  },
+  {
+   "fixtureId": 1000018547,
+   "utc": "2026-12-16T14:30+00:00",
+   "kickoff": "15:30",
+   "date": "2026-12-16",
+   "league": "Saudijska Arabija · Saudi First Division",
+   "home": "Al-Adalah",
+   "away": "Hajer",
+   "pick": "2",
+   "estOdds": 3.58,
+   "flag": true,
+   "why": [
+    "Al-Adalah slab kod kuće: 1,2 bod po meču u zadnjih 5"
+   ],
+   "dog": "Hajer"
+  },
+  {
+   "fixtureId": 6825729,
+   "utc": "2026-12-16T11:30+00:00",
+   "kickoff": "12:30",
+   "date": "2026-12-16",
+   "league": "Iran · Azadegan League",
+   "home": "Ario Islamshahr",
+   "away": "Shahin Bandar Ameri",
+   "pick": "2",
+   "estOdds": 3.58,
+   "flag": true,
+   "why": [
+    "Ario Islamshahr slab kod kuće: 1,2 bod po meču u zadnjih 5"
+   ],
+   "dog": "Shahin Bandar Ameri"
+  }
+ ],
+ "screened": [
+  [
+   "16.12. 09:30",
+   "IDN Super League",
+   "Persija Jakarta – Madura United",
+   0,
+   ""
+  ],
+  [
+   "15.12. 19:00",
+   "EGY Premier League",
+   "Olympic El Qanah FC – Al Ittihad Alexandria",
+   0,
+   ""
+  ],
+  [
+   "15.12. 19:00",
+   "EGY Premier League",
+   "Wadi Degla FC – Ceramica Cleopatra",
+   0,
+   ""
+  ],
+  [
+   "16.12. 16:00",
+   "EGY Premier League",
+   "Al Mokawloon Al Arab – Modern Sport FC",
+   0,
+   ""
+  ],
+  [
+   "16.12. 11:00",
+   "JPN J. League",
+   "Gamba Osaka – Kashiwa Reysol",
+   0,
+   ""
+  ],
+  [
+   "16.12. 11:00",
+   "JPN J. League",
+   "Kashima Antlers – Machida Zelvia",
+   41,
+   "1/2 · 2/1"
+  ],
+  [
+   "15.12. 21:00",
+   "ENG EFL Cup",
+   "Man City – Bradford",
+   0,
+   ""
+  ],
+  [
+   "15.12. 20:45",
+   "ENG League One",
+   "Barnsley – MK Dons",
+   13,
+   "1/2 · 2/1"
+  ],
+  [
+   "15.12. 20:45",
+   "ENG League One",
+   "Doncaster – Oxford Utd",
+   0,
+   ""
+  ],
+  [
+   "15.12. 20:45",
+   "ENG League One",
+   "Peterborough – Notts County",
+   0,
+   ""
+  ],
+  [
+   "15.12. 20:45",
+   "ENG League Two",
+   "Colchester – Port Vale",
+   0,
+   ""
+  ],
+  [
+   "15.12. 20:45",
+   "SCO Championship",
+   "Dunfermline Athletic – Greenock Morton",
+   5,
+   "2/1"
+  ],
+  [
+   "15.12. 20:45",
+   "SCO League One",
+   "Cove Rangers – East Kilbride",
+   0,
+   ""
+  ],
+  [
+   "15.12. 20:45",
+   "SCO League Two",
+   "Spartans FC – Dumbarton",
+   13,
+   "2/1 · 1/2"
+  ],
+  [
+   "16.12. 13:10",
+   "KSA Saudi First Division",
+   "Al Anwar – Al Jabalain",
+   4,
+   "1/2"
+  ],
+  [
+   "16.12. 13:25",
+   "KSA Saudi First Division",
+   "Al-Jandal – Al-Orobah FC",
+   0,
+   ""
+  ],
+  [
+   "16.12. 13:40",
+   "KSA Saudi First Division",
+   "Al Akhdoud – Al Jeel",
+   11,
+   "2/1 · 1/2"
+  ],
+  [
+   "16.12. 15:30",
+   "KSA Saudi First Division",
+   "Al-Adalah – Hajer",
+   0,
+   ""
+  ],
+  [
+   "16.12. 16:15",
+   "KSA Saudi First Division",
+   "Al-Wehda – Al-Ula FC",
+   0,
+   ""
+  ],
+  [
+   "16.12. 11:30",
+   "IRN Azadegan League",
+   "Beasat Kermanshah – Naft MIS",
+   4,
+   "2/1"
+  ],
+  [
+   "16.12. 11:30",
+   "IRN Azadegan League",
+   "Havadar SC – Naft Gachsaran",
+   0,
+   ""
+  ],
+  [
+   "16.12. 12:30",
+   "IRN Azadegan League",
+   "Ario Islamshahr – Shahin Bandar Ameri",
+   0,
+   ""
+  ],
+  [
+   "16.12. 12:30",
+   "IRN Azadegan League",
+   "FC Fard – Kara Gostar",
+   0,
+   ""
+  ],
+  [
+   "16.12. 12:30",
+   "IRN Azadegan League",
+   "Mes Rafsanjan – Saipa",
+   0,
+   ""
+  ],
+  [
+   "16.12. 13:00",
+   "IRN Azadegan League",
+   "Foolad Khuzestan B – Mes Kerman",
+   0,
+   ""
+  ],
+  [
+   "16.12. 13:30",
+   "IRN Azadegan League",
+   "Pars Jonoubi – Niroye Zamini",
+   0,
+   ""
+  ],
+  [
+   "16.12. 14:45",
+   "IRN Azadegan League",
+   "Naft Bandar Abbas – Qeshm Island",
+   0,
+   ""
+  ],
+  [
+   "15.12. 18:00",
+   "ROU Liga II",
+   "Concordia Chiajna – Steaua București",
+   0,
+   ""
+  ],
+  [
+   "15.12. 20:45",
+   "ENG National North & South",
+   "Torquay United – Dover",
+   0,
+   ""
+  ],
+  [
+   "15.12. 20:45",
+   "ENG National North & South",
+   "Weston Super Mare – Billericay",
+   0,
+   ""
+  ]
+ ],
+ "withData": 30,
+ "candidates": 5,
+ "tips": 1,
+ "calls": 239,
+ "detailCalls": 86,
+ "errors": 0,
+ "minutes": 2.1,
+ "notes": [],
+ "matches": [
+  {
+   "fixtureId": 5803706,
+   "docId": "2026-12-16_kashima-antlers_machida-zelvia",
+   "utc": "2026-12-16T10:00+00:00",
+   "league": "Japan · J. League",
+   "stage": "J. League",
+   "home": "Kashima Antlers",
+   "away": "Machida Zelvia",
+   "score": 41,
+   "cand": {
+    "sel": "1/2",
+    "score": 41,
+    "alt": "2/1"
+   },
+   "htftTip": {
+    "sel": "1/2",
+    "score": 41,
+    "alt": "2/1"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-05-03 Kashima Antlers–Machida Zelvia 1:1 (PV 0:0)",
+    "2026-03-18 Machida Zelvia–Kashima Antlers 0:3 (PV 0:2)",
+    "2025-08-27 Machida Zelvia–Kashima Antlers 3:0 (PV 2:0)",
+    "2025-06-21 Machida Zelvia–Kashima Antlers 2:1 (PV 2:0)",
+    "2025-05-03 Kashima Antlers–Machida Zelvia 1:0 (PV 1:0)",
+    "2024-12-08 Kashima Antlers–Machida Zelvia 3:1 (PV 3:1)"
+   ],
+   "homeLast": [
+    "2026-12-13 Sanfrecce Hiroshima–Kashima Antlers 3:1 (PV 0:1)",
+    "2026-12-09 Kashima Antlers–Cerezo Osaka 2:0 (PV 1:0)",
+    "2026-12-05 JEF United Chiba–Kashima Antlers 3:2 (PV 1:1)",
+    "2026-12-02 Port FC–Kashima Antlers 1:1 (PV 0:0)",
+    "2026-11-28 Kashima Antlers–Fagiano Okayama FC 1:1 (PV 0:0)",
+    "2026-11-25 Kashima Antlers–Jeonbuk Hyundai Motors FC 3:0 (PV 1:0)",
+    "2026-11-20 Kashima Antlers–Shimizu S-Pulse 1:1 (PV 0:0)",
+    "2026-11-15 Kashima Antlers–Yokohama F.Marinos 3:2 (PV 1:0)",
+    "2026-11-11 Yokohama F.Marinos–Kashima Antlers 2:3 (PV 2:1)",
+    "2026-11-07 FC Tokyo–Kashima Antlers 2:0 (PV 0:0)",
+    "2026-11-04 Buriram United–Kashima Antlers 0:0 (PV 0:0)",
+    "2026-10-31 Kashima Antlers–Cerezo Osaka 4:1 (PV 3:1)",
+    "2026-10-28 Kashima Antlers–Pohang Steelers 3:0 (PV 0:0)",
+    "2026-10-24 Kashima Antlers–Kashiwa Reysol 2:3 (PV 1:2)",
+    "2026-10-21 Kyoto Sanga FC–Kashima Antlers 2:2 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-12 Cerezo Osaka–Machida Zelvia 1:2 (PV 1:0)",
+    "2026-12-09 Machida Zelvia–Tokyo Verdy 3:2 (PV 1:1)",
+    "2026-12-06 Machida Zelvia–Fagiano Okayama FC 1:1 (PV 0:0)",
+    "2026-12-03 Machida Zelvia–Tampines Rovers FC 2:1 (PV 0:1)",
+    "2026-11-29 Machida Zelvia–Tokyo Verdy 4:1 (PV 2:0)",
+    "2026-11-26 Svay Rieng–Machida Zelvia 2:0 (PV 0:0)",
+    "2026-11-21 Machida Zelvia–V-Varen Nagasaki 0:0 (PV 0:0)",
+    "2026-11-15 Machida Zelvia–Vissel Kobe 1:1 (PV 0:0)",
+    "2026-11-11 Vissel Kobe–Machida Zelvia 0:1 (PV 0:0)",
+    "2026-11-08 Machida Zelvia–Sanfrecce Hiroshima 0:0 (PV 0:0)",
+    "2026-11-05 Machida Zelvia–Shanghai Shenhua 2:1 (PV 1:0)",
+    "2026-11-01 Machida Zelvia–Gamba Osaka 0:0 (PV 0:0)",
+    "2026-10-29 Shanghai Shenhua–Machida Zelvia 0:1 (PV 0:1)",
+    "2026-10-24 Vissel Kobe–Machida Zelvia 0:0 (PV 0:0)",
+    "2026-10-21 Shimizu S-Pulse–Machida Zelvia 0:5 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-16",
+    "kickoff": "11:00",
+    "league": "Japan · J. League",
+    "home": "Kashima Antlers",
+    "away": "Machida Zelvia",
+    "pairId": "kashima-antlers__machida-zelvia",
+    "venue": "Mercari Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Preokreti 1/2 u zadnjih 10: Kashima Antlers 1, Machida Zelvia 2",
+      "src": [
+       "https://www.fotmob.com/matches/kashima-antlers-vs-machida-zelvia/91iqdht#5803706"
+      ],
+      "by": "web",
+      "rule": "R3"
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 2,
+      "conf": "V",
+      "note": "Kashima Antlers: 2 preokreta u zadnjih 15, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/kashima-antlers-vs-machida-zelvia/91iqdht#5803706"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 3,
+      "conf": "V",
+      "note": "Machida Zelvia: 2 preokreta u zadnjih 15, 2 u zadnjih 5, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/kashima-antlers-vs-machida-zelvia/91iqdht#5803706"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Kashima Antlers preokret u zadnjem meču, Machida Zelvia 2× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/kashima-antlers-vs-machida-zelvia/91iqdht#5803706"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/kashima-antlers-vs-machida-zelvia/91iqdht#5803706"
+      ]
+     },
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/kashima-antlers-vs-machida-zelvia/91iqdht#5803706"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "1/2",
+     "score": 41,
+     "alt": "2/1"
+    },
+    "cand": {
+     "sel": "1/2",
+     "score": 41,
+     "alt": "2/1"
+    },
+    "reasoning": "Kashima Antlers, preokreti: Sanfrecce Hiroshima–Kashima Antlers 3:1 (PV 0:1) 13.12.; Yokohama F.Marinos–Kashima Antlers 2:3 (PV 2:1) 11.11. Machida Zelvia, preokreti: Cerezo Osaka–Machida Zelvia 1:2 (PV 1:0) 12.12.; protiv Tampines Rovers FC 2:1 (PV 0:1) 03.12.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/kashima-antlers-vs-machida-zelvia/91iqdht#5803706"
+    ],
+    "createdAt": "2026-12-15T16:04:50+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5803706
+    },
+    "fixtureId": 5803706
+   }
+  },
+  {
+   "fixtureId": 5837184,
+   "docId": "2026-12-15_barnsley_mk-dons",
+   "utc": "2026-12-15T19:45+00:00",
+   "league": "Engleska · League One",
+   "stage": "League One",
+   "home": "Barnsley",
+   "away": "MK Dons",
+   "score": 13,
+   "cand": {
+    "sel": "1/2",
+    "score": 13,
+    "alt": "2/1"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 3
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 5
+    }
+   },
+   "h2h": [
+    "2023-04-29 Milton Keynes Dons–Barnsley 4:4 (PV 0:1)",
+    "2022-11-19 Barnsley–Milton Keynes Dons 3:1 (PV 1:1)",
+    "2015-01-24 Milton Keynes Dons–Barnsley 2:0 (PV 0:0)",
+    "2014-09-13 Barnsley–Milton Keynes Dons 3:5 (PV 0:2)",
+    "2013-02-16 Milton Keynes Dons–Barnsley 1:3 (PV 0:2)"
+   ],
+   "homeLast": [
+    "2026-12-12 Peterborough–Barnsley 0:0 (PV 0:0)",
+    "2026-12-05 Wigan–Barnsley 2:1 (PV 2:0)",
+    "2026-12-01 Barnsley–Wycombe 2:2 (PV 1:0)",
+    "2026-11-28 Wimbledon–Barnsley 2:0 (PV 1:0)",
+    "2026-11-24 Bradford–Barnsley 3:0 (PV 1:0)",
+    "2026-11-20 Barnsley–Sheff Wed 1:2 (PV 1:2)",
+    "2026-11-14 Wigan–Barnsley 2:1 (PV 1:0)",
+    "2026-11-11 Barnsley–Oldham 5:2 (PV 3:0)",
+    "2026-11-07 Barnsley–Aldershot Town 7:2 (PV 4:0)",
+    "2026-10-31 Barnsley–Oxford Utd 1:1 (PV 1:0)",
+    "2026-10-24 Reading–Barnsley 2:1 (PV 0:1)",
+    "2026-10-20 Luton–Barnsley 2:1 (PV 2:0)",
+    "2026-10-17 Barnsley–Cambridge 1:2 (PV 1:0)",
+    "2026-10-10 Stockport County–Barnsley 3:1 (PV 0:1)",
+    "2026-10-06 Fleetwood–Barnsley 4:1 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-12-12 MK Dons–Cambridge 4:1 (PV 0:1)",
+    "2026-12-08 MK Dons–Chelsea U21 4:1 (PV 3:1)",
+    "2026-12-04 Wycombe–MK Dons 0:2 (PV 0:1)",
+    "2026-12-01 Bradford–MK Dons 1:1 (PV 1:1)",
+    "2026-11-28 MK Dons–Notts County 0:0 (PV 0:0)",
+    "2026-11-21 Mansfield–MK Dons 1:1 (PV 1:0)",
+    "2026-11-14 MK Dons–Burton 6:2 (PV 2:0)",
+    "2026-11-10 Bromley–MK Dons 1:2 (PV 1:1)",
+    "2026-11-07 MK Dons–Swindon 2:1 (PV 2:1)",
+    "2026-10-31 MK Dons–Doncaster 6:1 (PV 2:0)",
+    "2026-10-27 MK Dons–Bromley 4:1 (PV 1:1)",
+    "2026-10-24 Stevenage–MK Dons 0:1 (PV 0:0)",
+    "2026-10-20 Blackpool–MK Dons 2:0 (PV 0:0)",
+    "2026-10-17 MK Dons–Luton 2:1 (PV 1:0)",
+    "2026-10-10 MK Dons–Reading 1:5 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-15",
+    "kickoff": "20:45",
+    "league": "Engleska · League One",
+    "home": "Barnsley",
+    "away": "MK Dons",
+    "pairId": "barnsley__mk-dons",
+    "venue": "Oakwell",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 2,
+      "conf": "V",
+      "note": "Barnsley: 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/barnsley-vs-milton-keynes-dons/2dbbo5#5837184"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/barnsley-vs-milton-keynes-dons/2dbbo5#5837184"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 13,
+     "alt": "2/1"
+    },
+    "reasoning": "Barnsley, preokreti: Reading–Barnsley 2:1 (PV 0:1) 24.10.; protiv Cambridge 1:2 (PV 1:0) 17.10.; Stockport County–Barnsley 3:1 (PV 0:1) 10.10. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/barnsley-vs-milton-keynes-dons/2dbbo5#5837184"
+    ],
+    "createdAt": "2026-12-15T16:04:50+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5837184
+    },
+    "fixtureId": 5837184
+   }
+  },
+  {
+   "fixtureId": 5794766,
+   "docId": "2026-12-15_spartans_dumbarton",
+   "utc": "2026-12-15T19:45+00:00",
+   "league": "Škotska · League Two",
+   "stage": "League Two",
+   "home": "Spartans FC",
+   "away": "Dumbarton",
+   "score": 13,
+   "cand": {
+    "sel": "2/1",
+    "score": 13,
+    "alt": "1/2"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 2
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 0,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-09-19 Dumbarton–Spartans FC 3:0 (PV 1:0)",
+    "2026-03-07 Dumbarton–Spartans FC 3:0 (PV 0:0)",
+    "2026-01-03 Spartans FC–Dumbarton 2:0 (PV 1:0)",
+    "2025-10-18 Dumbarton–Spartans FC 1:2 (PV 1:2)",
+    "2025-08-09 Spartans FC–Dumbarton 1:2 (PV 0:2)",
+    "2024-05-17 Spartans FC–Dumbarton 2:2 (PV 1:1)"
+   ],
+   "homeLast": [
+    "2026-12-12 Spartans FC–Stirling Albion 4:1 (PV 1:1)",
+    "2026-12-05 Kelty Hearts–Spartans FC 2:1 (PV 0:0)",
+    "2026-11-28 Queen's Park–Spartans FC 4:1 (PV 1:1)",
+    "2026-11-14 Forfar Athletic–Spartans FC 2:1 (PV 1:0)",
+    "2026-11-07 Clyde–Spartans FC 3:2 (PV 1:2)",
+    "2026-11-03 Spartans FC–Livingston 0:2 (PV 0:0)",
+    "2026-10-31 Spartans FC–Annan Athletic 3:2 (PV 1:1)",
+    "2026-10-24 Lochee United–Spartans FC 1:2 (PV 1:2)",
+    "2026-10-17 Spartans FC–Stranraer 0:2 (PV 0:1)",
+    "2026-10-13 Spartans FC–Bonnyrigg Rose 1:1 (PV 0:0)",
+    "2026-10-10 Edinburgh City–Spartans FC 1:3 (PV 1:1)",
+    "2026-10-03 Spartans FC–Kelty Hearts 0:2 (PV 0:1)",
+    "2026-09-25 Spartans FC–Dundee FC B 1:0 (PV 0:0)",
+    "2026-09-22 Gala Fairydean Rovers–Spartans FC 0:0 (PV 0:0)",
+    "2026-09-19 Dumbarton–Spartans FC 3:0 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-12 Dumbarton–Kelty Hearts 2:2 (PV 1:0)",
+    "2026-12-04 Dumbarton–Stranraer 0:2 (PV 0:1)",
+    "2026-11-28 Dumbarton–Johnstone Burgh 3:4 (PV 1:4)",
+    "2026-11-14 Dumbarton–Annan Athletic 0:5 (PV 0:3)",
+    "2026-11-07 Elgin City–Dumbarton 0:2 (PV 0:1)",
+    "2026-10-31 Edinburgh City–Dumbarton 2:1 (PV 1:1)",
+    "2026-10-24 Dumbarton–Keith 1:0 (PV 0:0)",
+    "2026-10-17 Dumbarton–Stirling Albion 1:1 (PV 0:0)",
+    "2026-10-13 Clydebank–Dumbarton 4:0 (PV 1:0)",
+    "2026-10-10 Clyde–Dumbarton 2:1 (PV 2:0)",
+    "2026-10-03 Dumbarton–Forfar Athletic 2:1 (PV 0:1)",
+    "2026-09-26 Dumbarton–Banks O'Dee 3:2 (PV 2:1)",
+    "2026-09-22 Dumbarton–Kilmarnock B 3:2 (PV 0:1)",
+    "2026-09-19 Dumbarton–Spartans FC 3:0 (PV 1:0)",
+    "2026-09-12 Stranraer–Dumbarton 3:1 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-15",
+    "kickoff": "20:45",
+    "league": "Škotska · League Two",
+    "home": "Spartans FC",
+    "away": "Dumbarton",
+    "pairId": "dumbarton__spartans",
+    "venue": "The Vanloq Community Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Dumbarton: 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/spartans-fc-vs-dumbarton/1uttjq#5794766"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 13,
+     "alt": "1/2"
+    },
+    "reasoning": "Dumbarton, preokreti: protiv Forfar Athletic 2:1 (PV 0:1) 03.10.; protiv Kilmarnock B 3:2 (PV 0:1) 22.09.; Stranraer–Dumbarton 3:1 (PV 0:1) 12.09. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/spartans-fc-vs-dumbarton/1uttjq#5794766"
+    ],
+    "createdAt": "2026-12-15T16:04:50+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5794766
+    },
+    "fixtureId": 5794766
+   }
+  },
+  {
+   "fixtureId": 1000018541,
+   "docId": "2026-12-16_al-akhdoud_al-jeel",
+   "utc": "2026-12-16T12:40+00:00",
+   "league": "Saudijska Arabija · Saudi First Division",
+   "stage": "Saudi First Division",
+   "home": "Al Akhdoud",
+   "away": "Al Jeel",
+   "score": 11,
+   "cand": {
+    "sel": "2/1",
+    "score": 11,
+    "alt": "1/2"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 13
+     },
+     "h2h": 0
+    }
+   },
+   "h2h": [],
+   "homeLast": [
+    "2026-12-11 Al Anwar–Al Akhdoud 2:1 (PV 0:1)",
+    "2026-12-06 Jeddah–Al Akhdoud 0:2 (PV 0:1)",
+    "2026-11-30 Al Akhdoud–Hajer 3:2 (PV 2:2)",
+    "2026-11-24 Al-Raed–Al Akhdoud 1:1 (PV 1:0)",
+    "2026-11-08 Al Akhdoud–Al Jabalain 0:1 (PV 0:0)",
+    "2026-11-03 Damac FC–Al Akhdoud 4:3 (PV 1:2)",
+    "2026-10-20 Al Akhdoud–Al-Adalah 1:3 (PV 1:2)",
+    "2026-10-14 Al-Jandal–Al Akhdoud 1:1 (PV 0:1)",
+    "2026-10-08 Al Akhdoud–Al-Ula FC 1:5 (PV 0:0)",
+    "2026-09-14 Al-Wehda–Al Akhdoud 4:2 (PV 1:1)",
+    "2026-09-07 Al Akhdoud–Al Najma 2:2 (PV 2:1)",
+    "2026-08-31 Al-Saqer FC–Al Akhdoud 0:0 (PV 0:0)",
+    "2026-08-26 Al Bukayriyah–Al Akhdoud 1:1 (PV 0:1)",
+    "2026-08-22 Al Taee–Al Akhdoud 0:2 (PV 0:0)",
+    "2026-08-18 Al Akhdoud–Al Khaleej 2:0 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-11 Al-Ula FC–Al Jeel 5:0 (PV 4:0)",
+    "2026-12-06 Al Jeel–Al Anwar 1:2 (PV 1:1)",
+    "2026-11-29 Damac FC–Al Jeel 2:2 (PV 0:1)",
+    "2026-11-23 Al Jeel–Al-Saqer FC 3:2 (PV 2:1)",
+    "2026-11-08 Al-Wehda–Al Jeel 4:1 (PV 2:0)",
+    "2026-11-02 Al Jeel–Al Najma 0:1 (PV 0:0)",
+    "2026-10-27 Al-Adalah–Al Jeel 0:1 (PV 0:1)",
+    "2026-09-20 Al Jeel–Hajer 0:0 (PV 0:0)",
+    "2026-09-15 Al-Orobah FC–Al Jeel 1:0 (PV 0:0)",
+    "2026-09-09 Al-Raed–Al Jeel 3:0 (PV 2:0)",
+    "2026-09-01 Al Jeel–Jeddah 0:0 (PV 0:0)",
+    "2026-08-27 Al Jabalain–Al Jeel 1:0 (PV 0:0)",
+    "2026-08-21 Al Jeel–Al-Zulfi 0:2 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-16",
+    "kickoff": "13:40",
+    "league": "Saudijska Arabija · Saudi First Division",
+    "home": "Al Akhdoud",
+    "away": "Al Jeel",
+    "pairId": "al-akhdoud__al-jeel",
+    "venue": "King Fahd Sport City Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Al Akhdoud: 2 preokreta u zadnjih 15, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/al-jeel-vs-al-akhdoud/8o0q0lqf#1000018541"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 11,
+     "alt": "1/2"
+    },
+    "reasoning": "Al Akhdoud, preokreti: Al Anwar–Al Akhdoud 2:1 (PV 0:1) 11.12.; Damac FC–Al Akhdoud 4:3 (PV 1:2) 03.11.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/al-jeel-vs-al-akhdoud/8o0q0lqf#1000018541"
+    ],
+    "createdAt": "2026-12-15T16:04:50+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000018541
+    },
+    "fixtureId": 1000018541
+   }
+  },
+  {
+   "fixtureId": 5794369,
+   "docId": "2026-12-15_dunfermline-athletic_greenock-morton",
+   "utc": "2026-12-15T19:45+00:00",
+   "league": "Škotska · Championship",
+   "stage": "Championship",
+   "home": "Dunfermline Athletic",
+   "away": "Greenock Morton",
+   "score": 5,
+   "cand": {
+    "sel": "2/1",
+    "score": 5
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-09-19 Greenock Morton–Dunfermline Athletic 0:1 (PV 0:0)",
+    "2026-04-04 Dunfermline Athletic–Greenock Morton 3:1 (PV 0:1)",
+    "2026-02-17 Greenock Morton–Dunfermline Athletic 2:0 (PV 1:0)",
+    "2025-11-22 Dunfermline Athletic–Greenock Morton 1:0 (PV 1:0)",
+    "2025-08-02 Greenock Morton–Dunfermline Athletic 0:0 (PV 0:0)",
+    "2025-05-02 Greenock Morton–Dunfermline Athletic 2:0 (PV 2:0)"
+   ],
+   "homeLast": [
+    "2026-12-12 Dunfermline Athletic–Stenhousemuir 6:0 (PV 4:0)",
+    "2026-12-05 Partick Thistle–Dunfermline Athletic 1:1 (PV 0:1)",
+    "2026-12-01 Dunfermline Athletic–Arbroath 1:0 (PV 1:0)",
+    "2026-11-28 Queen of the South–Dunfermline Athletic 1:5 (PV 0:3)",
+    "2026-11-24 Dunfermline Athletic–Kelty Hearts 3:0 (PV 0:0)",
+    "2026-11-06 Raith Rovers–Dunfermline Athletic 0:0 (PV 0:0)",
+    "2026-11-03 Bonnyrigg Rose–Dunfermline Athletic 2:4 (PV 1:4)",
+    "2026-10-31 Dunfermline Athletic–Inverness 5:1 (PV 0:1)",
+    "2026-10-27 Stenhousemuir–Dunfermline Athletic 0:1 (PV 0:0)",
+    "2026-10-24 Queen's Park–Dunfermline Athletic 0:1 (PV 0:1)",
+    "2026-10-20 Dunfermline Athletic–Partick Thistle 1:1 (PV 1:1)",
+    "2026-10-17 Dunfermline Athletic–Livingston 0:0 (PV 0:0)",
+    "2026-10-10 Ayr United–Dunfermline Athletic 1:1 (PV 0:0)",
+    "2026-09-19 Greenock Morton–Dunfermline Athletic 0:1 (PV 0:0)",
+    "2026-09-12 Dunfermline Athletic–Queen's Park 2:0 (PV 2:0)"
+   ],
+   "awayLast": [
+    "2026-12-12 Raith Rovers–Greenock Morton 2:3 (PV 0:1)",
+    "2026-12-05 Greenock Morton–Inverness 1:2 (PV 0:0)",
+    "2026-11-28 Annan Athletic–Greenock Morton 0:3 (PV 0:0)",
+    "2026-11-14 Livingston–Greenock Morton 2:0 (PV 2:0)",
+    "2026-11-07 Greenock Morton–Stenhousemuir 4:3 (PV 2:2)",
+    "2026-11-03 Greenock Morton–Kelty Hearts 0:1 (PV 0:1)",
+    "2026-10-31 Partick Thistle–Greenock Morton 2:3 (PV 2:1)",
+    "2026-10-17 Greenock Morton–Queen's Park 2:0 (PV 2:0)",
+    "2026-10-10 Arbroath–Greenock Morton 1:2 (PV 0:1)",
+    "2026-10-03 Greenock Morton–Raith Rovers 1:2 (PV 0:1)",
+    "2026-09-25 Inverness–Greenock Morton 2:0 (PV 1:0)",
+    "2026-09-19 Greenock Morton–Dunfermline Athletic 0:1 (PV 0:0)",
+    "2026-09-11 Greenock Morton–Livingston 1:4 (PV 0:2)",
+    "2026-09-05 Queen's Park–Greenock Morton 2:1 (PV 1:1)",
+    "2026-08-29 Ayr United–Greenock Morton 1:1 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2026-12-15",
+    "kickoff": "20:45",
+    "league": "Škotska · Championship",
+    "home": "Dunfermline Athletic",
+    "away": "Greenock Morton",
+    "pairId": "dunfermline-athletic__greenock-morton",
+    "venue": "KDM Group East End Park",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Raniji međusobni 2/1 (04.04.2026); u zadnjih 10: Dunfermline Athletic 1×, Greenock Morton ",
+      "src": [
+       "https://www.fotmob.com/matches/dunfermline-athletic-vs-greenock-morton/2f3vr5#5794369"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 5
+    },
+    "reasoning": "Dunfermline Athletic: okrenut minus s PV (5 kod kuće) – protiv Inverness 5:1 (PV 0:1) 31.10. Međusobni 04.04.2026 kod domaćina: Dunfermline Athletic–Greenock Morton 3:1 (PV 0:1). Malo golova u mečevima ovih ekipa, a tada je preokret upola rjeđi.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/dunfermline-athletic-vs-greenock-morton/2f3vr5#5794369"
+    ],
+    "createdAt": "2026-12-15T16:04:50+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5794369
+    },
+    "fixtureId": 5794369
+   }
+  }
+ ]
+}

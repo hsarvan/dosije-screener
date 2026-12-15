@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "updatedAt": "2026-12-14T21:14:12+00:00",
+ "updatedAt": "2026-12-15T16:04:50+00:00",
  "matches": [
   {
    "fixtureId": 6853481,
@@ -51,12 +51,28 @@
    "htft": "X/X"
   },
   {
+   "fixtureId": 5888139,
+   "docId": "2026-12-14_felgueiras-1932_torreense",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
    "fixtureId": 6011953,
    "docId": "2026-12-14_persik_persijap-jepara",
    "status": "FT",
    "ht": "3-0",
    "ft": "4-1",
    "htft": "1/1"
+  },
+  {
+   "fixtureId": 5832973,
+   "docId": "2026-12-14_volendam_eindhoven",
+   "status": "VOID",
+   "ht": null,
+   "ft": null,
+   "htft": null
   }
  ]
 }
