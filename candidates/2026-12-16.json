@@ -1,17 +1,17 @@
 {
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T00:33:05+00:00",
+ "generatedAt": "2026-12-16T14:55:51+00:00",
  "window": [
-  "2026-12-16T00:33+00:00",
-  "2026-12-17T00:33+00:00"
+  "2026-12-16T14:55+00:00",
+  "2026-12-17T14:55+00:00"
  ],
  "rules": {
-  "n": 5950,
+  "n": 5961,
   "base": {
    "1/2": 0.022,
-   "2/1": 0.0313
+   "2/1": 0.0312
   },
-  "at": "2026-12-16T00:33:05+00:00",
+  "at": "2026-12-16T14:55:56+00:00",
   "rules": [
    {
     "id": "R1",
@@ -40,24 +40,24 @@
    {
     "id": "R3",
     "name": "Zbir preokreta obje ekipe (zadnjih 10)",
-    "n": 157,
+    "n": 158,
     "hits": 6,
     "sel": 6,
     "any": 7,
     "both": false,
-    "base": 0.0307,
-    "lift": 1.24,
-    "mult": 0.99
+    "base": 0.0308,
+    "lift": 1.23,
+    "mult": 0.98
    },
    {
     "id": "R4",
     "name": "Ekipa sklona preokretima (zadnjih 15)",
-    "n": 1076,
+    "n": 1079,
     "hits": 61,
     "sel": 41,
     "any": 61,
     "both": true,
-    "base": 0.0595,
+    "base": 0.0596,
     "lift": 0.95,
     "mult": 0.65
    },
@@ -69,21 +69,21 @@
     "sel": 8,
     "any": 14,
     "both": false,
-    "base": 0.0317,
+    "base": 0.0316,
     "lift": 0.93,
     "mult": 0.84
    },
    {
     "id": "R6",
     "name": "Svjež preokret + preokret kod druge ekipe",
-    "n": 76,
+    "n": 78,
     "hits": 3,
     "sel": 2,
     "any": 3,
     "both": true,
-    "base": 0.0625,
-    "lift": 0.63,
-    "mult": 0.78
+    "base": 0.063,
+    "lift": 0.61,
+    "mult": 0.77
    },
    {
     "id": "R7",
@@ -93,17 +93,17 @@
     "sel": 5,
     "any": 7,
     "both": false,
-    "base": 0.031,
-    "lift": 1.94,
+    "base": 0.0309,
+    "lift": 1.95,
     "mult": 1.12
    }
   ]
  },
  "leagues": 93,
- "fixturesSeen": 34,
- "analysed": 34,
+ "fixturesSeen": 22,
+ "analysed": 22,
  "upsetStats": {
-  "n": 204,
+  "n": 205,
   "won": 41,
   "avgOdds": 4.01
  },
@@ -125,21 +125,6 @@
    ]
   },
   {
-   "fixtureId": 6011954,
-   "utc": "2026-12-16T08:30+00:00",
-   "kickoff": "09:30",
-   "date": "2026-12-16",
-   "league": "Indonezija · Super League",
-   "home": "Persija Jakarta",
-   "away": "Madura United",
-   "pick": "1",
-   "estOdds": 1.72,
-   "both": false,
-   "why": [
-    "Persija Jakarta dobio zadnja 2 međusobna kod kuće: 2:0 (23.01.2026); 4:1 (06.11.2024)"
-   ]
-  },
-  {
    "fixtureId": 6532340,
    "utc": "2026-12-16T20:00+00:00",
    "kickoff": "21:00",
@@ -156,8 +141,8 @@
   }
  ],
  "k2Stats": {
-  "n": 180,
-  "won": 97
+  "n": 181,
+  "won": 98
  },
  "upsets": [
   {
@@ -177,22 +162,6 @@
    "dog": "Bristol City (W)"
   },
   {
-   "fixtureId": 1000018541,
-   "utc": "2026-12-16T12:40+00:00",
-   "kickoff": "13:40",
-   "date": "2026-12-16",
-   "league": "Saudijska Arabija · Saudi First Division",
-   "home": "Al Akhdoud",
-   "away": "Al Jeel",
-   "pick": "2",
-   "estOdds": 4.18,
-   "flag": true,
-   "why": [
-    "Al Akhdoud slab kod kuće: 0,8 bod po meču u zadnjih 5"
-   ],
-   "dog": "Al Jeel"
-  },
-  {
    "fixtureId": 6006708,
    "utc": "2026-12-16T19:00+00:00",
    "kickoff": "20:00",
@@ -207,45 +176,20 @@
     "Leicester City (W) slab kod kuće: 0,2 bod po meču u zadnjih 5"
    ],
    "dog": "Charlton (W)"
-  },
-  {
-   "fixtureId": 1000018547,
-   "utc": "2026-12-16T14:30+00:00",
-   "kickoff": "15:30",
-   "date": "2026-12-16",
-   "league": "Saudijska Arabija · Saudi First Division",
-   "home": "Al-Adalah",
-   "away": "Hajer",
-   "pick": "2",
-   "estOdds": 3.58,
-   "flag": true,
-   "why": [
-    "Al-Adalah slab kod kuće: 1,2 bod po meču u zadnjih 5"
-   ],
-   "dog": "Hajer"
-  },
-  {
-   "fixtureId": 6825729,
-   "utc": "2026-12-16T11:30+00:00",
-   "kickoff": "12:30",
-   "date": "2026-12-16",
-   "league": "Iran · Azadegan League",
-   "home": "Ario Islamshahr",
-   "away": "Shahin Bandar Ameri",
-   "pick": "2",
-   "estOdds": 3.58,
-   "flag": true,
-   "why": [
-    "Ario Islamshahr slab kod kuće: 1,2 bod po meču u zadnjih 5"
-   ],
-   "dog": "Shahin Bandar Ameri"
   }
  ],
  "screened": [
   [
-   "16.12. 09:30",
+   "17.12. 09:30",
    "IDN Super League",
-   "Persija Jakarta – Madura United",
+   "PSM Makassar – Garudayaksa FC",
+   0,
+   ""
+  ],
+  [
+   "17.12. 13:00",
+   "IDN Super League",
+   "Dewa United FC – Isenmulang Kalteng",
    0,
    ""
   ],
@@ -271,20 +215,6 @@
    ""
   ],
   [
-   "16.12. 11:00",
-   "JPN J. League",
-   "Gamba Osaka – Kashiwa Reysol",
-   0,
-   ""
-  ],
-  [
-   "16.12. 11:00",
-   "JPN J. League",
-   "Kashima Antlers – Machida Zelvia",
-   41,
-   "1/2 · 2/1"
-  ],
-  [
    "16.12. 20:30",
    "ENG EFL Cup",
    "Crystal Palace – Sunderland",
@@ -299,6 +229,13 @@
    "1/2 · 2/1"
   ],
   [
+   "17.12. 15:00",
+   "TUR 1. Lig",
+   "Mardin 1969 Spor – Sarıyer",
+   0,
+   ""
+  ],
+  [
    "16.12. 20:00",
    "BEL First Division B",
    "Beerschot – Club Brugge NXT",
@@ -306,93 +243,9 @@
    ""
   ],
   [
-   "16.12. 13:10",
-   "KSA Saudi First Division",
-   "Al Anwar – Al Jabalain",
-   4,
-   "1/2"
-  ],
-  [
-   "16.12. 13:25",
-   "KSA Saudi First Division",
-   "Al-Jandal – Al-Orobah FC",
-   0,
-   ""
-  ],
-  [
-   "16.12. 13:40",
-   "KSA Saudi First Division",
-   "Al Akhdoud – Al Jeel",
-   11,
-   "2/1 · 1/2"
-  ],
-  [
-   "16.12. 15:30",
-   "KSA Saudi First Division",
-   "Al-Adalah – Hajer",
-   0,
-   ""
-  ],
-  [
    "16.12. 16:15",
    "KSA Saudi First Division",
    "Al-Wehda – Al-Ula FC",
-   0,
-   ""
-  ],
-  [
-   "16.12. 11:30",
-   "IRN Azadegan League",
-   "Beasat Kermanshah – Naft MIS",
-   4,
-   "2/1"
-  ],
-  [
-   "16.12. 11:30",
-   "IRN Azadegan League",
-   "Havadar SC – Naft Gachsaran",
-   0,
-   ""
-  ],
-  [
-   "16.12. 12:30",
-   "IRN Azadegan League",
-   "Ario Islamshahr – Shahin Bandar Ameri",
-   0,
-   ""
-  ],
-  [
-   "16.12. 12:30",
-   "IRN Azadegan League",
-   "FC Fard – Kara Gostar",
-   0,
-   ""
-  ],
-  [
-   "16.12. 12:30",
-   "IRN Azadegan League",
-   "Mes Rafsanjan – Saipa",
-   0,
-   ""
-  ],
-  [
-   "16.12. 13:00",
-   "IRN Azadegan League",
-   "Foolad Khuzestan B – Mes Kerman",
-   0,
-   ""
-  ],
-  [
-   "16.12. 13:30",
-   "IRN Azadegan League",
-   "Pars Jonoubi – Niroye Zamini",
-   0,
-   ""
-  ],
-  [
-   "16.12. 14:45",
-   "IRN Azadegan League",
-   "Naft Bandar Abbas – Qeshm Island",
    0,
    ""
   ],
@@ -481,13 +334,13 @@
    "2/1 · 1/2"
   ]
  ],
- "withData": 34,
- "candidates": 6,
- "tips": 3,
- "calls": 34,
- "detailCalls": 34,
+ "withData": 22,
+ "candidates": 4,
+ "tips": 2,
+ "calls": 138,
+ "detailCalls": 33,
  "errors": 0,
- "minutes": 0.2,
+ "minutes": 1.3,
  "notes": [],
  "matches": [
   {
@@ -720,13 +573,617 @@
     "sources": [
      "https://www.fotmob.com/matches/ud-tenerife-vs-deportivo-alaves/na1w18v5#5882340"
     ],
-    "createdAt": "2026-12-16T00:33:05+00:00",
+    "createdAt": "2026-12-16T14:55:51+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 5882340
     },
     "fixtureId": 5882340
+   }
+  },
+  {
+   "fixtureId": 6006711,
+   "docId": "2026-12-16_southampton-w_brighton-w",
+   "utc": "2026-12-16T19:00+00:00",
+   "league": "Engleska · Women's League Cup",
+   "stage": "Women's League Cup",
+   "home": "Southampton (W)",
+   "away": "Brighton (W)",
+   "score": 37,
+   "cand": {
+    "sel": "1/2",
+    "score": 37,
+    "alt": "2/1"
+   },
+   "htftTip": {
+    "sel": "1/2",
+    "score": 37,
+    "alt": "2/1"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 2,
+      "away5": 0,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 1
+    }
+   },
+   "h2h": [
+    "2025-10-19 Brighton (W)–Southampton (W) 3:0 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-11-22 Ipswich Town WFC (W)–Southampton (W) 1:0 (PV 1:0)",
+    "2026-11-15 Burnley FC Women (W)–Southampton (W) 0:5 (PV 0:2)",
+    "2026-11-08 Southampton (W)–Sheffield United (W) 4:1 (PV 2:0)",
+    "2026-11-01 Southampton (W)–Leicester City (W) 1:1 (PV 0:0)",
+    "2026-10-25 Leicester City (W)–Southampton (W) 2:2 (PV 1:2)",
+    "2026-10-21 Southampton (W)–Crystal Palace (W) 3:2 (PV 3:2)",
+    "2026-10-18 Bristol City (W)–Southampton (W) 1:1 (PV 0:1)",
+    "2026-10-04 Bristol City (W)–Southampton (W) 2:1 (PV 0:1)",
+    "2026-09-30 West Ham United (W)–Southampton (W) 3:1 (PV 0:1)",
+    "2026-09-27 Southampton (W)–Nottingham Forest WFC (W) 1:1 (PV 0:0)",
+    "2026-09-20 Sunderland (W)–Southampton (W) 0:0 (PV 0:0)",
+    "2026-09-13 Southampton (W)–Ipswich Town WFC (W) 0:0 (PV 0:0)",
+    "2026-09-06 Durham Women FC (W)–Southampton (W) 1:3 (PV 0:0)",
+    "2025-11-23 Southampton (W)–Charlton (W) 1:2 (PV 0:0)",
+    "2025-11-12 West Ham United (W)–Southampton (W) 5:0 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-12-13 Manchester United (W)–Brighton (W) 1:1 (PV 1:0)",
+    "2026-11-22 Everton (W)–Brighton (W) 0:1 (PV 0:1)",
+    "2026-11-18 London City Lionesses (W)–Brighton (W) 0:1 (PV 0:0)",
+    "2026-11-14 Brighton (W)–Liverpool (W) 0:3 (PV 0:1)",
+    "2026-11-11 Brighton (W)–Watford (W) 3:1 (PV 0:1)",
+    "2026-11-08 Tottenham Hotspur (W)–Brighton (W) 2:1 (PV 0:1)",
+    "2026-11-01 Brighton (W)–Crystal Palace (W) 2:1 (PV 0:1)",
+    "2026-10-28 Wolverhampton WFC (W)–Brighton (W) 0:6 (PV 0:2)",
+    "2026-10-24 Brighton (W)–West Ham United (W) 3:0 (PV 1:0)",
+    "2026-10-18 Manchester City (W)–Brighton (W) 3:2 (PV 3:2)",
+    "2026-10-04 Brighton (W)–Charlton (W) 5:1 (PV 2:1)",
+    "2026-09-30 Brighton (W)–Tottenham Hotspur (W) 0:1 (PV 0:1)",
+    "2026-09-26 London City Lionesses (W)–Brighton (W) 2:0 (PV 1:0)",
+    "2026-09-23 Brighton (W)–Charlton (W) 4:0 (PV 1:0)",
+    "2026-09-20 Brighton (W)–Aston Villa (W) 1:1 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2026-12-16",
+    "kickoff": "20:00",
+    "league": "Engleska · Women's League Cup",
+    "home": "Southampton (W)",
+    "away": "Brighton (W)",
+    "pairId": "brighton-w__southampton-w",
+    "venue": "Silverlake Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Preokreti 1/2 u zadnjih 10: Southampton (W) 2, Brighton (W) 2",
+      "src": [
+       "https://www.fotmob.com/matches/brighton-vs-southampton/bwerguv4#6006711"
+      ],
+      "by": "web",
+      "rule": "R3"
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Southampton (W): 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/brighton-vs-southampton/bwerguv4#6006711"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 2,
+      "conf": "V",
+      "note": "Brighton (W): 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/brighton-vs-southampton/bwerguv4#6006711"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Southampton (W): WSL 2 za 4 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/brighton-vs-southampton/bwerguv4#6006711"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Brighton (W): WSL prije 3 dana; WSL za 3 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/brighton-vs-southampton/bwerguv4#6006711"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "rotacija",
+      "note": "WSL 2 za 4 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/brighton-vs-southampton/bwerguv4#6006711"
+      ]
+     },
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "WSL prije 3 dana; WSL za 3 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/brighton-vs-southampton/bwerguv4#6006711"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "1/2",
+     "score": 37,
+     "alt": "2/1"
+    },
+    "cand": {
+     "sel": "1/2",
+     "score": 37,
+     "alt": "2/1"
+    },
+    "reasoning": "Southampton (W), preokreti: Bristol City (W)–Southampton (W) 2:1 (PV 0:1) 04.10.; West Ham United (W)–Southampton (W) 3:1 (PV 0:1) 30.09. Brighton (W), preokreti: protiv Watford (W) 3:1 (PV 0:1) 11.11.; Tottenham Hotspur (W)–Brighton (W) 2:1 (PV 0:1) 08.11.; protiv Crystal Palace (W) 2:1 (PV 0:1) 01.11. Southampton (W): WSL 2 za 4 dana. Brighton (W): WSL prije 3 dana; WSL za….",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/brighton-vs-southampton/bwerguv4#6006711"
+    ],
+    "createdAt": "2026-12-16T14:55:51+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6006711
+    },
+    "fixtureId": 6006711
+   }
+  },
+  {
+   "fixtureId": 6532340,
+   "docId": "2026-12-16_liverpool_bournemouth",
+   "utc": "2026-12-16T20:00+00:00",
+   "league": "Engleska · EFL Cup",
+   "stage": "EFL Cup",
+   "home": "Liverpool",
+   "away": "Bournemouth",
+   "score": 18,
+   "cand": {
+    "sel": "1/2",
+    "score": 18,
+    "alt": "2/1"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-09-20 Bournemouth–Liverpool 0:1 (PV 0:0)",
+    "2026-01-24 AFC Bournemouth–Liverpool 3:2 (PV 2:1)",
+    "2025-08-15 Liverpool–AFC Bournemouth 4:2 (PV 1:0)",
+    "2025-02-01 AFC Bournemouth–Liverpool 0:2 (PV 0:1)",
+    "2024-09-21 Liverpool–AFC Bournemouth 3:0 (PV 3:0)",
+    "2024-01-21 AFC Bournemouth–Liverpool 0:4 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-12 Liverpool–Leeds 0:0 (PV 0:0)",
+    "2026-12-09 Liverpool–FC Porto 1:2 (PV 0:0)",
+    "2026-12-05 Chelsea–Liverpool 3:0 (PV 1:0)",
+    "2026-12-02 Liverpool–Sunderland 2:1 (PV 1:1)",
+    "2026-11-29 Everton–Liverpool 1:1 (PV 1:1)",
+    "2026-11-25 Club Brugge–Liverpool 0:3 (PV 0:1)",
+    "2026-11-22 Liverpool–Man United 4:0 (PV 2:0)",
+    "2026-11-08 Crystal Palace–Liverpool 1:3 (PV 0:1)",
+    "2026-11-04 Fenerbahçe–Liverpool 3:2 (PV 1:1)",
+    "2026-11-01 Liverpool–Arsenal 0:1 (PV 0:1)",
+    "2026-10-28 Liverpool–Chelsea 1:1 (PV 1:1)",
+    "2026-10-25 Liverpool–Brighton 2:0 (PV 2:0)",
+    "2026-10-20 Liverpool–Villarreal 4:3 (PV 2:2)",
+    "2026-10-17 Brentford–Liverpool 1:2 (PV 1:0)",
+    "2026-10-14 LASK–Liverpool 3:6 (PV 0:3)"
+   ],
+   "awayLast": [
+    "2026-12-13 Arsenal–Bournemouth 4:1 (PV 1:1)",
+    "2026-12-10 Bournemouth–Viktoria Plzeň 2:3 (PV 2:1)",
+    "2026-12-05 Bournemouth–Hull 0:2 (PV 0:1)",
+    "2026-12-02 Bournemouth–Brighton 0:0 (PV 0:0)",
+    "2026-11-29 Fulham–Bournemouth 1:2 (PV 1:1)",
+    "2026-11-26 Celta Vigo–Bournemouth 1:2 (PV 1:0)",
+    "2026-11-21 Bournemouth–Nottm Forest 2:0 (PV 2:0)",
+    "2026-11-08 Ipswich–Bournemouth 1:2 (PV 0:1)",
+    "2026-11-05 Sparta Prague–Bournemouth 1:3 (PV 1:0)",
+    "2026-10-31 Bournemouth–Leeds 2:0 (PV 1:0)",
+    "2026-10-28 Bournemouth–Aston Villa 3:0 (PV 1:0)",
+    "2026-10-25 Man United–Bournemouth 0:3 (PV 0:2)",
+    "2026-10-22 Bournemouth–Milan 3:0 (PV 2:0)",
+    "2026-10-18 Bournemouth–Sunderland 2:0 (PV 1:0)",
+    "2026-10-15 Bournemouth–Sturm Graz 3:0 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2026-12-16",
+    "kickoff": "21:00",
+    "league": "Engleska · EFL Cup",
+    "home": "Liverpool",
+    "away": "Bournemouth",
+    "pairId": "bournemouth__liverpool",
+    "venue": "Anfield",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 2,
+      "conf": "V",
+      "note": "Bournemouth: 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/liverpool-vs-afc-bournemouth/2he69q#6532340"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Liverpool: Premier League prije 4 dana; Premier League za 3 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/liverpool-vs-afc-bournemouth/2he69q#6532340"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Bournemouth: Premier League prije 3 dana; Premier League za 3 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/liverpool-vs-afc-bournemouth/2he69q#6532340"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "Premier League prije 4 dana; Premier League za 3 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/liverpool-vs-afc-bournemouth/2he69q#6532340"
+      ]
+     },
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "Premier League prije 3 dana; Premier League za 3 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/liverpool-vs-afc-bournemouth/2he69q#6532340"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 18,
+     "alt": "2/1"
+    },
+    "reasoning": "Bournemouth, preokreti: protiv Viktoria Plzeň 2:3 (PV 2:1) 10.12.; Celta Vigo–Bournemouth 1:2 (PV 1:0) 26.11.; Sparta Prague–Bournemouth 1:3 (PV 1:0) 05.11. Liverpool: Premier League prije 4 dana; Premier League za 3 dana. Bournemouth: Premier League prije 3 dana; Premier League za 3 dana.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/liverpool-vs-afc-bournemouth/2he69q#6532340"
+    ],
+    "createdAt": "2026-12-16T14:55:51+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6532340
+    },
+    "fixtureId": 6532340
+   }
+  },
+  {
+   "fixtureId": 6006706,
+   "docId": "2026-12-16_crystal-palace-w_wolverhampton-wfc-w",
+   "utc": "2026-12-16T19:00+00:00",
+   "league": "Engleska · Women's League Cup",
+   "stage": "Women's League Cup",
+   "home": "Crystal Palace (W)",
+   "away": "Wolverhampton WFC (W)",
+   "score": 15,
+   "cand": {
+    "sel": "1/2",
+    "score": 15,
+    "alt": "2/1"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 13
+     },
+     "h2h": 0
+    }
+   },
+   "h2h": [],
+   "homeLast": [
+    "2026-12-13 Crystal Palace (W)–Manchester City (W) 2:2 (PV 1:1)",
+    "2026-11-21 London City Lionesses (W)–Crystal Palace (W) 6:2 (PV 1:1)",
+    "2026-11-14 Manchester United (W)–Crystal Palace (W) 2:0 (PV 1:0)",
+    "2026-11-11 Tottenham Hotspur (W)–Crystal Palace (W) 1:1 (PV 0:1)",
+    "2026-11-08 Crystal Palace (W)–Charlton (W) 3:2 (PV 0:0)",
+    "2026-11-01 Brighton (W)–Crystal Palace (W) 2:1 (PV 0:1)",
+    "2026-10-28 London City Lionesses (W)–Crystal Palace (W) 4:2 (PV 1:0)",
+    "2026-10-25 Crystal Palace (W)–Chelsea (W) 1:3 (PV 1:0)",
+    "2026-10-21 Southampton (W)–Crystal Palace (W) 3:2 (PV 3:2)",
+    "2026-10-18 Crystal Palace (W)–West Ham United (W) 0:1 (PV 0:1)",
+    "2026-10-04 Aston Villa (W)–Crystal Palace (W) 1:1 (PV 0:0)",
+    "2026-09-30 Crystal Palace (W)–Charlton (W) 3:0 (PV 1:0)",
+    "2026-09-27 Birmingham City (W)–Crystal Palace (W) 3:3 (PV 2:1)",
+    "2026-09-23 Crystal Palace (W)–Watford (W) 1:0 (PV 0:0)",
+    "2026-09-20 Crystal Palace (W)–Tottenham Hotspur (W) 0:7 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-11-22 Leicester City (W)–Wolverhampton WFC (W) 1:2 (PV 1:1)",
+    "2026-11-18 West Ham United (W)–Wolverhampton WFC (W) 3:0 (PV 0:0)",
+    "2026-11-15 Wolverhampton WFC (W)–Durham Women FC (W) 4:2 (PV 3:0)",
+    "2026-11-08 Wolverhampton WFC (W)–Nottingham Forest WFC (W) 1:4 (PV 0:1)",
+    "2026-11-01 Wolverhampton WFC (W)–Bristol City (W) 2:1 (PV 0:0)",
+    "2026-10-28 Wolverhampton WFC (W)–Brighton (W) 0:6 (PV 0:2)",
+    "2026-10-25 Bristol City (W)–Wolverhampton WFC (W) 4:2 (PV 3:1)",
+    "2026-10-18 Wolverhampton WFC (W)–Ipswich Town WFC (W) 2:2 (PV 0:2)",
+    "2026-10-04 Wolverhampton WFC (W)–Watford (W) 2:2 (PV 1:0)",
+    "2026-09-27 Ipswich Town WFC (W)–Wolverhampton WFC (W) 3:1 (PV 2:1)",
+    "2026-09-18 Wolverhampton WFC (W)–Burnley FC Women (W) 3:0 (PV 3:0)",
+    "2026-09-13 Wolverhampton WFC (W)–Sheffield United (W) 3:1 (PV 0:0)",
+    "2026-09-06 Newcastle United (W)–Wolverhampton WFC (W) 2:0 (PV 2:0)"
+   ],
+   "doc": {
+    "date": "2026-12-16",
+    "kickoff": "20:00",
+    "league": "Engleska · Women's League Cup",
+    "home": "Crystal Palace (W)",
+    "away": "Wolverhampton WFC (W)",
+    "pairId": "crystal-palace-w__wolverhampton-wfc-w",
+    "venue": "The 360 Engage Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Crystal Palace (W): 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/crystal-palace-vs-wolverhampton-wfc/m3cpgzgu#6006706"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Crystal Palace (W): WSL prije 3 dana; WSL za 4 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/crystal-palace-vs-wolverhampton-wfc/m3cpgzgu#6006706"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Wolverhampton WFC (W): WSL 2 za 4 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/crystal-palace-vs-wolverhampton-wfc/m3cpgzgu#6006706"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "WSL prije 3 dana; WSL za 4 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/crystal-palace-vs-wolverhampton-wfc/m3cpgzgu#6006706"
+      ]
+     },
+     {
+      "team": "away",
+      "type": "rotacija",
+      "note": "WSL 2 za 4 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/crystal-palace-vs-wolverhampton-wfc/m3cpgzgu#6006706"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 15,
+     "alt": "2/1"
+    },
+    "reasoning": "Crystal Palace (W), preokreti: Brighton (W)–Crystal Palace (W) 2:1 (PV 0:1) 01.11.; protiv Chelsea (W) 1:3 (PV 1:0) 25.10. Crystal Palace (W): WSL prije 3 dana; WSL za 4 dana. Wolverhampton WFC (W): WSL 2 za 4 dana. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/crystal-palace-vs-wolverhampton-wfc/m3cpgzgu#6006706"
+    ],
+    "createdAt": "2026-12-16T14:55:51+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6006706
+    },
+    "fixtureId": 6006706
    }
   },
   {
@@ -944,610 +1401,6 @@
      "fixtureId": 5803706
     },
     "fixtureId": 5803706
-   }
-  },
-  {
-   "fixtureId": 6006711,
-   "docId": "2026-12-16_southampton-w_brighton-w",
-   "utc": "2026-12-16T19:00+00:00",
-   "league": "Engleska · Women's League Cup",
-   "stage": "Women's League Cup",
-   "home": "Southampton (W)",
-   "away": "Brighton (W)",
-   "score": 37,
-   "cand": {
-    "sel": "1/2",
-    "score": 37,
-    "alt": "2/1"
-   },
-   "htftTip": {
-    "sel": "1/2",
-    "score": 37,
-    "alt": "2/1"
-   },
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 0,
-      "away5": 1,
-      "last10": 2,
-      "last15": 2
-     },
-     "a": {
-      "home5": 2,
-      "away5": 0,
-      "last10": 2,
-      "last15": 2
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 0,
-      "away5": 1,
-      "last10": 1,
-      "last15": 1
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 1
-    }
-   },
-   "h2h": [
-    "2025-10-19 Brighton (W)–Southampton (W) 3:0 (PV 0:0)"
-   ],
-   "homeLast": [
-    "2026-11-22 Ipswich Town WFC (W)–Southampton (W) 1:0 (PV 1:0)",
-    "2026-11-15 Burnley FC Women (W)–Southampton (W) 0:5 (PV 0:2)",
-    "2026-11-08 Southampton (W)–Sheffield United (W) 4:1 (PV 2:0)",
-    "2026-11-01 Southampton (W)–Leicester City (W) 1:1 (PV 0:0)",
-    "2026-10-25 Leicester City (W)–Southampton (W) 2:2 (PV 1:2)",
-    "2026-10-21 Southampton (W)–Crystal Palace (W) 3:2 (PV 3:2)",
-    "2026-10-18 Bristol City (W)–Southampton (W) 1:1 (PV 0:1)",
-    "2026-10-04 Bristol City (W)–Southampton (W) 2:1 (PV 0:1)",
-    "2026-09-30 West Ham United (W)–Southampton (W) 3:1 (PV 0:1)",
-    "2026-09-27 Southampton (W)–Nottingham Forest WFC (W) 1:1 (PV 0:0)",
-    "2026-09-20 Sunderland (W)–Southampton (W) 0:0 (PV 0:0)",
-    "2026-09-13 Southampton (W)–Ipswich Town WFC (W) 0:0 (PV 0:0)",
-    "2026-09-06 Durham Women FC (W)–Southampton (W) 1:3 (PV 0:0)",
-    "2025-11-23 Southampton (W)–Charlton (W) 1:2 (PV 0:0)",
-    "2025-11-12 West Ham United (W)–Southampton (W) 5:0 (PV 0:0)"
-   ],
-   "awayLast": [
-    "2026-12-13 Manchester United (W)–Brighton (W) 1:1 (PV 1:0)",
-    "2026-11-22 Everton (W)–Brighton (W) 0:1 (PV 0:1)",
-    "2026-11-18 London City Lionesses (W)–Brighton (W) 0:1 (PV 0:0)",
-    "2026-11-14 Brighton (W)–Liverpool (W) 0:3 (PV 0:1)",
-    "2026-11-11 Brighton (W)–Watford (W) 3:1 (PV 0:1)",
-    "2026-11-08 Tottenham Hotspur (W)–Brighton (W) 2:1 (PV 0:1)",
-    "2026-11-01 Brighton (W)–Crystal Palace (W) 2:1 (PV 0:1)",
-    "2026-10-28 Wolverhampton WFC (W)–Brighton (W) 0:6 (PV 0:2)",
-    "2026-10-24 Brighton (W)–West Ham United (W) 3:0 (PV 1:0)",
-    "2026-10-18 Manchester City (W)–Brighton (W) 3:2 (PV 3:2)",
-    "2026-10-04 Brighton (W)–Charlton (W) 5:1 (PV 2:1)",
-    "2026-09-30 Brighton (W)–Tottenham Hotspur (W) 0:1 (PV 0:1)",
-    "2026-09-26 London City Lionesses (W)–Brighton (W) 2:0 (PV 1:0)",
-    "2026-09-23 Brighton (W)–Charlton (W) 4:0 (PV 1:0)",
-    "2026-09-20 Brighton (W)–Aston Villa (W) 1:1 (PV 1:0)"
-   ],
-   "doc": {
-    "date": "2026-12-16",
-    "kickoff": "20:00",
-    "league": "Engleska · Women's League Cup",
-    "home": "Southampton (W)",
-    "away": "Brighton (W)",
-    "pairId": "brighton-w__southampton-w",
-    "venue": "Silverlake Stadium",
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 1,
-      "conf": "V",
-      "note": "Preokreti 1/2 u zadnjih 10: Southampton (W) 2, Brighton (W) 2",
-      "src": [
-       "https://www.fotmob.com/matches/brighton-vs-southampton/bwerguv4#6006711"
-      ],
-      "by": "web",
-      "rule": "R3"
-     },
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 1,
-      "conf": "V",
-      "note": "Southampton (W): 2 preokreta u zadnjih 15",
-      "src": [
-       "https://www.fotmob.com/matches/brighton-vs-southampton/bwerguv4#6006711"
-      ],
-      "by": "korisnik",
-      "rule": "R4",
-      "both": true
-     },
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 2,
-      "conf": "V",
-      "note": "Brighton (W): 3 preokreta u zadnjih 15",
-      "src": [
-       "https://www.fotmob.com/matches/brighton-vs-southampton/bwerguv4#6006711"
-      ],
-      "by": "korisnik",
-      "rule": "R4",
-      "both": true
-     },
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 1,
-      "conf": "V",
-      "note": "Southampton (W): WSL 2 za 4 dana (umor, rotacija)",
-      "src": [
-       "https://www.fotmob.com/matches/brighton-vs-southampton/bwerguv4#6006711"
-      ],
-      "by": "korisnik",
-      "rule": "R5"
-     },
-     {
-      "cat": "K7",
-      "dir": "2/1",
-      "s": 1,
-      "conf": "V",
-      "note": "Brighton (W): WSL prije 3 dana; WSL za 3 dana (umor, rotacija)",
-      "src": [
-       "https://www.fotmob.com/matches/brighton-vs-southampton/bwerguv4#6006711"
-      ],
-      "by": "korisnik",
-      "rule": "R5"
-     }
-    ],
-    "warnings": [
-     {
-      "team": "home",
-      "type": "rotacija",
-      "note": "WSL 2 za 4 dana",
-      "impact": 1,
-      "src": [
-       "https://www.fotmob.com/matches/brighton-vs-southampton/bwerguv4#6006711"
-      ]
-     },
-     {
-      "team": "away",
-      "type": "guzva",
-      "note": "WSL prije 3 dana; WSL za 3 dana",
-      "impact": 1,
-      "src": [
-       "https://www.fotmob.com/matches/brighton-vs-southampton/bwerguv4#6006711"
-      ]
-     }
-    ],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": {
-     "sel": "1/2",
-     "score": 37,
-     "alt": "2/1"
-    },
-    "cand": {
-     "sel": "1/2",
-     "score": 37,
-     "alt": "2/1"
-    },
-    "reasoning": "Southampton (W), preokreti: Bristol City (W)–Southampton (W) 2:1 (PV 0:1) 04.10.; West Ham United (W)–Southampton (W) 3:1 (PV 0:1) 30.09. Brighton (W), preokreti: protiv Watford (W) 3:1 (PV 0:1) 11.11.; Tottenham Hotspur (W)–Brighton (W) 2:1 (PV 0:1) 08.11.; protiv Crystal Palace (W) 2:1 (PV 0:1) 01.11. Southampton (W): WSL 2 za 4 dana. Brighton (W): WSL prije 3 dana; WSL za….",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/brighton-vs-southampton/bwerguv4#6006711"
-    ],
-    "createdAt": "2026-12-16T00:33:05+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 6006711
-    },
-    "fixtureId": 6006711
-   }
-  },
-  {
-   "fixtureId": 6532340,
-   "docId": "2026-12-16_liverpool_bournemouth",
-   "utc": "2026-12-16T20:00+00:00",
-   "league": "Engleska · EFL Cup",
-   "stage": "EFL Cup",
-   "home": "Liverpool",
-   "away": "Bournemouth",
-   "score": 18,
-   "cand": {
-    "sel": "1/2",
-    "score": 18,
-    "alt": "2/1"
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 0,
-      "away5": 2,
-      "last10": 2,
-      "last15": 2
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 1
-     },
-     "a": {
-      "home5": 1,
-      "away5": 0,
-      "last10": 1,
-      "last15": 1
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "h2h": 6
-    }
-   },
-   "h2h": [
-    "2026-09-20 Bournemouth–Liverpool 0:1 (PV 0:0)",
-    "2026-01-24 AFC Bournemouth–Liverpool 3:2 (PV 2:1)",
-    "2025-08-15 Liverpool–AFC Bournemouth 4:2 (PV 1:0)",
-    "2025-02-01 AFC Bournemouth–Liverpool 0:2 (PV 0:1)",
-    "2024-09-21 Liverpool–AFC Bournemouth 3:0 (PV 3:0)",
-    "2024-01-21 AFC Bournemouth–Liverpool 0:4 (PV 0:0)"
-   ],
-   "homeLast": [
-    "2026-12-12 Liverpool–Leeds 0:0 (PV 0:0)",
-    "2026-12-09 Liverpool–FC Porto 1:2 (PV 0:0)",
-    "2026-12-05 Chelsea–Liverpool 3:0 (PV 1:0)",
-    "2026-12-02 Liverpool–Sunderland 2:1 (PV 1:1)",
-    "2026-11-29 Everton–Liverpool 1:1 (PV 1:1)",
-    "2026-11-25 Club Brugge–Liverpool 0:3 (PV 0:1)",
-    "2026-11-22 Liverpool–Man United 4:0 (PV 2:0)",
-    "2026-11-08 Crystal Palace–Liverpool 1:3 (PV 0:1)",
-    "2026-11-04 Fenerbahçe–Liverpool 3:2 (PV 1:1)",
-    "2026-11-01 Liverpool–Arsenal 0:1 (PV 0:1)",
-    "2026-10-28 Liverpool–Chelsea 1:1 (PV 1:1)",
-    "2026-10-25 Liverpool–Brighton 2:0 (PV 2:0)",
-    "2026-10-20 Liverpool–Villarreal 4:3 (PV 2:2)",
-    "2026-10-17 Brentford–Liverpool 1:2 (PV 1:0)",
-    "2026-10-14 LASK–Liverpool 3:6 (PV 0:3)"
-   ],
-   "awayLast": [
-    "2026-12-13 Arsenal–Bournemouth 4:1 (PV 1:1)",
-    "2026-12-10 Bournemouth–Viktoria Plzeň 2:3 (PV 2:1)",
-    "2026-12-05 Bournemouth–Hull 0:2 (PV 0:1)",
-    "2026-12-02 Bournemouth–Brighton 0:0 (PV 0:0)",
-    "2026-11-29 Fulham–Bournemouth 1:2 (PV 1:1)",
-    "2026-11-26 Celta Vigo–Bournemouth 1:2 (PV 1:0)",
-    "2026-11-21 Bournemouth–Nottm Forest 2:0 (PV 2:0)",
-    "2026-11-08 Ipswich–Bournemouth 1:2 (PV 0:1)",
-    "2026-11-05 Sparta Prague–Bournemouth 1:3 (PV 1:0)",
-    "2026-10-31 Bournemouth–Leeds 2:0 (PV 1:0)",
-    "2026-10-28 Bournemouth–Aston Villa 3:0 (PV 1:0)",
-    "2026-10-25 Man United–Bournemouth 0:3 (PV 0:2)",
-    "2026-10-22 Bournemouth–Milan 3:0 (PV 2:0)",
-    "2026-10-18 Bournemouth–Sunderland 2:0 (PV 1:0)",
-    "2026-10-15 Bournemouth–Sturm Graz 3:0 (PV 1:0)"
-   ],
-   "doc": {
-    "date": "2026-12-16",
-    "kickoff": "21:00",
-    "league": "Engleska · EFL Cup",
-    "home": "Liverpool",
-    "away": "Bournemouth",
-    "pairId": "bournemouth__liverpool",
-    "venue": "Anfield",
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 2,
-      "conf": "V",
-      "note": "Bournemouth: 3 preokreta u zadnjih 15",
-      "src": [
-       "https://www.fotmob.com/matches/liverpool-vs-afc-bournemouth/2he69q#6532340"
-      ],
-      "by": "korisnik",
-      "rule": "R4",
-      "both": true
-     },
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 1,
-      "conf": "V",
-      "note": "Liverpool: Premier League prije 4 dana; Premier League za 3 dana (umor, rotacija)",
-      "src": [
-       "https://www.fotmob.com/matches/liverpool-vs-afc-bournemouth/2he69q#6532340"
-      ],
-      "by": "korisnik",
-      "rule": "R5"
-     },
-     {
-      "cat": "K7",
-      "dir": "2/1",
-      "s": 1,
-      "conf": "V",
-      "note": "Bournemouth: Premier League prije 3 dana; Premier League za 3 dana (umor, rotacija)",
-      "src": [
-       "https://www.fotmob.com/matches/liverpool-vs-afc-bournemouth/2he69q#6532340"
-      ],
-      "by": "korisnik",
-      "rule": "R5"
-     }
-    ],
-    "warnings": [
-     {
-      "team": "home",
-      "type": "guzva",
-      "note": "Premier League prije 4 dana; Premier League za 3 dana",
-      "impact": 1,
-      "src": [
-       "https://www.fotmob.com/matches/liverpool-vs-afc-bournemouth/2he69q#6532340"
-      ]
-     },
-     {
-      "team": "away",
-      "type": "guzva",
-      "note": "Premier League prije 3 dana; Premier League za 3 dana",
-      "impact": 1,
-      "src": [
-       "https://www.fotmob.com/matches/liverpool-vs-afc-bournemouth/2he69q#6532340"
-      ]
-     }
-    ],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "1/2",
-     "score": 18,
-     "alt": "2/1"
-    },
-    "reasoning": "Bournemouth, preokreti: protiv Viktoria Plzeň 2:3 (PV 2:1) 10.12.; Celta Vigo–Bournemouth 1:2 (PV 1:0) 26.11.; Sparta Prague–Bournemouth 1:3 (PV 1:0) 05.11. Liverpool: Premier League prije 4 dana; Premier League za 3 dana. Bournemouth: Premier League prije 3 dana; Premier League za 3 dana.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/liverpool-vs-afc-bournemouth/2he69q#6532340"
-    ],
-    "createdAt": "2026-12-16T00:33:05+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 6532340
-    },
-    "fixtureId": 6532340
-   }
-  },
-  {
-   "fixtureId": 6006706,
-   "docId": "2026-12-16_crystal-palace-w_wolverhampton-wfc-w",
-   "utc": "2026-12-16T19:00+00:00",
-   "league": "Engleska · Women's League Cup",
-   "stage": "Women's League Cup",
-   "home": "Crystal Palace (W)",
-   "away": "Wolverhampton WFC (W)",
-   "score": 15,
-   "cand": {
-    "sel": "1/2",
-    "score": 15,
-    "alt": "2/1"
-   },
-   "htftTip": null,
-   "stats": {
-    "1/2": {
-     "h": {
-      "home5": 1,
-      "away5": 1,
-      "last10": 2,
-      "last15": 2
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "2/1": {
-     "h": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     },
-     "a": {
-      "home5": 0,
-      "away5": 0,
-      "last10": 0,
-      "last15": 0
-     }
-    },
-    "n": {
-     "h": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 15
-     },
-     "a": {
-      "home5": 5,
-      "away5": 5,
-      "last10": 10,
-      "last15": 13
-     },
-     "h2h": 0
-    }
-   },
-   "h2h": [],
-   "homeLast": [
-    "2026-12-13 Crystal Palace (W)–Manchester City (W) 2:2 (PV 1:1)",
-    "2026-11-21 London City Lionesses (W)–Crystal Palace (W) 6:2 (PV 1:1)",
-    "2026-11-14 Manchester United (W)–Crystal Palace (W) 2:0 (PV 1:0)",
-    "2026-11-11 Tottenham Hotspur (W)–Crystal Palace (W) 1:1 (PV 0:1)",
-    "2026-11-08 Crystal Palace (W)–Charlton (W) 3:2 (PV 0:0)",
-    "2026-11-01 Brighton (W)–Crystal Palace (W) 2:1 (PV 0:1)",
-    "2026-10-28 London City Lionesses (W)–Crystal Palace (W) 4:2 (PV 1:0)",
-    "2026-10-25 Crystal Palace (W)–Chelsea (W) 1:3 (PV 1:0)",
-    "2026-10-21 Southampton (W)–Crystal Palace (W) 3:2 (PV 3:2)",
-    "2026-10-18 Crystal Palace (W)–West Ham United (W) 0:1 (PV 0:1)",
-    "2026-10-04 Aston Villa (W)–Crystal Palace (W) 1:1 (PV 0:0)",
-    "2026-09-30 Crystal Palace (W)–Charlton (W) 3:0 (PV 1:0)",
-    "2026-09-27 Birmingham City (W)–Crystal Palace (W) 3:3 (PV 2:1)",
-    "2026-09-23 Crystal Palace (W)–Watford (W) 1:0 (PV 0:0)",
-    "2026-09-20 Crystal Palace (W)–Tottenham Hotspur (W) 0:7 (PV 0:0)"
-   ],
-   "awayLast": [
-    "2026-11-22 Leicester City (W)–Wolverhampton WFC (W) 1:2 (PV 1:1)",
-    "2026-11-18 West Ham United (W)–Wolverhampton WFC (W) 3:0 (PV 0:0)",
-    "2026-11-15 Wolverhampton WFC (W)–Durham Women FC (W) 4:2 (PV 3:0)",
-    "2026-11-08 Wolverhampton WFC (W)–Nottingham Forest WFC (W) 1:4 (PV 0:1)",
-    "2026-11-01 Wolverhampton WFC (W)–Bristol City (W) 2:1 (PV 0:0)",
-    "2026-10-28 Wolverhampton WFC (W)–Brighton (W) 0:6 (PV 0:2)",
-    "2026-10-25 Bristol City (W)–Wolverhampton WFC (W) 4:2 (PV 3:1)",
-    "2026-10-18 Wolverhampton WFC (W)–Ipswich Town WFC (W) 2:2 (PV 0:2)",
-    "2026-10-04 Wolverhampton WFC (W)–Watford (W) 2:2 (PV 1:0)",
-    "2026-09-27 Ipswich Town WFC (W)–Wolverhampton WFC (W) 3:1 (PV 2:1)",
-    "2026-09-18 Wolverhampton WFC (W)–Burnley FC Women (W) 3:0 (PV 3:0)",
-    "2026-09-13 Wolverhampton WFC (W)–Sheffield United (W) 3:1 (PV 0:0)",
-    "2026-09-06 Newcastle United (W)–Wolverhampton WFC (W) 2:0 (PV 2:0)"
-   ],
-   "doc": {
-    "date": "2026-12-16",
-    "kickoff": "20:00",
-    "league": "Engleska · Women's League Cup",
-    "home": "Crystal Palace (W)",
-    "away": "Wolverhampton WFC (W)",
-    "pairId": "crystal-palace-w__wolverhampton-wfc-w",
-    "venue": "The 360 Engage Stadium",
-    "neutral": false,
-    "signals": [
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 1,
-      "conf": "V",
-      "note": "Crystal Palace (W): 2 preokreta u zadnjih 15",
-      "src": [
-       "https://www.fotmob.com/matches/crystal-palace-vs-wolverhampton-wfc/m3cpgzgu#6006706"
-      ],
-      "by": "korisnik",
-      "rule": "R4",
-      "both": true
-     },
-     {
-      "cat": "K7",
-      "dir": "1/2",
-      "s": 1,
-      "conf": "V",
-      "note": "Crystal Palace (W): WSL prije 3 dana; WSL za 4 dana (umor, rotacija)",
-      "src": [
-       "https://www.fotmob.com/matches/crystal-palace-vs-wolverhampton-wfc/m3cpgzgu#6006706"
-      ],
-      "by": "korisnik",
-      "rule": "R5"
-     },
-     {
-      "cat": "K7",
-      "dir": "2/1",
-      "s": 1,
-      "conf": "V",
-      "note": "Wolverhampton WFC (W): WSL 2 za 4 dana (umor, rotacija)",
-      "src": [
-       "https://www.fotmob.com/matches/crystal-palace-vs-wolverhampton-wfc/m3cpgzgu#6006706"
-      ],
-      "by": "korisnik",
-      "rule": "R5"
-     }
-    ],
-    "warnings": [
-     {
-      "team": "home",
-      "type": "guzva",
-      "note": "WSL prije 3 dana; WSL za 4 dana",
-      "impact": 1,
-      "src": [
-       "https://www.fotmob.com/matches/crystal-palace-vs-wolverhampton-wfc/m3cpgzgu#6006706"
-      ]
-     },
-     {
-      "team": "away",
-      "type": "rotacija",
-      "note": "WSL 2 za 4 dana",
-      "impact": 1,
-      "src": [
-       "https://www.fotmob.com/matches/crystal-palace-vs-wolverhampton-wfc/m3cpgzgu#6006706"
-      ]
-     }
-    ],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "1/2",
-     "score": 15,
-     "alt": "2/1"
-    },
-    "reasoning": "Crystal Palace (W), preokreti: Brighton (W)–Crystal Palace (W) 2:1 (PV 0:1) 01.11.; protiv Chelsea (W) 1:3 (PV 1:0) 25.10. Crystal Palace (W): WSL prije 3 dana; WSL za 4 dana. Wolverhampton WFC (W): WSL 2 za 4 dana. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/crystal-palace-vs-wolverhampton-wfc/m3cpgzgu#6006706"
-    ],
-    "createdAt": "2026-12-16T00:33:05+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 6006706
-    },
-    "fixtureId": 6006706
    }
   },
   {

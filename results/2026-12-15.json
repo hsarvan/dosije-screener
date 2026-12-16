@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "updatedAt": "2026-12-15T23:53:36+00:00",
+ "updatedAt": "2026-12-16T14:55:51+00:00",
  "matches": [
   {
    "fixtureId": 5837184,
@@ -25,6 +25,14 @@
    "ht": "0-2",
    "ft": "3-2",
    "htft": "2/1"
+  },
+  {
+   "fixtureId": 5803706,
+   "docId": "2026-12-16_kashima-antlers_machida-zelvia",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
   }
  ]
 }
