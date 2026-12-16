@@ -1,9 +1,9 @@
 {
  "date": "2026-12-16",
- "generatedAt": "2026-12-15T23:53:36+00:00",
+ "generatedAt": "2026-12-16T00:33:05+00:00",
  "window": [
-  "2026-12-15T23:53+00:00",
-  "2026-12-16T23:53+00:00"
+  "2026-12-16T00:33+00:00",
+  "2026-12-17T00:33+00:00"
  ],
  "rules": {
   "n": 5950,
@@ -11,7 +11,7 @@
    "1/2": 0.022,
    "2/1": 0.0313
   },
-  "at": "2026-12-15T23:53:43+00:00",
+  "at": "2026-12-16T00:33:05+00:00",
   "rules": [
    {
     "id": "R1",
@@ -484,10 +484,10 @@
  "withData": 34,
  "candidates": 6,
  "tips": 3,
- "calls": 201,
- "detailCalls": 167,
+ "calls": 34,
+ "detailCalls": 34,
  "errors": 0,
- "minutes": 1.4,
+ "minutes": 0.2,
  "notes": [],
  "matches": [
   {
@@ -720,7 +720,7 @@
     "sources": [
      "https://www.fotmob.com/matches/ud-tenerife-vs-deportivo-alaves/na1w18v5#5882340"
     ],
-    "createdAt": "2026-12-15T23:53:36+00:00",
+    "createdAt": "2026-12-16T00:33:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -937,7 +937,7 @@
     "sources": [
      "https://www.fotmob.com/matches/kashima-antlers-vs-machida-zelvia/91iqdht#5803706"
     ],
-    "createdAt": "2026-12-15T23:53:36+00:00",
+    "createdAt": "2026-12-16T00:33:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1160,7 +1160,7 @@
     "sources": [
      "https://www.fotmob.com/matches/brighton-vs-southampton/bwerguv4#6006711"
     ],
-    "createdAt": "2026-12-15T23:53:36+00:00",
+    "createdAt": "2026-12-16T00:33:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1355,7 +1355,7 @@
     "sources": [
      "https://www.fotmob.com/matches/liverpool-vs-afc-bournemouth/2he69q#6532340"
     ],
-    "createdAt": "2026-12-15T23:53:36+00:00",
+    "createdAt": "2026-12-16T00:33:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1541,7 +1541,7 @@
     "sources": [
      "https://www.fotmob.com/matches/crystal-palace-vs-wolverhampton-wfc/m3cpgzgu#6006706"
     ],
-    "createdAt": "2026-12-15T23:53:36+00:00",
+    "createdAt": "2026-12-16T00:33:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1684,7 +1684,7 @@
     "sources": [
      "https://www.fotmob.com/matches/al-jeel-vs-al-akhdoud/8o0q0lqf#1000018541"
     ],
-    "createdAt": "2026-12-15T23:53:36+00:00",
+    "createdAt": "2026-12-16T00:33:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
