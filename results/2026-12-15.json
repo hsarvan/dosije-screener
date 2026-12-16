@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "updatedAt": "2026-12-16T14:55:51+00:00",
+ "updatedAt": "2026-12-16T15:29:30+00:00",
  "matches": [
   {
    "fixtureId": 5837184,
@@ -25,6 +25,14 @@
    "ht": "0-2",
    "ft": "3-2",
    "htft": "2/1"
+  },
+  {
+   "fixtureId": 1000018541,
+   "docId": "2026-12-16_al-akhdoud_al-jeel",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-2",
+   "htft": "X/2"
   },
   {
    "fixtureId": 5803706,

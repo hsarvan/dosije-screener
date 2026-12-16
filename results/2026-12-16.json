@@ -1,7 +1,15 @@
 {
  "date": "2026-12-16",
- "updatedAt": "2026-12-16T14:55:51+00:00",
+ "updatedAt": "2026-12-16T15:29:30+00:00",
  "matches": [
+  {
+   "fixtureId": 1000018541,
+   "docId": "2026-12-16_al-akhdoud_al-jeel",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-2",
+   "htft": "X/2"
+  },
   {
    "fixtureId": 5803706,
    "docId": "2026-12-16_kashima-antlers_machida-zelvia",
