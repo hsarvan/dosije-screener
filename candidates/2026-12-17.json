@@ -1,0 +1,475 @@
+{
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T10:37:18+00:00",
+ "window": [
+  "2026-12-17T10:37+00:00",
+  "2026-12-18T10:37+00:00"
+ ],
+ "rules": {
+  "n": 5984,
+  "base": {
+   "1/2": 0.0221,
+   "2/1": 0.0311
+  },
+  "at": "2026-12-17T10:37:26+00:00",
+  "rules": [
+   {
+    "id": "R1",
+    "name": "Preokreti ekipe + isti preokret u međusobnom",
+    "n": 155,
+    "hits": 6,
+    "sel": 6,
+    "any": 13,
+    "both": false,
+    "base": 0.029,
+    "lift": 1.33,
+    "mult": 0.86
+   },
+   {
+    "id": "R2",
+    "name": "Ponovljeni preokret iz zadnjeg međusobnog",
+    "n": 29,
+    "hits": 1,
+    "sel": 1,
+    "any": 2,
+    "both": false,
+    "base": 0.0298,
+    "lift": 1.16,
+    "mult": 0.99
+   },
+   {
+    "id": "R3",
+    "name": "Zbir preokreta obje ekipe (zadnjih 10)",
+    "n": 160,
+    "hits": 6,
+    "sel": 6,
+    "any": 7,
+    "both": false,
+    "base": 0.0306,
+    "lift": 1.23,
+    "mult": 0.98
+   },
+   {
+    "id": "R4",
+    "name": "Ekipa sklona preokretima (zadnjih 15)",
+    "n": 1086,
+    "hits": 61,
+    "sel": 41,
+    "any": 61,
+    "both": true,
+    "base": 0.0595,
+    "lift": 0.94,
+    "mult": 0.65
+   },
+   {
+    "id": "R5",
+    "name": "Gust raspored: kup ili Evropa oko utakmice",
+    "n": 281,
+    "hits": 8,
+    "sel": 8,
+    "any": 14,
+    "both": false,
+    "base": 0.0313,
+    "lift": 0.91,
+    "mult": 0.83
+   },
+   {
+    "id": "R6",
+    "name": "Svjež preokret + preokret kod druge ekipe",
+    "n": 79,
+    "hits": 3,
+    "sel": 2,
+    "any": 3,
+    "both": true,
+    "base": 0.0629,
+    "lift": 0.6,
+    "mult": 0.77
+   },
+   {
+    "id": "R7",
+    "name": "Zadnji međusobni preokret + preokret ekipe u zadnjih 10",
+    "n": 83,
+    "hits": 5,
+    "sel": 5,
+    "any": 7,
+    "both": false,
+    "base": 0.0308,
+    "lift": 1.95,
+    "mult": 1.12
+   }
+  ]
+ },
+ "leagues": 93,
+ "fixturesSeen": 7,
+ "analysed": 7,
+ "upsetStats": {
+  "n": 209,
+  "won": 43,
+  "avgOdds": 4.01
+ },
+ "k2": [],
+ "k2Stats": {
+  "n": 183,
+  "won": 100
+ },
+ "upsets": [],
+ "screened": [
+  [
+   "18.12. 09:40",
+   "AUS A-League",
+   "Sydney FC – Perth Glory",
+   6,
+   "2/1"
+  ],
+  [
+   "17.12. 13:00",
+   "IDN Super League",
+   "Dewa United FC – Isenmulang Kalteng",
+   0,
+   ""
+  ],
+  [
+   "18.12. 09:30",
+   "IDN Super League",
+   "Persik – Java United F.C.",
+   7,
+   "1/2"
+  ],
+  [
+   "18.12. 09:30",
+   "IDN Super League",
+   "PSS Sleman – Persijap Jepara",
+   0,
+   ""
+  ],
+  [
+   "17.12. 21:00",
+   "ENG EFL Cup",
+   "Fleetwood – Everton",
+   0,
+   ""
+  ],
+  [
+   "17.12. 15:00",
+   "TUR 1. Lig",
+   "Mardin 1969 Spor – Sarıyer",
+   0,
+   ""
+  ],
+  [
+   "17.12. 21:00",
+   "ENG League Two",
+   "Crewe – Salford",
+   0,
+   ""
+  ]
+ ],
+ "withData": 7,
+ "candidates": 2,
+ "tips": 0,
+ "calls": 165,
+ "detailCalls": 58,
+ "errors": 0,
+ "minutes": 1.3,
+ "notes": [],
+ "matches": [
+  {
+   "fixtureId": 6011957,
+   "docId": "2026-12-18_persik_java-united-f-c",
+   "utc": "2026-12-18T08:30+00:00",
+   "league": "Indonezija · Super League",
+   "stage": "Super League",
+   "home": "Persik",
+   "away": "Java United F.C.",
+   "score": 7,
+   "cand": {
+    "sel": "1/2",
+    "score": 7
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 4
+    }
+   },
+   "h2h": [
+    "2026-01-24 Java United F.C.–Persik 4:0 (PV 3:0)",
+    "2025-09-12 Persik–Java United F.C. 2:1 (PV 2:0)",
+    "2025-01-25 Java United F.C.–Persik 2:1 (PV 1:0)",
+    "2024-08-25 Persik–Java United F.C. 0:0 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-14 Persik–Persijap Jepara 4:1 (PV 3:0)",
+    "2026-12-08 PSM Makassar–Persik 2:1 (PV 0:0)",
+    "2026-12-04 Persik–Isenmulang Kalteng 4:2 (PV 3:0)",
+    "2026-11-29 Borneo Samarinda–Persik 3:2 (PV 0:1)",
+    "2026-11-21 Persik–PSIM Yogyakarta 2:2 (PV 0:0)",
+    "2026-11-08 Bali United FC–Persik 3:0 (PV 3:0)",
+    "2026-10-31 Persik–Persita 1:5 (PV 0:2)",
+    "2026-10-26 Persija Jakarta–Persik 2:1 (PV 0:1)",
+    "2026-10-22 Persik–PSS Sleman 2:1 (PV 2:1)",
+    "2026-10-18 Persib Bandung–Persik 1:0 (PV 0:0)",
+    "2026-10-09 Persik–Madura United 2:0 (PV 2:0)",
+    "2026-09-18 Arema–Persik 1:1 (PV 1:1)",
+    "2026-09-11 Garudayaksa FC–Persik 0:2 (PV 0:1)",
+    "2026-09-05 Persik–Dewa United FC 0:1 (PV 0:1)",
+    "2026-05-23 Persebaya Surabaya–Persik 5:0 (PV 2:0)"
+   ],
+   "awayLast": [
+    "2026-12-13 Java United F.C.–PSM Makassar 0:1 (PV 0:1)",
+    "2026-12-09 Arema–Java United F.C. 0:3 (PV 0:0)",
+    "2026-12-05 Java United F.C.–PSIM Yogyakarta 1:0 (PV 0:0)",
+    "2026-11-28 Madura United–Java United F.C. 2:2 (PV 1:0)",
+    "2026-11-21 Persebaya Surabaya–Java United F.C. 1:1 (PV 1:1)",
+    "2026-11-08 Java United F.C.–Persib Bandung 2:1 (PV 2:0)",
+    "2026-10-30 Java United F.C.–Bhayangkara Presisi Lampung FC 2:0 (PV 1:0)",
+    "2026-10-24 Persijap Jepara–Java United F.C. 1:1 (PV 0:1)",
+    "2026-10-20 Isenmulang Kalteng–Java United F.C. 1:1 (PV 0:0)",
+    "2026-10-16 Java United F.C.–Bali United FC 3:2 (PV 1:0)",
+    "2026-10-11 Java United F.C.–Borneo Samarinda 2:1 (PV 0:0)",
+    "2026-09-19 Persija Jakarta–Java United F.C. 1:0 (PV 1:0)",
+    "2026-09-13 Persita–Java United F.C. 3:2 (PV 1:2)",
+    "2026-09-06 Java United F.C.–Garudayaksa FC 1:1 (PV 1:0)",
+    "2026-05-23 Borneo Samarinda–Java United F.C. 7:1 (PV 4:0)"
+   ],
+   "doc": {
+    "date": "2026-12-18",
+    "kickoff": "09:30",
+    "league": "Indonezija · Super League",
+    "home": "Persik",
+    "away": "Java United F.C.",
+    "pairId": "java-united-f-c__persik",
+    "venue": "Brawijaya Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Persik: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/persik-vs-java-united-fc/ldoyzk9l#6011957"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 7
+    },
+    "reasoning": "Persik, preokreti: Borneo Samarinda–Persik 3:2 (PV 0:1) 29.11.; Persija Jakarta–Persik 2:1 (PV 0:1) 26.10. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/persik-vs-java-united-fc/ldoyzk9l#6011957"
+    ],
+    "createdAt": "2026-12-17T10:37:18+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6011957
+    },
+    "fixtureId": 6011957
+   }
+  },
+  {
+   "fixtureId": 1000017597,
+   "docId": "2026-12-18_sydney_perth-glory",
+   "utc": "2026-12-18T08:40+00:00",
+   "league": "Australija · A-League",
+   "stage": "A-League",
+   "home": "Sydney FC",
+   "away": "Perth Glory",
+   "score": 6,
+   "cand": {
+    "sel": "2/1",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-04-18 Sydney FC–Perth Glory 0:0 (PV 0:0)",
+    "2025-12-13 Perth Glory–Sydney FC 0:1 (PV 0:1)",
+    "2025-02-22 Perth Glory–Sydney FC 0:0 (PV 0:0)",
+    "2025-01-08 Sydney FC–Perth Glory 3:0 (PV 0:0)",
+    "2024-04-28 Sydney FC–Perth Glory 7:1 (PV 3:0)",
+    "2024-04-03 Perth Glory–Sydney FC 1:1 (PV 0:1)"
+   ],
+   "homeLast": [
+    "2026-12-12 Auckland FC–Sydney FC 0:1 (PV 0:0)",
+    "2026-12-06 Sydney FC–Melbourne Victory 2:2 (PV 0:2)",
+    "2026-11-21 Brisbane Roar FC–Sydney FC 0:0 (PV 0:0)",
+    "2026-11-06 Sydney FC–Central Coast 4:1 (PV 2:0)",
+    "2026-10-31 Melbourne City FC–Sydney FC 2:1 (PV 0:1)",
+    "2026-10-25 Sydney FC–Adelaide United 2:1 (PV 0:1)",
+    "2026-10-16 Sydney FC–Western Sydney 0:0 (PV 0:0)",
+    "2026-09-09 Sydney FC–Melbourne Victory 0:2 (PV 0:1)",
+    "2026-08-18 SD Raiders FC–Sydney FC 0:1 (PV 0:1)",
+    "2026-05-23 Auckland FC–Sydney FC 1:0 (PV 0:0)",
+    "2026-05-16 Newcastle Jets–Sydney FC 1:1 (PV 0:0)",
+    "2026-05-09 Sydney FC–Newcastle Jets 1:1 (PV 0:0)",
+    "2026-05-02 Melbourne Victory–Sydney FC 0:1 (PV 0:0)",
+    "2026-04-26 Sydney FC–Auckland FC 2:2 (PV 0:0)",
+    "2026-04-18 Sydney FC–Perth Glory 0:0 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-12-11 Perth Glory–Melbourne City FC 0:1 (PV 0:0)",
+    "2026-12-05 Western Sydney–Perth Glory 1:0 (PV 0:0)",
+    "2026-11-21 Central Coast–Perth Glory 0:0 (PV 0:0)",
+    "2026-11-07 Perth Glory–Newcastle Jets 2:1 (PV 1:0)",
+    "2026-11-01 Perth Glory–Adelaide United 4:0 (PV 3:0)",
+    "2026-10-23 Brisbane Roar FC–Perth Glory 2:1 (PV 2:0)",
+    "2026-10-17 Macarthur FC–Perth Glory 2:1 (PV 0:0)",
+    "2026-04-25 Perth Glory–Brisbane Roar FC 2:1 (PV 1:0)",
+    "2026-04-18 Sydney FC–Perth Glory 0:0 (PV 0:0)",
+    "2026-04-12 Perth Glory–Macarthur FC 3:1 (PV 0:0)",
+    "2026-04-04 Central Coast–Perth Glory 2:2 (PV 1:2)",
+    "2026-03-22 Perth Glory–Melbourne City FC 1:1 (PV 0:1)",
+    "2026-03-14 Wellington Phoenix–Perth Glory 2:0 (PV 0:0)",
+    "2026-03-08 Auckland FC–Perth Glory 2:2 (PV 1:1)",
+    "2026-02-28 Brisbane Roar FC–Perth Glory 1:1 (PV 1:1)"
+   ],
+   "doc": {
+    "date": "2026-12-18",
+    "kickoff": "09:40",
+    "league": "Australija · A-League",
+    "home": "Sydney FC",
+    "away": "Perth Glory",
+    "pairId": "perth-glory__sydney",
+    "venue": "Allianz Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Sydney FC: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/perth-glory-vs-sydney-fc/2psz9w#1000017597"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 6
+    },
+    "reasoning": "Sydney FC, preokreti: Melbourne City FC–Sydney FC 2:1 (PV 0:1) 31.10.; protiv Adelaide United 2:1 (PV 0:1) 25.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/perth-glory-vs-sydney-fc/2psz9w#1000017597"
+    ],
+    "createdAt": "2026-12-17T10:37:18+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000017597
+    },
+    "fixtureId": 1000017597
+   }
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updatedAt": "2026-12-16T15:29:30+00:00",
+ "updatedAt": "2026-12-17T10:37:18+00:00",
  "matches": [
   {
    "fixtureId": 1000018541,
@@ -11,8 +11,40 @@
    "htft": "X/2"
   },
   {
+   "fixtureId": 6006706,
+   "docId": "2026-12-16_crystal-palace-w_wolverhampton-wfc-w",
+   "status": "FT",
+   "ht": "2-0",
+   "ft": "3-1",
+   "htft": "1/1"
+  },
+  {
    "fixtureId": 5803706,
    "docId": "2026-12-16_kashima-antlers_machida-zelvia",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 6532340,
+   "docId": "2026-12-16_liverpool_bournemouth",
+   "status": "FT",
+   "ht": "2-0",
+   "ft": "4-2",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 6006711,
+   "docId": "2026-12-16_southampton-w_brighton-w",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5882340,
+   "docId": "2026-12-16_tenerife-w_deportivo-alaves-w",
    "status": "FT",
    "ht": "0-0",
    "ft": "1-0",
