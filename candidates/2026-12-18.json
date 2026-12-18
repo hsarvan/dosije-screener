@@ -1,9 +1,9 @@
 {
  "date": "2026-12-18",
- "generatedAt": "2026-12-18T10:05:57+00:00",
+ "generatedAt": "2026-12-18T10:39:43+00:00",
  "window": [
-  "2026-12-18T10:05+00:00",
-  "2026-12-19T10:05+00:00"
+  "2026-12-18T10:39+00:00",
+  "2026-12-19T10:39+00:00"
  ],
  "rules": {
   "n": 5989,
@@ -11,7 +11,7 @@
    "1/2": 0.0222,
    "2/1": 0.0311
   },
-  "at": "2026-12-18T10:06:00+00:00",
+  "at": "2026-12-18T10:39:43+00:00",
   "rules": [
    {
     "id": "R1",
@@ -100,8 +100,8 @@
   ]
  },
  "leagues": 93,
- "fixturesSeen": 51,
- "analysed": 51,
+ "fixturesSeen": 53,
+ "analysed": 53,
  "upsetStats": {
   "n": 209,
   "won": 43,
@@ -425,6 +425,13 @@
    ""
   ],
   [
+   "19.12. 11:30",
+   "TUR Süper Lig",
+   "Konyaspor – Eyüpspor",
+   0,
+   ""
+  ],
+  [
    "19.12. 05:00",
    "JPN J. League",
    "JEF United Chiba – Cerezo Osaka",
@@ -505,6 +512,13 @@
    "18.12. 18:00",
    "TUR 1. Lig",
    "Bursaspor – Ümraniyespor",
+   0,
+   ""
+  ],
+  [
+   "19.12. 11:30",
+   "TUR 1. Lig",
+   "Batman Petrolspor – Antalyaspor",
    0,
    ""
   ],
@@ -726,13 +740,13 @@
    ""
   ]
  ],
- "withData": 51,
+ "withData": 53,
  "candidates": 17,
  "tips": 4,
- "calls": 441,
- "detailCalls": 245,
+ "calls": 65,
+ "detailCalls": 61,
  "errors": 0,
- "minutes": 3.4,
+ "minutes": 0.2,
  "notes": [],
  "matches": [
   {
@@ -944,7 +958,7 @@
     "sources": [
      "https://www.fotmob.com/matches/kawasaki-frontale-vs-kashiwa-reysol/1v0ks5#5803712"
     ],
-    "createdAt": "2026-12-18T10:05:57+00:00",
+    "createdAt": "2026-12-18T10:39:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1128,7 +1142,7 @@
     "sources": [
      "https://www.fotmob.com/matches/avs-futebol-sad-vs-academica/17m8th#5888143"
     ],
-    "createdAt": "2026-12-18T10:05:57+00:00",
+    "createdAt": "2026-12-18T10:39:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1310,7 +1324,7 @@
     "sources": [
      "https://www.fotmob.com/matches/fc-eindhoven-vs-jong-psv/1d0awt65#5833004"
     ],
-    "createdAt": "2026-12-18T10:05:57+00:00",
+    "createdAt": "2026-12-18T10:39:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1464,7 +1478,7 @@
     "sources": [
      "https://www.fotmob.com/matches/eintracht-frankfurt-vs-freiburg/6291o0da#5934585"
     ],
-    "createdAt": "2026-12-18T10:05:57+00:00",
+    "createdAt": "2026-12-18T10:39:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1613,7 +1627,7 @@
     "sources": [
      "https://www.fotmob.com/matches/waldhof-mannheim-vs-viktoria-koln-1904/isfenge#5906026"
     ],
-    "createdAt": "2026-12-18T10:05:57+00:00",
+    "createdAt": "2026-12-18T10:39:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1764,7 +1778,7 @@
     "sources": [
      "https://www.fotmob.com/matches/southend-united-vs-afc-fylde/jggukio#5906621"
     ],
-    "createdAt": "2026-12-18T10:05:57+00:00",
+    "createdAt": "2026-12-18T10:39:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1951,7 +1965,7 @@
     "sources": [
      "https://www.fotmob.com/matches/vissel-kobe-vs-yokohama-fmarinos/11t6mc#5803716"
     ],
-    "createdAt": "2026-12-18T10:05:57+00:00",
+    "createdAt": "2026-12-18T10:39:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2100,7 +2114,7 @@
     "sources": [
      "https://www.fotmob.com/matches/virton-vs-patro-eisden/id4mhml#1000015541"
     ],
-    "createdAt": "2026-12-18T10:05:57+00:00",
+    "createdAt": "2026-12-18T10:39:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2252,7 +2266,7 @@
     "sources": [
      "https://www.fotmob.com/matches/winterthur-vs-aarau/2ml21m#5804637"
     ],
-    "createdAt": "2026-12-18T10:05:57+00:00",
+    "createdAt": "2026-12-18T10:39:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2447,7 +2461,7 @@
     "sources": [
      "https://www.fotmob.com/matches/gamba-osaka-vs-machida-zelvia/98q9h8v#5803710"
     ],
-    "createdAt": "2026-12-18T10:05:57+00:00",
+    "createdAt": "2026-12-18T10:39:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2599,7 +2613,7 @@
     "sources": [
      "https://www.fotmob.com/matches/melbourne-victory-vs-melbourne-city-fc/a3ztlz3#1000017600"
     ],
-    "createdAt": "2026-12-18T10:05:57+00:00",
+    "createdAt": "2026-12-18T10:39:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2768,7 +2782,7 @@
     "sources": [
      "https://www.fotmob.com/matches/fc-volendam-vs-fc-emmen/1gcv7j#5832998"
     ],
-    "createdAt": "2026-12-18T10:05:57+00:00",
+    "createdAt": "2026-12-18T10:39:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2942,7 +2956,7 @@
     "sources": [
      "https://www.fotmob.com/matches/shimizu-s-pulse-vs-avispa-fukuoka/1bzq62#5803708"
     ],
-    "createdAt": "2026-12-18T10:05:57+00:00",
+    "createdAt": "2026-12-18T10:39:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3116,7 +3130,7 @@
     "sources": [
      "https://www.fotmob.com/matches/kashima-antlers-vs-tokyo-verdy/xkxed#5803711"
     ],
-    "createdAt": "2026-12-18T10:05:57+00:00",
+    "createdAt": "2026-12-18T10:39:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3266,7 +3280,7 @@
     "sources": [
      "https://www.fotmob.com/matches/algeciras-vs-atletico-madrileno/6lrqtti#5883780"
     ],
-    "createdAt": "2026-12-18T10:05:57+00:00",
+    "createdAt": "2026-12-18T10:39:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3416,7 +3430,7 @@
     "sources": [
      "https://www.fotmob.com/matches/rfc-seraing-vs-anderlecht-futures/ew78fgub#1000015542"
     ],
-    "createdAt": "2026-12-18T10:05:57+00:00",
+    "createdAt": "2026-12-18T10:39:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3566,7 +3580,7 @@
     "sources": [
      "https://www.fotmob.com/matches/new-england-revolution-vs-vancouver-whitecaps/mopjdus#6835108"
     ],
-    "createdAt": "2026-12-18T10:05:57+00:00",
+    "createdAt": "2026-12-18T10:39:43+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
