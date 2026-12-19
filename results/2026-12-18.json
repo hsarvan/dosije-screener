@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-18",
+ "updatedAt": "2026-12-19T09:40:43+00:00",
+ "matches": [
+  {
+   "fixtureId": 5804637,
+   "docId": "2026-12-18_aarau_winterthur",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "0-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5888143,
+   "docId": "2026-12-18_academica_avs-futebol-sad",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 1000015542,
+   "docId": "2026-12-18_anderlecht-futures_rfc-seraing",
+   "status": "FT",
+   "ht": "3-0",
+   "ft": "3-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5883780,
+   "docId": "2026-12-18_atletico-madrileno_algeciras",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5934585,
+   "docId": "2026-12-18_eintracht-frankfurt-w_freiburg-w",
+   "status": "FT",
+   "ht": "3-0",
+   "ft": "3-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5906621,
+   "docId": "2026-12-18_fylde_southend",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "2-1",
+   "htft": "2/1"
+  },
+  {
+   "fixtureId": 5833004,
+   "docId": "2026-12-18_jong-psv_eindhoven",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "1-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 1000015541,
+   "docId": "2026-12-18_patro-eisden_virton",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5906026,
+   "docId": "2026-12-18_viktoria-koln-1904_waldhof-mannheim",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5832998,
+   "docId": "2026-12-18_volendam_emmen",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-1",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 5803708,
+   "docId": "2026-12-19_avispa-fukuoka_shimizu-s-pulse",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5803710,
+   "docId": "2026-12-19_gamba-osaka_machida-zelvia",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5803711,
+   "docId": "2026-12-19_kashima-antlers_tokyo-verdy",
+   "status": "FT",
+   "ht": "2-0",
+   "ft": "2-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5803712,
+   "docId": "2026-12-19_kawasaki-frontale_kashiwa-reysol",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "4-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 6835108,
+   "docId": "2026-12-19_vancouver_new-england",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5803716,
+   "docId": "2026-12-19_vissel-kobe_yokohama-f-marinos",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "2-1",
+   "htft": "X/1"
+  }
+ ]
+}

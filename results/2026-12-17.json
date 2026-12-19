@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-17",
+ "updatedAt": "2026-12-19T09:40:43+00:00",
+ "matches": [
+  {
+   "fixtureId": 6011957,
+   "docId": "2026-12-18_persik_java-united-f-c",
+   "status": "FT",
+   "ht": "2-0",
+   "ft": "2-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 1000017597,
+   "docId": "2026-12-18_sydney_perth-glory",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "2-1",
+   "htft": "X/1"
+  }
+ ]
+}
