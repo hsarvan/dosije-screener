@@ -1,9 +1,9 @@
 {
  "date": "2026-12-19",
- "generatedAt": "2026-12-19T09:40:43+00:00",
+ "generatedAt": "2026-12-19T10:10:49+00:00",
  "window": [
-  "2026-12-19T09:40+00:00",
-  "2026-12-20T09:40+00:00"
+  "2026-12-19T10:10+00:00",
+  "2026-12-20T10:10+00:00"
  ],
  "rules": {
   "n": 6042,
@@ -11,7 +11,7 @@
    "1/2": 0.022,
    "2/1": 0.031
   },
-  "at": "2026-12-19T09:41:05+00:00",
+  "at": "2026-12-19T10:10:49+00:00",
   "rules": [
    {
     "id": "R1",
@@ -1698,10 +1698,10 @@
  "withData": 171,
  "candidates": 40,
  "tips": 14,
- "calls": 1180,
- "detailCalls": 745,
+ "calls": 179,
+ "detailCalls": 179,
  "errors": 0,
- "minutes": 6.5,
+ "minutes": 0.4,
  "notes": [],
  "matches": [
   {
@@ -1888,7 +1888,7 @@
     "sources": [
      "https://www.fotmob.com/matches/gateshead-fc-vs-worthing/j4g4klf#5906629"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2084,7 +2084,7 @@
     "sources": [
      "https://www.fotmob.com/matches/boluspor-vs-kayserispor/1tprow#5908747"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2278,7 +2278,7 @@
     "sources": [
      "https://www.fotmob.com/matches/barnet-vs-grimsby-town/2qedtl#5838091"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2498,7 +2498,7 @@
     "sources": [
      "https://www.fotmob.com/matches/forfar-athletic-vs-dumbarton/28pz2k#5794780"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2704,7 +2704,7 @@
     "sources": [
      "https://www.fotmob.com/matches/bhayangkara-presisi-lampung-fc-vs-borneo-samarinda/3sr8qe8m#6011961"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2871,7 +2871,7 @@
     "sources": [
      "https://www.fotmob.com/matches/chelmsford-vs-truro-city/beg1evs#5907747"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3038,7 +3038,7 @@
     "sources": [
      "https://www.fotmob.com/matches/boreham-wood-vs-altrincham/19sy4p#5906622"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3220,7 +3220,7 @@
     "sources": [
      "https://www.fotmob.com/matches/barnsley-vs-huddersfield-town/2pb65w#5837316"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3413,7 +3413,7 @@
     "sources": [
      "https://www.fotmob.com/matches/bandrmaspor-vs-esenler-erokspor/6q6hp2ox#5908749"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3585,7 +3585,7 @@
     "sources": [
      "https://www.fotmob.com/matches/vvv-venlo-vs-jong-fc-utrecht/j5on4v3#5833003"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3769,7 +3769,7 @@
     "sources": [
      "https://www.fotmob.com/matches/bolton-wanderers-vs-watford/2sj7fh#5837015"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3946,7 +3946,7 @@
     "sources": [
      "https://www.fotmob.com/matches/fatih-karagumruk-vs-bodrum-fk/2sbul2r5#5908745"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4141,7 +4141,7 @@
     "sources": [
      "https://www.fotmob.com/matches/nakhon-pathom-vs-khonkaen-united-fc/403mgucf#1000018245"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4344,7 +4344,7 @@
     "sources": [
      "https://www.fotmob.com/matches/brighton-vs-chelsea/1j6remia#5981711"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4514,7 +4514,7 @@
     "sources": [
      "https://www.fotmob.com/matches/paris-fc-vs-lens/18pxmz8rc#5908459"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4664,7 +4664,7 @@
     "sources": [
      "https://www.fotmob.com/matches/san-sebastian-de-los-reyes-vs-cd-guadalajara/66z5riv#5885663"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4828,7 +4828,7 @@
     "sources": [
      "https://www.fotmob.com/matches/boston-united-vs-yeovil-town/2xpuzg#5906623"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5001,7 +5001,7 @@
     "sources": [
      "https://www.fotmob.com/matches/persib-bandung-vs-arema/p2o65nq#6011962"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5149,7 +5149,7 @@
     "sources": [
      "https://www.fotmob.com/matches/songkhla-united-fc-vs-nong-bua-pitchaya-fc/5l5shrfy#1000018243"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5341,7 +5341,7 @@
     "sources": [
      "https://www.fotmob.com/matches/basaksehir-vs-erzurumspor-fk/ig55nvj#5904841"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5503,7 +5503,7 @@
     "sources": [
      "https://www.fotmob.com/matches/spartans-fc-vs-elgin-city/29slsq#5794779"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5655,7 +5655,7 @@
     "sources": [
      "https://www.fotmob.com/matches/scunthorpe-united-vs-forest-green-rovers/2r1u6c#5906624"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5802,7 +5802,7 @@
     "sources": [
      "https://www.fotmob.com/matches/hornchurch-vs-harrogate-town/16tpin#5906625"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5951,7 +5951,7 @@
     "sources": [
      "https://www.fotmob.com/matches/kidderminster-harriers-vs-sutton-united/6j26orc#5906626"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6100,7 +6100,7 @@
     "sources": [
      "https://www.fotmob.com/matches/afc-telford-united-vs-worksop-town/2680f3#5907218"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6252,7 +6252,7 @@
     "sources": [
      "https://www.fotmob.com/matches/farnborough-vs-hemel-hempstead/6mdgqo7#5907742"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6397,7 +6397,7 @@
     "sources": [
      "https://www.fotmob.com/matches/elche-ilicitano-vs-la-nucia/x1ucaf9#5885020"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6542,7 +6542,7 @@
     "sources": [
      "https://www.fotmob.com/matches/compostela-vs-sd-gernika/8yifdjx#5884280"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6691,7 +6691,7 @@
     "sources": [
      "https://www.fotmob.com/matches/oldham-athletic-vs-newport-county/3bnafl#5838092"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6840,7 +6840,7 @@
     "sources": [
      "https://www.fotmob.com/matches/chorley-vs-south-shields/8ae1h66e#5907220"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6990,7 +6990,7 @@
     "sources": [
      "https://www.fotmob.com/matches/trento-vs-novara/19j1qe#5990605"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -7136,7 +7136,7 @@
     "sources": [
      "https://www.fotmob.com/matches/fc-liege-vs-gent-u23/c8ylocoj#1000015540"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -7286,7 +7286,7 @@
     "sources": [
      "https://www.fotmob.com/matches/maidenhead-united-vs-dorking-wanderers/2i25pt44#5907738"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -7456,7 +7456,7 @@
     "sources": [
      "https://www.fotmob.com/matches/alcorcon-vs-rayo-majadahonda/sd882mi#5883778"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -7602,7 +7602,7 @@
     "sources": [
      "https://www.fotmob.com/matches/wehen-wiesbaden-vs-hoffenheim-ii/2fylf7w#5906021"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -7745,7 +7745,7 @@
     "sources": [
      "https://www.fotmob.com/matches/spezia-vs-pianese/2915812i#5990994"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -7905,7 +7905,7 @@
     "sources": [
      "https://www.fotmob.com/matches/cove-rangers-vs-east-fife/21y6au#5794604"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -8061,7 +8061,7 @@
     "sources": [
      "https://www.fotmob.com/matches/montrose-vs-east-kilbride/2693iuyv#5794606"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -8207,7 +8207,7 @@
     "sources": [
      "https://www.fotmob.com/matches/eupen-vs-fcv-dender-eh/1ov6bu#1000015539"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -8352,7 +8352,7 @@
     "sources": [
      "https://www.fotmob.com/matches/oxford-city-vs-spalding-united/3ijkmvl2#5907227"
     ],
-    "createdAt": "2026-12-19T09:40:43+00:00",
+    "createdAt": "2026-12-19T10:10:49+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
