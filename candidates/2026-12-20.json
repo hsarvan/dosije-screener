@@ -1,9 +1,9 @@
 {
  "date": "2026-12-20",
- "generatedAt": "2026-12-20T09:46:38+00:00",
+ "generatedAt": "2026-12-20T10:15:26+00:00",
  "window": [
-  "2026-12-20T09:46+00:00",
-  "2026-12-21T09:46+00:00"
+  "2026-12-20T10:15+00:00",
+  "2026-12-21T10:15+00:00"
  ],
  "rules": {
   "n": 6209,
@@ -11,7 +11,7 @@
    "1/2": 0.0224,
    "2/1": 0.0303
   },
-  "at": "2026-12-20T09:47:36+00:00",
+  "at": "2026-12-20T10:15:26+00:00",
   "rules": [
    {
     "id": "R1",
@@ -1013,10 +1013,10 @@
  "withData": 94,
  "candidates": 25,
  "tips": 6,
- "calls": 770,
- "detailCalls": 489,
+ "calls": 96,
+ "detailCalls": 96,
  "errors": 0,
- "minutes": 5.4,
+ "minutes": 0.2,
  "notes": [],
  "matches": [
   {
@@ -1198,7 +1198,7 @@
     "sources": [
      "https://www.fotmob.com/matches/real-avila-vs-cf-talavera-de-la-reina/1wpjl2r3#5885644"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1400,7 +1400,7 @@
     "sources": [
      "https://www.fotmob.com/matches/tottenham-hotspur-vs-manchester-united/fz8oxfl1#5981713"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1564,7 +1564,7 @@
     "sources": [
      "https://www.fotmob.com/matches/bayer-leverkusen-vs-mainz-05/ya4s7yuw#5934588"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1739,7 +1739,7 @@
     "sources": [
      "https://www.fotmob.com/matches/sant-andreu-vs-villarreal-b/6mz7nal#5883786"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1920,7 +1920,7 @@
     "sources": [
      "https://www.fotmob.com/matches/vizela-vs-penafiel/10jft4#5888151"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2088,7 +2088,7 @@
     "sources": [
      "https://www.fotmob.com/matches/barrow-vs-wealdstone/6hu6osh#5906632"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2248,7 +2248,7 @@
     "sources": [
      "https://www.fotmob.com/matches/getafe-b-vs-cd-atletico-paso/g0autdby#6147843"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2407,7 +2407,7 @@
     "sources": [
      "https://www.fotmob.com/matches/arsenal-sarandi-vs-casd-camioneros/4l2ge8pr#6853482"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2552,7 +2552,7 @@
     "sources": [
      "https://www.fotmob.com/matches/rsd-alcala-vs-real-valladolid-b/6n5ow10#5885671"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2747,7 +2747,7 @@
     "sources": [
      "https://www.fotmob.com/matches/liverpool-vs-crystal-palace/4v98wlg3#5981715"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2934,7 +2934,7 @@
     "sources": [
      "https://www.fotmob.com/matches/southampton-vs-wolverhampton-wfc/105a29n9f#1000018723"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3079,7 +3079,7 @@
     "sources": [
      "https://www.fotmob.com/matches/sc-heerenveen-vs-de-graafschap/1s7ptpdhx#5874564"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3238,7 +3238,7 @@
     "sources": [
      "https://www.fotmob.com/matches/pergolettese-vs-dolomiti-bellunesi/jzz9p7ro#5990600"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3383,7 +3383,7 @@
     "sources": [
      "https://www.fotmob.com/matches/navalcarnero-vs-albacete-b/sfuuui8#5885643"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3528,7 +3528,7 @@
     "sources": [
      "https://www.fotmob.com/matches/treviso-vs-carpi/azvmx1m#5990606"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3677,7 +3677,7 @@
     "sources": [
      "https://www.fotmob.com/matches/giana-erminio-vs-arzignano-valchiampo/8h79zl4w#5990602"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3827,7 +3827,7 @@
     "sources": [
      "https://www.fotmob.com/matches/fc-halifax-town-vs-solihull-moors/6smiglb#5906631"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3977,7 +3977,7 @@
     "sources": [
      "https://www.fotmob.com/matches/feirense-vs-torreense/asyvdmq#5888150"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4120,7 +4120,7 @@
     "sources": [
      "https://www.fotmob.com/matches/orihuela-vs-poblense/90286gn#5885022"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4263,7 +4263,7 @@
     "sources": [
      "https://www.fotmob.com/matches/perugia-vs-atalanta-u23/f003jqqr#5990992"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4413,7 +4413,7 @@
     "sources": [
      "https://www.fotmob.com/matches/lumezzane-vs-union-brescia/8tg6x8n#5990598"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4555,7 +4555,7 @@
     "sources": [
      "https://www.fotmob.com/matches/sporting-hasselt-vs-ksc-lokeren/ao9plky#1000015536"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4698,7 +4698,7 @@
     "sources": [
      "https://www.fotmob.com/matches/cd-badajoz-vs-cd-estepona/7vbuwuh#5885337"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4841,7 +4841,7 @@
     "sources": [
      "https://www.fotmob.com/matches/murcia-b-vs-cieza/shdrk95#5885019"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4989,7 +4989,7 @@
     "sources": [
      "https://www.fotmob.com/matches/gimnastica-segoviana-vs-numancia/xnpgo#5885662"
     ],
-    "createdAt": "2026-12-20T09:46:38+00:00",
+    "createdAt": "2026-12-20T10:15:26+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
