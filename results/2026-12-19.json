@@ -1,0 +1,310 @@
+{
+ "date": "2026-12-19",
+ "updatedAt": "2026-12-20T09:46:38+00:00",
+ "matches": [
+  {
+   "fixtureId": 5883778,
+   "docId": "2026-12-19_alcorcon_rayo-majadahonda",
+   "status": "FT",
+   "ht": "4-0",
+   "ft": "4-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5906622,
+   "docId": "2026-12-19_altrincham_boreham-wood",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5837316,
+   "docId": "2026-12-19_barnsley_huddersfield",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "3-4",
+   "htft": "1/2"
+  },
+  {
+   "fixtureId": 5904841,
+   "docId": "2026-12-19_basaksehir_erzurumspor",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5906623,
+   "docId": "2026-12-19_boston-united_yeovil",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "1-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5981711,
+   "docId": "2026-12-19_brighton-w_chelsea-w",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-2",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 5907220,
+   "docId": "2026-12-19_chorley_south-shields",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "2-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5907738,
+   "docId": "2026-12-19_dorking-wanderers_maidenhead-united",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "1-4",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5794604,
+   "docId": "2026-12-19_east-fife_cove-rangers",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-4",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5885020,
+   "docId": "2026-12-19_elche-ilicitano_la-nucia",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "0-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5794779,
+   "docId": "2026-12-19_elgin-city_spartans",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "3-3",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5908749,
+   "docId": "2026-12-19_esenler-erokspor_bandirmaspor",
+   "status": "FT",
+   "ht": "4-1",
+   "ft": "8-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 1000015539,
+   "docId": "2026-12-19_fcv-dender-eh_eupen",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "3-1",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5906624,
+   "docId": "2026-12-19_forest-green_scunthorpe",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5794780,
+   "docId": "2026-12-19_forfar-athletic_dumbarton",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "1-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 1000015540,
+   "docId": "2026-12-19_gent-u23_liege",
+   "status": "FT",
+   "ht": "3-0",
+   "ft": "3-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5884280,
+   "docId": "2026-12-19_gernika_compostela",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-2",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 5838091,
+   "docId": "2026-12-19_grimsby_barnet",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-1",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 5907742,
+   "docId": "2026-12-19_hemel-hempstead_farnborough",
+   "status": "FT",
+   "ht": "2-0",
+   "ft": "2-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5906021,
+   "docId": "2026-12-19_hoffenheim-ii_wehen-wiesbaden",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5906625,
+   "docId": "2026-12-19_hornchurch_harrogate-town",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "2-2",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5908745,
+   "docId": "2026-12-19_karagumruk_bodrum",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-2",
+   "htft": "1/2"
+  },
+  {
+   "fixtureId": 5908747,
+   "docId": "2026-12-19_kayserispor_boluspor",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5908459,
+   "docId": "2026-12-19_lens-w_paris-w",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "3-5",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 5794606,
+   "docId": "2026-12-19_montrose_east-kilbride",
+   "status": "FT",
+   "ht": "0-4",
+   "ft": "0-6",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 1000018245,
+   "docId": "2026-12-19_nakhon-pathom_khonkaen-united",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "3-2",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5838092,
+   "docId": "2026-12-19_newport_oldham",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 1000018243,
+   "docId": "2026-12-19_nong-bua-pitchaya_songkhla-united",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5907227,
+   "docId": "2026-12-19_oxford-city_spalding-united",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "2-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5990994,
+   "docId": "2026-12-19_pianese_spezia",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-3",
+   "htft": "1/2"
+  },
+  {
+   "fixtureId": 5885663,
+   "docId": "2026-12-19_san-sebastian-de-los-reyes_guadalajara",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "1-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5906626,
+   "docId": "2026-12-19_sutton-united_kidderminster-harriers",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-2",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 5907218,
+   "docId": "2026-12-19_telford-united_worksop-town",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-3",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 5990605,
+   "docId": "2026-12-19_trento_novara",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5907747,
+   "docId": "2026-12-19_truro-city_chelmsford",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "3-2",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5833003,
+   "docId": "2026-12-19_vvv-venlo_jong-utrecht",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-3",
+   "htft": "1/2"
+  },
+  {
+   "fixtureId": 5837015,
+   "docId": "2026-12-19_watford_bolton",
+   "status": "FT",
+   "ht": "3-1",
+   "ft": "3-2",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5906629,
+   "docId": "2026-12-19_worthing_gateshead",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  }
+ ]
+}

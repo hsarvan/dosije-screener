@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "updatedAt": "2026-12-19T09:40:43+00:00",
+ "updatedAt": "2026-12-20T09:46:38+00:00",
  "matches": [
   {
    "fixtureId": 5804637,
@@ -113,6 +113,14 @@
    "ht": "0-0",
    "ft": "4-0",
    "htft": "X/1"
+  },
+  {
+   "fixtureId": 1000017600,
+   "docId": "2026-12-19_melbourne-city_melbourne-victory",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
   },
   {
    "fixtureId": 6835108,
