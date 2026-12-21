@@ -1,0 +1,206 @@
+{
+ "date": "2026-12-20",
+ "updatedAt": "2026-12-21T11:15:21+00:00",
+ "matches": [
+  {
+   "fixtureId": 6853482,
+   "docId": "2026-12-20_arsenal-sarandi_casd-camioneros",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-1",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 6147843,
+   "docId": "2026-12-20_atletico-paso_getafe-b",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "4-2",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5885337,
+   "docId": "2026-12-20_badajoz_estepona",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "2-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5885019,
+   "docId": "2026-12-20_cieza_murcia-b",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5990600,
+   "docId": "2026-12-20_dolomiti-bellunesi_pergolettese",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5990602,
+   "docId": "2026-12-20_giana-erminio_arzignano-valchiampo",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "3-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5885662,
+   "docId": "2026-12-20_gimnastica-segoviana_numancia",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "2-1",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5906631,
+   "docId": "2026-12-20_halifax-town_solihull-moors",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "2-1",
+   "htft": "2/1"
+  },
+  {
+   "fixtureId": 5874564,
+   "docId": "2026-12-20_heerenveen-w_de-graafschap-w",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "2-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5981715,
+   "docId": "2026-12-20_liverpool-w_crystal-palace-w",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-1",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 5934588,
+   "docId": "2026-12-20_mainz-05-w_bayer-leverkusen-w",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "2-1",
+   "htft": "2/1"
+  },
+  {
+   "fixtureId": 5981713,
+   "docId": "2026-12-20_manchester-united-w_tottenham-hotspur-w",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-1",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5885643,
+   "docId": "2026-12-20_navalcarnero_albacete-b",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "2-2",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5990992,
+   "docId": "2026-12-20_perugia_atalanta-u23",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-1",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 5885022,
+   "docId": "2026-12-20_poblense_orihuela",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "2-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5885644,
+   "docId": "2026-12-20_real-avila_talavera-de-la-reina",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5885671,
+   "docId": "2026-12-20_rsd-alcala_real-valladolid-b",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-2",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 1000018723,
+   "docId": "2026-12-20_southampton-w_wolverhampton-wfc-w",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 1000015536,
+   "docId": "2026-12-20_sporting-hasselt_ksc-lokeren",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "2-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5888150,
+   "docId": "2026-12-20_torreense_feirense",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5990606,
+   "docId": "2026-12-20_treviso_carpi",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "2-1",
+   "htft": "2/1"
+  },
+  {
+   "fixtureId": 5990598,
+   "docId": "2026-12-20_union-brescia_lumezzane",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "2-1",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5883786,
+   "docId": "2026-12-20_villarreal-b_sant-andreu",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5888151,
+   "docId": "2026-12-20_vizela_penafiel",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "3-2",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5906632,
+   "docId": "2026-12-20_wealdstone_barrow",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-1",
+   "htft": "1/X"
+  }
+ ]
+}

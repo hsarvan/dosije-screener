@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "updatedAt": "2026-12-20T09:46:38+00:00",
+ "updatedAt": "2026-12-21T11:15:21+00:00",
  "matches": [
   {
    "fixtureId": 5883778,
@@ -301,6 +301,22 @@
   {
    "fixtureId": 5906629,
    "docId": "2026-12-19_worthing_gateshead",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 6011962,
+   "docId": "2026-12-20_arema_persib-bandung",
+   "status": "FT",
+   "ht": "2-2",
+   "ft": "3-6",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 6011961,
+   "docId": "2026-12-20_bhayangkara-presisi-lampung_borneo-samarinda",
    "status": "FT",
    "ht": "0-0",
    "ft": "1-0",

@@ -1,0 +1,618 @@
+{
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T11:15:21+00:00",
+ "window": [
+  "2026-12-21T11:15+00:00",
+  "2026-12-22T11:15+00:00"
+ ],
+ "rules": {
+  "n": 6306,
+  "base": {
+   "1/2": 0.0224,
+   "2/1": 0.0306
+  },
+  "at": "2026-12-21T11:16:02+00:00",
+  "rules": [
+   {
+    "id": "R1",
+    "name": "Preokreti ekipe + isti preokret u međusobnom",
+    "n": 164,
+    "hits": 7,
+    "sel": 7,
+    "any": 14,
+    "both": false,
+    "base": 0.0286,
+    "lift": 1.49,
+    "mult": 0.89
+   },
+   {
+    "id": "R2",
+    "name": "Ponovljeni preokret iz zadnjeg međusobnog",
+    "n": 31,
+    "hits": 1,
+    "sel": 1,
+    "any": 2,
+    "both": false,
+    "base": 0.0315,
+    "lift": 1.02,
+    "mult": 0.97
+   },
+   {
+    "id": "R3",
+    "name": "Zbir preokreta obje ekipe (zadnjih 10)",
+    "n": 169,
+    "hits": 6,
+    "sel": 6,
+    "any": 9,
+    "both": false,
+    "base": 0.0307,
+    "lift": 1.16,
+    "mult": 0.96
+   },
+   {
+    "id": "R4",
+    "name": "Ekipa sklona preokretima (zadnjih 15)",
+    "n": 1159,
+    "hits": 68,
+    "sel": 45,
+    "any": 68,
+    "both": true,
+    "base": 0.0599,
+    "lift": 0.98,
+    "mult": 0.66
+   },
+   {
+    "id": "R5",
+    "name": "Gust raspored: kup ili Evropa oko utakmice",
+    "n": 307,
+    "hits": 9,
+    "sel": 9,
+    "any": 15,
+    "both": false,
+    "base": 0.0309,
+    "lift": 0.95,
+    "mult": 0.84
+   },
+   {
+    "id": "R6",
+    "name": "Svjež preokret + preokret kod druge ekipe",
+    "n": 96,
+    "hits": 4,
+    "sel": 3,
+    "any": 4,
+    "both": true,
+    "base": 0.0632,
+    "lift": 0.66,
+    "mult": 0.76
+   },
+   {
+    "id": "R7",
+    "name": "Zadnji međusobni preokret + preokret ekipe u zadnjih 10",
+    "n": 96,
+    "hits": 5,
+    "sel": 5,
+    "any": 7,
+    "both": false,
+    "base": 0.0298,
+    "lift": 1.75,
+    "mult": 1.08
+   }
+  ]
+ },
+ "leagues": 93,
+ "fixturesSeen": 15,
+ "analysed": 15,
+ "upsetStats": {
+  "n": 252,
+  "won": 51,
+  "avgOdds": 3.99
+ },
+ "k2": [
+  {
+   "fixtureId": 1000018550,
+   "utc": "2026-12-21T12:25+00:00",
+   "kickoff": "13:25",
+   "date": "2026-12-21",
+   "league": "Saudijska Arabija · Saudi First Division",
+   "home": "Al-Orobah FC",
+   "away": "Al-Wehda",
+   "pick": "1",
+   "estOdds": 2.53,
+   "both": false,
+   "why": [
+    "Al-Orobah FC dobio zadnja 2 međusobna kod kuće: 2:0 (02.05.2026); 4:2 (07.02.2025)"
+   ]
+  }
+ ],
+ "k2Stats": {
+  "n": 213,
+  "won": 116
+ },
+ "upsets": [
+  {
+   "fixtureId": 1000018552,
+   "utc": "2026-12-21T12:00+00:00",
+   "kickoff": "13:00",
+   "date": "2026-12-21",
+   "league": "Saudijska Arabija · Saudi First Division",
+   "home": "Al Jeel",
+   "away": "Al Bukayriyah",
+   "pick": "2",
+   "estOdds": 3.88,
+   "flag": true,
+   "why": [
+    "Al Jeel slab kod kuće: 1,0 bod po meču u zadnjih 5"
+   ],
+   "dog": "Al Bukayriyah"
+  }
+ ],
+ "screened": [
+  [
+   "22.12. 09:30",
+   "IDN Super League",
+   "Dewa United FC – Bali United FC",
+   0,
+   ""
+  ],
+  [
+   "22.12. 09:30",
+   "IDN Super League",
+   "Java United F.C. – PSS Sleman",
+   0,
+   ""
+  ],
+  [
+   "22.12. 09:30",
+   "IDN Super League",
+   "PSIM Yogyakarta – Garudayaksa FC",
+   6,
+   "2/1"
+  ],
+  [
+   "21.12. 18:00",
+   "TUR Süper Lig",
+   "Trabzonspor – Kocaelispor",
+   27,
+   "1/2 · 2/1"
+  ],
+  [
+   "21.12. 15:00",
+   "TUR 1. Lig",
+   "Mardin 1969 Spor – Pendikspor",
+   0,
+   ""
+  ],
+  [
+   "21.12. 18:00",
+   "TUR 1. Lig",
+   "Manisa Futbol Kulübü – Sarıyer",
+   0,
+   ""
+  ],
+  [
+   "21.12. 14:00",
+   "GRE Super League 2",
+   "Asteras Tripolis B – Panionios",
+   0,
+   ""
+  ],
+  [
+   "21.12. 14:00",
+   "GRE Super League 2",
+   "Pyrgos AFC – Panthrakikos Komotini",
+   0,
+   ""
+  ],
+  [
+   "21.12. 13:00",
+   "KSA Saudi First Division",
+   "Al Jeel – Al Bukayriyah",
+   0,
+   ""
+  ],
+  [
+   "21.12. 13:25",
+   "KSA Saudi First Division",
+   "Al-Orobah FC – Al-Wehda",
+   0,
+   ""
+  ],
+  [
+   "21.12. 13:35",
+   "KSA Saudi First Division",
+   "Al-Ula FC – Al Taee",
+   0,
+   ""
+  ],
+  [
+   "22.12. 11:30",
+   "IRN Azadegan League",
+   "Mes Kerman – Pars Jonoubi",
+   0,
+   ""
+  ],
+  [
+   "22.12. 11:30",
+   "IRN Azadegan League",
+   "Saipa – FC Fard",
+   0,
+   ""
+  ],
+  [
+   "21.12. 18:00",
+   "ENG WSL 2",
+   "Bristol City (W) – Nottingham Forest WFC (W)",
+   0,
+   ""
+  ],
+  [
+   "21.12. 18:00",
+   "GER Frauen-Bundesliga",
+   "VfL Wolfsburg (W) – Union Berlin (W)",
+   0,
+   ""
+  ]
+ ],
+ "withData": 15,
+ "candidates": 2,
+ "tips": 1,
+ "calls": 263,
+ "detailCalls": 140,
+ "errors": 0,
+ "minutes": 2.1,
+ "notes": [],
+ "matches": [
+  {
+   "fixtureId": 5904839,
+   "docId": "2026-12-21_trabzonspor_kocaelispor",
+   "utc": "2026-12-21T17:00+00:00",
+   "league": "Turska · Süper Lig",
+   "stage": "Süper Lig",
+   "home": "Trabzonspor",
+   "away": "Kocaelispor",
+   "score": 27,
+   "cand": {
+    "sel": "1/2",
+    "score": 27,
+    "alt": "2/1"
+   },
+   "htftTip": {
+    "sel": "1/2",
+    "score": 27,
+    "alt": "2/1"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 2
+    }
+   },
+   "h2h": [
+    "2026-01-18 Kocaelispor–Trabzonspor 1:2 (PV 1:1)",
+    "2025-08-11 Trabzonspor–Kocaelispor 1:0 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-17 FK Crvena Zvezda–Trabzonspor 2:1 (PV 0:1)",
+    "2026-12-13 Fenerbahçe–Trabzonspor 3:1 (PV 1:1)",
+    "2026-12-10 Trabzonspor–Jablonec 2:0 (PV 1:0)",
+    "2026-12-06 Trabzonspor–Çorum FK 3:0 (PV 2:0)",
+    "2026-11-30 Göztepe–Trabzonspor 0:1 (PV 0:0)",
+    "2026-11-26 CSKA Sofia–Trabzonspor 1:2 (PV 1:0)",
+    "2026-11-22 Trabzonspor–Eyüpspor 1:0 (PV 1:0)",
+    "2026-11-08 Alanyaspor–Trabzonspor 0:2 (PV 0:2)",
+    "2026-11-05 Trabzonspor–Freiburg 0:1 (PV 0:1)",
+    "2026-11-01 Trabzonspor–Gaziantep FK 2:0 (PV 1:0)",
+    "2026-10-26 Rizespor–Trabzonspor 3:4 (PV 2:0)",
+    "2026-10-22 Trabzonspor–Hearts 2:0 (PV 1:0)",
+    "2026-10-19 Trabzonspor–Beşiktaş 2:0 (PV 1:0)",
+    "2026-10-15 KuPS–Trabzonspor 2:4 (PV 0:2)",
+    "2026-10-10 Samsunspor–Trabzonspor 0:3 (PV 0:3)"
+   ],
+   "awayLast": [
+    "2026-12-13 Kocaelispor–Gençlerbirliği 2:1 (PV 2:1)",
+    "2026-12-06 Erzurumspor FK–Kocaelispor 2:2 (PV 0:0)",
+    "2026-12-02 Kocaelispor–Serik Spor 5:0 (PV 2:0)",
+    "2026-11-29 Çorum FK–Kocaelispor 0:1 (PV 0:1)",
+    "2026-11-21 Kocaelispor–Fenerbahçe 2:2 (PV 0:0)",
+    "2026-11-07 Eyüpspor–Kocaelispor 0:2 (PV 0:2)",
+    "2026-10-31 Kocaelispor–Rizespor 0:0 (PV 0:0)",
+    "2026-10-27 Kocaelispor–Mazıdağı Fosfat Spor 3:0 (PV 1:0)",
+    "2026-10-23 Alanyaspor–Kocaelispor 1:2 (PV 0:2)",
+    "2026-10-18 Kocaelispor–Göztepe 1:2 (PV 0:1)",
+    "2026-10-11 Beşiktaş–Kocaelispor 2:1 (PV 2:1)",
+    "2026-09-19 Kocaelispor–Gaziantep FK 2:0 (PV 0:0)",
+    "2026-09-13 Galatasaray–Kocaelispor 1:0 (PV 0:0)",
+    "2026-09-06 Kocaelispor–Samsunspor 1:0 (PV 1:0)",
+    "2026-08-29 Konyaspor–Kocaelispor 1:2 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2026-12-21",
+    "kickoff": "18:00",
+    "league": "Turska · Süper Lig",
+    "home": "Trabzonspor",
+    "away": "Kocaelispor",
+    "pairId": "kocaelispor__trabzonspor",
+    "venue": "Papara Park",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Trabzonspor: 3 preokreta u zadnjih 15, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/kocaelispor-vs-trabzonspor/125ua5#5904839"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 2,
+      "conf": "V",
+      "note": "Trabzonspor: Conference League prije 4 dana; Cup Qualification za 3 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/kocaelispor-vs-trabzonspor/125ua5#5904839"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Kocaelispor: Cup Qualification za 3 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/kocaelispor-vs-trabzonspor/125ua5#5904839"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "Conference League prije 4 dana; Cup Qualification za 3 dana",
+      "impact": 2,
+      "src": [
+       "https://www.fotmob.com/matches/kocaelispor-vs-trabzonspor/125ua5#5904839"
+      ]
+     },
+     {
+      "team": "away",
+      "type": "rotacija",
+      "note": "Cup Qualification za 3 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/kocaelispor-vs-trabzonspor/125ua5#5904839"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "1/2",
+     "score": 27,
+     "alt": "2/1"
+    },
+    "cand": {
+     "sel": "1/2",
+     "score": 27,
+     "alt": "2/1"
+    },
+    "reasoning": "Trabzonspor, preokreti: FK Crvena Zvezda–Trabzonspor 2:1 (PV 0:1) 17.12.; CSKA Sofia–Trabzonspor 1:2 (PV 1:0) 26.11.; Rizespor–Trabzonspor 3:4 (PV 2:0) 26.10. Trabzonspor: Conference League prije 4 dana; Cup Qualification za 3 dana. Kocaelispor: Cup Qualification za 3 dana.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/kocaelispor-vs-trabzonspor/125ua5#5904839"
+    ],
+    "createdAt": "2026-12-21T11:15:21+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5904839
+    },
+    "fixtureId": 5904839
+   }
+  },
+  {
+   "fixtureId": 6011966,
+   "docId": "2026-12-22_psim-yogyakarta_garudayaksa",
+   "utc": "2026-12-22T08:30+00:00",
+   "league": "Indonezija · Super League",
+   "stage": "Super League",
+   "home": "PSIM Yogyakarta",
+   "away": "Garudayaksa FC",
+   "score": 6,
+   "cand": {
+    "sel": "2/1",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 0
+    }
+   },
+   "h2h": [],
+   "homeLast": [
+    "2026-12-18 Bali United FC–PSIM Yogyakarta 3:2 (PV 2:0)",
+    "2026-12-14 PSIM Yogyakarta–Arema 2:0 (PV 1:0)",
+    "2026-12-09 PSIM Yogyakarta–PSS Sleman 2:1 (PV 1:0)",
+    "2026-12-05 Java United F.C.–PSIM Yogyakarta 1:0 (PV 0:0)",
+    "2026-11-28 PSIM Yogyakarta–Persijap Jepara 2:1 (PV 1:0)",
+    "2026-11-21 Persik–PSIM Yogyakarta 2:2 (PV 0:0)",
+    "2026-11-06 PSIM Yogyakarta–Dewa United FC 1:2 (PV 0:1)",
+    "2026-11-01 PSIM Yogyakarta–Borneo Samarinda 2:1 (PV 0:1)",
+    "2026-10-24 Isenmulang Kalteng–PSIM Yogyakarta 0:0 (PV 0:0)",
+    "2026-10-20 Bhayangkara Presisi Lampung FC–PSIM Yogyakarta 1:0 (PV 0:0)",
+    "2026-10-16 PSIM Yogyakarta–PSM Makassar 1:2 (PV 0:0)",
+    "2026-10-10 PSIM Yogyakarta–Persija Jakarta 0:4 (PV 0:0)",
+    "2026-09-18 Madura United–PSIM Yogyakarta 2:1 (PV 0:1)",
+    "2026-09-13 Persebaya Surabaya–PSIM Yogyakarta 1:0 (PV 0:0)",
+    "2026-09-05 PSIM Yogyakarta–Persita 1:1 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-12-17 PSM Makassar–Garudayaksa FC 2:3 (PV 1:0)",
+    "2026-12-13 Garudayaksa FC–Dewa United FC 0:6 (PV 0:3)",
+    "2026-12-09 Bhayangkara Presisi Lampung FC–Garudayaksa FC 2:0 (PV 2:0)",
+    "2026-12-05 Garudayaksa FC–Borneo Samarinda 0:2 (PV 0:2)",
+    "2026-11-28 Persija Jakarta–Garudayaksa FC 5:1 (PV 2:0)",
+    "2026-11-20 Garudayaksa FC–Madura United 1:0 (PV 0:0)",
+    "2026-11-07 Persijap Jepara–Garudayaksa FC 1:2 (PV 0:1)",
+    "2026-11-01 Garudayaksa FC–PSS Sleman 3:1 (PV 2:0)",
+    "2026-10-25 Garudayaksa FC–Persib Bandung 1:2 (PV 0:1)",
+    "2026-10-21 Bali United FC–Garudayaksa FC 5:0 (PV 1:0)",
+    "2026-10-17 Garudayaksa FC–Arema 3:1 (PV 2:1)",
+    "2026-10-10 Persita–Garudayaksa FC 2:1 (PV 0:0)",
+    "2026-09-19 Persebaya Surabaya–Garudayaksa FC 1:1 (PV 0:0)",
+    "2026-09-11 Garudayaksa FC–Persik 0:2 (PV 0:1)",
+    "2026-09-06 Java United F.C.–Garudayaksa FC 1:1 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2026-12-22",
+    "kickoff": "09:30",
+    "league": "Indonezija · Super League",
+    "home": "PSIM Yogyakarta",
+    "away": "Garudayaksa FC",
+    "pairId": "garudayaksa__psim-yogyakarta",
+    "venue": "Maguwoharjo Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Garudayaksa FC preokret u zadnjem meču, PSIM Yogyakarta 1× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/psim-yogyakarta-vs-garudayaksa-fc/iiup0kd7#6011966"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/psim-yogyakarta-vs-garudayaksa-fc/iiup0kd7#6011966"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 6
+    },
+    "reasoning": "PSIM Yogyakarta, preokreti: protiv Borneo Samarinda 2:1 (PV 0:1) 01.11. Garudayaksa FC, preokreti: PSM Makassar–Garudayaksa FC 2:3 (PV 1:0) 17.12.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/psim-yogyakarta-vs-garudayaksa-fc/iiup0kd7#6011966"
+    ],
+    "createdAt": "2026-12-21T11:15:21+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6011966
+    },
+    "fixtureId": 6011966
+   }
+  }
+ ]
+}
