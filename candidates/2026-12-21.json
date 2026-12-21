@@ -1,9 +1,9 @@
 {
  "date": "2026-12-21",
- "generatedAt": "2026-12-21T11:15:21+00:00",
+ "generatedAt": "2026-12-21T12:01:36+00:00",
  "window": [
-  "2026-12-21T11:15+00:00",
-  "2026-12-22T11:15+00:00"
+  "2026-12-21T12:01+00:00",
+  "2026-12-22T12:01+00:00"
  ],
  "rules": {
   "n": 6306,
@@ -11,7 +11,7 @@
    "1/2": 0.0224,
    "2/1": 0.0306
   },
-  "at": "2026-12-21T11:16:02+00:00",
+  "at": "2026-12-21T12:01:37+00:00",
   "rules": [
    {
     "id": "R1",
@@ -100,8 +100,8 @@
   ]
  },
  "leagues": 93,
- "fixturesSeen": 15,
- "analysed": 15,
+ "fixturesSeen": 16,
+ "analysed": 16,
  "upsetStats": {
   "n": 252,
   "won": 51,
@@ -122,6 +122,21 @@
    "why": [
     "Al-Orobah FC dobio zadnja 2 međusobna kod kuće: 2:0 (02.05.2026); 4:2 (07.02.2025)"
    ]
+  },
+  {
+   "fixtureId": 6011967,
+   "utc": "2026-12-22T12:00+00:00",
+   "kickoff": "13:00",
+   "date": "2026-12-22",
+   "league": "Indonezija · Super League",
+   "home": "Persebaya Surabaya",
+   "away": "Persik",
+   "pick": "1",
+   "estOdds": 2.2,
+   "both": false,
+   "why": [
+    "Persebaya Surabaya dobio zadnja 2 međusobna kod kuće: 5:0 (23.05.2026); 4:1 (11.12.2024)"
+   ]
   }
  ],
  "k2Stats": {
@@ -130,20 +145,20 @@
  },
  "upsets": [
   {
-   "fixtureId": 1000018552,
-   "utc": "2026-12-21T12:00+00:00",
+   "fixtureId": 6011968,
+   "utc": "2026-12-22T12:00+00:00",
    "kickoff": "13:00",
-   "date": "2026-12-21",
-   "league": "Saudijska Arabija · Saudi First Division",
-   "home": "Al Jeel",
-   "away": "Al Bukayriyah",
-   "pick": "2",
-   "estOdds": 3.88,
+   "date": "2026-12-22",
+   "league": "Indonezija · Super League",
+   "home": "Persijap Jepara",
+   "away": "Persija Jakarta",
+   "pick": "1",
+   "estOdds": 3.58,
    "flag": true,
    "why": [
-    "Al Jeel slab kod kuće: 1,0 bod po meču u zadnjih 5"
+    "Persija Jakarta slab u gostima: 0,4 bod po meču u zadnjih 5"
    ],
-   "dog": "Al Bukayriyah"
+   "dog": "Persijap Jepara"
   }
  ],
  "screened": [
@@ -167,6 +182,20 @@
    "PSIM Yogyakarta – Garudayaksa FC",
    6,
    "2/1"
+  ],
+  [
+   "22.12. 13:00",
+   "IDN Super League",
+   "Persebaya Surabaya – Persik",
+   6,
+   "2/1"
+  ],
+  [
+   "22.12. 13:00",
+   "IDN Super League",
+   "Persijap Jepara – Persija Jakarta",
+   0,
+   ""
   ],
   [
    "21.12. 18:00",
@@ -200,13 +229,6 @@
    "21.12. 14:00",
    "GRE Super League 2",
    "Pyrgos AFC – Panthrakikos Komotini",
-   0,
-   ""
-  ],
-  [
-   "21.12. 13:00",
-   "KSA Saudi First Division",
-   "Al Jeel – Al Bukayriyah",
    0,
    ""
   ],
@@ -253,13 +275,13 @@
    ""
   ]
  ],
- "withData": 15,
- "candidates": 2,
+ "withData": 16,
+ "candidates": 3,
  "tips": 1,
- "calls": 263,
- "detailCalls": 140,
+ "calls": 26,
+ "detailCalls": 22,
  "errors": 0,
- "minutes": 2.1,
+ "minutes": 0.2,
  "notes": [],
  "matches": [
   {
@@ -452,7 +474,7 @@
     "sources": [
      "https://www.fotmob.com/matches/kocaelispor-vs-trabzonspor/125ua5#5904839"
     ],
-    "createdAt": "2026-12-21T11:15:21+00:00",
+    "createdAt": "2026-12-21T12:01:36+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -605,13 +627,173 @@
     "sources": [
      "https://www.fotmob.com/matches/psim-yogyakarta-vs-garudayaksa-fc/iiup0kd7#6011966"
     ],
-    "createdAt": "2026-12-21T11:15:21+00:00",
+    "createdAt": "2026-12-21T12:01:36+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 6011966
     },
     "fixtureId": 6011966
+   }
+  },
+  {
+   "fixtureId": 6011967,
+   "docId": "2026-12-22_persebaya-surabaya_persik",
+   "utc": "2026-12-22T12:00+00:00",
+   "league": "Indonezija · Super League",
+   "stage": "Super League",
+   "home": "Persebaya Surabaya",
+   "away": "Persik",
+   "score": 6,
+   "cand": {
+    "sel": "2/1",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-05-23 Persebaya Surabaya–Persik 5:0 (PV 2:0)",
+    "2025-11-07 Persik–Persebaya Surabaya 1:1 (PV 0:0)",
+    "2025-05-05 Persik–Persebaya Surabaya 3:3 (PV 1:2)",
+    "2024-12-11 Persebaya Surabaya–Persik 4:1 (PV 3:1)",
+    "2024-04-28 Persebaya Surabaya–Persik 2:1 (PV 0:0)",
+    "2023-10-27 Persik–Persebaya Surabaya 4:0 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-18 Persita–Persebaya Surabaya 1:0 (PV 1:0)",
+    "2026-12-13 Borneo Samarinda–Persebaya Surabaya 1:0 (PV 0:0)",
+    "2026-12-09 Persebaya Surabaya–Dewa United FC 0:3 (PV 0:1)",
+    "2026-12-06 Persebaya Surabaya–Persib Bandung 1:3 (PV 1:0)",
+    "2026-11-29 Arema–Persebaya Surabaya 1:0 (PV 1:0)",
+    "2026-11-21 Persebaya Surabaya–Java United F.C. 1:1 (PV 1:1)",
+    "2026-11-07 Persija Jakarta–Persebaya Surabaya 1:0 (PV 0:0)",
+    "2026-10-30 Persebaya Surabaya–Persijap Jepara 1:1 (PV 0:0)",
+    "2026-10-26 Persebaya Surabaya–Madura United 3:1 (PV 1:0)",
+    "2026-10-22 PSM Makassar–Persebaya Surabaya 1:0 (PV 0:0)",
+    "2026-10-18 Persebaya Surabaya–PSS Sleman 2:2 (PV 1:1)",
+    "2026-10-09 Isenmulang Kalteng–Persebaya Surabaya 0:1 (PV 0:1)",
+    "2026-09-19 Persebaya Surabaya–Garudayaksa FC 1:1 (PV 0:0)",
+    "2026-09-13 Persebaya Surabaya–PSIM Yogyakarta 1:0 (PV 0:0)",
+    "2026-09-05 Bhayangkara Presisi Lampung FC–Persebaya Surabaya 1:1 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-18 Persik–Java United F.C. 2:1 (PV 2:0)",
+    "2026-12-14 Persik–Persijap Jepara 4:1 (PV 3:0)",
+    "2026-12-08 PSM Makassar–Persik 2:1 (PV 0:0)",
+    "2026-12-04 Persik–Isenmulang Kalteng 4:2 (PV 3:0)",
+    "2026-11-29 Borneo Samarinda–Persik 3:2 (PV 0:1)",
+    "2026-11-21 Persik–PSIM Yogyakarta 2:2 (PV 0:0)",
+    "2026-11-08 Bali United FC–Persik 3:0 (PV 3:0)",
+    "2026-10-31 Persik–Persita 1:5 (PV 0:2)",
+    "2026-10-26 Persija Jakarta–Persik 2:1 (PV 0:1)",
+    "2026-10-22 Persik–PSS Sleman 2:1 (PV 2:1)",
+    "2026-10-18 Persib Bandung–Persik 1:0 (PV 0:0)",
+    "2026-10-09 Persik–Madura United 2:0 (PV 2:0)",
+    "2026-09-18 Arema–Persik 1:1 (PV 1:1)",
+    "2026-09-11 Garudayaksa FC–Persik 0:2 (PV 0:1)",
+    "2026-09-05 Persik–Dewa United FC 0:1 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-22",
+    "kickoff": "13:00",
+    "league": "Indonezija · Super League",
+    "home": "Persebaya Surabaya",
+    "away": "Persik",
+    "pairId": "persebaya-surabaya__persik",
+    "venue": "Gelora Bung Tomo Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Persik: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/persik-vs-persebaya-surabaya/7nrxzujo#6011967"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/persik-vs-persebaya-surabaya/7nrxzujo#6011967"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 6
+    },
+    "reasoning": "Persik, preokreti: Borneo Samarinda–Persik 3:2 (PV 0:1) 29.11.; Persija Jakarta–Persik 2:1 (PV 0:1) 26.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/persik-vs-persebaya-surabaya/7nrxzujo#6011967"
+    ],
+    "createdAt": "2026-12-21T12:01:36+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6011967
+    },
+    "fixtureId": 6011967
    }
   }
  ]
