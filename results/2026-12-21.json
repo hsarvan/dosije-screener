@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "updatedAt": "2026-12-22T10:51:15+00:00",
+ "updatedAt": "2026-12-22T11:49:39+00:00",
  "matches": [
   {
    "fixtureId": 5904839,
@@ -9,6 +9,14 @@
    "ht": "0-0",
    "ft": "0-1",
    "htft": "X/2"
+  },
+  {
+   "fixtureId": 6011966,
+   "docId": "2026-12-22_psim-yogyakarta_garudayaksa",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "3-1",
+   "htft": "X/1"
   }
  ]
 }
