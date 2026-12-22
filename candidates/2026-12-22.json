@@ -1,0 +1,1321 @@
+{
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T10:51:15+00:00",
+ "window": [
+  "2026-12-22T10:51+00:00",
+  "2026-12-23T10:51+00:00"
+ ],
+ "rules": {
+  "n": 6316,
+  "base": {
+   "1/2": 0.0223,
+   "2/1": 0.0306
+  },
+  "at": "2026-12-22T10:51:22+00:00",
+  "rules": [
+   {
+    "id": "R1",
+    "name": "Preokreti ekipe + isti preokret u međusobnom",
+    "n": 164,
+    "hits": 7,
+    "sel": 7,
+    "any": 14,
+    "both": false,
+    "base": 0.0286,
+    "lift": 1.49,
+    "mult": 0.89
+   },
+   {
+    "id": "R2",
+    "name": "Ponovljeni preokret iz zadnjeg međusobnog",
+    "n": 31,
+    "hits": 1,
+    "sel": 1,
+    "any": 2,
+    "both": false,
+    "base": 0.0315,
+    "lift": 1.03,
+    "mult": 0.97
+   },
+   {
+    "id": "R3",
+    "name": "Zbir preokreta obje ekipe (zadnjih 10)",
+    "n": 169,
+    "hits": 6,
+    "sel": 6,
+    "any": 9,
+    "both": false,
+    "base": 0.0306,
+    "lift": 1.16,
+    "mult": 0.96
+   },
+   {
+    "id": "R4",
+    "name": "Ekipa sklona preokretima (zadnjih 15)",
+    "n": 1160,
+    "hits": 68,
+    "sel": 45,
+    "any": 68,
+    "both": true,
+    "base": 0.0599,
+    "lift": 0.98,
+    "mult": 0.66
+   },
+   {
+    "id": "R5",
+    "name": "Gust raspored: kup ili Evropa oko utakmice",
+    "n": 309,
+    "hits": 9,
+    "sel": 9,
+    "any": 15,
+    "both": false,
+    "base": 0.0309,
+    "lift": 0.94,
+    "mult": 0.84
+   },
+   {
+    "id": "R6",
+    "name": "Svjež preokret + preokret kod druge ekipe",
+    "n": 96,
+    "hits": 4,
+    "sel": 3,
+    "any": 4,
+    "both": true,
+    "base": 0.0631,
+    "lift": 0.66,
+    "mult": 0.76
+   },
+   {
+    "id": "R7",
+    "name": "Zadnji međusobni preokret + preokret ekipe u zadnjih 10",
+    "n": 96,
+    "hits": 5,
+    "sel": 5,
+    "any": 7,
+    "both": false,
+    "base": 0.0298,
+    "lift": 1.75,
+    "mult": 1.08
+   }
+  ]
+ },
+ "leagues": 93,
+ "fixturesSeen": 21,
+ "analysed": 21,
+ "upsetStats": {
+  "n": 253,
+  "won": 51,
+  "avgOdds": 3.99
+ },
+ "k2": [
+  {
+   "fixtureId": 6011967,
+   "utc": "2026-12-22T12:00+00:00",
+   "kickoff": "13:00",
+   "date": "2026-12-22",
+   "league": "Indonezija · Super League",
+   "home": "Persebaya Surabaya",
+   "away": "Persik",
+   "pick": "1",
+   "estOdds": 2.2,
+   "both": false,
+   "why": [
+    "Persebaya Surabaya dobio zadnja 2 međusobna kod kuće: 5:0 (23.05.2026); 4:1 (11.12.2024)"
+   ]
+  },
+  {
+   "fixtureId": 6877402,
+   "utc": "2026-12-23T09:30+00:00",
+   "kickoff": "10:30",
+   "date": "2026-12-23",
+   "league": "Japan · Emperor's Cup",
+   "home": "Sanfrecce Hiroshima",
+   "away": "Gamba Osaka",
+   "pick": "1",
+   "estOdds": 1.88,
+   "both": false,
+   "why": [
+    "Sanfrecce Hiroshima dobio zadnja 2 međusobna kod kuće: 2:0 (14.03.2026); 1:0 (16.08.2025)"
+   ]
+  }
+ ],
+ "k2Stats": {
+  "n": 214,
+  "won": 116
+ },
+ "upsets": [
+  {
+   "fixtureId": 6011968,
+   "utc": "2026-12-22T12:00+00:00",
+   "kickoff": "13:00",
+   "date": "2026-12-22",
+   "league": "Indonezija · Super League",
+   "home": "Persijap Jepara",
+   "away": "Persija Jakarta",
+   "pick": "1",
+   "estOdds": 3.58,
+   "flag": true,
+   "why": [
+    "Persija Jakarta slab u gostima: 0,4 bod po meču u zadnjih 5"
+   ],
+   "dog": "Persijap Jepara"
+  }
+ ],
+ "screened": [
+  [
+   "22.12. 13:00",
+   "IDN Super League",
+   "Persebaya Surabaya – Persik",
+   6,
+   "2/1"
+  ],
+  [
+   "22.12. 13:00",
+   "IDN Super League",
+   "Persijap Jepara – Persija Jakarta",
+   0,
+   ""
+  ],
+  [
+   "22.12. 16:00",
+   "EGY Premier League",
+   "Abo Qir Semad – Wadi Degla FC",
+   0,
+   ""
+  ],
+  [
+   "22.12. 16:00",
+   "EGY Premier League",
+   "Asyut Petroleum – Al Sharkeyah-ENPPI",
+   0,
+   ""
+  ],
+  [
+   "22.12. 19:00",
+   "EGY Premier League",
+   "Ghazl Al Mahalla – Al Mokawloon Al Arab",
+   17,
+   "1/2 · 2/1"
+  ],
+  [
+   "22.12. 19:00",
+   "EGY Premier League",
+   "National Bank – Olympic El Qanah FC",
+   0,
+   ""
+  ],
+  [
+   "22.12. 20:00",
+   "ENG EFL Trophy",
+   "Barnet – Leicester",
+   0,
+   ""
+  ],
+  [
+   "22.12. 20:00",
+   "ENG EFL Trophy",
+   "Luton – Crystal Palace U21",
+   0,
+   ""
+  ],
+  [
+   "22.12. 20:00",
+   "ENG EFL Trophy",
+   "Notts County – Blackpool",
+   0,
+   ""
+  ],
+  [
+   "22.12. 20:00",
+   "ENG EFL Trophy",
+   "Wycombe – Arsenal U21",
+   0,
+   ""
+  ],
+  [
+   "23.12. 10:30",
+   "JPN Emperor's Cup",
+   "Machida Zelvia – Kashiwa Reysol",
+   16,
+   "1/2 · 2/1"
+  ],
+  [
+   "23.12. 10:30",
+   "JPN Emperor's Cup",
+   "Sanfrecce Hiroshima – Gamba Osaka",
+   0,
+   ""
+  ],
+  [
+   "23.12. 11:00",
+   "JPN Emperor's Cup",
+   "Shimizu S-Pulse – Kashima Antlers",
+   0,
+   ""
+  ],
+  [
+   "23.12. 11:00",
+   "JPN Emperor's Cup",
+   "Yokohama FC – Yokohama F.Marinos",
+   13,
+   "2/1"
+  ],
+  [
+   "22.12. 20:45",
+   "ENG League One",
+   "Mansfield – Leyton Orient",
+   0,
+   ""
+  ],
+  [
+   "22.12. 19:00",
+   "POR Liga Portugal 2",
+   "FC Porto B – Sporting CP B",
+   16,
+   "2/1 · 1/2"
+  ],
+  [
+   "22.12. 13:15",
+   "KSA Saudi First Division",
+   "Al-Raed – Al-Jandal",
+   0,
+   ""
+  ],
+  [
+   "22.12. 13:15",
+   "KSA Saudi First Division",
+   "Al-Zulfi – Al Akhdoud",
+   6,
+   "2/1"
+  ],
+  [
+   "22.12. 16:25",
+   "KSA Saudi First Division",
+   "Jeddah – Al Anwar",
+   0,
+   ""
+  ],
+  [
+   "23.12. 11:30",
+   "IRN Azadegan League",
+   "Kara Gostar – Foolad Khuzestan B",
+   0,
+   ""
+  ],
+  [
+   "23.12. 11:30",
+   "IRN Azadegan League",
+   "Niroye Zamini – Naft Bandar Abbas",
+   0,
+   ""
+  ]
+ ],
+ "withData": 21,
+ "candidates": 6,
+ "tips": 0,
+ "calls": 226,
+ "detailCalls": 91,
+ "errors": 0,
+ "minutes": 2.1,
+ "notes": [],
+ "matches": [
+  {
+   "fixtureId": 5996794,
+   "docId": "2026-12-22_ghazl-al-mahalla_al-mokawloon-al-arab",
+   "utc": "2026-12-22T18:00+00:00",
+   "league": "Egipat · Premier League",
+   "stage": "Premier League",
+   "home": "Ghazl Al Mahalla",
+   "away": "Al Mokawloon Al Arab",
+   "score": 17,
+   "cand": {
+    "sel": "1/2",
+    "score": 17,
+    "alt": "2/1"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-04-28 Al Mokawloon Al Arab–Ghazl Al Mahalla 1:1 (PV 0:0)",
+    "2026-01-05 Al Mokawloon Al Arab–Ghazl Al Mahalla 1:1 (PV 0:0)",
+    "2025-09-13 Ghazl Al Mahalla–Al Mokawloon Al Arab 1:1 (PV 0:0)",
+    "2023-02-10 Ghazl Al Mahalla–Al Mokawloon Al Arab 0:3 (PV 0:1)",
+    "2022-10-20 Al Mokawloon Al Arab–Ghazl Al Mahalla 1:1 (PV 0:0)",
+    "2022-07-22 Al Mokawloon Al Arab–Ghazl Al Mahalla 1:0 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-16 Al Masry SC–Ghazl Al Mahalla 2:2 (PV 0:2)",
+    "2026-12-10 Ghazl Al Mahalla–Al Ahly SC 1:2 (PV 1:1)",
+    "2026-12-02 Ceramica Cleopatra–Ghazl Al Mahalla 3:0 (PV 2:0)",
+    "2026-11-25 Ghazl Al Mahalla–Suez Petrojet 2:0 (PV 0:0)",
+    "2026-11-04 Ghazl Al Mahalla–Al Ittihad Alexandria 1:2 (PV 0:0)",
+    "2026-10-31 Abo Qir Semad–Ghazl Al Mahalla 0:1 (PV 0:1)",
+    "2026-10-21 Ghazl Al Mahalla–Al Ittihad Alexandria 2:1 (PV 2:0)",
+    "2026-10-12 Smouha SC–Ghazl Al Mahalla 1:0 (PV 1:0)",
+    "2026-10-08 Ghazl Al Mahalla–Abo Qir Semad 1:1 (PV 0:0)",
+    "2026-09-16 Ghazl Al Mahalla–Zamalek SC 0:1 (PV 0:0)",
+    "2026-09-07 National Bank–Ghazl Al Mahalla 3:1 (PV 2:1)",
+    "2026-09-01 Ghazl Al Mahalla–Al Sharkeyah-ENPPI 0:0 (PV 0:0)",
+    "2026-08-27 Modern Sport FC–Ghazl Al Mahalla 2:0 (PV 0:0)",
+    "2026-08-22 Ghazl Al Mahalla–Pyramids FC 0:3 (PV 0:1)",
+    "2026-05-29 Ghazl Al Mahalla–Haras El Hodoud 4:2 (PV 2:1)"
+   ],
+   "awayLast": [
+    "2026-12-16 Al Mokawloon Al Arab–Modern Sport FC 1:3 (PV 1:0)",
+    "2026-12-08 Ceramica Cleopatra–Al Mokawloon Al Arab 0:0 (PV 0:0)",
+    "2026-12-03 Asyut Petroleum–Al Mokawloon Al Arab 0:2 (PV 0:1)",
+    "2026-11-24 Al Mokawloon Al Arab–Olympic El Qanah FC 2:1 (PV 0:1)",
+    "2026-11-19 Al Mokawloon Al Arab–Olympic El Qanah FC 1:1 (PV 1:0)",
+    "2026-11-10 Al Mokawloon Al Arab–WE SC 1:0 (PV 0:0)",
+    "2026-11-02 Al Ahly SC–Al Mokawloon Al Arab 1:0 (PV 0:0)",
+    "2026-10-28 Zamalek SC–Al Mokawloon Al Arab 2:1 (PV 0:0)",
+    "2026-10-19 Al Sharkeyah-ENPPI–Al Mokawloon Al Arab 0:3 (PV 0:1)",
+    "2026-10-12 Al Mokawloon Al Arab–ZED FC 1:1 (PV 0:0)",
+    "2026-10-08 Al Mokawloon Al Arab–El Gouna FC 2:0 (PV 0:0)",
+    "2026-09-15 Wadi Degla FC–Al Mokawloon Al Arab 0:2 (PV 0:0)",
+    "2026-09-09 Al Mokawloon Al Arab–Al Ahly SC 1:1 (PV 1:0)",
+    "2026-09-02 El Gouna FC–Al Mokawloon Al Arab 0:1 (PV 0:1)",
+    "2026-08-27 Al Mokawloon Al Arab–Al Masry SC 2:3 (PV 1:1)"
+   ],
+   "doc": {
+    "date": "2026-12-22",
+    "kickoff": "19:00",
+    "league": "Egipat · Premier League",
+    "home": "Ghazl Al Mahalla",
+    "away": "Al Mokawloon Al Arab",
+    "pairId": "al-mokawloon-al-arab__ghazl-al-mahalla",
+    "venue": "El Mahalla Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 3,
+      "conf": "V",
+      "note": "Al Mokawloon Al Arab: 2 preokreta u zadnjih 15, 2 u zadnjih 5, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/ghazl-al-mahalla-vs-al-mokawloon-al-arab/9ih3qk4#5996794"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 17,
+     "alt": "2/1"
+    },
+    "reasoning": "Al Mokawloon Al Arab, preokreti: protiv Modern Sport FC 1:3 (PV 1:0) 16.12.; protiv Olympic El Qanah FC 2:1 (PV 0:1) 24.11.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/ghazl-al-mahalla-vs-al-mokawloon-al-arab/9ih3qk4#5996794"
+    ],
+    "createdAt": "2026-12-22T10:51:15+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5996794
+    },
+    "fixtureId": 5996794
+   }
+  },
+  {
+   "fixtureId": 5888147,
+   "docId": "2026-12-22_porto-b_sporting-cp-b",
+   "utc": "2026-12-22T18:00+00:00",
+   "league": "Portugal · Liga Portugal 2",
+   "stage": "Liga Portugal 2",
+   "home": "FC Porto B",
+   "away": "Sporting CP B",
+   "score": 16,
+   "cand": {
+    "sel": "2/1",
+    "score": 16,
+    "alt": "1/2"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-05-09 Sporting CP B–FC Porto B 0:1 (PV 0:1)",
+    "2026-01-11 FC Porto B–Sporting CP B 2:1 (PV 0:1)",
+    "2018-04-16 FC Porto B–Sporting CP B 0:2 (PV 0:0)",
+    "2017-12-02 Sporting CP B–FC Porto B 3:0 (PV 1:0)",
+    "2017-04-30 FC Porto B–Sporting CP B 3:2 (PV 2:2)",
+    "2016-12-10 Sporting CP B–FC Porto B 1:2 (PV 0:1)"
+   ],
+   "homeLast": [
+    "2026-12-15 Chaves–FC Porto B 0:1 (PV 0:0)",
+    "2026-12-05 FC Porto B–Académica 2:3 (PV 1:0)",
+    "2026-11-29 Felgueiras 1932–FC Porto B 3:3 (PV 2:1)",
+    "2026-11-08 FC Porto B–Portimonense 0:1 (PV 0:0)",
+    "2026-10-31 Amarante FC–FC Porto B 2:1 (PV 1:1)",
+    "2026-10-25 FC Porto B–União de Leiria 1:1 (PV 1:0)",
+    "2026-10-10 Leixões–FC Porto B 1:2 (PV 0:0)",
+    "2026-09-14 FC Porto B–Vizela 2:2 (PV 1:1)",
+    "2026-09-05 Tondela–FC Porto B 3:0 (PV 1:0)",
+    "2026-08-30 FC Porto B–Penafiel 0:3 (PV 0:2)",
+    "2026-08-24 Feirense–FC Porto B 0:1 (PV 0:1)",
+    "2026-08-16 FC Porto B–Farense 1:3 (PV 1:1)",
+    "2026-08-10 Lusitânia Lourosa–FC Porto B 2:0 (PV 1:0)",
+    "2026-05-15 FC Porto B–Benfica B 2:0 (PV 0:0)",
+    "2026-05-09 Sporting CP B–FC Porto B 0:1 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-13 Sporting CP B–Académica 2:3 (PV 2:1)",
+    "2026-12-06 Torreense–Sporting CP B 3:2 (PV 1:1)",
+    "2026-12-02 União de Leiria–Sporting CP B 1:1 (PV 1:0)",
+    "2026-11-28 Sporting CP B–Amarante FC 2:1 (PV 1:1)",
+    "2026-11-08 Sporting CP B–Tondela 1:1 (PV 0:1)",
+    "2026-10-31 Leixões–Sporting CP B 1:2 (PV 0:1)",
+    "2026-10-24 Sporting CP B–Portimonense 3:0 (PV 1:0)",
+    "2026-10-10 Vizela–Sporting CP B 0:2 (PV 0:2)",
+    "2026-09-14 Sporting CP B–Lusitânia Lourosa 1:2 (PV 1:1)",
+    "2026-09-05 Feirense–Sporting CP B 1:3 (PV 0:1)",
+    "2026-08-30 Sporting CP B–Farense 2:1 (PV 1:0)",
+    "2026-08-23 Penafiel–Sporting CP B 2:0 (PV 1:0)",
+    "2026-08-15 Sporting CP B–Chaves 1:0 (PV 0:0)",
+    "2026-08-09 AVS Futebol SAD–Sporting CP B 0:1 (PV 0:0)",
+    "2026-05-16 Académico Viseu–Sporting CP B 0:0 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-12-22",
+    "kickoff": "19:00",
+    "league": "Portugal · Liga Portugal 2",
+    "home": "FC Porto B",
+    "away": "Sporting CP B",
+    "pairId": "porto-b__sporting-cp-b",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Sporting CP B preokret u zadnjem meču, FC Porto B 1× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/sporting-cp-b-vs-fc-porto-b/2x5jv3er#5888147"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Raniji međusobni 2/1 (11.01.2026); u zadnjih 10: FC Porto B 1×, Sporting CP B 1×",
+      "src": [
+       "https://www.fotmob.com/matches/sporting-cp-b-vs-fc-porto-b/2x5jv3er#5888147"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 16,
+     "alt": "1/2"
+    },
+    "reasoning": "FC Porto B, preokreti: protiv Académica 2:3 (PV 1:0) 05.12. Sporting CP B, preokreti: protiv Académica 2:3 (PV 2:1) 13.12. Međusobni 11.01.2026 kod domaćina: FC Porto B–Sporting CP B 2:1 (PV 0:1).",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/sporting-cp-b-vs-fc-porto-b/2x5jv3er#5888147"
+    ],
+    "createdAt": "2026-12-22T10:51:15+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5888147
+    },
+    "fixtureId": 5888147
+   }
+  },
+  {
+   "fixtureId": 6877401,
+   "docId": "2026-12-23_machida-zelvia_kashiwa-reysol",
+   "utc": "2026-12-23T09:30+00:00",
+   "league": "Japan · Emperor's Cup",
+   "stage": "Emperor's Cup",
+   "home": "Machida Zelvia",
+   "away": "Kashiwa Reysol",
+   "score": 16,
+   "cand": {
+    "sel": "1/2",
+    "score": 16,
+    "alt": "2/1"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-09-20 Machida Zelvia–Kashiwa Reysol 2:4 (PV 1:0)",
+    "2026-04-11 Machida Zelvia–Kashiwa Reysol 1:0 (PV 0:0)",
+    "2026-03-14 Kashiwa Reysol–Machida Zelvia 0:1 (PV 0:1)",
+    "2025-12-06 Kashiwa Reysol–Machida Zelvia 1:0 (PV 0:0)",
+    "2025-05-17 Machida Zelvia–Kashiwa Reysol 3:0 (PV 3:0)",
+    "2024-10-19 Kashiwa Reysol–Machida Zelvia 1:1 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-19 Gamba Osaka–Machida Zelvia 1:0 (PV 0:0)",
+    "2026-12-16 Kashima Antlers–Machida Zelvia 1:0 (PV 0:0)",
+    "2026-12-12 Cerezo Osaka–Machida Zelvia 1:2 (PV 1:0)",
+    "2026-12-09 Machida Zelvia–Tokyo Verdy 3:2 (PV 1:1)",
+    "2026-12-06 Machida Zelvia–Fagiano Okayama FC 1:1 (PV 0:0)",
+    "2026-12-03 Machida Zelvia–Tampines Rovers FC 2:1 (PV 0:1)",
+    "2026-11-29 Machida Zelvia–Tokyo Verdy 4:1 (PV 2:0)",
+    "2026-11-26 Svay Rieng–Machida Zelvia 2:0 (PV 0:0)",
+    "2026-11-21 Machida Zelvia–V-Varen Nagasaki 0:0 (PV 0:0)",
+    "2026-11-15 Machida Zelvia–Vissel Kobe 1:1 (PV 0:0)",
+    "2026-11-11 Vissel Kobe–Machida Zelvia 0:1 (PV 0:0)",
+    "2026-11-08 Machida Zelvia–Sanfrecce Hiroshima 0:0 (PV 0:0)",
+    "2026-11-05 Machida Zelvia–Shanghai Shenhua 2:1 (PV 1:0)",
+    "2026-11-01 Machida Zelvia–Gamba Osaka 0:0 (PV 0:0)",
+    "2026-10-29 Shanghai Shenhua–Machida Zelvia 0:1 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-19 Kawasaki Frontale–Kashiwa Reysol 4:0 (PV 0:0)",
+    "2026-12-16 Gamba Osaka–Kashiwa Reysol 1:0 (PV 0:0)",
+    "2026-12-13 Fagiano Okayama FC–Kashiwa Reysol 0:0 (PV 0:0)",
+    "2026-12-09 Kashiwa Reysol–Fagiano Okayama FC 3:0 (PV 0:0)",
+    "2026-12-06 Kashiwa Reysol–Avispa Fukuoka 1:0 (PV 1:0)",
+    "2026-12-01 Kashiwa Reysol–Công An Hà Nội 5:0 (PV 2:0)",
+    "2026-11-28 Kashiwa Reysol–Sanfrecce Hiroshima 3:1 (PV 2:1)",
+    "2026-11-24 Newcastle Jets–Kashiwa Reysol 1:2 (PV 1:1)",
+    "2026-11-20 Kashiwa Reysol–JEF United Chiba 0:1 (PV 0:0)",
+    "2026-11-15 Kashiwa Reysol–Kawasaki Frontale 5:4 (PV 1:3)",
+    "2026-11-11 Kawasaki Frontale–Kashiwa Reysol 1:2 (PV 0:0)",
+    "2026-11-07 Kashiwa Reysol–Kawasaki Frontale 2:1 (PV 1:1)",
+    "2026-11-03 Kashiwa Reysol–Daejeon Hana Citizen 2:0 (PV 0:0)",
+    "2026-10-31 Kashiwa Reysol–Urawa Red Diamonds 4:0 (PV 1:0)",
+    "2026-10-27 Ratchaburi FC–Kashiwa Reysol 0:0 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-12-23",
+    "kickoff": "10:30",
+    "league": "Japan · Emperor's Cup",
+    "home": "Machida Zelvia",
+    "away": "Kashiwa Reysol",
+    "pairId": "kashiwa-reysol__machida-zelvia",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Machida Zelvia: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/kashiwa-reysol-vs-machida-zelvia/9fsfexk#6877401"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Zadnji međusobni 1/2 (20.09.2026); u zadnjih 10: Machida Zelvia 2×, Kashiwa Reysol 1×",
+      "src": [
+       "https://www.fotmob.com/matches/kashiwa-reysol-vs-machida-zelvia/9fsfexk#6877401"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Machida Zelvia: J. League prije 4 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/kashiwa-reysol-vs-machida-zelvia/9fsfexk#6877401"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Kashiwa Reysol: J. League prije 4 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/kashiwa-reysol-vs-machida-zelvia/9fsfexk#6877401"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "J. League prije 4 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/kashiwa-reysol-vs-machida-zelvia/9fsfexk#6877401"
+      ]
+     },
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "J. League prije 4 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/kashiwa-reysol-vs-machida-zelvia/9fsfexk#6877401"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 16,
+     "alt": "2/1"
+    },
+    "reasoning": "Machida Zelvia, preokreti: Cerezo Osaka–Machida Zelvia 1:2 (PV 1:0) 12.12.; protiv Tampines Rovers FC 2:1 (PV 0:1) 03.12. Međusobni 20.09.2026 kod domaćina: Machida Zelvia–Kashiwa Reysol 2:4 (PV 1:0). Machida Zelvia: J. League prije 4 dana. Kashiwa Reysol: J. League prije 4 dana.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/kashiwa-reysol-vs-machida-zelvia/9fsfexk#6877401"
+    ],
+    "createdAt": "2026-12-22T10:51:15+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6877401
+    },
+    "fixtureId": 6877401
+   }
+  },
+  {
+   "fixtureId": 6878840,
+   "docId": "2026-12-23_yokohama_yokohama-f-marinos",
+   "utc": "2026-12-23T10:00+00:00",
+   "league": "Japan · Emperor's Cup",
+   "stage": "Emperor's Cup",
+   "home": "Yokohama FC",
+   "away": "Yokohama F.Marinos",
+   "score": 13,
+   "cand": {
+    "sel": "2/1",
+    "score": 13
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2025-07-05 Yokohama FC–Yokohama F.Marinos 0:1 (PV 0:0)",
+    "2025-02-26 Yokohama F.Marinos–Yokohama FC 0:0 (PV 0:0)",
+    "2023-08-26 Yokohama FC–Yokohama F.Marinos 4:1 (PV 1:1)",
+    "2023-04-08 Yokohama F.Marinos–Yokohama FC 5:0 (PV 0:0)",
+    "2021-09-25 Yokohama FC–Yokohama F.Marinos 2:2 (PV 1:0)",
+    "2021-04-24 Yokohama F.Marinos–Yokohama FC 5:0 (PV 2:0)"
+   ],
+   "homeLast": [
+    "2026-12-12 Sagan Tosu–Yokohama FC 3:1 (PV 1:0)",
+    "2026-12-09 Yokohama FC–FC Tokyo 1:1 (PV 1:1)",
+    "2026-12-05 Yokohama FC–Vanraure Hachinohe 3:1 (PV 2:1)",
+    "2026-11-29 Blaublitz Akita–Yokohama FC 1:1 (PV 1:0)",
+    "2026-11-25 Yokohama FC–Vegalta Sendai 2:1 (PV 1:0)",
+    "2026-11-21 Yokohama FC–Hokkaido Consadole Sapporo 0:2 (PV 0:0)",
+    "2026-11-14 Shonan Bellmare–Yokohama FC 2:0 (PV 1:0)",
+    "2026-11-07 Yokohama FC–Fujieda MYFC 4:0 (PV 1:0)",
+    "2026-11-03 Yokohama FC–Blaublitz Akita 2:1 (PV 0:0)",
+    "2026-10-31 Tokushima Vortis–Yokohama FC 0:1 (PV 0:0)",
+    "2026-10-24 RB Omiya Ardija–Yokohama FC 2:2 (PV 1:1)",
+    "2026-10-21 Ventforet Kofu–Yokohama FC 0:3 (PV 0:1)",
+    "2026-10-17 Tochigi City FC–Yokohama FC 1:1 (PV 0:1)",
+    "2026-10-14 Yokohama FC–Urawa Red Diamonds 0:4 (PV 0:3)",
+    "2026-10-10 Yokohama FC–Oita Trinita 1:2 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-19 Vissel Kobe–Yokohama F.Marinos 2:1 (PV 1:1)",
+    "2026-12-13 Yokohama F.Marinos–V-Varen Nagasaki 1:0 (PV 1:0)",
+    "2026-12-09 Kawasaki Frontale–Yokohama F.Marinos 0:4 (PV 0:2)",
+    "2026-12-06 Gamba Osaka–Yokohama F.Marinos 0:0 (PV 0:0)",
+    "2026-11-29 Yokohama F.Marinos–FC Tokyo 1:1 (PV 1:1)",
+    "2026-11-25 Avispa Fukuoka–Yokohama F.Marinos 1:2 (PV 1:0)",
+    "2026-11-21 Sanfrecce Hiroshima–Yokohama F.Marinos 2:2 (PV 1:0)",
+    "2026-11-15 Kashima Antlers–Yokohama F.Marinos 3:2 (PV 1:0)",
+    "2026-11-11 Yokohama F.Marinos–Kashima Antlers 2:3 (PV 2:1)",
+    "2026-11-07 Yokohama F.Marinos–Fagiano Okayama FC 1:1 (PV 1:1)",
+    "2026-11-01 Yokohama F.Marinos–Kawasaki Frontale 4:2 (PV 3:1)",
+    "2026-10-28 Yokohama F.Marinos–Sanfrecce Hiroshima 4:3 (PV 0:0)",
+    "2026-10-25 Nagoya Grampus–Yokohama F.Marinos 1:1 (PV 0:1)",
+    "2026-10-21 Yokohama F.Marinos–Tokyo Verdy 2:2 (PV 1:0)",
+    "2026-10-17 JEF United Chiba–Yokohama F.Marinos 0:0 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-12-23",
+    "kickoff": "11:00",
+    "league": "Japan · Emperor's Cup",
+    "home": "Yokohama FC",
+    "away": "Yokohama F.Marinos",
+    "pairId": "yokohama__yokohama-f-marinos",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Yokohama F.Marinos: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/yokohama-fmarinos-vs-yokohama-fc/q4439b#6878840"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Yokohama F.Marinos: J. League prije 4 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/yokohama-fmarinos-vs-yokohama-fc/q4439b#6878840"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "J. League prije 4 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/yokohama-fmarinos-vs-yokohama-fc/q4439b#6878840"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 13
+    },
+    "reasoning": "Yokohama F.Marinos, preokreti: Avispa Fukuoka–Yokohama F.Marinos 1:2 (PV 1:0) 25.11.; protiv Kashima Antlers 2:3 (PV 2:1) 11.11. Yokohama F.Marinos: J. League prije 4 dana.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/yokohama-fmarinos-vs-yokohama-fc/q4439b#6878840"
+    ],
+    "createdAt": "2026-12-22T10:51:15+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6878840
+    },
+    "fixtureId": 6878840
+   }
+  },
+  {
+   "fixtureId": 6011967,
+   "docId": "2026-12-22_persebaya-surabaya_persik",
+   "utc": "2026-12-22T12:00+00:00",
+   "league": "Indonezija · Super League",
+   "stage": "Super League",
+   "home": "Persebaya Surabaya",
+   "away": "Persik",
+   "score": 6,
+   "cand": {
+    "sel": "2/1",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-05-23 Persebaya Surabaya–Persik 5:0 (PV 2:0)",
+    "2025-11-07 Persik–Persebaya Surabaya 1:1 (PV 0:0)",
+    "2025-05-05 Persik–Persebaya Surabaya 3:3 (PV 1:2)",
+    "2024-12-11 Persebaya Surabaya–Persik 4:1 (PV 3:1)",
+    "2024-04-28 Persebaya Surabaya–Persik 2:1 (PV 0:0)",
+    "2023-10-27 Persik–Persebaya Surabaya 4:0 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-18 Persita–Persebaya Surabaya 1:0 (PV 1:0)",
+    "2026-12-13 Borneo Samarinda–Persebaya Surabaya 1:0 (PV 0:0)",
+    "2026-12-09 Persebaya Surabaya–Dewa United FC 0:3 (PV 0:1)",
+    "2026-12-06 Persebaya Surabaya–Persib Bandung 1:3 (PV 1:0)",
+    "2026-11-29 Arema–Persebaya Surabaya 1:0 (PV 1:0)",
+    "2026-11-21 Persebaya Surabaya–Java United F.C. 1:1 (PV 1:1)",
+    "2026-11-07 Persija Jakarta–Persebaya Surabaya 1:0 (PV 0:0)",
+    "2026-10-30 Persebaya Surabaya–Persijap Jepara 1:1 (PV 0:0)",
+    "2026-10-26 Persebaya Surabaya–Madura United 3:1 (PV 1:0)",
+    "2026-10-22 PSM Makassar–Persebaya Surabaya 1:0 (PV 0:0)",
+    "2026-10-18 Persebaya Surabaya–PSS Sleman 2:2 (PV 1:1)",
+    "2026-10-09 Isenmulang Kalteng–Persebaya Surabaya 0:1 (PV 0:1)",
+    "2026-09-19 Persebaya Surabaya–Garudayaksa FC 1:1 (PV 0:0)",
+    "2026-09-13 Persebaya Surabaya–PSIM Yogyakarta 1:0 (PV 0:0)",
+    "2026-09-05 Bhayangkara Presisi Lampung FC–Persebaya Surabaya 1:1 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-18 Persik–Java United F.C. 2:1 (PV 2:0)",
+    "2026-12-14 Persik–Persijap Jepara 4:1 (PV 3:0)",
+    "2026-12-08 PSM Makassar–Persik 2:1 (PV 0:0)",
+    "2026-12-04 Persik–Isenmulang Kalteng 4:2 (PV 3:0)",
+    "2026-11-29 Borneo Samarinda–Persik 3:2 (PV 0:1)",
+    "2026-11-21 Persik–PSIM Yogyakarta 2:2 (PV 0:0)",
+    "2026-11-08 Bali United FC–Persik 3:0 (PV 3:0)",
+    "2026-10-31 Persik–Persita 1:5 (PV 0:2)",
+    "2026-10-26 Persija Jakarta–Persik 2:1 (PV 0:1)",
+    "2026-10-22 Persik–PSS Sleman 2:1 (PV 2:1)",
+    "2026-10-18 Persib Bandung–Persik 1:0 (PV 0:0)",
+    "2026-10-09 Persik–Madura United 2:0 (PV 2:0)",
+    "2026-09-18 Arema–Persik 1:1 (PV 1:1)",
+    "2026-09-11 Garudayaksa FC–Persik 0:2 (PV 0:1)",
+    "2026-09-05 Persik–Dewa United FC 0:1 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-22",
+    "kickoff": "13:00",
+    "league": "Indonezija · Super League",
+    "home": "Persebaya Surabaya",
+    "away": "Persik",
+    "pairId": "persebaya-surabaya__persik",
+    "venue": "Gelora Bung Tomo Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Persik: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/persik-vs-persebaya-surabaya/7nrxzujo#6011967"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/persik-vs-persebaya-surabaya/7nrxzujo#6011967"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 6
+    },
+    "reasoning": "Persik, preokreti: Borneo Samarinda–Persik 3:2 (PV 0:1) 29.11.; Persija Jakarta–Persik 2:1 (PV 0:1) 26.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/persik-vs-persebaya-surabaya/7nrxzujo#6011967"
+    ],
+    "createdAt": "2026-12-22T10:51:15+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6011967
+    },
+    "fixtureId": 6011967
+   }
+  },
+  {
+   "fixtureId": 1000018553,
+   "docId": "2026-12-22_al-zulfi_al-akhdoud",
+   "utc": "2026-12-22T12:15+00:00",
+   "league": "Saudijska Arabija · Saudi First Division",
+   "stage": "Saudi First Division",
+   "home": "Al-Zulfi",
+   "away": "Al Akhdoud",
+   "score": 6,
+   "cand": {
+    "sel": "2/1",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 0
+    }
+   },
+   "h2h": [],
+   "homeLast": [
+    "2026-12-14 Al-Saqer FC–Al-Zulfi 0:3 (PV 0:0)",
+    "2026-12-07 Al-Zulfi–Damac FC 2:0 (PV 2:0)",
+    "2026-11-30 Al Anwar–Al-Zulfi 0:1 (PV 0:0)",
+    "2026-11-24 Al Jabalain–Al-Zulfi 2:1 (PV 0:1)",
+    "2026-11-06 Al-Zulfi–Jeddah 1:1 (PV 0:0)",
+    "2026-11-02 Al-Zulfi–Al-Jandal 3:0 (PV 0:0)",
+    "2026-10-28 Al Najma–Al-Zulfi 2:0 (PV 1:0)",
+    "2026-10-19 Al-Zulfi–Al-Ula FC 1:1 (PV 0:0)",
+    "2026-10-13 Al Bukayriyah–Al-Zulfi 0:2 (PV 0:1)",
+    "2026-09-19 Al-Zulfi–Al-Raed 4:0 (PV 3:0)",
+    "2026-09-13 Al Taee–Al-Zulfi 0:0 (PV 0:0)",
+    "2026-09-08 Al-Zulfi–Hajer 0:0 (PV 0:0)",
+    "2026-09-01 Al-Orobah FC–Al-Zulfi 1:1 (PV 1:0)",
+    "2026-08-26 Al-Zulfi–Al-Wehda 0:0 (PV 0:0)",
+    "2026-08-21 Al Jeel–Al-Zulfi 0:2 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-16 Al Akhdoud–Al Jeel 1:2 (PV 0:0)",
+    "2026-12-11 Al Anwar–Al Akhdoud 2:1 (PV 0:1)",
+    "2026-12-06 Jeddah–Al Akhdoud 0:2 (PV 0:1)",
+    "2026-11-30 Al Akhdoud–Hajer 3:2 (PV 2:2)",
+    "2026-11-24 Al-Raed–Al Akhdoud 1:1 (PV 1:0)",
+    "2026-11-08 Al Akhdoud–Al Jabalain 0:1 (PV 0:0)",
+    "2026-11-03 Damac FC–Al Akhdoud 4:3 (PV 1:2)",
+    "2026-10-20 Al Akhdoud–Al-Adalah 1:3 (PV 1:2)",
+    "2026-10-14 Al-Jandal–Al Akhdoud 1:1 (PV 0:1)",
+    "2026-10-08 Al Akhdoud–Al-Ula FC 1:5 (PV 0:0)",
+    "2026-09-14 Al-Wehda–Al Akhdoud 4:2 (PV 1:1)",
+    "2026-09-07 Al Akhdoud–Al Najma 2:2 (PV 2:1)",
+    "2026-08-31 Al-Saqer FC–Al Akhdoud 0:0 (PV 0:0)",
+    "2026-08-26 Al Bukayriyah–Al Akhdoud 1:1 (PV 0:1)",
+    "2026-08-22 Al Taee–Al Akhdoud 0:2 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-12-22",
+    "kickoff": "13:15",
+    "league": "Saudijska Arabija · Saudi First Division",
+    "home": "Al-Zulfi",
+    "away": "Al Akhdoud",
+    "pairId": "al-akhdoud__al-zulfi",
+    "venue": "Al Zulfi Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Al Akhdoud: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/al-akhdoud-vs-al-zulfi/x8fhr770#1000018553"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 6
+    },
+    "reasoning": "Al Akhdoud, preokreti: Al Anwar–Al Akhdoud 2:1 (PV 0:1) 11.12.; Damac FC–Al Akhdoud 4:3 (PV 1:2) 03.11.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/al-akhdoud-vs-al-zulfi/x8fhr770#1000018553"
+    ],
+    "createdAt": "2026-12-22T10:51:15+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000018553
+    },
+    "fixtureId": 1000018553
+   }
+  }
+ ]
+}
