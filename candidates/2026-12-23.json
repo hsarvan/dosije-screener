@@ -1,9 +1,9 @@
 {
  "date": "2026-12-23",
- "generatedAt": "2026-12-23T10:58:46+00:00",
+ "generatedAt": "2026-12-23T11:40:15+00:00",
  "window": [
-  "2026-12-23T10:58+00:00",
-  "2026-12-24T10:58+00:00"
+  "2026-12-23T11:40+00:00",
+  "2026-12-24T11:40+00:00"
  ],
  "rules": {
   "n": 6336,
@@ -11,7 +11,7 @@
    "1/2": 0.0223,
    "2/1": 0.0305
   },
-  "at": "2026-12-23T10:58:55+00:00",
+  "at": "2026-12-23T11:40:15+00:00",
   "rules": [
    {
     "id": "R1",
@@ -100,8 +100,8 @@
   ]
  },
  "leagues": 93,
- "fixturesSeen": 20,
- "analysed": 20,
+ "fixturesSeen": 18,
+ "analysed": 18,
  "upsetStats": {
   "n": 254,
   "won": 51,
@@ -260,20 +260,6 @@
    ""
   ],
   [
-   "23.12. 12:30",
-   "IRN Azadegan League",
-   "Naft Gachsaran – Mes Rafsanjan",
-   0,
-   ""
-  ],
-  [
-   "23.12. 12:30",
-   "IRN Azadegan League",
-   "Naft MIS – Havadar SC",
-   4,
-   "2/1"
-  ],
-  [
    "23.12. 12:45",
    "IRN Azadegan League",
    "Qeshm Island – Ario Islamshahr",
@@ -288,13 +274,13 @@
    ""
   ]
  ],
- "withData": 20,
+ "withData": 18,
  "candidates": 4,
  "tips": 0,
- "calls": 216,
- "detailCalls": 81,
+ "calls": 18,
+ "detailCalls": 18,
  "errors": 0,
- "minutes": 1.8,
+ "minutes": 0.1,
  "notes": [],
  "matches": [
   {
@@ -450,7 +436,7 @@
     "sources": [
      "https://www.fotmob.com/matches/arema-vs-borneo-samarinda/3lkibn2l#6011969"
     ],
-    "createdAt": "2026-12-23T10:58:46+00:00",
+    "createdAt": "2026-12-23T11:40:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -609,7 +595,7 @@
     "sources": [
      "https://www.fotmob.com/matches/persib-bandung-vs-bhayangkara-presisi-lampung-fc/sag2i1y#6011971"
     ],
-    "createdAt": "2026-12-23T10:58:46+00:00",
+    "createdAt": "2026-12-23T11:40:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -754,7 +740,7 @@
     "sources": [
      "https://www.fotmob.com/matches/al-adalah-vs-al-jabalain/ie81wkk3#1000018556"
     ],
-    "createdAt": "2026-12-23T10:58:46+00:00",
+    "createdAt": "2026-12-23T11:40:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -900,7 +886,7 @@
     "sources": [
      "https://www.fotmob.com/matches/portimonense-vs-lusitania-lourosa/8zx1jf9#5888148"
     ],
-    "createdAt": "2026-12-23T10:58:46+00:00",
+    "createdAt": "2026-12-23T11:40:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
