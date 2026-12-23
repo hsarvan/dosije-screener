@@ -1,0 +1,913 @@
+{
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T10:58:46+00:00",
+ "window": [
+  "2026-12-23T10:58+00:00",
+  "2026-12-24T10:58+00:00"
+ ],
+ "rules": {
+  "n": 6336,
+  "base": {
+   "1/2": 0.0223,
+   "2/1": 0.0305
+  },
+  "at": "2026-12-23T10:58:55+00:00",
+  "rules": [
+   {
+    "id": "R1",
+    "name": "Preokreti ekipe + isti preokret u međusobnom",
+    "n": 164,
+    "hits": 7,
+    "sel": 7,
+    "any": 14,
+    "both": false,
+    "base": 0.0285,
+    "lift": 1.5,
+    "mult": 0.89
+   },
+   {
+    "id": "R2",
+    "name": "Ponovljeni preokret iz zadnjeg međusobnog",
+    "n": 31,
+    "hits": 1,
+    "sel": 1,
+    "any": 2,
+    "both": false,
+    "base": 0.0314,
+    "lift": 1.03,
+    "mult": 0.97
+   },
+   {
+    "id": "R3",
+    "name": "Zbir preokreta obje ekipe (zadnjih 10)",
+    "n": 169,
+    "hits": 6,
+    "sel": 6,
+    "any": 9,
+    "both": false,
+    "base": 0.0306,
+    "lift": 1.16,
+    "mult": 0.96
+   },
+   {
+    "id": "R4",
+    "name": "Ekipa sklona preokretima (zadnjih 15)",
+    "n": 1163,
+    "hits": 68,
+    "sel": 45,
+    "any": 68,
+    "both": true,
+    "base": 0.0597,
+    "lift": 0.98,
+    "mult": 0.66
+   },
+   {
+    "id": "R5",
+    "name": "Gust raspored: kup ili Evropa oko utakmice",
+    "n": 309,
+    "hits": 9,
+    "sel": 9,
+    "any": 15,
+    "both": false,
+    "base": 0.0308,
+    "lift": 0.95,
+    "mult": 0.84
+   },
+   {
+    "id": "R6",
+    "name": "Svjež preokret + preokret kod druge ekipe",
+    "n": 98,
+    "hits": 4,
+    "sel": 3,
+    "any": 4,
+    "both": true,
+    "base": 0.0628,
+    "lift": 0.65,
+    "mult": 0.76
+   },
+   {
+    "id": "R7",
+    "name": "Zadnji međusobni preokret + preokret ekipe u zadnjih 10",
+    "n": 97,
+    "hits": 5,
+    "sel": 5,
+    "any": 7,
+    "both": false,
+    "base": 0.0298,
+    "lift": 1.73,
+    "mult": 1.08
+   }
+  ]
+ },
+ "leagues": 93,
+ "fixturesSeen": 20,
+ "analysed": 20,
+ "upsetStats": {
+  "n": 254,
+  "won": 51,
+  "avgOdds": 3.99
+ },
+ "k2": [
+  {
+   "fixtureId": 6011969,
+   "utc": "2026-12-24T08:30+00:00",
+   "kickoff": "09:30",
+   "date": "2026-12-24",
+   "league": "Indonezija · Super League",
+   "home": "Borneo Samarinda",
+   "away": "Arema",
+   "pick": "1",
+   "estOdds": 1.83,
+   "both": false,
+   "why": [
+    "Borneo Samarinda dobio zadnja 2 međusobna kod kuće: 3:1 (26.02.2026); 3:1 (19.01.2025)"
+   ]
+  }
+ ],
+ "k2Stats": {
+  "n": 215,
+  "won": 116
+ },
+ "upsets": [
+  {
+   "fixtureId": 5794784,
+   "utc": "2026-12-23T19:45+00:00",
+   "kickoff": "20:45",
+   "date": "2026-12-23",
+   "league": "Škotska · League Two",
+   "home": "Elgin City",
+   "away": "Forfar Athletic",
+   "pick": "2",
+   "estOdds": 4.18,
+   "flag": true,
+   "why": [
+    "Elgin City slab kod kuće: 1,0 bod po meču u zadnjih 5"
+   ],
+   "dog": "Forfar Athletic"
+  }
+ ],
+ "screened": [
+  [
+   "23.12. 13:00",
+   "IDN Super League",
+   "Persib Bandung – Bhayangkara Presisi Lampung FC",
+   10,
+   "2/1"
+  ],
+  [
+   "24.12. 09:30",
+   "IDN Super League",
+   "Borneo Samarinda – Arema",
+   11,
+   "2/1 · 1/2"
+  ],
+  [
+   "23.12. 16:00",
+   "EGY Premier League",
+   "Al Masry SC – El Gouna FC",
+   0,
+   ""
+  ],
+  [
+   "23.12. 19:00",
+   "EGY Premier League",
+   "Smouha SC – Pyramids FC",
+   0,
+   ""
+  ],
+  [
+   "23.12. 19:00",
+   "EGY Premier League",
+   "Zamalek SC – Tala'ea El Gaish",
+   0,
+   ""
+  ],
+  [
+   "23.12. 20:30",
+   "SCO Championship",
+   "Arbroath – Inverness",
+   0,
+   ""
+  ],
+  [
+   "23.12. 20:45",
+   "SCO Championship",
+   "Ayr United – Greenock Morton",
+   0,
+   ""
+  ],
+  [
+   "23.12. 20:45",
+   "SCO League One",
+   "Alloa Athletic – East Fife",
+   0,
+   ""
+  ],
+  [
+   "23.12. 20:45",
+   "SCO League One",
+   "Ross County – Montrose",
+   0,
+   ""
+  ],
+  [
+   "23.12. 20:45",
+   "SCO League Two",
+   "Elgin City – Forfar Athletic",
+   0,
+   ""
+  ],
+  [
+   "23.12. 20:45",
+   "SCO League Two",
+   "Stranraer – Annan Athletic",
+   0,
+   ""
+  ],
+  [
+   "23.12. 19:00",
+   "POR Liga Portugal 2",
+   "Portimonense – Lusitânia Lourosa",
+   6,
+   "1/2"
+  ],
+  [
+   "23.12. 21:15",
+   "POR Liga Portugal 2",
+   "Tondela – Benfica B",
+   0,
+   ""
+  ],
+  [
+   "23.12. 13:20",
+   "KSA Saudi First Division",
+   "Al Najma – Al-Saqer FC",
+   0,
+   ""
+  ],
+  [
+   "23.12. 13:25",
+   "KSA Saudi First Division",
+   "Al Jabalain – Al-Adalah",
+   9,
+   "1/2"
+  ],
+  [
+   "23.12. 15:35",
+   "KSA Saudi First Division",
+   "Hajer – Damac FC",
+   0,
+   ""
+  ],
+  [
+   "23.12. 12:30",
+   "IRN Azadegan League",
+   "Naft Gachsaran – Mes Rafsanjan",
+   0,
+   ""
+  ],
+  [
+   "23.12. 12:30",
+   "IRN Azadegan League",
+   "Naft MIS – Havadar SC",
+   4,
+   "2/1"
+  ],
+  [
+   "23.12. 12:45",
+   "IRN Azadegan League",
+   "Qeshm Island – Ario Islamshahr",
+   0,
+   ""
+  ],
+  [
+   "23.12. 13:00",
+   "IRN Azadegan League",
+   "Shahin Bandar Ameri – Beasat Kermanshah",
+   0,
+   ""
+  ]
+ ],
+ "withData": 20,
+ "candidates": 4,
+ "tips": 0,
+ "calls": 216,
+ "detailCalls": 81,
+ "errors": 0,
+ "minutes": 1.8,
+ "notes": [],
+ "matches": [
+  {
+   "fixtureId": 6011969,
+   "docId": "2026-12-24_borneo-samarinda_arema",
+   "utc": "2026-12-24T08:30+00:00",
+   "league": "Indonezija · Super League",
+   "stage": "Super League",
+   "home": "Borneo Samarinda",
+   "away": "Arema",
+   "score": 11,
+   "cand": {
+    "sel": "2/1",
+    "score": 11,
+    "alt": "1/2"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 0,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-02-26 Borneo Samarinda–Arema 3:1 (PV 3:0)",
+    "2025-10-26 Arema–Borneo Samarinda 1:3 (PV 0:1)",
+    "2025-01-19 Borneo Samarinda–Arema 3:1 (PV 2:0)",
+    "2024-08-17 Arema–Borneo Samarinda 0:2 (PV 0:0)",
+    "2024-04-21 Borneo Samarinda–Arema 1:2 (PV 1:1)",
+    "2023-10-06 Arema–Borneo Samarinda 0:1 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-20 Bhayangkara Presisi Lampung FC–Borneo Samarinda 1:0 (PV 0:0)",
+    "2026-12-16 Borneo Samarinda–Ratchaburi FC 1:2 (PV 0:1)",
+    "2026-12-13 Borneo Samarinda–Persebaya Surabaya 1:0 (PV 0:0)",
+    "2026-12-09 Kuching City–Borneo Samarinda 4:0 (PV 2:0)",
+    "2026-12-05 Garudayaksa FC–Borneo Samarinda 0:2 (PV 0:2)",
+    "2026-11-29 Borneo Samarinda–Persik 3:2 (PV 0:1)",
+    "2026-11-26 Borneo Samarinda–Persita 2:3 (PV 1:1)",
+    "2026-11-22 Isenmulang Kalteng–Borneo Samarinda 0:0 (PV 0:0)",
+    "2026-11-18 Borneo Samarinda–Manila Digger 1:0 (PV 0:0)",
+    "2026-11-07 Borneo Samarinda–PSM Makassar 1:1 (PV 1:0)",
+    "2026-11-01 PSIM Yogyakarta–Borneo Samarinda 2:1 (PV 0:1)",
+    "2026-10-27 PSS Sleman–Borneo Samarinda 1:2 (PV 0:1)",
+    "2026-10-21 Tainan City–Borneo Samarinda 1:3 (PV 1:0)",
+    "2026-10-18 Borneo Samarinda–Yangon United 2:0 (PV 0:0)",
+    "2026-10-11 Java United F.C.–Borneo Samarinda 2:1 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-12-20 Arema–Persib Bandung 3:6 (PV 2:2)",
+    "2026-12-14 PSIM Yogyakarta–Arema 2:0 (PV 1:0)",
+    "2026-12-09 Arema–Java United F.C. 0:3 (PV 0:0)",
+    "2026-12-05 Persijap Jepara–Arema 2:4 (PV 2:1)",
+    "2026-11-29 Arema–Persebaya Surabaya 1:0 (PV 1:0)",
+    "2026-11-20 PSS Sleman–Arema 0:3 (PV 0:2)",
+    "2026-11-06 Madura United–Arema 3:0 (PV 2:0)",
+    "2026-10-31 Arema–Bali United FC 1:3 (PV 0:2)",
+    "2026-10-25 Arema–Dewa United FC 4:0 (PV 1:0)",
+    "2026-10-21 Persija Jakarta–Arema 5:1 (PV 2:0)",
+    "2026-10-17 Garudayaksa FC–Arema 3:1 (PV 2:1)",
+    "2026-10-10 Arema–Bhayangkara Presisi Lampung FC 2:2 (PV 0:2)",
+    "2026-09-18 Arema–Persik 1:1 (PV 1:1)",
+    "2026-09-13 PSM Makassar–Arema 3:3 (PV 1:2)",
+    "2026-09-04 Arema–Isenmulang Kalteng 4:0 (PV 3:0)"
+   ],
+   "doc": {
+    "date": "2026-12-24",
+    "kickoff": "09:30",
+    "league": "Indonezija · Super League",
+    "home": "Borneo Samarinda",
+    "away": "Arema",
+    "pairId": "arema__borneo-samarinda",
+    "venue": "Segiri Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Borneo Samarinda: 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/arema-vs-borneo-samarinda/3lkibn2l#6011969"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/arema-vs-borneo-samarinda/3lkibn2l#6011969"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 11,
+     "alt": "1/2"
+    },
+    "reasoning": "Borneo Samarinda, preokreti: protiv Persik 3:2 (PV 0:1) 29.11.; PSIM Yogyakarta–Borneo Samarinda 2:1 (PV 0:1) 01.11.; Tainan City–Borneo Samarinda 1:3 (PV 1:0) 21.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/arema-vs-borneo-samarinda/3lkibn2l#6011969"
+    ],
+    "createdAt": "2026-12-23T10:58:46+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6011969
+    },
+    "fixtureId": 6011969
+   }
+  },
+  {
+   "fixtureId": 6011971,
+   "docId": "2026-12-23_persib-bandung_bhayangkara-presisi-lampung",
+   "utc": "2026-12-23T12:00+00:00",
+   "league": "Indonezija · Super League",
+   "stage": "Super League",
+   "home": "Persib Bandung",
+   "away": "Bhayangkara Presisi Lampung FC",
+   "score": 10,
+   "cand": {
+    "sel": "2/1",
+    "score": 10
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-04-30 Bhayangkara Presisi Lampung FC–Persib Bandung 2:4 (PV 2:1)",
+    "2025-12-21 Persib Bandung–Bhayangkara Presisi Lampung FC 2:0 (PV 1:0)",
+    "2024-03-28 Persib Bandung–Bhayangkara Presisi Lampung FC 0:0 (PV 0:0)",
+    "2023-09-23 Bhayangkara Presisi Lampung FC–Persib Bandung 1:2 (PV 1:1)",
+    "2023-03-24 Persib Bandung–Bhayangkara Presisi Lampung FC 2:1 (PV 1:0)",
+    "2022-07-24 Bhayangkara Presisi Lampung FC–Persib Bandung 2:2 (PV 1:1)"
+   ],
+   "homeLast": [
+    "2026-12-20 Arema–Persib Bandung 3:6 (PV 2:2)",
+    "2026-12-17 Persib Bandung–Johor Darul Ta'zim 0:0 (PV 0:0)",
+    "2026-12-14 Persib Bandung–PSS Sleman 4:2 (PV 2:2)",
+    "2026-12-10 Lion City Sailors FC–Persib Bandung 3:0 (PV 1:0)",
+    "2026-12-06 Persebaya Surabaya–Persib Bandung 1:3 (PV 1:0)",
+    "2026-12-02 Viettel–Persib Bandung 0:1 (PV 0:1)",
+    "2026-11-29 Persita–Persib Bandung 2:1 (PV 1:1)",
+    "2026-11-25 Persib Bandung–FC Seoul 3:1 (PV 2:1)",
+    "2026-11-22 Persib Bandung–Bali United FC 2:1 (PV 0:0)",
+    "2026-11-19 Persib Bandung–Shan United 6:0 (PV 2:0)",
+    "2026-11-08 Java United F.C.–Persib Bandung 2:1 (PV 2:0)",
+    "2026-11-04 Melbourne Victory–Persib Bandung 1:2 (PV 0:0)",
+    "2026-11-01 Persib Bandung–Isenmulang Kalteng 4:0 (PV 3:0)",
+    "2026-10-28 Persib Bandung–Melbourne Victory 2:0 (PV 0:0)",
+    "2026-10-25 Garudayaksa FC–Persib Bandung 1:2 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-20 Bhayangkara Presisi Lampung FC–Borneo Samarinda 1:0 (PV 0:0)",
+    "2026-12-14 Persita–Bhayangkara Presisi Lampung FC 1:1 (PV 0:0)",
+    "2026-12-09 Bhayangkara Presisi Lampung FC–Garudayaksa FC 2:0 (PV 2:0)",
+    "2026-12-04 Bhayangkara Presisi Lampung FC–Persija Jakarta 0:0 (PV 0:0)",
+    "2026-11-28 Bali United FC–Bhayangkara Presisi Lampung FC 4:0 (PV 1:0)",
+    "2026-11-21 Bhayangkara Presisi Lampung FC–Persijap Jepara 1:0 (PV 1:0)",
+    "2026-11-08 PSS Sleman–Bhayangkara Presisi Lampung FC 1:1 (PV 0:0)",
+    "2026-10-30 Java United F.C.–Bhayangkara Presisi Lampung FC 2:0 (PV 1:0)",
+    "2026-10-26 Bhayangkara Presisi Lampung FC–PSM Makassar 0:0 (PV 0:0)",
+    "2026-10-20 Bhayangkara Presisi Lampung FC–PSIM Yogyakarta 1:0 (PV 0:0)",
+    "2026-10-16 Madura United–Bhayangkara Presisi Lampung FC 3:3 (PV 0:1)",
+    "2026-10-10 Arema–Bhayangkara Presisi Lampung FC 2:2 (PV 0:2)",
+    "2026-09-19 Bhayangkara Presisi Lampung FC–Isenmulang Kalteng 2:0 (PV 0:0)",
+    "2026-09-11 Dewa United FC–Bhayangkara Presisi Lampung FC 2:2 (PV 1:2)",
+    "2026-09-05 Bhayangkara Presisi Lampung FC–Persebaya Surabaya 1:1 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-23",
+    "kickoff": "13:00",
+    "league": "Indonezija · Super League",
+    "home": "Persib Bandung",
+    "away": "Bhayangkara Presisi Lampung FC",
+    "pairId": "bhayangkara-presisi-lampung__persib-bandung",
+    "venue": "Gelora Bandung Lautan Api Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Zadnji međusobni 1/2 (30.04.2026); u zadnjih 10: Persib Bandung 1×",
+      "src": [
+       "https://www.fotmob.com/matches/persib-bandung-vs-bhayangkara-presisi-lampung-fc/sag2i1y#6011971"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/persib-bandung-vs-bhayangkara-presisi-lampung-fc/sag2i1y#6011971"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 10
+    },
+    "reasoning": "Persib Bandung: okrenut minus s PV (5 u gostima) – Persebaya Surabaya–Persib Bandung 1:3 (PV 1:0) 06.12. Međusobni 30.04.2026 kod gosta: Bhayangkara Presisi Lampung FC–Persib Bandung 2:4 (PV 2:1). Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/persib-bandung-vs-bhayangkara-presisi-lampung-fc/sag2i1y#6011971"
+    ],
+    "createdAt": "2026-12-23T10:58:46+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6011971
+    },
+    "fixtureId": 6011971
+   }
+  },
+  {
+   "fixtureId": 1000018556,
+   "docId": "2026-12-23_al-jabalain_al-adalah",
+   "utc": "2026-12-23T12:25+00:00",
+   "league": "Saudijska Arabija · Saudi First Division",
+   "stage": "Saudi First Division",
+   "home": "Al Jabalain",
+   "away": "Al-Adalah",
+   "score": 9,
+   "cand": {
+    "sel": "1/2",
+    "score": 9
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 2
+    }
+   },
+   "h2h": [
+    "2026-04-27 Al Jabalain–Al-Adalah 1:2 (PV 1:0)",
+    "2025-12-30 Al-Adalah–Al Jabalain 2:1 (PV 1:0)"
+   ],
+   "homeLast": [
+    "2026-12-16 Al Anwar–Al Jabalain 3:2 (PV 2:1)",
+    "2026-12-08 Al Jabalain–Al-Jandal 2:1 (PV 0:0)",
+    "2026-12-01 Al Taee–Al Jabalain 1:2 (PV 0:1)",
+    "2026-11-24 Al Jabalain–Al-Zulfi 2:1 (PV 0:1)",
+    "2026-11-08 Al Akhdoud–Al Jabalain 0:1 (PV 0:0)",
+    "2026-11-02 Al Jabalain–Al Bukayriyah 3:0 (PV 2:0)",
+    "2026-10-28 Al Jabalain–Al-Raed 1:0 (PV 0:0)",
+    "2026-10-21 Jeddah–Al Jabalain 0:1 (PV 0:1)",
+    "2026-10-13 Al-Saqer FC–Al Jabalain 1:3 (PV 1:1)",
+    "2026-09-20 Al Jabalain–Al-Orobah FC 0:0 (PV 0:0)",
+    "2026-09-13 Hajer–Al Jabalain 0:1 (PV 0:0)",
+    "2026-09-07 Al Jabalain–Al-Wehda 0:0 (PV 0:0)",
+    "2026-09-01 Al Najma–Al Jabalain 1:1 (PV 0:0)",
+    "2026-08-27 Al Jabalain–Al Jeel 1:0 (PV 0:0)",
+    "2026-08-23 Al-Ula FC–Al Jabalain 3:1 (PV 2:0)"
+   ],
+   "awayLast": [
+    "2026-12-16 Al-Adalah–Hajer 3:1 (PV 1:0)",
+    "2026-12-08 Al Najma–Al-Adalah 3:2 (PV 2:2)",
+    "2026-12-01 Al-Adalah–Al-Raed 2:2 (PV 0:2)",
+    "2026-11-25 Al-Ula FC–Al-Adalah 3:0 (PV 1:0)",
+    "2026-11-18 Al-Adalah–Al-Orobah FC 3:3 (PV 2:2)",
+    "2026-11-01 Jeddah–Al-Adalah 2:2 (PV 0:0)",
+    "2026-10-27 Al-Adalah–Al Jeel 0:1 (PV 0:1)",
+    "2026-10-20 Al Akhdoud–Al-Adalah 1:3 (PV 1:2)",
+    "2026-10-12 Al-Adalah–Al Anwar 1:1 (PV 0:0)",
+    "2026-09-20 Damac FC–Al-Adalah 3:2 (PV 1:0)",
+    "2026-09-15 Al-Adalah–Al-Jandal 1:0 (PV 1:0)",
+    "2026-09-07 Al-Adalah–Al-Saqer FC 1:1 (PV 1:1)",
+    "2026-08-31 Al Bukayriyah–Al-Adalah 0:1 (PV 0:1)",
+    "2026-08-26 Al-Adalah–Al Taee 3:4 (PV 0:2)",
+    "2026-08-21 Al-Wehda–Al-Adalah 1:1 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-23",
+    "kickoff": "13:25",
+    "league": "Saudijska Arabija · Saudi First Division",
+    "home": "Al Jabalain",
+    "away": "Al-Adalah",
+    "pairId": "al-adalah__al-jabalain",
+    "venue": "Prince Abdul Aziz bin Musa'ed Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Zadnji međusobni 1/2 (27.04.2026); u zadnjih 10: Al Jabalain 1×",
+      "src": [
+       "https://www.fotmob.com/matches/al-adalah-vs-al-jabalain/ie81wkk3#1000018556"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 9
+    },
+    "reasoning": "Međusobni 27.04.2026 kod domaćina: Al Jabalain–Al-Adalah 1:2 (PV 1:0).",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/al-adalah-vs-al-jabalain/ie81wkk3#1000018556"
+    ],
+    "createdAt": "2026-12-23T10:58:46+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000018556
+    },
+    "fixtureId": 1000018556
+   }
+  },
+  {
+   "fixtureId": 5888148,
+   "docId": "2026-12-23_portimonense_lusitania-lourosa",
+   "utc": "2026-12-23T18:00+00:00",
+   "league": "Portugal · Liga Portugal 2",
+   "stage": "Liga Portugal 2",
+   "home": "Portimonense",
+   "away": "Lusitânia Lourosa",
+   "score": 6,
+   "cand": {
+    "sel": "1/2",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 2
+    }
+   },
+   "h2h": [
+    "2026-04-19 Portimonense–Lusitânia Lourosa 3:2 (PV 0:0)",
+    "2025-12-07 Lusitânia Lourosa–Portimonense 3:2 (PV 1:0)"
+   ],
+   "homeLast": [
+    "2026-12-13 AVS Futebol SAD–Portimonense 1:0 (PV 0:0)",
+    "2026-12-06 Portimonense–Felgueiras 1932 0:0 (PV 0:0)",
+    "2026-11-27 Feirense–Portimonense 1:2 (PV 1:1)",
+    "2026-11-22 Estrela da Amadora–Portimonense 1:0 (PV 0:0)",
+    "2026-11-15 Portimonense–Académica 0:0 (PV 0:0)",
+    "2026-11-08 FC Porto B–Portimonense 0:1 (PV 0:0)",
+    "2026-10-31 Portimonense–Torreense 0:0 (PV 0:0)",
+    "2026-10-24 Sporting CP B–Portimonense 3:0 (PV 1:0)",
+    "2026-10-17 Florgrade–Portimonense 1:2 (PV 1:1)",
+    "2026-10-10 Amarante FC–Portimonense 1:2 (PV 0:0)",
+    "2026-09-19 AD Castro Daire–Portimonense 0:1 (PV 0:1)",
+    "2026-09-12 Portimonense–Tondela 0:2 (PV 0:1)",
+    "2026-09-06 União de Leiria–Portimonense 1:0 (PV 1:0)",
+    "2026-08-29 Portimonense–Leixões 0:2 (PV 0:1)",
+    "2026-08-21 Benfica B–Portimonense 1:1 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-16 Marítimo–Lusitânia Lourosa 4:1 (PV 2:1)",
+    "2026-12-12 Lusitânia Lourosa–Tondela 4:0 (PV 2:0)",
+    "2026-12-06 Benfica B–Lusitânia Lourosa 2:2 (PV 1:0)",
+    "2026-11-28 Lusitânia Lourosa–Vizela 2:1 (PV 0:1)",
+    "2026-11-22 Vitória de Sernache–Lusitânia Lourosa 0:1 (PV 0:1)",
+    "2026-11-15 Penafiel–Lusitânia Lourosa 1:2 (PV 1:0)",
+    "2026-11-08 Feirense–Lusitânia Lourosa 1:0 (PV 1:0)",
+    "2026-11-01 Lusitânia Lourosa–Farense 1:1 (PV 1:1)",
+    "2026-10-25 Felgueiras 1932–Lusitânia Lourosa 2:2 (PV 1:2)",
+    "2026-10-18 Lusitânia Lourosa–AD Limianos 2:1 (PV 1:0)",
+    "2026-10-11 Lusitânia Lourosa–Chaves 1:1 (PV 0:1)",
+    "2026-09-20 Madalena–Lusitânia Lourosa 1:3 (PV 0:2)",
+    "2026-09-14 Sporting CP B–Lusitânia Lourosa 1:2 (PV 1:1)",
+    "2026-09-07 Lusitânia Lourosa–AVS Futebol SAD 2:1 (PV 1:1)",
+    "2026-08-29 Académica–Lusitânia Lourosa 0:2 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-23",
+    "kickoff": "19:00",
+    "league": "Portugal · Liga Portugal 2",
+    "home": "Portimonense",
+    "away": "Lusitânia Lourosa",
+    "pairId": "lusitania-lourosa__portimonense",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Lusitânia Lourosa: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/portimonense-vs-lusitania-lourosa/8zx1jf9#5888148"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 6
+    },
+    "reasoning": "Lusitânia Lourosa, preokreti: protiv Vizela 2:1 (PV 0:1) 28.11.; Penafiel–Lusitânia Lourosa 1:2 (PV 1:0) 15.11.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/portimonense-vs-lusitania-lourosa/8zx1jf9#5888148"
+    ],
+    "createdAt": "2026-12-23T10:58:46+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5888148
+    },
+    "fixtureId": 5888148
+   }
+  }
+ ]
+}

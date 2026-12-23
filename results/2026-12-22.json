@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-22",
+ "updatedAt": "2026-12-23T10:58:46+00:00",
+ "matches": [
+  {
+   "fixtureId": 1000018553,
+   "docId": "2026-12-22_al-zulfi_al-akhdoud",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "3-2",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5996794,
+   "docId": "2026-12-22_ghazl-al-mahalla_al-mokawloon-al-arab",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 6011967,
+   "docId": "2026-12-22_persebaya-surabaya_persik",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5888147,
+   "docId": "2026-12-22_porto-b_sporting-cp-b",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-2",
+   "htft": "X/2"
+  }
+ ]
+}
