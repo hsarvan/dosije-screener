@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-23",
+ "updatedAt": "2026-12-24T10:58:02+00:00",
+ "matches": [
+  {
+   "fixtureId": 1000018556,
+   "docId": "2026-12-23_al-jabalain_al-adalah",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 6011971,
+   "docId": "2026-12-23_persib-bandung_bhayangkara-presisi-lampung",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5888148,
+   "docId": "2026-12-23_portimonense_lusitania-lourosa",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  }
+ ]
+}

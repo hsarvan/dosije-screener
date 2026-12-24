@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T10:58:02+00:00",
+ "window": [
+  "2026-12-24T10:58+00:00",
+  "2026-12-25T10:58+00:00"
+ ],
+ "rules": {
+  "n": 6360,
+  "base": {
+   "1/2": 0.0222,
+   "2/1": 0.0303
+  },
+  "at": "2026-12-24T10:58:12+00:00",
+  "rules": [
+   {
+    "id": "R1",
+    "name": "Preokreti ekipe + isti preokret u međusobnom",
+    "n": 164,
+    "hits": 7,
+    "sel": 7,
+    "any": 14,
+    "both": false,
+    "base": 0.0285,
+    "lift": 1.5,
+    "mult": 0.89
+   },
+   {
+    "id": "R2",
+    "name": "Ponovljeni preokret iz zadnjeg međusobnog",
+    "n": 31,
+    "hits": 1,
+    "sel": 1,
+    "any": 2,
+    "both": false,
+    "base": 0.0313,
+    "lift": 1.03,
+    "mult": 0.98
+   },
+   {
+    "id": "R3",
+    "name": "Zbir preokreta obje ekipe (zadnjih 10)",
+    "n": 169,
+    "hits": 6,
+    "sel": 6,
+    "any": 9,
+    "both": false,
+    "base": 0.0305,
+    "lift": 1.16,
+    "mult": 0.96
+   },
+   {
+    "id": "R4",
+    "name": "Ekipa sklona preokretima (zadnjih 15)",
+    "n": 1167,
+    "hits": 68,
+    "sel": 45,
+    "any": 68,
+    "both": true,
+    "base": 0.0595,
+    "lift": 0.98,
+    "mult": 0.66
+   },
+   {
+    "id": "R5",
+    "name": "Gust raspored: kup ili Evropa oko utakmice",
+    "n": 312,
+    "hits": 9,
+    "sel": 9,
+    "any": 15,
+    "both": false,
+    "base": 0.0305,
+    "lift": 0.95,
+    "mult": 0.84
+   },
+   {
+    "id": "R6",
+    "name": "Svjež preokret + preokret kod druge ekipe",
+    "n": 98,
+    "hits": 4,
+    "sel": 3,
+    "any": 4,
+    "both": true,
+    "base": 0.0626,
+    "lift": 0.65,
+    "mult": 0.76
+   },
+   {
+    "id": "R7",
+    "name": "Zadnji međusobni preokret + preokret ekipe u zadnjih 10",
+    "n": 100,
+    "hits": 5,
+    "sel": 5,
+    "any": 7,
+    "both": false,
+    "base": 0.0295,
+    "lift": 1.7,
+    "mult": 1.07
+   }
+  ]
+ },
+ "leagues": 93,
+ "fixturesSeen": 4,
+ "analysed": 4,
+ "upsetStats": {
+  "n": 255,
+  "won": 52,
+  "avgOdds": 3.99
+ },
+ "k2": [],
+ "k2Stats": {
+  "n": 216,
+  "won": 116
+ },
+ "upsets": [],
+ "screened": [
+  [
+   "24.12. 16:00",
+   "EGY Premier League",
+   "Al Ittihad Alexandria – ZED FC",
+   0,
+   ""
+  ],
+  [
+   "24.12. 19:00",
+   "EGY Premier League",
+   "Ceramica Cleopatra – Al Ahly SC",
+   0,
+   ""
+  ],
+  [
+   "24.12. 19:00",
+   "EGY Premier League",
+   "Suez Petrojet – Modern Sport FC",
+   0,
+   ""
+  ],
+  [
+   "24.12. 13:45",
+   "IRN Azadegan League",
+   "Qeshm Island – Ario Islamshahr",
+   0,
+   ""
+  ]
+ ],
+ "withData": 4,
+ "candidates": 0,
+ "tips": 0,
+ "calls": 147,
+ "detailCalls": 45,
+ "errors": 0,
+ "minutes": 1.1,
+ "notes": [],
+ "matches": []
+}

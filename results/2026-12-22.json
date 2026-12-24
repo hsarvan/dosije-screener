@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "updatedAt": "2026-12-23T10:58:46+00:00",
+ "updatedAt": "2026-12-24T10:58:02+00:00",
  "matches": [
   {
    "fixtureId": 1000018553,
@@ -33,6 +33,22 @@
    "ht": "0-0",
    "ft": "1-2",
    "htft": "X/2"
+  },
+  {
+   "fixtureId": 6877401,
+   "docId": "2026-12-23_machida-zelvia_kashiwa-reysol",
+   "status": "FT",
+   "ht": "1-3",
+   "ft": "1-4",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 6878840,
+   "docId": "2026-12-23_yokohama_yokohama-f-marinos",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "2-1",
+   "htft": "X/1"
   }
  ]
 }
