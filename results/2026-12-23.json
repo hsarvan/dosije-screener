@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "updatedAt": "2026-12-24T10:58:02+00:00",
+ "updatedAt": "2026-12-24T11:43:52+00:00",
  "matches": [
   {
    "fixtureId": 1000018556,
@@ -24,6 +24,14 @@
    "status": "FT",
    "ht": "0-0",
    "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 6011969,
+   "docId": "2026-12-24_borneo-samarinda_arema",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "4-0",
    "htft": "X/1"
   }
  ]
