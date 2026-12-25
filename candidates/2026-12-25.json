@@ -1,9 +1,9 @@
 {
  "date": "2026-12-25",
- "generatedAt": "2026-12-25T11:09:23+00:00",
+ "generatedAt": "2026-12-25T11:39:50+00:00",
  "window": [
-  "2026-12-25T11:09+00:00",
-  "2026-12-26T11:09+00:00"
+  "2026-12-25T11:39+00:00",
+  "2026-12-26T11:39+00:00"
  ],
  "rules": {
   "n": 6364,
@@ -11,7 +11,7 @@
    "1/2": 0.0222,
    "2/1": 0.0303
   },
-  "at": "2026-12-25T11:09:26+00:00",
+  "at": "2026-12-25T11:39:50+00:00",
   "rules": [
    {
     "id": "R1",
@@ -100,8 +100,8 @@
   ]
  },
  "leagues": 93,
- "fixturesSeen": 5,
- "analysed": 5,
+ "fixturesSeen": 6,
+ "analysed": 6,
  "upsetStats": {
   "n": 255,
   "won": 52,
@@ -182,15 +182,22 @@
    "Phrae United – Chiangmai United",
    0,
    ""
+  ],
+  [
+   "26.12. 12:30",
+   "THA Thai League 2",
+   "Kanchanaburi Power – Nong Bua Pitchaya FC",
+   7,
+   "2/1"
   ]
  ],
- "withData": 5,
- "candidates": 1,
+ "withData": 6,
+ "candidates": 2,
  "tips": 1,
- "calls": 135,
- "detailCalls": 30,
+ "calls": 8,
+ "detailCalls": 6,
  "errors": 0,
- "minutes": 1.1,
+ "minutes": 0.1,
  "notes": [],
  "matches": [
   {
@@ -355,13 +362,156 @@
     "sources": [
      "https://www.fotmob.com/matches/newcastle-jets-vs-western-sydney-wanderers-fc/p22u2mm#1000017603"
     ],
-    "createdAt": "2026-12-25T11:09:23+00:00",
+    "createdAt": "2026-12-25T11:39:50+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 1000017603
     },
     "fixtureId": 1000017603
+   }
+  },
+  {
+   "fixtureId": 1000018254,
+   "docId": "2026-12-26_kanchanaburi-power_nong-bua-pitchaya",
+   "utc": "2026-12-26T11:30+00:00",
+   "league": "Tajland · Thai League 2",
+   "stage": "Thai League 2",
+   "home": "Kanchanaburi Power",
+   "away": "Nong Bua Pitchaya FC",
+   "score": 7,
+   "cand": {
+    "sel": "2/1",
+    "score": 7
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 0
+    }
+   },
+   "h2h": [],
+   "homeLast": [
+    "2026-12-20 Uttaradit FC–Kanchanaburi Power 2:1 (PV 1:0)",
+    "2026-12-13 Kanchanaburi Power–Muang Thong United 2:1 (PV 1:0)",
+    "2026-12-05 Kasetsart–Kanchanaburi Power 2:5 (PV 0:2)",
+    "2026-11-28 Kanchanaburi Power–Chiangmai United 3:0 (PV 1:0)",
+    "2026-11-25 Khonkaen United FC–Kanchanaburi Power 2:2 (PV 1:1)",
+    "2026-11-22 Songkhla United FC–Kanchanaburi Power 0:3 (PV 0:1)",
+    "2026-11-07 Kanchanaburi Power–Nakhon Ratchasima FC 1:0 (PV 1:0)",
+    "2026-11-01 Pattaya Dolphins United–Kanchanaburi Power 2:2 (PV 0:1)",
+    "2026-10-25 Kanchanaburi Power–Chainat FC 6:3 (PV 3:1)",
+    "2026-10-17 Muang Loei United–Kanchanaburi Power 1:1 (PV 0:0)",
+    "2026-10-13 Kanchanaburi Power–Police Tero FC 1:0 (PV 0:0)",
+    "2026-10-09 Phrae United–Kanchanaburi Power 2:1 (PV 1:1)",
+    "2026-09-19 Kanchanaburi Power–Mahasarakham Sam Bai Tao 1:1 (PV 1:0)",
+    "2026-09-16 Nakhon Pathom–Kanchanaburi Power 1:1 (PV 0:0)",
+    "2026-09-13 Kanchanaburi Power–Chanthaburi FC 0:0 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-12-19 Nong Bua Pitchaya FC–Songkhla United FC 1:0 (PV 0:0)",
+    "2026-12-12 Khonkaen United FC–Nong Bua Pitchaya FC 3:2 (PV 1:2)",
+    "2026-12-09 Nong Bua Pitchaya FC–Uthai Thani FC 1:0 (PV 1:0)",
+    "2026-12-06 Nong Bua Pitchaya FC–Nakhon Ratchasima FC 3:2 (PV 3:1)",
+    "2026-11-29 Pattaya Dolphins United–Nong Bua Pitchaya FC 3:1 (PV 1:0)",
+    "2026-11-26 Nong Bua Pitchaya FC–Muang Loei United 2:1 (PV 0:1)",
+    "2026-11-22 Phrae United–Nong Bua Pitchaya FC 2:1 (PV 1:0)",
+    "2026-11-08 Nong Bua Pitchaya FC–Chainat FC 2:2 (PV 1:1)",
+    "2026-11-01 Police Tero FC–Nong Bua Pitchaya FC 0:6 (PV 0:2)",
+    "2026-10-24 Nong Bua Pitchaya FC–Mahasarakham Sam Bai Tao 3:0 (PV 2:0)",
+    "2026-10-21 Bangkok FC–Nong Bua Pitchaya FC 0:2 (PV 0:0)",
+    "2026-10-17 Nakhon Pathom–Nong Bua Pitchaya FC 4:3 (PV 3:2)",
+    "2026-10-14 Nong Bua Pitchaya FC–Chiangmai United 3:1 (PV 0:0)",
+    "2026-10-11 Chanthaburi FC–Nong Bua Pitchaya FC 0:0 (PV 0:0)",
+    "2026-09-19 Nong Bua Pitchaya FC–PT Satun FC 4:3 (PV 2:0)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "12:30",
+    "league": "Tajland · Thai League 2",
+    "home": "Kanchanaburi Power",
+    "away": "Nong Bua Pitchaya FC",
+    "pairId": "kanchanaburi-power__nong-bua-pitchaya",
+    "venue": "Kanchanaburi Province Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Nong Bua Pitchaya FC: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/nong-bua-pitchaya-fc-vs-kanchanaburi-power/t8naj68s#1000018254"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 7
+    },
+    "reasoning": "Nong Bua Pitchaya FC, preokreti: Khonkaen United FC–Nong Bua Pitchaya FC 3:2 (PV 1:2) 12.12.; protiv Muang Loei United 2:1 (PV 0:1) 26.11. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/nong-bua-pitchaya-fc-vs-kanchanaburi-power/t8naj68s#1000018254"
+    ],
+    "createdAt": "2026-12-25T11:39:50+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000018254
+    },
+    "fixtureId": 1000018254
    }
   }
  ]
