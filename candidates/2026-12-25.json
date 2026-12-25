@@ -1,0 +1,368 @@
+{
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T11:09:23+00:00",
+ "window": [
+  "2026-12-25T11:09+00:00",
+  "2026-12-26T11:09+00:00"
+ ],
+ "rules": {
+  "n": 6364,
+  "base": {
+   "1/2": 0.0222,
+   "2/1": 0.0303
+  },
+  "at": "2026-12-25T11:09:26+00:00",
+  "rules": [
+   {
+    "id": "R1",
+    "name": "Preokreti ekipe + isti preokret u međusobnom",
+    "n": 164,
+    "hits": 7,
+    "sel": 7,
+    "any": 14,
+    "both": false,
+    "base": 0.0285,
+    "lift": 1.5,
+    "mult": 0.89
+   },
+   {
+    "id": "R2",
+    "name": "Ponovljeni preokret iz zadnjeg međusobnog",
+    "n": 31,
+    "hits": 1,
+    "sel": 1,
+    "any": 2,
+    "both": false,
+    "base": 0.0313,
+    "lift": 1.03,
+    "mult": 0.98
+   },
+   {
+    "id": "R3",
+    "name": "Zbir preokreta obje ekipe (zadnjih 10)",
+    "n": 169,
+    "hits": 6,
+    "sel": 6,
+    "any": 9,
+    "both": false,
+    "base": 0.0305,
+    "lift": 1.16,
+    "mult": 0.96
+   },
+   {
+    "id": "R4",
+    "name": "Ekipa sklona preokretima (zadnjih 15)",
+    "n": 1168,
+    "hits": 68,
+    "sel": 45,
+    "any": 68,
+    "both": true,
+    "base": 0.0595,
+    "lift": 0.98,
+    "mult": 0.66
+   },
+   {
+    "id": "R5",
+    "name": "Gust raspored: kup ili Evropa oko utakmice",
+    "n": 312,
+    "hits": 9,
+    "sel": 9,
+    "any": 15,
+    "both": false,
+    "base": 0.0305,
+    "lift": 0.95,
+    "mult": 0.84
+   },
+   {
+    "id": "R6",
+    "name": "Svjež preokret + preokret kod druge ekipe",
+    "n": 98,
+    "hits": 4,
+    "sel": 3,
+    "any": 4,
+    "both": true,
+    "base": 0.0626,
+    "lift": 0.65,
+    "mult": 0.76
+   },
+   {
+    "id": "R7",
+    "name": "Zadnji međusobni preokret + preokret ekipe u zadnjih 10",
+    "n": 100,
+    "hits": 5,
+    "sel": 5,
+    "any": 7,
+    "both": false,
+    "base": 0.0295,
+    "lift": 1.7,
+    "mult": 1.07
+   }
+  ]
+ },
+ "leagues": 93,
+ "fixturesSeen": 5,
+ "analysed": 5,
+ "upsetStats": {
+  "n": 255,
+  "won": 52,
+  "avgOdds": 3.99
+ },
+ "k2": [
+  {
+   "fixtureId": 1000018252,
+   "utc": "2026-12-25T12:00+00:00",
+   "kickoff": "13:00",
+   "date": "2026-12-25",
+   "league": "Tajland · Thai League 2",
+   "home": "Chainat FC",
+   "away": "Police Tero FC",
+   "pick": "1",
+   "estOdds": 1.88,
+   "both": true,
+   "why": [
+    "Chainat FC dobio zadnja 2 međusobna kod kuće: 2:1 (05.04.2026); 2:1 (11.08.2024)",
+    "Police Tero FC dobio zadnji kod sebe: 1:0 (06.12.2025), pravo 3 za 3"
+   ]
+  }
+ ],
+ "k2Stats": {
+  "n": 217,
+  "won": 117
+ },
+ "upsets": [
+  {
+   "fixtureId": 1000018252,
+   "utc": "2026-12-25T12:00+00:00",
+   "kickoff": "13:00",
+   "date": "2026-12-25",
+   "league": "Tajland · Thai League 2",
+   "home": "Chainat FC",
+   "away": "Police Tero FC",
+   "pick": "2",
+   "estOdds": 3.88,
+   "flag": true,
+   "why": [
+    "Chainat FC slab kod kuće: 1,0 bod po meču u zadnjih 5"
+   ],
+   "dog": "Police Tero FC"
+  }
+ ],
+ "screened": [
+  [
+   "26.12. 09:40",
+   "AUS A-League",
+   "Western Sydney – Newcastle Jets",
+   21,
+   "2/1 · 1/2"
+  ],
+  [
+   "26.12. 09:30",
+   "IDN Super League",
+   "Bali United FC – Persebaya Surabaya",
+   0,
+   ""
+  ],
+  [
+   "26.12. 09:30",
+   "IDN Super League",
+   "Java United F.C. – Dewa United FC",
+   0,
+   ""
+  ],
+  [
+   "25.12. 13:00",
+   "THA Thai League 2",
+   "Chainat FC – Police Tero FC",
+   0,
+   ""
+  ],
+  [
+   "26.12. 12:00",
+   "THA Thai League 2",
+   "Phrae United – Chiangmai United",
+   0,
+   ""
+  ]
+ ],
+ "withData": 5,
+ "candidates": 1,
+ "tips": 1,
+ "calls": 135,
+ "detailCalls": 30,
+ "errors": 0,
+ "minutes": 1.1,
+ "notes": [],
+ "matches": [
+  {
+   "fixtureId": 1000017603,
+   "docId": "2026-12-26_western-sydney_newcastle-jets",
+   "utc": "2026-12-26T08:40+00:00",
+   "league": "Australija · A-League",
+   "stage": "A-League",
+   "home": "Western Sydney",
+   "away": "Newcastle Jets",
+   "score": 21,
+   "cand": {
+    "sel": "2/1",
+    "score": 21,
+    "alt": "1/2"
+   },
+   "htftTip": {
+    "sel": "2/1",
+    "score": 21,
+    "alt": "1/2"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 2
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-03-07 Newcastle Jets–Western Sydney 2:1 (PV 0:1)",
+    "2026-01-17 Western Sydney–Newcastle Jets 1:2 (PV 0:2)",
+    "2025-04-26 Newcastle Jets–Western Sydney Wanderers FC 0:1 (PV 0:0)",
+    "2024-11-08 Western Sydney Wanderers FC–Newcastle Jets 4:1 (PV 2:0)",
+    "2024-02-11 Western Sydney Wanderers FC–Newcastle Jets 3:3 (PV 2:1)",
+    "2023-11-05 Newcastle Jets–Western Sydney Wanderers FC 2:2 (PV 2:0)"
+   ],
+   "homeLast": [
+    "2026-12-19 Brisbane Roar FC–Western Sydney 0:3 (PV 0:0)",
+    "2026-12-13 Western Sydney–Wellington Phoenix 1:6 (PV 1:2)",
+    "2026-12-05 Western Sydney–Perth Glory 1:0 (PV 0:0)",
+    "2026-11-20 Western Sydney–Adelaide United 4:2 (PV 0:1)",
+    "2026-11-07 Melbourne City FC–Western Sydney 2:1 (PV 1:1)",
+    "2026-10-31 Macarthur FC–Western Sydney 0:0 (PV 0:0)",
+    "2026-10-24 Western Sydney–Auckland FC 5:2 (PV 1:1)",
+    "2026-10-16 Sydney FC–Western Sydney 0:0 (PV 0:0)",
+    "2026-04-25 Western Sydney–Melbourne Victory 0:2 (PV 0:0)",
+    "2026-04-18 Wellington Phoenix–Western Sydney 2:1 (PV 1:1)",
+    "2026-04-11 Western Sydney–Sydney FC 0:2 (PV 0:1)",
+    "2026-04-04 Melbourne City FC–Western Sydney 3:0 (PV 2:0)",
+    "2026-03-20 Western Sydney–Adelaide United 2:4 (PV 1:2)",
+    "2026-03-13 Brisbane Roar FC–Western Sydney 2:2 (PV 1:2)",
+    "2026-03-07 Newcastle Jets–Western Sydney 2:1 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-20 Adelaide United–Newcastle Jets 1:1 (PV 0:0)",
+    "2026-12-12 Melbourne Victory–Newcastle Jets 2:1 (PV 1:0)",
+    "2026-12-01 Vissel Kobe–Newcastle Jets 1:0 (PV 1:0)",
+    "2026-11-24 Newcastle Jets–Kashiwa Reysol 1:2 (PV 1:1)",
+    "2026-11-07 Perth Glory–Newcastle Jets 2:1 (PV 1:0)",
+    "2026-11-03 Newcastle Jets–Shanghai Port 2:4 (PV 0:2)",
+    "2026-10-31 Newcastle Jets–Wellington Phoenix 0:3 (PV 0:1)",
+    "2026-10-27 Kyoto Sanga FC–Newcastle Jets 5:2 (PV 1:2)",
+    "2026-10-24 Newcastle Jets–Macarthur FC 1:1 (PV 1:0)",
+    "2026-10-17 Central Coast–Newcastle Jets 2:2 (PV 1:0)",
+    "2026-10-13 Newcastle Jets–Gamba Osaka 1:3 (PV 1:1)",
+    "2026-09-15 Kashima Antlers–Newcastle Jets 7:1 (PV 5:0)",
+    "2026-07-21 Preston Lions–Newcastle Jets 3:2 (PV 0:2)",
+    "2026-05-16 Newcastle Jets–Sydney FC 1:1 (PV 0:0)",
+    "2026-05-09 Sydney FC–Newcastle Jets 1:1 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "09:40",
+    "league": "Australija · A-League",
+    "home": "Western Sydney",
+    "away": "Newcastle Jets",
+    "pairId": "newcastle-jets__western-sydney",
+    "venue": "CommBank Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Newcastle Jets 2× ispušteno vodstvo s PV (zadnjih 15); međusobni 07.03.2026 2/1",
+      "src": [
+       "https://www.fotmob.com/matches/newcastle-jets-vs-western-sydney-wanderers-fc/p22u2mm#1000017603"
+      ],
+      "by": "korisnik",
+      "rule": "R1"
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Zadnji međusobni 2/1 (07.03.2026); u zadnjih 10: Western Sydney 1×, Newcastle Jets 1×",
+      "src": [
+       "https://www.fotmob.com/matches/newcastle-jets-vs-western-sydney-wanderers-fc/p22u2mm#1000017603"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/1",
+     "score": 21,
+     "alt": "1/2"
+    },
+    "cand": {
+     "sel": "2/1",
+     "score": 21,
+     "alt": "1/2"
+    },
+    "reasoning": "Newcastle Jets: ispušteno vodstvo s PV (zadnjih 15) – Kyoto Sanga FC–Newcastle Jets 5:2 (PV 1:2) 27.10.; Preston Lions–Newcastle Jets 3:2 (PV 0:2) 21.07. Western Sydney: okrenut minus s PV (5 kod kuće) – protiv Adelaide United 4:2 (PV 0:1) 20.11. Međusobni 07.03.2026 kod gosta: Newcastle Jets–Western Sydney 2:1 (PV 0:1).",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/newcastle-jets-vs-western-sydney-wanderers-fc/p22u2mm#1000017603"
+    ],
+    "createdAt": "2026-12-25T11:09:23+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000017603
+    },
+    "fixtureId": 1000017603
+   }
+  }
+ ]
+}
