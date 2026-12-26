@@ -1,17 +1,17 @@
 {
  "date": "2026-12-26",
- "generatedAt": "2026-12-26T10:39:29+00:00",
+ "generatedAt": "2026-12-26T11:07:15+00:00",
  "window": [
-  "2026-12-26T10:39+00:00",
-  "2026-12-27T10:39+00:00"
+  "2026-12-26T11:07+00:00",
+  "2026-12-27T11:07+00:00"
  ],
  "rules": {
-  "n": 6365,
+  "n": 6367,
   "base": {
-   "1/2": 0.0222,
+   "1/2": 0.0221,
    "2/1": 0.0303
   },
-  "at": "2026-12-26T10:39:31+00:00",
+  "at": "2026-12-26T11:07:16+00:00",
   "rules": [
    {
     "id": "R1",
@@ -21,7 +21,7 @@
     "sel": 7,
     "any": 14,
     "both": false,
-    "base": 0.0285,
+    "base": 0.0284,
     "lift": 1.5,
     "mult": 0.89
    },
@@ -100,8 +100,8 @@
   ]
  },
  "leagues": 93,
- "fixturesSeen": 95,
- "analysed": 95,
+ "fixturesSeen": 97,
+ "analysed": 97,
  "upsetStats": {
   "n": 256,
   "won": 52,
@@ -276,6 +276,21 @@
    "both": false,
    "why": [
     "Bhayangkara Presisi Lampung FC dobio zadnja 2 međusobna kod kuće: 1:0 (19.09.2025); 7:0 (16.04.2024)"
+   ]
+  },
+  {
+   "fixtureId": 5888154,
+   "utc": "2026-12-27T11:00+00:00",
+   "kickoff": "12:00",
+   "date": "2026-12-27",
+   "league": "Portugal · Liga Portugal 2",
+   "home": "Chaves",
+   "away": "Torreense",
+   "pick": "1",
+   "estOdds": 1.88,
+   "both": false,
+   "why": [
+    "Chaves dobio zadnja 2 međusobna kod kuće: 2:0 (11.04.2026); 2:1 (28.09.2024)"
    ]
   }
  ],
@@ -934,11 +949,11 @@
    "2/1"
   ],
   [
-   "26.12. 12:00",
-   "THA Thai League 2",
-   "Phrae United – Chiangmai United",
-   0,
-   ""
+   "27.12. 12:00",
+   "POR Liga Portugal 2",
+   "Chaves – Torreense",
+   41,
+   "2/1 · 1/2"
   ],
   [
    "26.12. 12:30",
@@ -958,6 +973,20 @@
    "26.12. 13:30",
    "THA Thai League 2",
    "Muang Loei United – Mahasarakham Sam Bai Tao",
+   0,
+   ""
+  ],
+  [
+   "27.12. 12:00",
+   "THA Thai League 2",
+   "Khonkaen United FC – Uttaradit FC",
+   17,
+   "2/1 · 1/2"
+  ],
+  [
+   "27.12. 12:00",
+   "THA Thai League 2",
+   "Nakhon Ratchasima FC – PT Satun FC",
    0,
    ""
   ],
@@ -1144,13 +1173,13 @@
    ""
   ]
  ],
- "withData": 95,
- "candidates": 23,
- "tips": 6,
- "calls": 702,
- "detailCalls": 419,
+ "withData": 97,
+ "candidates": 25,
+ "tips": 7,
+ "calls": 111,
+ "detailCalls": 105,
  "errors": 0,
- "minutes": 5.9,
+ "minutes": 0.7,
  "notes": [],
  "matches": [
   {
@@ -1354,7 +1383,7 @@
     "sources": [
      "https://www.fotmob.com/matches/harrogate-town-vs-fc-halifax-town/2pz74t#5906638"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1559,13 +1588,196 @@
     "sources": [
      "https://www.fotmob.com/matches/barnsley-vs-mansfield-town/2pjp9t#5837334"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 5837334
     },
     "fixtureId": 5837334
+   }
+  },
+  {
+   "fixtureId": 5888154,
+   "docId": "2026-12-27_chaves_torreense",
+   "utc": "2026-12-27T11:00+00:00",
+   "league": "Portugal · Liga Portugal 2",
+   "stage": "Liga Portugal 2",
+   "home": "Chaves",
+   "away": "Torreense",
+   "score": 41,
+   "cand": {
+    "sel": "2/1",
+    "score": 41,
+    "alt": "1/2"
+   },
+   "htftTip": {
+    "sel": "2/1",
+    "score": 41,
+    "alt": "1/2"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 2,
+      "last15": 3
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 5
+    }
+   },
+   "h2h": [
+    "2026-04-11 Chaves–Torreense 2:0 (PV 0:0)",
+    "2025-11-30 Torreense–Chaves 0:2 (PV 0:1)",
+    "2025-02-23 Torreense–Chaves 1:2 (PV 0:2)",
+    "2024-09-28 Chaves–Torreense 2:1 (PV 0:1)",
+    "2016-12-14 Torreense–Chaves 2:3 (PV 1:1)"
+   ],
+   "homeLast": [
+    "2026-12-19 Amarante FC–Chaves 0:2 (PV 0:1)",
+    "2026-12-15 Chaves–FC Porto B 0:1 (PV 0:0)",
+    "2026-12-07 União de Leiria–Chaves 2:4 (PV 0:1)",
+    "2026-11-28 Chaves–Tondela 1:1 (PV 1:1)",
+    "2026-11-21 Marítimo–Chaves 0:0 (PV 0:0)",
+    "2026-11-15 Leixões–Chaves 2:0 (PV 1:0)",
+    "2026-11-07 Chaves–Penafiel 2:3 (PV 1:1)",
+    "2026-10-31 Benfica B–Chaves 3:1 (PV 1:1)",
+    "2026-10-23 Chaves–Vizela 2:1 (PV 0:1)",
+    "2026-10-16 Chaves–CF Marialvas 2:1 (PV 1:0)",
+    "2026-10-11 Lusitânia Lourosa–Chaves 1:1 (PV 0:1)",
+    "2026-10-04 Farense–Chaves 4:0 (PV 2:0)",
+    "2026-09-20 Guarda FC–Chaves 2:3 (PV 0:3)",
+    "2026-09-13 Chaves–Feirense 1:0 (PV 0:0)",
+    "2026-08-30 Felgueiras 1932–Chaves 2:1 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-20 Torreense–Feirense 1:1 (PV 0:0)",
+    "2026-12-14 Felgueiras 1932–Torreense 1:1 (PV 1:1)",
+    "2026-12-10 Real Sociedad–Torreense 3:2 (PV 0:1)",
+    "2026-12-06 Torreense–Sporting CP B 3:2 (PV 1:1)",
+    "2026-11-30 Académica–Torreense 0:0 (PV 0:0)",
+    "2026-11-26 Torreense–Celtic 1:2 (PV 1:1)",
+    "2026-11-22 Torreense–Benfica 1:3 (PV 0:1)",
+    "2026-11-09 Torreense–União de Leiria 2:3 (PV 1:0)",
+    "2026-11-05 Torreense–Ararat Armenia 3:2 (PV 1:1)",
+    "2026-10-31 Portimonense–Torreense 0:0 (PV 0:0)",
+    "2026-10-26 Torreense–Amarante FC 1:0 (PV 1:0)",
+    "2026-10-22 Ferencváros–Torreense 4:1 (PV 1:1)",
+    "2026-10-15 Torreense–Sunderland 1:2 (PV 1:0)",
+    "2026-10-10 Tondela–Torreense 1:0 (PV 0:0)",
+    "2026-09-17 Lillestrøm–Torreense 1:2 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-27",
+    "kickoff": "12:00",
+    "league": "Portugal · Liga Portugal 2",
+    "home": "Chaves",
+    "away": "Torreense",
+    "pairId": "chaves__torreense",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Torreense 3× ispušteno vodstvo s PV (zadnjih 15); međusobni 28.09.2024 2/1",
+      "src": [
+       "https://www.fotmob.com/matches/chaves-vs-torreense/bdpwcfl#5888154"
+      ],
+      "by": "korisnik",
+      "rule": "R1"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Preokreti 2/1 u zadnjih 10: Chaves 1, Torreense 2",
+      "src": [
+       "https://www.fotmob.com/matches/chaves-vs-torreense/bdpwcfl#5888154"
+      ],
+      "by": "web",
+      "rule": "R3"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Torreense: 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/chaves-vs-torreense/bdpwcfl#5888154"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/1",
+     "score": 41,
+     "alt": "1/2"
+    },
+    "cand": {
+     "sel": "2/1",
+     "score": 41,
+     "alt": "1/2"
+    },
+    "reasoning": "Torreense, preokreti: Real Sociedad–Torreense 3:2 (PV 0:1) 10.12.; protiv União de Leiria 2:3 (PV 1:0) 09.11.; protiv Sunderland 1:2 (PV 1:0) 15.10. Međusobni 28.09.2024 kod domaćina: Chaves–Torreense 2:1 (PV 0:1).",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/chaves-vs-torreense/bdpwcfl#5888154"
+    ],
+    "createdAt": "2026-12-26T11:07:15+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5888154
+    },
+    "fixtureId": 5888154
    }
   },
   {
@@ -1729,7 +1941,7 @@
     "sources": [
      "https://www.fotmob.com/matches/hartlepool-united-vs-boston-united/2feiu7#5906639"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1901,7 +2113,7 @@
     "sources": [
      "https://www.fotmob.com/matches/melbourne-city-fc-vs-auckland-fc/lqfui4p2#1000017604"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2073,7 +2285,7 @@
     "sources": [
      "https://www.fotmob.com/matches/tamworth-vs-solihull-moors/6ssk00t#5906642"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2251,7 +2463,7 @@
     "sources": [
      "https://www.fotmob.com/matches/hornchurch-vs-southend-united/1c0juu#5906643"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2396,7 +2608,7 @@
     "sources": [
      "https://www.fotmob.com/matches/eastleigh-vs-worthing/19b9ux6m#5906636"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2544,7 +2756,7 @@
     "sources": [
      "https://www.fotmob.com/matches/gateshead-fc-vs-carlisle-united/27xesu#5906637"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2709,13 +2921,158 @@
     "sources": [
      "https://www.fotmob.com/matches/forest-green-rovers-vs-kidderminster-harriers/3cf9kc#5906640"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 5906640
     },
     "fixtureId": 5906640
+   }
+  },
+  {
+   "fixtureId": 1000018257,
+   "docId": "2026-12-27_khonkaen-united_uttaradit",
+   "utc": "2026-12-27T11:00+00:00",
+   "league": "Tajland · Thai League 2",
+   "stage": "Thai League 2",
+   "home": "Khonkaen United FC",
+   "away": "Uttaradit FC",
+   "score": 17,
+   "cand": {
+    "sel": "2/1",
+    "score": 17,
+    "alt": "1/2"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 0
+    }
+   },
+   "h2h": [],
+   "homeLast": [
+    "2026-12-19 Nakhon Pathom–Khonkaen United FC 3:2 (PV 2:1)",
+    "2026-12-15 Phetchaburi FC–Khonkaen United FC 1:3 (PV 1:0)",
+    "2026-12-12 Khonkaen United FC–Nong Bua Pitchaya FC 3:2 (PV 1:2)",
+    "2026-12-09 Khonkaen United FC–Sisaket United 0:1 (PV 0:0)",
+    "2026-12-06 Muang Thong United–Khonkaen United FC 3:0 (PV 1:0)",
+    "2026-11-28 Khonkaen United FC–Kasetsart 2:1 (PV 1:1)",
+    "2026-11-25 Khonkaen United FC–Kanchanaburi Power 2:2 (PV 1:1)",
+    "2026-11-22 Nakhon Ratchasima FC–Khonkaen United FC 0:0 (PV 0:0)",
+    "2026-11-07 Khonkaen United FC–Songkhla United FC 3:2 (PV 3:1)",
+    "2026-10-31 Phrae United–Khonkaen United FC 0:3 (PV 0:2)",
+    "2026-10-25 Khonkaen United FC–Muang Loei United 4:2 (PV 2:0)",
+    "2026-10-21 Khonkaen United FC–BG Pathum United 1:0 (PV 1:0)",
+    "2026-10-18 Pattaya Dolphins United–Khonkaen United FC 0:2 (PV 0:0)",
+    "2026-10-15 Khonkaen United FC–Chainat FC 2:1 (PV 1:0)",
+    "2026-10-11 PT Satun FC–Khonkaen United FC 1:0 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-20 Uttaradit FC–Kanchanaburi Power 2:1 (PV 1:0)",
+    "2026-12-13 Pattaya Dolphins United–Uttaradit FC 2:1 (PV 1:0)",
+    "2026-12-05 Uttaradit FC–Phrae United 1:1 (PV 0:1)",
+    "2026-11-29 Nakhon Ratchasima FC–Uttaradit FC 3:1 (PV 2:0)",
+    "2026-11-26 Uttaradit FC–Songkhla United FC 0:2 (PV 0:1)",
+    "2026-11-22 Muang Loei United–Uttaradit FC 2:1 (PV 2:1)",
+    "2026-11-07 Uttaradit FC–Police Tero FC 4:0 (PV 2:0)",
+    "2026-11-01 Chiangmai United–Uttaradit FC 1:1 (PV 1:1)",
+    "2026-10-24 Uttaradit FC–Nakhon Pathom 2:0 (PV 1:0)",
+    "2026-10-18 Chainat FC–Uttaradit FC 3:2 (PV 1:0)",
+    "2026-10-15 Uttaradit FC–PT Satun FC 1:1 (PV 0:1)",
+    "2026-10-11 Mahasarakham Sam Bai Tao–Uttaradit FC 2:3 (PV 0:3)",
+    "2026-09-20 Uttaradit FC–Chanthaburi FC 4:3 (PV 2:1)",
+    "2026-09-16 Uttaradit FC–Nong Bua Pitchaya FC 2:2 (PV 0:2)",
+    "2026-09-13 Kasetsart–Uttaradit FC 0:2 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-27",
+    "kickoff": "12:00",
+    "league": "Tajland · Thai League 2",
+    "home": "Khonkaen United FC",
+    "away": "Uttaradit FC",
+    "pairId": "khonkaen-united__uttaradit",
+    "venue": "Khon Kaen Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Khonkaen United FC: 2 preokreta u zadnjih 15, 2 u zadnja 3",
+      "src": [
+       "https://www.fotmob.com/matches/uttaradit-fc-vs-khonkaen-united-fc/9d9u0p6f#1000018257"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 17,
+     "alt": "1/2"
+    },
+    "reasoning": "Khonkaen United FC, preokreti: Phetchaburi FC–Khonkaen United FC 1:3 (PV 1:0) 15.12.; protiv Nong Bua Pitchaya FC 3:2 (PV 1:2) 12.12.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/uttaradit-fc-vs-khonkaen-united-fc/9d9u0p6f#1000018257"
+    ],
+    "createdAt": "2026-12-26T11:07:15+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000018257
+    },
+    "fixtureId": 1000018257
    }
   },
   {
@@ -2871,7 +3228,7 @@
     "sources": [
      "https://www.fotmob.com/matches/portsmouth-vs-watford/2rh3np#5837023"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3023,7 +3380,7 @@
     "sources": [
      "https://www.fotmob.com/matches/dumbarton-vs-clyde/2bbwbc#5794783"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3175,7 +3532,7 @@
     "sources": [
      "https://www.fotmob.com/matches/grimsby-town-vs-salford-city/jmntns8#5838108"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3320,7 +3677,7 @@
     "sources": [
      "https://www.fotmob.com/matches/farnborough-vs-farnham-town/2ywxxgha#5907751"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3465,7 +3822,7 @@
     "sources": [
      "https://www.fotmob.com/matches/worksop-town-vs-hednesford/38x14w#5907241"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3624,7 +3981,7 @@
     "sources": [
      "https://www.fotmob.com/matches/persija-jakarta-vs-pss-sleman/3lk9dot4#6011976"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3788,7 +4145,7 @@
     "sources": [
      "https://www.fotmob.com/matches/brackley-town-vs-oxford-city/njl9o67#5907230"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3931,7 +4288,7 @@
     "sources": [
      "https://www.fotmob.com/matches/nong-bua-pitchaya-fc-vs-kanchanaburi-power/t8naj68s#1000018254"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4081,7 +4438,7 @@
     "sources": [
      "https://www.fotmob.com/matches/edinburgh-city-vs-spartans-fc/yo6c1#5794786"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4228,7 +4585,7 @@
     "sources": [
      "https://www.fotmob.com/matches/horsham-vs-dorking-wanderers/303bmwqy#5907749"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4378,7 +4735,7 @@
     "sources": [
      "https://www.fotmob.com/matches/cove-rangers-vs-peterhead/1np3ba#5794609"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4527,7 +4884,7 @@
     "sources": [
      "https://www.fotmob.com/matches/queen-south-vs-east-kilbride/26p7n79g#5794610"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4687,7 +5044,7 @@
     "sources": [
      "https://www.fotmob.com/matches/persik-vs-bhayangkara-presisi-lampung-fc/saga0ug#6011979"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4837,7 +5194,7 @@
     "sources": [
      "https://www.fotmob.com/matches/adelaide-united-vs-central-coast-mariners/25v4ua#1000017605"
     ],
-    "createdAt": "2026-12-26T10:39:29+00:00",
+    "createdAt": "2026-12-26T11:07:15+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
