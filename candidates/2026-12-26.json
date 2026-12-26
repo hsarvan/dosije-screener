@@ -1,0 +1,4850 @@
+{
+ "date": "2026-12-26",
+ "generatedAt": "2026-12-26T10:39:29+00:00",
+ "window": [
+  "2026-12-26T10:39+00:00",
+  "2026-12-27T10:39+00:00"
+ ],
+ "rules": {
+  "n": 6365,
+  "base": {
+   "1/2": 0.0222,
+   "2/1": 0.0303
+  },
+  "at": "2026-12-26T10:39:31+00:00",
+  "rules": [
+   {
+    "id": "R1",
+    "name": "Preokreti ekipe + isti preokret u međusobnom",
+    "n": 164,
+    "hits": 7,
+    "sel": 7,
+    "any": 14,
+    "both": false,
+    "base": 0.0285,
+    "lift": 1.5,
+    "mult": 0.89
+   },
+   {
+    "id": "R2",
+    "name": "Ponovljeni preokret iz zadnjeg međusobnog",
+    "n": 31,
+    "hits": 1,
+    "sel": 1,
+    "any": 2,
+    "both": false,
+    "base": 0.0313,
+    "lift": 1.03,
+    "mult": 0.98
+   },
+   {
+    "id": "R3",
+    "name": "Zbir preokreta obje ekipe (zadnjih 10)",
+    "n": 169,
+    "hits": 6,
+    "sel": 6,
+    "any": 9,
+    "both": false,
+    "base": 0.0305,
+    "lift": 1.16,
+    "mult": 0.96
+   },
+   {
+    "id": "R4",
+    "name": "Ekipa sklona preokretima (zadnjih 15)",
+    "n": 1168,
+    "hits": 68,
+    "sel": 45,
+    "any": 68,
+    "both": true,
+    "base": 0.0595,
+    "lift": 0.98,
+    "mult": 0.66
+   },
+   {
+    "id": "R5",
+    "name": "Gust raspored: kup ili Evropa oko utakmice",
+    "n": 312,
+    "hits": 9,
+    "sel": 9,
+    "any": 15,
+    "both": false,
+    "base": 0.0305,
+    "lift": 0.95,
+    "mult": 0.84
+   },
+   {
+    "id": "R6",
+    "name": "Svjež preokret + preokret kod druge ekipe",
+    "n": 98,
+    "hits": 4,
+    "sel": 3,
+    "any": 4,
+    "both": true,
+    "base": 0.0626,
+    "lift": 0.65,
+    "mult": 0.76
+   },
+   {
+    "id": "R7",
+    "name": "Zadnji međusobni preokret + preokret ekipe u zadnjih 10",
+    "n": 100,
+    "hits": 5,
+    "sel": 5,
+    "any": 7,
+    "both": false,
+    "base": 0.0295,
+    "lift": 1.7,
+    "mult": 1.07
+   }
+  ]
+ },
+ "leagues": 93,
+ "fixturesSeen": 95,
+ "analysed": 95,
+ "upsetStats": {
+  "n": 256,
+  "won": 52,
+  "avgOdds": 3.99
+ },
+ "k2": [
+  {
+   "fixtureId": 5906642,
+   "utc": "2026-12-26T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-26",
+   "league": "Engleska · National League",
+   "home": "Solihull Moors",
+   "away": "Tamworth",
+   "pick": "1",
+   "estOdds": 1.65,
+   "both": true,
+   "why": [
+    "Solihull Moors dobio zadnja 2 međusobna kod kuće: 7:1 (26.12.2025); 2:0 (31.12.2024)",
+    "Tamworth dobio zadnji kod sebe: 1:0 (03.04.2026), pravo 3 za 3"
+   ]
+  },
+  {
+   "fixtureId": 5794609,
+   "utc": "2026-12-26T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-26",
+   "league": "Škotska · League One",
+   "home": "Cove Rangers",
+   "away": "Peterhead",
+   "pick": "1",
+   "estOdds": 1.88,
+   "both": true,
+   "why": [
+    "Cove Rangers dobio zadnja 2 međusobna kod kuće: 3:0 (22.08.2026); 2:1 (07.03.2026)",
+    "Peterhead dobio zadnji kod sebe: 2:0 (17.10.2026), pravo 3 za 3"
+   ]
+  },
+  {
+   "fixtureId": 5794785,
+   "utc": "2026-12-26T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-26",
+   "league": "Škotska · League Two",
+   "home": "Kelty Hearts",
+   "away": "Stirling Albion",
+   "pick": "1",
+   "estOdds": 1.83,
+   "both": true,
+   "why": [
+    "Kelty Hearts dobio zadnja 2 međusobna kod kuće: 3:2 (08.08.2026); 1:0 (13.04.2024)",
+    "Stirling Albion dobio zadnji kod sebe: 2:1 (10.10.2026), pravo 3 za 3"
+   ]
+  },
+  {
+   "fixtureId": 5907239,
+   "utc": "2026-12-26T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-26",
+   "league": "Engleska · National North & South",
+   "home": "Marine",
+   "away": "Southport",
+   "pick": "1",
+   "estOdds": 1.48,
+   "both": true,
+   "why": [
+    "Marine dobio zadnja 2 međusobna kod kuće: 4:2 (26.12.2025); 1:0 (11.03.2025)",
+    "Southport dobio zadnji kod sebe: 2:1 (03.04.2026), pravo 3 za 3"
+   ]
+  },
+  {
+   "fixtureId": 1000020351,
+   "utc": "2026-12-27T05:50+00:00",
+   "kickoff": "06:50",
+   "date": "2026-12-27",
+   "league": "Australija · A-League Women",
+   "home": "Adelaide United (W)",
+   "away": "Central Coast Mariners (W)",
+   "pick": "1",
+   "estOdds": 2.8,
+   "both": true,
+   "why": [
+    "Adelaide United (W) dobio zadnja 2 međusobna kod kuće: 1:0 (04.01.2026); 1:0 (08.03.2025)",
+    "Central Coast Mariners (W) dobio zadnji kod sebe: 2:0 (31.10.2026), pravo 3 za 3"
+   ]
+  },
+  {
+   "fixtureId": 5906635,
+   "utc": "2026-12-26T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-26",
+   "league": "Engleska · National League",
+   "home": "Boreham Wood",
+   "away": "Wealdstone",
+   "pick": "1",
+   "estOdds": 1.48,
+   "both": false,
+   "why": [
+    "Boreham Wood dobio zadnja 2 međusobna kod kuće: 5:1 (03.04.2026); 4:0 (06.04.2024)"
+   ]
+  },
+  {
+   "fixtureId": 5794390,
+   "utc": "2026-12-26T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-26",
+   "league": "Škotska · Championship",
+   "home": "Dunfermline Athletic",
+   "away": "Raith Rovers",
+   "pick": "1",
+   "estOdds": 1.48,
+   "both": false,
+   "why": [
+    "Dunfermline Athletic dobio zadnja 2 međusobna kod kuće: 1:0 (28.08.2026); 3:0 (14.03.2026)"
+   ]
+  },
+  {
+   "fixtureId": 5794610,
+   "utc": "2026-12-26T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-26",
+   "league": "Škotska · League One",
+   "home": "East Kilbride",
+   "away": "Queen of the South",
+   "pick": "1",
+   "estOdds": 1.48,
+   "both": false,
+   "why": [
+    "East Kilbride dobio zadnja 2 međusobna kod kuće: 5:1 (01.08.2026); 3:1 (12.08.2025)"
+   ]
+  },
+  {
+   "fixtureId": 5794611,
+   "utc": "2026-12-26T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-26",
+   "league": "Škotska · League One",
+   "home": "Hamilton Academical",
+   "away": "Airdrieonians",
+   "pick": "1",
+   "estOdds": 2.31,
+   "both": false,
+   "why": [
+    "Hamilton Academical dobio zadnja 2 međusobna kod kuće: 4:0 (15.08.2026); 3:2 (28.12.2024)"
+   ]
+  },
+  {
+   "fixtureId": 1000020352,
+   "utc": "2026-12-27T04:15+00:00",
+   "kickoff": "05:15",
+   "date": "2026-12-27",
+   "league": "Australija · A-League Women",
+   "home": "Melbourne City FC (W)",
+   "away": "Sydney FC (W)",
+   "pick": "1",
+   "estOdds": 1.48,
+   "both": false,
+   "why": [
+    "Melbourne City FC (W) dobio zadnja 2 međusobna kod kuće: 1:0 (04.01.2026); 2:1 (15.02.2025)"
+   ]
+  },
+  {
+   "fixtureId": 6011979,
+   "utc": "2026-12-27T08:30+00:00",
+   "kickoff": "09:30",
+   "date": "2026-12-27",
+   "league": "Indonezija · Super League",
+   "home": "Bhayangkara Presisi Lampung FC",
+   "away": "Persik",
+   "pick": "1",
+   "estOdds": 1.88,
+   "both": false,
+   "why": [
+    "Bhayangkara Presisi Lampung FC dobio zadnja 2 međusobna kod kuće: 1:0 (19.09.2025); 7:0 (16.04.2024)"
+   ]
+  }
+ ],
+ "k2Stats": {
+  "n": 218,
+  "won": 118
+ },
+ "upsets": [
+  {
+   "fixtureId": 5837023,
+   "utc": "2026-12-26T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-26",
+   "league": "Engleska · Championship",
+   "home": "Portsmouth",
+   "away": "Watford",
+   "pick": "2",
+   "estOdds": 4.65,
+   "flag": true,
+   "why": [
+    "Portsmouth slab kod kuće: 1,2 bod po meču u zadnjih 5"
+   ],
+   "dog": "Watford"
+  },
+  {
+   "fixtureId": 6915624,
+   "utc": "2026-12-27T04:10+00:00",
+   "kickoff": "05:10",
+   "date": "2026-12-27",
+   "league": "Japan · Emperor's Cup",
+   "home": "Kashiwa Reysol",
+   "away": "Gamba Osaka",
+   "pick": "2",
+   "estOdds": 4.42,
+   "flag": true,
+   "why": [
+    "Gamba Osaka u usponu (+1,0), Kashiwa Reysol u padu (−0,9 boda po meču)"
+   ],
+   "dog": "Gamba Osaka"
+  },
+  {
+   "fixtureId": 5838109,
+   "utc": "2026-12-26T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-26",
+   "league": "Engleska · League Two",
+   "home": "Shrewsbury",
+   "away": "Swindon",
+   "pick": "2",
+   "estOdds": 4.42,
+   "flag": true,
+   "why": [
+    "Shrewsbury slab kod kuće: 1,2 bod po meču u zadnjih 5"
+   ],
+   "dog": "Swindon"
+  },
+  {
+   "fixtureId": 5906644,
+   "utc": "2026-12-26T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-26",
+   "league": "Engleska · National League",
+   "home": "Yeovil",
+   "away": "Sutton United",
+   "pick": "2",
+   "estOdds": 4.42,
+   "flag": true,
+   "why": [
+    "Yeovil slab kod kuće: 1,0 bod po meču u zadnjih 5"
+   ],
+   "dog": "Sutton United"
+  },
+  {
+   "fixtureId": 5907237,
+   "utc": "2026-12-26T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-26",
+   "league": "Engleska · National North & South",
+   "home": "King's Lynn Town",
+   "away": "Spalding United",
+   "pick": "2",
+   "estOdds": 4.42,
+   "flag": true,
+   "why": [
+    "Spalding United u usponu (+0,5), King's Lynn Town u padu (−1,1 boda po meču)"
+   ],
+   "dog": "Spalding United"
+  },
+  {
+   "fixtureId": 5907755,
+   "utc": "2026-12-26T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-26",
+   "league": "Engleska · National North & South",
+   "home": "Salisbury",
+   "away": "Weston Super Mare",
+   "pick": "2",
+   "estOdds": 4.42,
+   "flag": true,
+   "why": [
+    "Salisbury slab kod kuće: 1,0 bod po meču u zadnjih 5"
+   ],
+   "dog": "Weston Super Mare"
+  },
+  {
+   "fixtureId": 5837334,
+   "utc": "2026-12-26T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-26",
+   "league": "Engleska · League One",
+   "home": "Mansfield",
+   "away": "Barnsley",
+   "pick": "2",
+   "estOdds": 4.18,
+   "flag": true,
+   "why": [
+    "Mansfield slab kod kuće: 0,4 bod po meču u zadnjih 5"
+   ],
+   "dog": "Barnsley"
+  },
+  {
+   "fixtureId": 5794785,
+   "utc": "2026-12-26T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-26",
+   "league": "Škotska · League Two",
+   "home": "Kelty Hearts",
+   "away": "Stirling Albion",
+   "pick": "2",
+   "estOdds": 4.18,
+   "flag": true,
+   "why": [
+    "Kelty Hearts slab kod kuće: 1,2 bod po meču u zadnjih 5"
+   ],
+   "dog": "Stirling Albion"
+  },
+  {
+   "fixtureId": 5907240,
+   "utc": "2026-12-26T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-26",
+   "league": "Engleska · National North & South",
+   "home": "Radcliffe",
+   "away": "Spennymoor Town FC",
+   "pick": "2",
+   "estOdds": 4.18,
+   "flag": true,
+   "why": [
+    "Radcliffe slab kod kuće: 0,8 bod po meču u zadnjih 5"
+   ],
+   "dog": "Spennymoor Town FC"
+  },
+  {
+   "fixtureId": 5837335,
+   "utc": "2026-12-26T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-26",
+   "league": "Engleska · League One",
+   "home": "Notts County",
+   "away": "Cambridge",
+   "pick": "2",
+   "estOdds": 3.88,
+   "flag": true,
+   "why": [
+    "Notts County slab kod kuće: 1,2 bod po meču u zadnjih 5"
+   ],
+   "dog": "Cambridge"
+  },
+  {
+   "fixtureId": 5838108,
+   "utc": "2026-12-26T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-26",
+   "league": "Engleska · League Two",
+   "home": "Salford",
+   "away": "Grimsby",
+   "pick": "2",
+   "estOdds": 3.88,
+   "flag": true,
+   "why": [
+    "Grimsby u usponu (+0,5), Salford u padu (−0,5 boda po meču)"
+   ],
+   "dog": "Grimsby"
+  },
+  {
+   "fixtureId": 5907759,
+   "utc": "2026-12-26T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2026-12-26",
+   "league": "Engleska · National North & South",
+   "home": "Walton and Hersham",
+   "away": "Hampton & Richmond",
+   "pick": "2",
+   "estOdds": 3.88,
+   "flag": true,
+   "why": [
+    "Walton and Hersham slab kod kuće: 0,4 bod po meču u zadnjih 5"
+   ],
+   "dog": "Hampton & Richmond"
+  }
+ ],
+ "screened": [
+  [
+   "27.12. 08:00",
+   "AUS A-League",
+   "Melbourne City FC – Auckland FC",
+   33,
+   "2/1 · 1/2"
+  ],
+  [
+   "27.12. 10:00",
+   "AUS A-League",
+   "Adelaide United – Central Coast",
+   6,
+   "2/1"
+  ],
+  [
+   "26.12. 13:00",
+   "IDN Super League",
+   "Garudayaksa FC – Isenmulang Kalteng",
+   0,
+   ""
+  ],
+  [
+   "26.12. 13:00",
+   "IDN Super League",
+   "Persijap Jepara – PSM Makassar",
+   0,
+   ""
+  ],
+  [
+   "26.12. 13:00",
+   "IDN Super League",
+   "PSS Sleman – Persija Jakarta",
+   9,
+   "1/2"
+  ],
+  [
+   "27.12. 09:30",
+   "IDN Super League",
+   "Bhayangkara Presisi Lampung FC – Persik",
+   6,
+   "2/1"
+  ],
+  [
+   "26.12. 13:30",
+   "ENG Championship",
+   "Bolton – Burnley",
+   0,
+   ""
+  ],
+  [
+   "26.12. 13:30",
+   "ENG Championship",
+   "Sheff Utd – Middlesbrough",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG Championship",
+   "Blackburn – Birmingham",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG Championship",
+   "Cardiff – Millwall",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG Championship",
+   "Charlton – Southampton",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG Championship",
+   "Lincoln – West Brom",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG Championship",
+   "Portsmouth – Watford",
+   16,
+   "2/1"
+  ],
+  [
+   "26.12. 16:00",
+   "ENG Championship",
+   "Preston – Derby",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG Championship",
+   "QPR – Bristol City",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG Championship",
+   "Stoke – Wrexham",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG Championship",
+   "West Ham – Norwich",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG Championship",
+   "Wolves – Swansea",
+   0,
+   ""
+  ],
+  [
+   "27.12. 05:10",
+   "JPN Emperor's Cup",
+   "Kashiwa Reysol – Gamba Osaka",
+   0,
+   ""
+  ],
+  [
+   "27.12. 07:05",
+   "JPN Emperor's Cup",
+   "Kashima Antlers – Yokohama FC",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League One",
+   "Bradford – Stockport County",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League One",
+   "Burton – Sheff Wed",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League One",
+   "Doncaster – Wigan",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League One",
+   "Huddersfield – Blackpool",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League One",
+   "Leicester – Wimbledon",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League One",
+   "Luton – Bromley",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League One",
+   "Mansfield – Barnsley",
+   53,
+   "2/1 · 1/2"
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League One",
+   "MK Dons – Leyton Orient",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League One",
+   "Notts County – Cambridge",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League One",
+   "Oxford Utd – Plymouth",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League One",
+   "Peterborough – Wycombe",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League One",
+   "Stevenage – Reading",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League Two",
+   "Barnet – Colchester",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League Two",
+   "Bristol Rovers – Walsall",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League Two",
+   "Cheltenham – Port Vale",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League Two",
+   "Chesterfield – Northampton",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League Two",
+   "Crawley – Gillingham",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League Two",
+   "Exeter – Newport",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League Two",
+   "Fleetwood – Crewe",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League Two",
+   "Oldham – York City",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League Two",
+   "Rotherham – Rochdale",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League Two",
+   "Salford – Grimsby",
+   11,
+   "2/1 · 1/2"
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League Two",
+   "Shrewsbury – Swindon",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG League Two",
+   "Tranmere – Accrington",
+   0,
+   ""
+  ],
+  [
+   "26.12. 13:30",
+   "ENG National League",
+   "Aldershot Town – Woking",
+   0,
+   ""
+  ],
+  [
+   "26.12. 13:30",
+   "ENG National League",
+   "Eastleigh – Worthing",
+   19,
+   "2/1 · 1/2"
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National League",
+   "Barrow – AFC Fylde",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National League",
+   "Boreham Wood – Wealdstone",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National League",
+   "Gateshead FC – Carlisle",
+   19,
+   "1/2 · 2/1"
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National League",
+   "Harrogate Town – FC Halifax Town",
+   62,
+   "1/2 · 2/1"
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National League",
+   "Hartlepool United – Boston United",
+   33,
+   "2/1 · 1/2"
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National League",
+   "Kidderminster Harriers – Forest Green",
+   17,
+   "2/1 · 1/2"
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National League",
+   "Scunthorpe – Altrincham",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National League",
+   "Solihull Moors – Tamworth",
+   32,
+   "1/2 · 2/1"
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National League",
+   "Southend – Hornchurch",
+   31,
+   "2/1 · 1/2"
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National League",
+   "Yeovil – Sutton United",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "SCO Championship",
+   "Dunfermline Athletic – Raith Rovers",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "SCO Championship",
+   "Livingston – Stenhousemuir",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "SCO Championship",
+   "Partick Thistle – Queen's Park",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "SCO League One",
+   "Cove Rangers – Peterhead",
+   6,
+   "2/1"
+  ],
+  [
+   "26.12. 16:00",
+   "SCO League One",
+   "East Kilbride – Queen of the South",
+   6,
+   "2/1"
+  ],
+  [
+   "26.12. 16:00",
+   "SCO League One",
+   "Hamilton Academical – Airdrieonians",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "SCO League Two",
+   "Dumbarton – Clyde",
+   13,
+   "1/2 · 2/1"
+  ],
+  [
+   "26.12. 16:00",
+   "SCO League Two",
+   "Kelty Hearts – Stirling Albion",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "SCO League Two",
+   "Spartans FC – Edinburgh City",
+   7,
+   "2/1"
+  ],
+  [
+   "26.12. 12:00",
+   "THA Thai League 2",
+   "Phrae United – Chiangmai United",
+   0,
+   ""
+  ],
+  [
+   "26.12. 12:30",
+   "THA Thai League 2",
+   "Kanchanaburi Power – Nong Bua Pitchaya FC",
+   7,
+   "2/1"
+  ],
+  [
+   "26.12. 13:00",
+   "THA Thai League 2",
+   "Muang Thong United – Chanthaburi FC",
+   0,
+   ""
+  ],
+  [
+   "26.12. 13:30",
+   "THA Thai League 2",
+   "Muang Loei United – Mahasarakham Sam Bai Tao",
+   0,
+   ""
+  ],
+  [
+   "26.12. 13:30",
+   "ENG National North & South",
+   "Hebburn Town – South Shields",
+   0,
+   ""
+  ],
+  [
+   "26.12. 14:00",
+   "ENG National North & South",
+   "Brackley Town – Oxford City",
+   8,
+   "1/2 · 2/1"
+  ],
+  [
+   "26.12. 14:00",
+   "ENG National North & South",
+   "Ebbsfleet United – Dagenham & Redbridge",
+   0,
+   ""
+  ],
+  [
+   "26.12. 14:00",
+   "ENG National North & South",
+   "Folkestone Invicta – Dover",
+   0,
+   ""
+  ],
+  [
+   "26.12. 14:00",
+   "ENG National North & South",
+   "Maidstone United – Billericay",
+   0,
+   ""
+  ],
+  [
+   "26.12. 15:00",
+   "ENG National North & South",
+   "Hemel Hempstead – Chesham United",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National North & South",
+   "Chelmsford – Braintree Town",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National North & South",
+   "Chester FC – AFC Telford United",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National North & South",
+   "Chorley – Morecambe",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National North & South",
+   "Darlington – Scarborough Athletic",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National North & South",
+   "Dorking Wanderers – Horsham",
+   7,
+   "2/1"
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National North & South",
+   "Farnborough – Farnham Town",
+   11,
+   "1/2 · 2/1"
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National North & South",
+   "Harborough Town FC – Bedford Town",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National North & South",
+   "Hereford – Merthyr Town",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National North & South",
+   "King's Lynn Town – Spalding United",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National North & South",
+   "Macclesfield – Buxton",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National North & South",
+   "Marine – Southport",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National North & South",
+   "Radcliffe – Spennymoor Town FC",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National North & South",
+   "Salisbury – Weston Super Mare",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National North & South",
+   "Slough Town – Maidenhead United",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National North & South",
+   "Tonbridge Angels – AFC Totton",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National North & South",
+   "Truro City – Torquay United",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National North & South",
+   "Walton and Hersham – Hampton & Richmond",
+   0,
+   ""
+  ],
+  [
+   "26.12. 16:00",
+   "ENG National North & South",
+   "Worksop Town – Hednesford",
+   11,
+   "1/2 · 2/1"
+  ],
+  [
+   "27.12. 05:15",
+   "AUS A-League Women",
+   "Melbourne City FC (W) – Sydney FC (W)",
+   0,
+   ""
+  ],
+  [
+   "27.12. 06:50",
+   "AUS A-League Women",
+   "Adelaide United (W) – Central Coast Mariners (W)",
+   0,
+   ""
+  ]
+ ],
+ "withData": 95,
+ "candidates": 23,
+ "tips": 6,
+ "calls": 702,
+ "detailCalls": 419,
+ "errors": 0,
+ "minutes": 5.9,
+ "notes": [],
+ "matches": [
+  {
+   "fixtureId": 5906638,
+   "docId": "2026-12-26_harrogate-town_halifax-town",
+   "utc": "2026-12-26T15:00+00:00",
+   "league": "Engleska · National League",
+   "stage": "National League",
+   "home": "Harrogate Town",
+   "away": "FC Halifax Town",
+   "score": 62,
+   "cand": {
+    "sel": "1/2",
+    "score": 62,
+    "alt": "2/1"
+   },
+   "htftTip": {
+    "sel": "1/2",
+    "score": 62,
+    "alt": "2/1"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 2
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2019-11-26 Harrogate Town–FC Halifax Town 2:2 (PV 0:1)",
+    "2019-09-24 FC Halifax Town–Harrogate Town 0:1 (PV 0:0)",
+    "2019-01-01 FC Halifax Town–Harrogate Town 1:1 (PV 0:1)",
+    "2018-12-26 Harrogate Town–FC Halifax Town 1:2 (PV 1:0)",
+    "2017-04-17 Harrogate Town–FC Halifax Town 0:3 (PV 0:2)",
+    "2016-08-29 FC Halifax Town–Harrogate Town 0:1 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-19 Hornchurch–Harrogate Town 2:2 (PV 1:1)",
+    "2026-12-12 Darlington–Harrogate Town 0:3 (PV 0:2)",
+    "2026-12-08 Harrogate Town–Woking 1:2 (PV 1:0)",
+    "2026-12-05 Southend–Harrogate Town 1:1 (PV 1:1)",
+    "2026-11-25 Harrogate Town–Kidderminster Harriers 3:1 (PV 0:1)",
+    "2026-11-21 Worthing–Harrogate Town 2:1 (PV 1:1)",
+    "2026-11-14 Harrogate Town–Altrincham 4:0 (PV 0:0)",
+    "2026-11-07 Harrogate Town–AFC Fylde 1:4 (PV 1:1)",
+    "2026-10-31 Forest Green–Harrogate Town 2:2 (PV 2:0)",
+    "2026-10-28 Carlisle–Harrogate Town 3:0 (PV 1:0)",
+    "2026-10-24 Harrogate Town–Sutton United 3:1 (PV 3:0)",
+    "2026-10-20 Harrogate Town–Bury 3:1 (PV 1:0)",
+    "2026-10-17 Bury–Harrogate Town 1:1 (PV 1:1)",
+    "2026-10-10 Woking–Harrogate Town 0:1 (PV 0:1)",
+    "2026-10-03 Harrogate Town–Hornchurch 3:0 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-20 FC Halifax Town–Solihull Moors 2:1 (PV 0:1)",
+    "2026-12-12 AFC Fylde–FC Halifax Town 0:4 (PV 0:3)",
+    "2026-12-09 Gateshead FC–FC Halifax Town 1:1 (PV 1:0)",
+    "2026-11-28 Eastleigh–FC Halifax Town 3:1 (PV 0:0)",
+    "2026-11-24 AFC Fylde–FC Halifax Town 0:2 (PV 0:0)",
+    "2026-11-21 FC Halifax Town–Woking 5:0 (PV 2:0)",
+    "2026-11-14 Kidderminster Harriers–FC Halifax Town 1:1 (PV 0:0)",
+    "2026-11-07 Cheltenham–FC Halifax Town 2:0 (PV 1:0)",
+    "2026-11-03 FC Halifax Town–Nottingham Forest U21 3:4 (PV 1:2)",
+    "2026-10-31 FC Halifax Town–Yeovil 2:0 (PV 0:0)",
+    "2026-10-27 FC Halifax Town–Barrow 2:3 (PV 1:0)",
+    "2026-10-24 Southend–FC Halifax Town 2:2 (PV 1:1)",
+    "2026-10-17 FC Halifax Town–South Shields 3:2 (PV 3:0)",
+    "2026-10-13 FC Halifax Town–Stoke City U21 4:2 (PV 2:1)",
+    "2026-10-10 FC Halifax Town–Gateshead FC 4:1 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "16:00",
+    "league": "Engleska · National League",
+    "home": "Harrogate Town",
+    "away": "FC Halifax Town",
+    "pairId": "halifax-town__harrogate-town",
+    "venue": "Marcy Fitness Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 3,
+      "conf": "V",
+      "note": "FC Halifax Town 2× okrenut minus s PV (zadnjih 15); međusobni 26.12.2018 1/2",
+      "src": [
+       "https://www.fotmob.com/matches/harrogate-town-vs-fc-halifax-town/2pz74t#5906638"
+      ],
+      "by": "korisnik",
+      "rule": "R1"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Harrogate Town: 2 preokreta u zadnjih 15, 2 u zadnjih 5",
+      "src": [
+       "https://www.fotmob.com/matches/harrogate-town-vs-fc-halifax-town/2pz74t#5906638"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "FC Halifax Town: 3 preokreta u zadnjih 15, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/harrogate-town-vs-fc-halifax-town/2pz74t#5906638"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "FC Halifax Town preokret u zadnjem meču, Harrogate Town 2× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/harrogate-town-vs-fc-halifax-town/2pz74t#5906638"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 2,
+      "conf": "V",
+      "note": "Raniji međusobni 1/2 (26.12.2018); u zadnjih 10: Harrogate Town 2×, FC Halifax Town 1×",
+      "src": [
+       "https://www.fotmob.com/matches/harrogate-town-vs-fc-halifax-town/2pz74t#5906638"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "1/2",
+     "score": 62,
+     "alt": "2/1"
+    },
+    "cand": {
+     "sel": "1/2",
+     "score": 62,
+     "alt": "2/1"
+    },
+    "reasoning": "Harrogate Town, preokreti: protiv Woking 1:2 (PV 1:0) 08.12.; protiv Kidderminster Harriers 3:1 (PV 0:1) 25.11. FC Halifax Town, preokreti: protiv Solihull Moors 2:1 (PV 0:1) 20.12.; protiv Barrow 2:3 (PV 1:0) 27.10.; protiv Gateshead FC 4:1 (PV 0:1) 10.10. Međusobni 26.12.2018 kod domaćina: Harrogate Town–FC Halifax Town 1:2 (PV 1:0). Puno golova u mečevima ovih ekipa, što….",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/harrogate-town-vs-fc-halifax-town/2pz74t#5906638"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5906638
+    },
+    "fixtureId": 5906638
+   }
+  },
+  {
+   "fixtureId": 5837334,
+   "docId": "2026-12-26_mansfield_barnsley",
+   "utc": "2026-12-26T15:00+00:00",
+   "league": "Engleska · League One",
+   "stage": "League One",
+   "home": "Mansfield",
+   "away": "Barnsley",
+   "score": 53,
+   "cand": {
+    "sel": "2/1",
+    "score": 53,
+    "alt": "1/2"
+   },
+   "htftTip": {
+    "sel": "2/1",
+    "score": 53,
+    "alt": "1/2"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 3
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 4
+    }
+   },
+   "h2h": [
+    "2026-03-14 Mansfield–Barnsley 2:2 (PV 0:1)",
+    "2025-12-26 Barnsley–Mansfield 2:3 (PV 2:1)",
+    "2025-03-15 Mansfield Town–Barnsley 2:1 (PV 1:0)",
+    "2024-08-09 Barnsley–Mansfield Town 1:2 (PV 1:2)"
+   ],
+   "homeLast": [
+    "2026-12-22 Mansfield–Leyton Orient 1:1 (PV 1:0)",
+    "2026-12-19 Plymouth–Mansfield 2:2 (PV 1:2)",
+    "2026-12-12 Mansfield–Wycombe 0:1 (PV 0:1)",
+    "2026-12-05 Colchester–Mansfield 0:1 (PV 0:1)",
+    "2026-12-01 Mansfield–Stockport County 0:2 (PV 0:0)",
+    "2026-11-28 Leicester–Mansfield 1:0 (PV 0:0)",
+    "2026-11-21 Mansfield–MK Dons 1:1 (PV 1:0)",
+    "2026-11-10 Mansfield–Chesterfield 3:5 (PV 2:1)",
+    "2026-11-07 Mansfield–Macclesfield 3:0 (PV 1:0)",
+    "2026-11-03 Wigan–Mansfield 0:0 (PV 0:0)",
+    "2026-10-31 Mansfield–Notts County 0:2 (PV 0:1)",
+    "2026-10-24 Blackpool–Mansfield 1:4 (PV 1:1)",
+    "2026-10-20 Wimbledon–Mansfield 0:3 (PV 0:2)",
+    "2026-10-15 Mansfield–Oxford Utd 1:1 (PV 0:1)",
+    "2026-10-10 Mansfield–Bromley 2:1 (PV 1:1)"
+   ],
+   "awayLast": [
+    "2026-12-19 Barnsley–Huddersfield 3:4 (PV 2:1)",
+    "2026-12-15 Barnsley–MK Dons 1:1 (PV 1:1)",
+    "2026-12-12 Peterborough–Barnsley 0:0 (PV 0:0)",
+    "2026-12-05 Wigan–Barnsley 2:1 (PV 2:0)",
+    "2026-12-01 Barnsley–Wycombe 2:2 (PV 1:0)",
+    "2026-11-28 Wimbledon–Barnsley 2:0 (PV 1:0)",
+    "2026-11-24 Bradford–Barnsley 3:0 (PV 1:0)",
+    "2026-11-20 Barnsley–Sheff Wed 1:2 (PV 1:2)",
+    "2026-11-14 Wigan–Barnsley 2:1 (PV 1:0)",
+    "2026-11-11 Barnsley–Oldham 5:2 (PV 3:0)",
+    "2026-11-07 Barnsley–Aldershot Town 7:2 (PV 4:0)",
+    "2026-10-31 Barnsley–Oxford Utd 1:1 (PV 1:0)",
+    "2026-10-24 Reading–Barnsley 2:1 (PV 0:1)",
+    "2026-10-20 Luton–Barnsley 2:1 (PV 2:0)",
+    "2026-10-17 Barnsley–Cambridge 1:2 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "16:00",
+    "league": "Engleska · League One",
+    "home": "Mansfield",
+    "away": "Barnsley",
+    "pairId": "barnsley__mansfield",
+    "venue": "One Call Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Barnsley 3× ispušteno vodstvo s PV (zadnjih 15); međusobni 26.12.2025 1/2",
+      "src": [
+       "https://www.fotmob.com/matches/barnsley-vs-mansfield-town/2pjp9t#5837334"
+      ],
+      "by": "korisnik",
+      "rule": "R1"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Barnsley: 3 preokreta u zadnjih 15, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/barnsley-vs-mansfield-town/2pjp9t#5837334"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Barnsley preokret u zadnjem meču, Mansfield 1× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/barnsley-vs-mansfield-town/2pjp9t#5837334"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Raniji međusobni 1/2 (26.12.2025); u zadnjih 10: Mansfield 1×, Barnsley 1×",
+      "src": [
+       "https://www.fotmob.com/matches/barnsley-vs-mansfield-town/2pjp9t#5837334"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/barnsley-vs-mansfield-town/2pjp9t#5837334"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/1",
+     "score": 53,
+     "alt": "1/2"
+    },
+    "cand": {
+     "sel": "2/1",
+     "score": 53,
+     "alt": "1/2"
+    },
+    "reasoning": "Mansfield, preokreti: protiv Chesterfield 3:5 (PV 2:1) 10.11. Barnsley, preokreti: protiv Huddersfield 3:4 (PV 2:1) 19.12.; Reading–Barnsley 2:1 (PV 0:1) 24.10.; protiv Cambridge 1:2 (PV 1:0) 17.10. Međusobni 26.12.2025 kod gosta: Barnsley–Mansfield 2:3 (PV 2:1).",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/barnsley-vs-mansfield-town/2pjp9t#5837334"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5837334
+    },
+    "fixtureId": 5837334
+   }
+  },
+  {
+   "fixtureId": 5906639,
+   "docId": "2026-12-26_hartlepool-united_boston-united",
+   "utc": "2026-12-26T15:00+00:00",
+   "league": "Engleska · National League",
+   "stage": "National League",
+   "home": "Hartlepool United",
+   "away": "Boston United",
+   "score": 33,
+   "cand": {
+    "sel": "2/1",
+    "score": 33,
+    "alt": "1/2"
+   },
+   "htftTip": {
+    "sel": "2/1",
+    "score": 33,
+    "alt": "1/2"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 0,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 2
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 4
+    }
+   },
+   "h2h": [
+    "2026-04-25 Boston United–Hartlepool United 3:1 (PV 0:0)",
+    "2025-09-03 Hartlepool United–Boston United 1:1 (PV 1:0)",
+    "2025-03-22 Hartlepool United–Boston United 4:1 (PV 2:1)",
+    "2024-09-10 Boston United–Hartlepool United 1:2 (PV 1:0)"
+   ],
+   "homeLast": [
+    "2026-12-19 Tamworth–Hartlepool United 1:1 (PV 1:1)",
+    "2026-12-12 Hartlepool United–Ashton United 5:1 (PV 2:0)",
+    "2026-12-08 Hartlepool United–Forest Green 1:1 (PV 0:1)",
+    "2026-12-05 Yeovil–Hartlepool United 0:3 (PV 0:1)",
+    "2026-11-28 Hartlepool United–Southend 1:2 (PV 0:1)",
+    "2026-11-25 Hartlepool United–Solihull Moors 2:0 (PV 1:0)",
+    "2026-11-21 Gateshead FC–Hartlepool United 1:2 (PV 0:0)",
+    "2026-11-14 Hartlepool United–Wealdstone 1:1 (PV 0:0)",
+    "2026-11-03 Hartlepool United–Leeds United U21 3:1 (PV 2:0)",
+    "2026-10-31 Boreham Wood–Hartlepool United 4:3 (PV 2:0)",
+    "2026-10-27 AFC Fylde–Hartlepool United 3:1 (PV 0:1)",
+    "2026-10-24 Hartlepool United–Hornchurch 2:1 (PV 0:0)",
+    "2026-10-17 Hartlepool United–Marine 0:2 (PV 0:0)",
+    "2026-10-13 Hartlepool United–Newcastle United U21 1:2 (PV 1:2)",
+    "2026-10-10 Forest Green–Hartlepool United 2:4 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-19 Boston United–Yeovil 1:3 (PV 0:2)",
+    "2026-12-12 Boston United–Marine 2:2 (PV 1:2)",
+    "2026-12-08 Southend–Boston United 3:2 (PV 0:1)",
+    "2026-12-05 Worthing–Boston United 2:0 (PV 1:0)",
+    "2026-11-28 Boston United–Kidderminster Harriers 0:2 (PV 0:2)",
+    "2026-11-24 Boston United–Barrow 0:1 (PV 0:0)",
+    "2026-11-21 Sutton United–Boston United 1:0 (PV 1:0)",
+    "2026-11-14 Carlisle–Boston United 2:0 (PV 1:0)",
+    "2026-11-03 Boston United–Leicester City U21 1:0 (PV 1:0)",
+    "2026-10-31 Boston United–Scunthorpe 2:1 (PV 2:0)",
+    "2026-10-27 Boston United–Gateshead FC 2:1 (PV 0:1)",
+    "2026-10-24 Eastleigh–Boston United 4:2 (PV 2:2)",
+    "2026-10-17 Boston United–Scunthorpe 1:3 (PV 0:2)",
+    "2026-10-13 Boston United–Southampton U21 5:6 (PV 4:3)",
+    "2026-10-10 Boston United–Southend 1:2 (PV 1:1)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "16:00",
+    "league": "Engleska · National League",
+    "home": "Hartlepool United",
+    "away": "Boston United",
+    "pairId": "boston-united__hartlepool-united",
+    "venue": "Victoria Park",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Boston United 2× ispušteno vodstvo s PV (zadnjih 15); međusobni 10.09.2024 1/2",
+      "src": [
+       "https://www.fotmob.com/matches/hartlepool-united-vs-boston-united/2feiu7#5906639"
+      ],
+      "by": "korisnik",
+      "rule": "R1"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Boston United: 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/hartlepool-united-vs-boston-united/2feiu7#5906639"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/1",
+     "score": 33,
+     "alt": "1/2"
+    },
+    "cand": {
+     "sel": "2/1",
+     "score": 33,
+     "alt": "1/2"
+    },
+    "reasoning": "Boston United, preokreti: Southend–Boston United 3:2 (PV 0:1) 08.12.; protiv Gateshead FC 2:1 (PV 0:1) 27.10.; protiv Southampton U21 5:6 (PV 4:3) 13.10. Međusobni 10.09.2024 kod gosta: Boston United–Hartlepool United 1:2 (PV 1:0).",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/hartlepool-united-vs-boston-united/2feiu7#5906639"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5906639
+    },
+    "fixtureId": 5906639
+   }
+  },
+  {
+   "fixtureId": 1000017604,
+   "docId": "2026-12-27_melbourne-city_auckland",
+   "utc": "2026-12-27T07:00+00:00",
+   "league": "Australija · A-League",
+   "stage": "A-League",
+   "home": "Melbourne City FC",
+   "away": "Auckland FC",
+   "score": 33,
+   "cand": {
+    "sel": "2/1",
+    "score": 33,
+    "alt": "1/2"
+   },
+   "htftTip": {
+    "sel": "2/1",
+    "score": 33,
+    "alt": "1/2"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-10-17 Auckland FC–Melbourne City FC 3:1 (PV 1:1)",
+    "2026-05-02 Auckland FC–Melbourne City FC 1:1 (PV 1:0)",
+    "2026-02-28 Auckland FC–Melbourne City FC 3:0 (PV 1:0)",
+    "2026-01-16 Melbourne City FC–Auckland FC 2:1 (PV 0:1)",
+    "2025-01-18 Auckland FC–Melbourne City FC 3:0 (PV 3:0)",
+    "2024-12-15 Melbourne City FC–Auckland FC 2:2 (PV 1:0)"
+   ],
+   "homeLast": [
+    "2026-12-19 Melbourne City FC–Melbourne Victory 0:0 (PV 0:0)",
+    "2026-12-11 Perth Glory–Melbourne City FC 0:1 (PV 0:0)",
+    "2026-11-27 Macarthur FC–Melbourne City FC 2:0 (PV 2:0)",
+    "2026-11-07 Melbourne City FC–Western Sydney 2:1 (PV 1:1)",
+    "2026-10-31 Melbourne City FC–Sydney FC 2:1 (PV 0:1)",
+    "2026-10-24 Melbourne Victory–Melbourne City FC 1:1 (PV 1:0)",
+    "2026-10-17 Auckland FC–Melbourne City FC 3:1 (PV 1:1)",
+    "2026-05-02 Auckland FC–Melbourne City FC 1:1 (PV 1:0)",
+    "2026-04-26 Melbourne City FC–Adelaide United 1:2 (PV 1:0)",
+    "2026-04-18 Brisbane Roar FC–Melbourne City FC 2:3 (PV 1:0)",
+    "2026-04-12 Melbourne City FC–Wellington Phoenix 2:0 (PV 1:0)",
+    "2026-04-07 Melbourne City FC–Central Coast 2:1 (PV 1:0)",
+    "2026-04-04 Melbourne City FC–Western Sydney 3:0 (PV 2:0)",
+    "2026-03-22 Perth Glory–Melbourne City FC 1:1 (PV 0:1)",
+    "2026-03-17 Sydney FC–Melbourne City FC 0:1 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-12-19 Wellington Phoenix–Auckland FC 1:3 (PV 1:2)",
+    "2026-12-12 Auckland FC–Sydney FC 0:1 (PV 0:0)",
+    "2026-11-28 Central Coast–Auckland FC 2:3 (PV 2:2)",
+    "2026-11-21 Auckland FC–Melbourne Victory 1:1 (PV 0:1)",
+    "2026-11-07 Auckland FC–Wellington Phoenix 0:0 (PV 0:0)",
+    "2026-10-30 Brisbane Roar FC–Auckland FC 1:1 (PV 0:1)",
+    "2026-10-24 Western Sydney–Auckland FC 5:2 (PV 1:1)",
+    "2026-10-17 Auckland FC–Melbourne City FC 3:1 (PV 1:1)",
+    "2026-08-26 Al Ahli–Auckland FC 1:0 (PV 0:0)",
+    "2026-05-23 Auckland FC–Sydney FC 1:0 (PV 0:0)",
+    "2026-05-15 Adelaide United–Auckland FC 0:3 (PV 0:1)",
+    "2026-05-09 Auckland FC–Adelaide United 1:1 (PV 1:0)",
+    "2026-05-02 Auckland FC–Melbourne City FC 1:1 (PV 1:0)",
+    "2026-04-26 Sydney FC–Auckland FC 2:2 (PV 0:0)",
+    "2026-04-19 Auckland FC–Central Coast 0:1 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-27",
+    "kickoff": "08:00",
+    "league": "Australija · A-League",
+    "home": "Melbourne City FC",
+    "away": "Auckland FC",
+    "pairId": "auckland__melbourne-city",
+    "venue": "AAMI Park",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Melbourne City FC 2× okrenut minus s PV (zadnjih 10); međusobni 16.01.2026 2/1",
+      "src": [
+       "https://www.fotmob.com/matches/melbourne-city-fc-vs-auckland-fc/lqfui4p2#1000017604"
+      ],
+      "by": "korisnik",
+      "rule": "R1"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Melbourne City FC: 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/melbourne-city-fc-vs-auckland-fc/lqfui4p2#1000017604"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/1",
+     "score": 33,
+     "alt": "1/2"
+    },
+    "cand": {
+     "sel": "2/1",
+     "score": 33,
+     "alt": "1/2"
+    },
+    "reasoning": "Melbourne City FC, preokreti: protiv Sydney FC 2:1 (PV 0:1) 31.10.; protiv Adelaide United 1:2 (PV 1:0) 26.04.; Brisbane Roar FC–Melbourne City FC 2:3 (PV 1:0) 18.04. Međusobni 16.01.2026 kod domaćina: Melbourne City FC–Auckland FC 2:1 (PV 0:1).",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/melbourne-city-fc-vs-auckland-fc/lqfui4p2#1000017604"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000017604
+    },
+    "fixtureId": 1000017604
+   }
+  },
+  {
+   "fixtureId": 5906642,
+   "docId": "2026-12-26_solihull-moors_tamworth",
+   "utc": "2026-12-26T15:00+00:00",
+   "league": "Engleska · National League",
+   "stage": "National League",
+   "home": "Solihull Moors",
+   "away": "Tamworth",
+   "score": 32,
+   "cand": {
+    "sel": "1/2",
+    "score": 32,
+    "alt": "2/1"
+   },
+   "htftTip": {
+    "sel": "1/2",
+    "score": 32,
+    "alt": "2/1"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 1,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-04-03 Tamworth–Solihull Moors 1:0 (PV 0:0)",
+    "2025-12-26 Solihull Moors–Tamworth 7:1 (PV 4:1)",
+    "2025-04-18 Tamworth–Solihull Moors 1:2 (PV 1:0)",
+    "2024-12-31 Solihull Moors–Tamworth 2:0 (PV 1:0)",
+    "2016-02-27 Solihull Moors–Tamworth 1:2 (PV 0:2)",
+    "2015-10-17 Tamworth–Solihull Moors 1:1 (PV 1:1)"
+   ],
+   "homeLast": [
+    "2026-12-20 FC Halifax Town–Solihull Moors 2:1 (PV 0:1)",
+    "2026-12-12 Aldershot Town–Solihull Moors 2:1 (PV 2:0)",
+    "2026-12-08 Solihull Moors–Worthing 4:2 (PV 1:2)",
+    "2026-12-05 Solihull Moors–Eastleigh 2:1 (PV 1:0)",
+    "2026-11-28 Hornchurch–Solihull Moors 1:0 (PV 0:0)",
+    "2026-11-25 Hartlepool United–Solihull Moors 2:0 (PV 1:0)",
+    "2026-11-21 Solihull Moors–Altrincham 2:1 (PV 0:0)",
+    "2026-11-14 Sutton United–Solihull Moors 0:2 (PV 0:1)",
+    "2026-10-31 Solihull Moors–Kidderminster Harriers 2:1 (PV 2:1)",
+    "2026-10-27 Wealdstone–Solihull Moors 2:3 (PV 0:2)",
+    "2026-10-24 Solihull Moors–Carlisle 1:2 (PV 1:0)",
+    "2026-10-17 Kidderminster Harriers–Solihull Moors 2:1 (PV 1:0)",
+    "2026-10-13 Solihull Moors–Everton U21 1:0 (PV 0:0)",
+    "2026-10-10 Worthing–Solihull Moors 5:0 (PV 3:0)",
+    "2026-10-06 Solihull Moors–Newcastle United U21 2:1 (PV 1:1)"
+   ],
+   "awayLast": [
+    "2026-12-19 Tamworth–Hartlepool United 1:1 (PV 1:1)",
+    "2026-12-12 Morecambe–Tamworth 4:1 (PV 2:0)",
+    "2026-12-09 Barrow–Tamworth 3:0 (PV 2:0)",
+    "2026-12-05 Tamworth–Altrincham 1:1 (PV 1:0)",
+    "2026-11-28 Forest Green–Tamworth 3:1 (PV 0:0)",
+    "2026-11-24 Carlisle–Tamworth 1:2 (PV 0:0)",
+    "2026-11-21 Tamworth–Eastleigh 1:3 (PV 0:1)",
+    "2026-11-14 Hornchurch–Tamworth 2:1 (PV 1:1)",
+    "2026-11-03 Tamworth–Everton U21 2:3 (PV 1:2)",
+    "2026-10-31 Tamworth–Woking 0:1 (PV 0:0)",
+    "2026-10-27 Tamworth–Scunthorpe 4:1 (PV 3:1)",
+    "2026-10-17 Carlisle–Tamworth 2:1 (PV 2:0)",
+    "2026-10-10 Tamworth–Barrow 1:2 (PV 0:0)",
+    "2026-10-06 Tamworth–Leeds United U21 1:0 (PV 1:0)",
+    "2026-10-03 Hartlepool United–Tamworth 0:1 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "16:00",
+    "league": "Engleska · National League",
+    "home": "Solihull Moors",
+    "away": "Tamworth",
+    "pairId": "solihull-moors__tamworth",
+    "venue": "The Gold Exchange Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 3,
+      "conf": "V",
+      "note": "Solihull Moors 2× ispušteno vodstvo s PV (zadnjih 15); međusobni 18.04.2025 1/2",
+      "src": [
+       "https://www.fotmob.com/matches/tamworth-vs-solihull-moors/6ssk00t#5906642"
+      ],
+      "by": "korisnik",
+      "rule": "R1"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Solihull Moors: 3 preokreta u zadnjih 15, 2 u zadnja 3, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/tamworth-vs-solihull-moors/6ssk00t#5906642"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "1/2",
+     "score": 32,
+     "alt": "2/1"
+    },
+    "cand": {
+     "sel": "1/2",
+     "score": 32,
+     "alt": "2/1"
+    },
+    "reasoning": "Solihull Moors, preokreti: FC Halifax Town–Solihull Moors 2:1 (PV 0:1) 20.12.; protiv Worthing 4:2 (PV 1:2) 08.12.; protiv Carlisle 1:2 (PV 1:0) 24.10. Međusobni 18.04.2025 kod gosta: Tamworth–Solihull Moors 1:2 (PV 1:0).",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/tamworth-vs-solihull-moors/6ssk00t#5906642"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5906642
+    },
+    "fixtureId": 5906642
+   }
+  },
+  {
+   "fixtureId": 5906643,
+   "docId": "2026-12-26_southend_hornchurch",
+   "utc": "2026-12-26T15:00+00:00",
+   "league": "Engleska · National League",
+   "stage": "National League",
+   "home": "Southend",
+   "away": "Hornchurch",
+   "score": 31,
+   "cand": {
+    "sel": "2/1",
+    "score": 31,
+    "alt": "1/2"
+   },
+   "htftTip": {
+    "sel": "2/1",
+    "score": 31,
+    "alt": "1/2"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 2,
+      "away5": 0,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 0
+    }
+   },
+   "h2h": [],
+   "homeLast": [
+    "2026-12-18 AFC Fylde–Southend 2:1 (PV 0:1)",
+    "2026-12-12 Southend–Dartford 1:0 (PV 0:0)",
+    "2026-12-08 Southend–Boston United 3:2 (PV 0:1)",
+    "2026-12-05 Southend–Harrogate Town 1:1 (PV 1:1)",
+    "2026-11-28 Hartlepool United–Southend 1:2 (PV 0:1)",
+    "2026-11-24 Forest Green–Southend 0:2 (PV 0:0)",
+    "2026-11-20 Southend–Boreham Wood 2:3 (PV 0:3)",
+    "2026-11-14 Southend–Aldershot Town 2:1 (PV 0:1)",
+    "2026-10-31 Wealdstone–Southend 3:2 (PV 1:2)",
+    "2026-10-27 Worthing–Southend 3:3 (PV 0:2)",
+    "2026-10-24 Southend–FC Halifax Town 2:2 (PV 1:1)",
+    "2026-10-17 Southend–Berkhamsted 1:2 (PV 1:1)",
+    "2026-10-10 Boston United–Southend 1:2 (PV 1:1)",
+    "2026-10-03 Southend–AFC Fylde 3:1 (PV 2:1)",
+    "2026-09-30 Eastleigh–Southend 1:1 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-19 Hornchurch–Harrogate Town 2:2 (PV 1:1)",
+    "2026-12-12 Hornchurch–Kidderminster Harriers 1:1 (PV 1:1)",
+    "2026-12-08 Eastleigh–Hornchurch 1:0 (PV 1:0)",
+    "2026-12-05 Gateshead FC–Hornchurch 3:2 (PV 0:1)",
+    "2026-11-28 Hornchurch–Solihull Moors 1:0 (PV 0:0)",
+    "2026-11-24 Hornchurch–Sutton United 0:0 (PV 0:0)",
+    "2026-11-21 Wealdstone–Hornchurch 4:0 (PV 1:0)",
+    "2026-11-14 Hornchurch–Tamworth 2:1 (PV 1:1)",
+    "2026-11-07 Hornchurch–Blackpool 1:1 (PV 1:0)",
+    "2026-11-03 Hornchurch–West Ham United U21 2:0 (PV 0:0)",
+    "2026-10-30 AFC Fylde–Hornchurch 3:1 (PV 2:1)",
+    "2026-10-27 Hornchurch–Yeovil 1:2 (PV 0:0)",
+    "2026-10-24 Hartlepool United–Hornchurch 2:1 (PV 0:0)",
+    "2026-10-17 Uxbridge–Hornchurch 0:4 (PV 0:3)",
+    "2026-10-10 Hornchurch–Eastleigh 2:0 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "16:00",
+    "league": "Engleska · National League",
+    "home": "Southend",
+    "away": "Hornchurch",
+    "pairId": "hornchurch__southend",
+    "venue": "Roots Hall",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Preokreti 2/1 u zadnjih 10: Southend 2, Hornchurch 1",
+      "src": [
+       "https://www.fotmob.com/matches/hornchurch-vs-southend-united/1c0juu#5906643"
+      ],
+      "by": "web",
+      "rule": "R3"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Southend: 4 preokreta u zadnjih 15, 2 u zadnja 3, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/hornchurch-vs-southend-united/1c0juu#5906643"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Southend preokret u zadnjem meču, Hornchurch 1× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/hornchurch-vs-southend-united/1c0juu#5906643"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/1",
+     "score": 31,
+     "alt": "1/2"
+    },
+    "cand": {
+     "sel": "2/1",
+     "score": 31,
+     "alt": "1/2"
+    },
+    "reasoning": "Southend, preokreti: AFC Fylde–Southend 2:1 (PV 0:1) 18.12.; protiv Boston United 3:2 (PV 0:1) 08.12.; protiv Aldershot Town 2:1 (PV 0:1) 14.11. Hornchurch, preokreti: Gateshead FC–Hornchurch 3:2 (PV 0:1) 05.12.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/hornchurch-vs-southend-united/1c0juu#5906643"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5906643
+    },
+    "fixtureId": 5906643
+   }
+  },
+  {
+   "fixtureId": 5906636,
+   "docId": "2026-12-26_eastleigh_worthing",
+   "utc": "2026-12-26T12:30+00:00",
+   "league": "Engleska · National League",
+   "stage": "National League",
+   "home": "Eastleigh",
+   "away": "Worthing",
+   "score": 19,
+   "cand": {
+    "sel": "2/1",
+    "score": 19,
+    "alt": "1/2"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 1,
+      "last15": 2
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 0
+    }
+   },
+   "h2h": [],
+   "homeLast": [
+    "2026-12-19 Woking–Eastleigh 4:2 (PV 3:1)",
+    "2026-12-12 Eastleigh–Bromsgrove Sporting 2:0 (PV 1:0)",
+    "2026-12-08 Eastleigh–Hornchurch 1:0 (PV 1:0)",
+    "2026-12-05 Solihull Moors–Eastleigh 2:1 (PV 1:0)",
+    "2026-11-28 Eastleigh–FC Halifax Town 3:1 (PV 0:0)",
+    "2026-11-24 Eastleigh–Yeovil 1:3 (PV 0:1)",
+    "2026-11-21 Tamworth–Eastleigh 1:3 (PV 0:1)",
+    "2026-11-14 Eastleigh–AFC Fylde 1:2 (PV 0:1)",
+    "2026-11-07 Eastleigh–Shrewsbury 1:2 (PV 0:1)",
+    "2026-10-31 Barrow–Eastleigh 1:1 (PV 0:0)",
+    "2026-10-28 Forest Green–Eastleigh 2:0 (PV 1:0)",
+    "2026-10-24 Eastleigh–Boston United 4:2 (PV 2:2)",
+    "2026-10-17 Eastleigh–Brentwood Town 3:2 (PV 1:2)",
+    "2026-10-10 Hornchurch–Eastleigh 2:0 (PV 1:0)",
+    "2026-10-03 Eastleigh–Woking 1:3 (PV 1:1)"
+   ],
+   "awayLast": [
+    "2026-12-19 Worthing–Gateshead FC 1:0 (PV 0:0)",
+    "2026-12-12 Worthing–Forest Green 2:1 (PV 0:1)",
+    "2026-12-08 Solihull Moors–Worthing 4:2 (PV 1:2)",
+    "2026-12-05 Worthing–Boston United 2:0 (PV 1:0)",
+    "2026-11-28 Altrincham–Worthing 2:2 (PV 1:1)",
+    "2026-11-24 Woking–Worthing 4:3 (PV 1:1)",
+    "2026-11-21 Worthing–Harrogate Town 2:1 (PV 1:1)",
+    "2026-11-14 Scunthorpe–Worthing 1:1 (PV 0:1)",
+    "2026-11-03 Worthing–Fulham U21 2:1 (PV 1:0)",
+    "2026-10-31 Worthing–Sutton United 0:3 (PV 0:3)",
+    "2026-10-27 Worthing–Southend 3:3 (PV 0:2)",
+    "2026-10-24 Kidderminster Harriers–Worthing 1:2 (PV 1:0)",
+    "2026-10-17 Wealdstone–Worthing 3:0 (PV 0:0)",
+    "2026-10-13 Worthing–Ipswich Town U21 1:2 (PV 1:1)",
+    "2026-10-10 Worthing–Solihull Moors 5:0 (PV 3:0)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "13:30",
+    "league": "Engleska · National League",
+    "home": "Eastleigh",
+    "away": "Worthing",
+    "pairId": "eastleigh__worthing",
+    "venue": "Silverlake Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Worthing: 3 preokreta u zadnjih 15, 2 u zadnja 3",
+      "src": [
+       "https://www.fotmob.com/matches/eastleigh-vs-worthing/19b9ux6m#5906636"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 19,
+     "alt": "1/2"
+    },
+    "reasoning": "Worthing, preokreti: protiv Forest Green 2:1 (PV 0:1) 12.12.; Solihull Moors–Worthing 4:2 (PV 1:2) 08.12.; Kidderminster Harriers–Worthing 1:2 (PV 1:0) 24.10. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/eastleigh-vs-worthing/19b9ux6m#5906636"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5906636
+    },
+    "fixtureId": 5906636
+   }
+  },
+  {
+   "fixtureId": 5906637,
+   "docId": "2026-12-26_gateshead_carlisle",
+   "utc": "2026-12-26T15:00+00:00",
+   "league": "Engleska · National League",
+   "stage": "National League",
+   "home": "Gateshead FC",
+   "away": "Carlisle",
+   "score": 19,
+   "cand": {
+    "sel": "1/2",
+    "score": 19,
+    "alt": "2/1"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 1,
+      "last15": 3
+     },
+     "a": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 1,
+      "last15": 2
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 2
+    }
+   },
+   "h2h": [
+    "2026-04-03 Carlisle–Gateshead FC 0:0 (PV 0:0)",
+    "2025-12-26 Gateshead FC–Carlisle 0:3 (PV 0:1)"
+   ],
+   "homeLast": [
+    "2026-12-19 Worthing–Gateshead FC 1:0 (PV 0:0)",
+    "2026-12-12 Gateshead FC–AFC Telford United 2:3 (PV 0:1)",
+    "2026-12-09 Gateshead FC–FC Halifax Town 1:1 (PV 1:0)",
+    "2026-12-05 Gateshead FC–Hornchurch 3:2 (PV 0:1)",
+    "2026-11-28 Boreham Wood–Gateshead FC 3:1 (PV 0:1)",
+    "2026-11-24 Scunthorpe–Gateshead FC 1:2 (PV 1:1)",
+    "2026-11-21 Gateshead FC–Hartlepool United 1:2 (PV 0:0)",
+    "2026-11-14 Gateshead FC–Barrow 0:3 (PV 0:1)",
+    "2026-11-03 Gateshead FC–Stoke City U21 3:1 (PV 1:0)",
+    "2026-10-31 Aldershot Town–Gateshead FC 1:0 (PV 1:0)",
+    "2026-10-27 Boston United–Gateshead FC 2:1 (PV 0:1)",
+    "2026-10-20 Stafford Rangers–Gateshead FC 5:0 (PV 2:0)",
+    "2026-10-17 Gateshead FC–Stafford Rangers 1:1 (PV 1:1)",
+    "2026-10-13 Gateshead FC–Wolverhampton Wanderers U21 0:0 (PV 0:0)",
+    "2026-10-10 FC Halifax Town–Gateshead FC 4:1 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-20 Carlisle–Aldershot Town 3:2 (PV 2:0)",
+    "2026-12-12 Carlisle–Southport 2:1 (PV 1:1)",
+    "2026-12-08 Kidderminster Harriers–Carlisle 1:3 (PV 1:0)",
+    "2026-12-05 York City–Carlisle 6:2 (PV 3:0)",
+    "2026-11-28 Carlisle–Sutton United 3:0 (PV 1:0)",
+    "2026-11-24 Carlisle–Tamworth 1:2 (PV 0:0)",
+    "2026-11-21 Barrow–Carlisle 0:2 (PV 0:1)",
+    "2026-11-14 Carlisle–Boston United 2:0 (PV 1:0)",
+    "2026-11-07 Carlisle–Salford 1:0 (PV 1:0)",
+    "2026-10-31 Altrincham–Carlisle 2:4 (PV 1:1)",
+    "2026-10-28 Carlisle–Harrogate Town 3:0 (PV 1:0)",
+    "2026-10-24 Solihull Moors–Carlisle 1:2 (PV 1:0)",
+    "2026-10-17 Carlisle–Tamworth 2:1 (PV 2:0)",
+    "2026-10-10 Carlisle–Kidderminster Harriers 0:0 (PV 0:0)",
+    "2026-10-03 Aldershot Town–Carlisle 1:3 (PV 0:2)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "16:00",
+    "league": "Engleska · National League",
+    "home": "Gateshead FC",
+    "away": "Carlisle",
+    "pairId": "carlisle__gateshead",
+    "venue": "Gateshead International Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 3,
+      "conf": "V",
+      "note": "Gateshead FC: 4 preokreta u zadnjih 15, 2 u zadnjih 5",
+      "src": [
+       "https://www.fotmob.com/matches/gateshead-fc-vs-carlisle-united/27xesu#5906637"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 19,
+     "alt": "2/1"
+    },
+    "reasoning": "Gateshead FC, preokreti: protiv Hornchurch 3:2 (PV 0:1) 05.12.; Boreham Wood–Gateshead FC 3:1 (PV 0:1) 28.11.; Boston United–Gateshead FC 2:1 (PV 0:1) 27.10. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/gateshead-fc-vs-carlisle-united/27xesu#5906637"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5906637
+    },
+    "fixtureId": 5906637
+   }
+  },
+  {
+   "fixtureId": 5906640,
+   "docId": "2026-12-26_kidderminster-harriers_forest-green",
+   "utc": "2026-12-26T15:00+00:00",
+   "league": "Engleska · National League",
+   "stage": "National League",
+   "home": "Kidderminster Harriers",
+   "away": "Forest Green",
+   "score": 17,
+   "cand": {
+    "sel": "2/1",
+    "score": 17,
+    "alt": "1/2"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 2,
+      "away5": 1,
+      "last10": 2,
+      "last15": 3
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2015-12-28 Forest Green Rovers–Kidderminster Harriers 3:0 (PV 1:0)",
+    "2015-08-29 Kidderminster Harriers–Forest Green Rovers 0:2 (PV 0:0)",
+    "2015-01-01 Kidderminster Harriers–Forest Green Rovers 2:4 (PV 0:3)",
+    "2014-12-26 Forest Green Rovers–Kidderminster Harriers 2:3 (PV 2:2)",
+    "2014-04-08 Forest Green Rovers–Kidderminster Harriers 1:1 (PV 1:0)",
+    "2013-10-08 Kidderminster Harriers–Forest Green Rovers 4:1 (PV 1:1)"
+   ],
+   "homeLast": [
+    "2026-12-19 Sutton United–Kidderminster Harriers 1:2 (PV 1:1)",
+    "2026-12-12 Hornchurch–Kidderminster Harriers 1:1 (PV 1:1)",
+    "2026-12-08 Kidderminster Harriers–Carlisle 1:3 (PV 1:0)",
+    "2026-12-05 Barrow–Kidderminster Harriers 2:2 (PV 1:0)",
+    "2026-11-28 Boston United–Kidderminster Harriers 0:2 (PV 0:2)",
+    "2026-11-25 Harrogate Town–Kidderminster Harriers 3:1 (PV 0:1)",
+    "2026-11-21 Kidderminster Harriers–AFC Fylde 2:2 (PV 1:0)",
+    "2026-11-14 Kidderminster Harriers–FC Halifax Town 1:1 (PV 0:0)",
+    "2026-11-07 Kidderminster Harriers–Doncaster 3:0 (PV 2:0)",
+    "2026-10-31 Solihull Moors–Kidderminster Harriers 2:1 (PV 2:1)",
+    "2026-10-27 Altrincham–Kidderminster Harriers 0:0 (PV 0:0)",
+    "2026-10-24 Kidderminster Harriers–Worthing 1:2 (PV 1:0)",
+    "2026-10-17 Kidderminster Harriers–Solihull Moors 2:1 (PV 1:0)",
+    "2026-10-10 Carlisle–Kidderminster Harriers 0:0 (PV 0:0)",
+    "2026-10-03 Kidderminster Harriers–Sutton United 1:1 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-19 Forest Green–Scunthorpe 1:1 (PV 0:0)",
+    "2026-12-12 Worthing–Forest Green 2:1 (PV 0:1)",
+    "2026-12-08 Hartlepool United–Forest Green 1:1 (PV 0:1)",
+    "2026-12-05 Aldershot Town–Forest Green 2:5 (PV 2:3)",
+    "2026-11-28 Forest Green–Tamworth 3:1 (PV 0:0)",
+    "2026-11-24 Forest Green–Southend 0:2 (PV 0:0)",
+    "2026-11-21 Yeovil–Forest Green 3:2 (PV 0:1)",
+    "2026-11-07 Luton–Forest Green 2:0 (PV 2:0)",
+    "2026-10-31 Forest Green–Harrogate Town 2:2 (PV 2:0)",
+    "2026-10-28 Forest Green–Eastleigh 2:0 (PV 1:0)",
+    "2026-10-20 Forest Green–Chesham United 5:0 (PV 3:0)",
+    "2026-10-17 Chesham United–Forest Green 0:0 (PV 0:0)",
+    "2026-10-10 Forest Green–Hartlepool United 2:4 (PV 0:1)",
+    "2026-09-29 Forest Green–Wealdstone 1:1 (PV 1:1)",
+    "2026-09-26 Sutton United–Forest Green 3:3 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "16:00",
+    "league": "Engleska · National League",
+    "home": "Kidderminster Harriers",
+    "away": "Forest Green",
+    "pairId": "forest-green__kidderminster-harriers",
+    "venue": "Aggborough Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Kidderminster Harriers: 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/forest-green-rovers-vs-kidderminster-harriers/3cf9kc#5906640"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Forest Green: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/forest-green-rovers-vs-kidderminster-harriers/3cf9kc#5906640"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 17,
+     "alt": "1/2"
+    },
+    "reasoning": "Kidderminster Harriers, preokreti: protiv Carlisle 1:3 (PV 1:0) 08.12.; Harrogate Town–Kidderminster Harriers 3:1 (PV 0:1) 25.11.; protiv Worthing 1:2 (PV 1:0) 24.10. Forest Green, preokreti: Worthing–Forest Green 2:1 (PV 0:1) 12.12.; Yeovil–Forest Green 3:2 (PV 0:1) 21.11.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/forest-green-rovers-vs-kidderminster-harriers/3cf9kc#5906640"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5906640
+    },
+    "fixtureId": 5906640
+   }
+  },
+  {
+   "fixtureId": 5837023,
+   "docId": "2026-12-26_portsmouth_watford",
+   "utc": "2026-12-26T15:00+00:00",
+   "league": "Engleska · Championship",
+   "stage": "Championship",
+   "home": "Portsmouth",
+   "away": "Watford",
+   "score": 16,
+   "cand": {
+    "sel": "2/1",
+    "score": 16
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-01-21 Watford–Portsmouth 1:1 (PV 0:0)",
+    "2025-10-01 Portsmouth–Watford 2:2 (PV 1:0)",
+    "2025-04-21 Portsmouth–Watford 1:0 (PV 1:0)",
+    "2024-12-26 Watford–Portsmouth 2:1 (PV 0:1)",
+    "2012-01-02 Portsmouth–Watford 2:0 (PV 0:0)",
+    "2011-11-19 Watford–Portsmouth 2:0 (PV 2:0)"
+   ],
+   "homeLast": [
+    "2026-12-19 Middlesbrough–Portsmouth 1:0 (PV 0:0)",
+    "2026-12-12 Portsmouth–Birmingham 0:1 (PV 0:0)",
+    "2026-12-09 Preston–Portsmouth 0:1 (PV 0:0)",
+    "2026-12-05 Portsmouth–West Brom 0:2 (PV 0:1)",
+    "2026-11-28 Wrexham–Portsmouth 1:0 (PV 1:0)",
+    "2026-11-24 Portsmouth–West Ham 1:0 (PV 1:0)",
+    "2026-11-21 Bolton–Portsmouth 1:1 (PV 1:1)",
+    "2026-11-07 Portsmouth–Stoke 1:2 (PV 1:0)",
+    "2026-11-03 Portsmouth–Swansea 3:1 (PV 1:0)",
+    "2026-10-31 Burnley–Portsmouth 0:0 (PV 0:0)",
+    "2026-10-24 Portsmouth–Millwall 2:1 (PV 1:1)",
+    "2026-10-20 Wolves–Portsmouth 1:1 (PV 0:0)",
+    "2026-10-17 Norwich–Portsmouth 0:1 (PV 0:0)",
+    "2026-10-14 Portsmouth–Sheff Utd 3:2 (PV 1:0)",
+    "2026-10-11 Southampton–Portsmouth 1:0 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-19 Watford–Bolton 3:2 (PV 3:1)",
+    "2026-12-12 QPR–Watford 3:2 (PV 2:1)",
+    "2026-12-08 Birmingham–Watford 3:3 (PV 2:0)",
+    "2026-12-05 Watford–Millwall 1:2 (PV 1:0)",
+    "2026-11-28 Derby–Watford 0:0 (PV 0:0)",
+    "2026-11-25 Watford–Blackburn 0:1 (PV 0:0)",
+    "2026-11-21 Sheff Utd–Watford 4:0 (PV 2:0)",
+    "2026-11-07 Watford–Middlesbrough 0:0 (PV 0:0)",
+    "2026-11-03 Watford–Lincoln 1:0 (PV 0:0)",
+    "2026-10-31 Norwich–Watford 3:2 (PV 0:2)",
+    "2026-10-24 Wolves–Watford 1:0 (PV 1:0)",
+    "2026-10-17 Watford–Charlton 2:0 (PV 0:0)",
+    "2026-10-13 Cardiff–Watford 5:1 (PV 4:0)",
+    "2026-10-10 Watford–Burnley 0:4 (PV 0:3)",
+    "2026-09-18 Bristol City–Watford 1:0 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "16:00",
+    "league": "Engleska · Championship",
+    "home": "Portsmouth",
+    "away": "Watford",
+    "pairId": "portsmouth__watford",
+    "venue": "Fratton Park",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Watford 2× ispušteno vodstvo s PV (zadnjih 10); međusobni 26.12.2024 2/1",
+      "src": [
+       "https://www.fotmob.com/matches/portsmouth-vs-watford/2rh3np#5837023"
+      ],
+      "by": "korisnik",
+      "rule": "R1"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Watford: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/portsmouth-vs-watford/2rh3np#5837023"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 16
+    },
+    "reasoning": "Watford, preokreti: protiv Millwall 1:2 (PV 1:0) 05.12.; Norwich–Watford 3:2 (PV 0:2) 31.10. Međusobni 26.12.2024 kod gosta: Watford–Portsmouth 2:1 (PV 0:1). Malo golova u mečevima ovih ekipa, a tada je preokret upola rjeđi.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/portsmouth-vs-watford/2rh3np#5837023"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5837023
+    },
+    "fixtureId": 5837023
+   }
+  },
+  {
+   "fixtureId": 5794783,
+   "docId": "2026-12-26_dumbarton_clyde",
+   "utc": "2026-12-26T15:00+00:00",
+   "league": "Škotska · League Two",
+   "stage": "League Two",
+   "home": "Dumbarton",
+   "away": "Clyde",
+   "score": 13,
+   "cand": {
+    "sel": "1/2",
+    "score": 13,
+    "alt": "2/1"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 7
+    }
+   },
+   "h2h": [
+    "2026-10-10 Clyde–Dumbarton 2:1 (PV 2:0)",
+    "2026-08-08 Dumbarton–Clyde 1:0 (PV 0:0)",
+    "2026-04-18 Clyde–Dumbarton 2:0 (PV 0:0)",
+    "2026-02-24 Dumbarton–Clyde 0:0 (PV 0:0)",
+    "2025-11-01 Clyde–Dumbarton 3:1 (PV 1:1)",
+    "2025-08-02 Dumbarton–Clyde 2:1 (PV 2:1)"
+   ],
+   "homeLast": [
+    "2026-12-19 Forfar Athletic–Dumbarton 1:3 (PV 0:2)",
+    "2026-12-15 Spartans FC–Dumbarton 3:2 (PV 0:2)",
+    "2026-12-12 Dumbarton–Kelty Hearts 2:2 (PV 1:0)",
+    "2026-12-04 Dumbarton–Stranraer 0:2 (PV 0:1)",
+    "2026-11-28 Dumbarton–Johnstone Burgh 3:4 (PV 1:4)",
+    "2026-11-14 Dumbarton–Annan Athletic 0:5 (PV 0:3)",
+    "2026-11-07 Elgin City–Dumbarton 0:2 (PV 0:1)",
+    "2026-10-31 Edinburgh City–Dumbarton 2:1 (PV 1:1)",
+    "2026-10-24 Dumbarton–Keith 1:0 (PV 0:0)",
+    "2026-10-17 Dumbarton–Stirling Albion 1:1 (PV 0:0)",
+    "2026-10-13 Clydebank–Dumbarton 4:0 (PV 1:0)",
+    "2026-10-10 Clyde–Dumbarton 2:1 (PV 2:0)",
+    "2026-10-03 Dumbarton–Forfar Athletic 2:1 (PV 0:1)",
+    "2026-09-26 Dumbarton–Banks O'Dee 3:2 (PV 2:1)",
+    "2026-09-22 Dumbarton–Kilmarnock B 3:2 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-19 Kelty Hearts–Clyde 0:5 (PV 0:1)",
+    "2026-12-12 Clyde–Elgin City 2:2 (PV 2:1)",
+    "2026-12-05 Forfar Athletic–Clyde 1:4 (PV 1:3)",
+    "2026-11-28 East Kilbride–Clyde 4:1 (PV 1:0)",
+    "2026-11-21 Clyde–Stirling Albion 4:3 (PV 3:2)",
+    "2026-11-14 Edinburgh City–Clyde 2:6 (PV 2:2)",
+    "2026-11-07 Clyde–Spartans FC 3:2 (PV 1:2)",
+    "2026-10-31 Stranraer–Clyde 0:0 (PV 0:0)",
+    "2026-10-27 Penicuik Athletic–Clyde 1:1 (PV 0:1)",
+    "2026-10-17 Clyde–Annan Athletic 4:1 (PV 1:0)",
+    "2026-10-13 Clyde–Clachnacuddin 5:1 (PV 2:0)",
+    "2026-10-10 Clyde–Dumbarton 2:1 (PV 2:0)",
+    "2026-10-03 Elgin City–Clyde 6:2 (PV 0:1)",
+    "2026-09-26 Cowdenbeath–Clyde 1:3 (PV 0:1)",
+    "2026-09-22 Clyde–Rangers B 1:2 (PV 1:1)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "16:00",
+    "league": "Škotska · League Two",
+    "home": "Dumbarton",
+    "away": "Clyde",
+    "pairId": "clyde__dumbarton",
+    "venue": "The Rock sponsored by Marbill Coaches",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 2,
+      "conf": "V",
+      "note": "Dumbarton: 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/dumbarton-vs-clyde/2bbwbc#5794783"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 13,
+     "alt": "2/1"
+    },
+    "reasoning": "Dumbarton, preokreti: Spartans FC–Dumbarton 3:2 (PV 0:2) 15.12.; protiv Forfar Athletic 2:1 (PV 0:1) 03.10.; protiv Kilmarnock B 3:2 (PV 0:1) 22.09. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/dumbarton-vs-clyde/2bbwbc#5794783"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5794783
+    },
+    "fixtureId": 5794783
+   }
+  },
+  {
+   "fixtureId": 5838108,
+   "docId": "2026-12-26_salford_grimsby",
+   "utc": "2026-12-26T15:00+00:00",
+   "league": "Engleska · League Two",
+   "stage": "League Two",
+   "home": "Salford",
+   "away": "Grimsby",
+   "score": 11,
+   "cand": {
+    "sel": "2/1",
+    "score": 11,
+    "alt": "1/2"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 2,
+      "away5": 0,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-05-15 Salford–Grimsby 1:2 (PV 0:0)",
+    "2026-05-10 Grimsby–Salford 1:2 (PV 1:2)",
+    "2026-03-03 Grimsby–Salford 3:1 (PV 3:0)",
+    "2025-10-04 Salford–Grimsby 0:2 (PV 0:2)",
+    "2025-03-15 Grimsby Town–Salford City 0:1 (PV 0:0)",
+    "2024-10-12 Salford City–Grimsby Town 1:2 (PV 1:2)"
+   ],
+   "homeLast": [
+    "2026-12-17 Crewe–Salford 1:1 (PV 0:1)",
+    "2026-12-12 Salford–Colchester 1:0 (PV 0:0)",
+    "2026-12-05 Tranmere–Salford 2:1 (PV 1:0)",
+    "2026-11-28 Salford–Gillingham 1:2 (PV 0:1)",
+    "2026-11-24 Salford–Sunderland U21 3:2 (PV 1:1)",
+    "2026-11-21 Accrington–Salford 1:1 (PV 0:0)",
+    "2026-11-14 Salford–Northampton 1:1 (PV 0:1)",
+    "2026-11-07 Carlisle–Salford 1:0 (PV 1:0)",
+    "2026-10-31 Salford–Exeter 2:1 (PV 0:1)",
+    "2026-10-26 Walsall–Salford 2:4 (PV 0:1)",
+    "2026-10-20 Bristol Rovers–Salford 1:2 (PV 0:2)",
+    "2026-10-17 Salford–Crawley 2:1 (PV 1:0)",
+    "2026-10-10 Cheltenham–Salford 0:2 (PV 0:0)",
+    "2026-10-06 Accrington–Salford 1:1 (PV 0:0)",
+    "2026-10-03 Salford–Fleetwood 1:0 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-12-19 Grimsby–Barnet 1:1 (PV 1:0)",
+    "2026-12-12 Chesterfield–Grimsby 1:0 (PV 0:0)",
+    "2026-12-05 Grimsby–Oldham 3:2 (PV 0:1)",
+    "2026-12-01 Grimsby–Colchester 2:1 (PV 0:1)",
+    "2026-11-28 Crewe–Grimsby 2:3 (PV 0:2)",
+    "2026-11-21 Grimsby–Rotherham 0:0 (PV 0:0)",
+    "2026-11-14 Swindon–Grimsby 1:4 (PV 0:2)",
+    "2026-11-10 Grimsby–Nottingham Forest U21 0:3 (PV 0:3)",
+    "2026-11-08 Stafford Rangers–Grimsby 2:2 (PV 2:0)",
+    "2026-10-31 Grimsby–York City 5:2 (PV 2:2)",
+    "2026-10-24 Gillingham–Grimsby 1:4 (PV 1:1)",
+    "2026-10-20 Rochdale–Grimsby 2:2 (PV 1:0)",
+    "2026-10-17 Grimsby–Northampton 0:2 (PV 0:1)",
+    "2026-10-10 Port Vale–Grimsby 1:0 (PV 1:0)",
+    "2026-10-06 Grimsby–Burton 0:0 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "16:00",
+    "league": "Engleska · League Two",
+    "home": "Salford",
+    "away": "Grimsby",
+    "pairId": "grimsby__salford",
+    "venue": "AIG Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Grimsby: 2 preokreta u zadnjih 15, 2 u zadnjih 5",
+      "src": [
+       "https://www.fotmob.com/matches/grimsby-town-vs-salford-city/jmntns8#5838108"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 11,
+     "alt": "1/2"
+    },
+    "reasoning": "Grimsby, preokreti: protiv Oldham 3:2 (PV 0:1) 05.12.; protiv Colchester 2:1 (PV 0:1) 01.12.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/grimsby-town-vs-salford-city/jmntns8#5838108"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5838108
+    },
+    "fixtureId": 5838108
+   }
+  },
+  {
+   "fixtureId": 5907751,
+   "docId": "2026-12-26_farnborough_farnham-town",
+   "utc": "2026-12-26T15:00+00:00",
+   "league": "Engleska · National North & South",
+   "stage": "National North & South",
+   "home": "Farnborough",
+   "away": "Farnham Town",
+   "score": 11,
+   "cand": {
+    "sel": "1/2",
+    "score": 11,
+    "alt": "2/1"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 0
+    }
+   },
+   "h2h": [],
+   "homeLast": [
+    "2026-12-19 Hemel Hempstead–Farnborough 2:1 (PV 2:0)",
+    "2026-12-12 Farnborough–Maidstone United 2:2 (PV 0:0)",
+    "2026-12-05 Farnborough–Truro City 1:2 (PV 1:1)",
+    "2026-11-28 Dorking Wanderers–Farnborough 2:1 (PV 0:1)",
+    "2026-11-24 Slough Town–Farnborough 4:2 (PV 2:1)",
+    "2026-11-21 Farnborough–Salisbury 3:3 (PV 1:1)",
+    "2026-11-07 Chelmsford–Farnborough 2:1 (PV 0:1)",
+    "2026-11-03 Farnborough–Ebbsfleet United 0:6 (PV 0:3)",
+    "2026-10-31 Farnborough–Horsham 0:5 (PV 0:2)",
+    "2026-10-28 Farnborough–Weston Super Mare 2:1 (PV 0:1)",
+    "2026-10-24 Folkestone Invicta–Farnborough 2:0 (PV 1:0)",
+    "2026-10-17 Farnborough–Dagenham & Redbridge 2:0 (PV 0:0)",
+    "2026-10-10 Billericay–Farnborough 4:0 (PV 2:0)",
+    "2026-09-26 Walton and Hersham–Farnborough 2:2 (PV 1:1)",
+    "2026-09-12 Farnborough–Dover 0:1 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-12 AFC Totton–Farnham Town 3:2 (PV 3:1)",
+    "2026-12-05 Hampton & Richmond–Farnham Town 0:2 (PV 0:0)",
+    "2026-11-28 Farnham Town–Ebbsfleet United 0:2 (PV 0:0)",
+    "2026-11-24 Farnham Town–Maidenhead United 2:1 (PV 0:0)",
+    "2026-11-21 Maidstone United–Farnham Town 0:1 (PV 0:1)",
+    "2026-11-07 Farnham Town–Tonbridge Angels 3:1 (PV 1:1)",
+    "2026-11-02 Chelmsford–Farnham Town 0:2 (PV 0:0)",
+    "2026-10-31 Dover–Farnham Town 1:0 (PV 1:0)",
+    "2026-10-27 Chesham United–Farnham Town 2:4 (PV 1:2)",
+    "2026-10-24 Farnham Town–Braintree Town 6:0 (PV 2:0)",
+    "2026-10-10 Farnham Town–Salisbury 1:2 (PV 1:0)",
+    "2026-10-06 Farnham Town–Truro City 2:2 (PV 0:2)",
+    "2026-09-26 Farnham Town–Weston Super Mare 3:2 (PV 3:1)",
+    "2026-09-12 Folkestone Invicta–Farnham Town 1:2 (PV 0:1)",
+    "2026-09-05 Hemel Hempstead–Farnham Town 1:1 (PV 1:1)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "16:00",
+    "league": "Engleska · National North & South",
+    "home": "Farnborough",
+    "away": "Farnham Town",
+    "pairId": "farnborough__farnham-town",
+    "venue": "Saunders Transport Community Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 2,
+      "conf": "V",
+      "note": "Farnborough: 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/farnborough-vs-farnham-town/2ywxxgha#5907751"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 11,
+     "alt": "2/1"
+    },
+    "reasoning": "Farnborough, preokreti: Dorking Wanderers–Farnborough 2:1 (PV 0:1) 28.11.; Chelmsford–Farnborough 2:1 (PV 0:1) 07.11.; protiv Weston Super Mare 2:1 (PV 0:1) 28.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/farnborough-vs-farnham-town/2ywxxgha#5907751"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5907751
+    },
+    "fixtureId": 5907751
+   }
+  },
+  {
+   "fixtureId": 5907241,
+   "docId": "2026-12-26_worksop-town_hednesford",
+   "utc": "2026-12-26T15:00+00:00",
+   "league": "Engleska · National North & South",
+   "stage": "National North & South",
+   "home": "Worksop Town",
+   "away": "Hednesford",
+   "score": 11,
+   "cand": {
+    "sel": "1/2",
+    "score": 11,
+    "alt": "2/1"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 0
+    }
+   },
+   "h2h": [],
+   "homeLast": [
+    "2026-12-19 AFC Telford United–Worksop Town 0:3 (PV 0:0)",
+    "2026-12-12 Macclesfield–Worksop Town 0:0 (PV 0:0)",
+    "2026-12-08 Worksop Town–Darlington 1:3 (PV 0:2)",
+    "2026-12-05 Worksop Town–Radcliffe 3:1 (PV 0:1)",
+    "2026-11-28 Merthyr Town–Worksop Town 1:6 (PV 0:3)",
+    "2026-11-24 South Shields–Worksop Town 2:1 (PV 0:1)",
+    "2026-11-21 Worksop Town–Chorley 2:1 (PV 2:0)",
+    "2026-10-31 Worksop Town–Brackley Town 0:1 (PV 0:1)",
+    "2026-10-27 Worksop Town–King's Lynn Town 5:0 (PV 2:0)",
+    "2026-10-24 Harborough Town FC–Worksop Town 1:1 (PV 0:1)",
+    "2026-10-17 Buxton–Worksop Town 2:2 (PV 0:2)",
+    "2026-10-10 Worksop Town–Morecambe 2:1 (PV 2:0)",
+    "2026-09-26 Chester FC–Worksop Town 4:1 (PV 1:0)",
+    "2026-09-12 Worksop Town–Southport 2:0 (PV 0:0)",
+    "2026-09-08 Worksop Town–Bedford Town 1:2 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-19 Scarborough Athletic–Hednesford 0:2 (PV 0:2)",
+    "2026-12-12 Halesowen Town FC–Hednesford 0:0 (PV 0:0)",
+    "2026-12-08 Hednesford–Merthyr Town 1:0 (PV 1:0)",
+    "2026-12-05 Hednesford–Darlington 1:2 (PV 0:1)",
+    "2026-11-28 Marine–Hednesford 0:0 (PV 0:0)",
+    "2026-11-24 Hednesford–Oxford City 1:0 (PV 0:0)",
+    "2026-11-21 Buxton–Hednesford 1:3 (PV 1:2)",
+    "2026-11-07 Hednesford–Morecambe 6:2 (PV 3:1)",
+    "2026-10-31 Chester FC–Hednesford 0:1 (PV 0:1)",
+    "2026-10-27 Bedford Town–Hednesford 1:0 (PV 1:0)",
+    "2026-10-24 Hednesford–Spalding United 2:0 (PV 0:0)",
+    "2026-10-17 Hednesford–Brackley Town 3:2 (PV 3:1)",
+    "2026-10-10 Hereford–Hednesford 0:1 (PV 0:1)",
+    "2026-09-26 Hednesford–Radcliffe 4:1 (PV 3:1)",
+    "2026-09-12 Hebburn Town–Hednesford 2:1 (PV 2:1)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "16:00",
+    "league": "Engleska · National North & South",
+    "home": "Worksop Town",
+    "away": "Hednesford",
+    "pairId": "hednesford__worksop-town",
+    "venue": "KC Sofas Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 2,
+      "conf": "V",
+      "note": "Worksop Town: 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/worksop-town-vs-hednesford/38x14w#5907241"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 11,
+     "alt": "2/1"
+    },
+    "reasoning": "Worksop Town, preokreti: protiv Radcliffe 3:1 (PV 0:1) 05.12.; South Shields–Worksop Town 2:1 (PV 0:1) 24.11.; protiv Bedford Town 1:2 (PV 1:0) 08.09.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/worksop-town-vs-hednesford/38x14w#5907241"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5907241
+    },
+    "fixtureId": 5907241
+   }
+  },
+  {
+   "fixtureId": 6011976,
+   "docId": "2026-12-26_pss-sleman_persija-jakarta",
+   "utc": "2026-12-26T12:00+00:00",
+   "league": "Indonezija · Super League",
+   "stage": "Super League",
+   "home": "PSS Sleman",
+   "away": "Persija Jakarta",
+   "score": 9,
+   "cand": {
+    "sel": "1/2",
+    "score": 9
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2025-05-17 PSS Sleman–Persija Jakarta 2:1 (PV 1:1)",
+    "2024-12-21 Persija Jakarta–PSS Sleman 3:1 (PV 0:1)",
+    "2023-12-16 Persija Jakarta–PSS Sleman 1:0 (PV 0:0)",
+    "2023-08-04 PSS Sleman–Persija Jakarta 1:3 (PV 0:2)",
+    "2023-04-15 Persija Jakarta–PSS Sleman 5:0 (PV 2:0)",
+    "2023-01-08 PSS Sleman–Persija Jakarta 0:2 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-22 Java United F.C.–PSS Sleman 3:3 (PV 1:1)",
+    "2026-12-18 PSS Sleman–Persijap Jepara 2:1 (PV 1:0)",
+    "2026-12-14 Persib Bandung–PSS Sleman 4:2 (PV 2:2)",
+    "2026-12-09 PSIM Yogyakarta–PSS Sleman 2:1 (PV 1:0)",
+    "2026-12-06 PSS Sleman–Persita 3:2 (PV 1:2)",
+    "2026-11-28 Isenmulang Kalteng–PSS Sleman 4:2 (PV 3:1)",
+    "2026-11-20 PSS Sleman–Arema 0:3 (PV 0:2)",
+    "2026-11-08 PSS Sleman–Bhayangkara Presisi Lampung FC 1:1 (PV 0:0)",
+    "2026-11-01 Garudayaksa FC–PSS Sleman 3:1 (PV 2:0)",
+    "2026-10-27 PSS Sleman–Borneo Samarinda 1:2 (PV 0:1)",
+    "2026-10-22 Persik–PSS Sleman 2:1 (PV 2:1)",
+    "2026-10-18 Persebaya Surabaya–PSS Sleman 2:2 (PV 1:1)",
+    "2026-10-11 PSS Sleman–PSM Makassar 3:0 (PV 1:0)",
+    "2026-09-20 Dewa United FC–PSS Sleman 2:1 (PV 0:0)",
+    "2026-09-12 PSS Sleman–Madura United 1:3 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-22 Persijap Jepara–Persija Jakarta 1:4 (PV 0:2)",
+    "2026-12-16 Persija Jakarta–Madura United 1:0 (PV 0:0)",
+    "2026-12-12 Persija Jakarta–Bali United FC 3:0 (PV 0:0)",
+    "2026-12-08 Isenmulang Kalteng–Persija Jakarta 1:0 (PV 0:0)",
+    "2026-12-04 Bhayangkara Presisi Lampung FC–Persija Jakarta 0:0 (PV 0:0)",
+    "2026-11-28 Persija Jakarta–Garudayaksa FC 5:1 (PV 2:0)",
+    "2026-11-21 PSM Makassar–Persija Jakarta 1:1 (PV 0:0)",
+    "2026-11-07 Persija Jakarta–Persebaya Surabaya 1:0 (PV 0:0)",
+    "2026-10-31 Dewa United FC–Persija Jakarta 2:1 (PV 1:1)",
+    "2026-10-26 Persija Jakarta–Persik 2:1 (PV 0:1)",
+    "2026-10-21 Persija Jakarta–Arema 5:1 (PV 2:0)",
+    "2026-10-17 Persita–Persija Jakarta 3:2 (PV 1:1)",
+    "2026-10-10 PSIM Yogyakarta–Persija Jakarta 0:4 (PV 0:0)",
+    "2026-09-19 Persija Jakarta–Java United F.C. 1:0 (PV 1:0)",
+    "2026-09-12 Persija Jakarta–Persib Bandung 2:1 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "13:00",
+    "league": "Indonezija · Super League",
+    "home": "PSS Sleman",
+    "away": "Persija Jakarta",
+    "pairId": "persija-jakarta__pss-sleman",
+    "venue": "Maguwoharjo Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Raniji međusobni 2/1 (21.12.2024); u zadnjih 10: PSS Sleman 1×, Persija Jakarta 1×",
+      "src": [
+       "https://www.fotmob.com/matches/persija-jakarta-vs-pss-sleman/3lk9dot4#6011976"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/persija-jakarta-vs-pss-sleman/3lk9dot4#6011976"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 9
+    },
+    "reasoning": "Persija Jakarta: okrenut minus s PV (5 kod kuće) – protiv Persik 2:1 (PV 0:1) 26.10. Međusobni 21.12.2024 kod gosta: Persija Jakarta–PSS Sleman 3:1 (PV 0:1).",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/persija-jakarta-vs-pss-sleman/3lk9dot4#6011976"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6011976
+    },
+    "fixtureId": 6011976
+   }
+  },
+  {
+   "fixtureId": 5907230,
+   "docId": "2026-12-26_brackley-town_oxford-city",
+   "utc": "2026-12-26T13:00+00:00",
+   "league": "Engleska · National North & South",
+   "stage": "National North & South",
+   "home": "Brackley Town",
+   "away": "Oxford City",
+   "score": 8,
+   "cand": {
+    "sel": "1/2",
+    "score": 8,
+    "alt": "2/1"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2025-04-18 Brackley Town–Oxford City 1:0 (PV 1:0)",
+    "2025-01-01 Oxford City–Brackley Town 0:2 (PV 0:1)",
+    "2015-02-07 Brackley Town–Oxford City 0:5 (PV 0:1)",
+    "2014-11-15 Oxford City–Brackley Town 2:1 (PV 1:1)",
+    "2014-04-21 Brackley Town–Oxford City 2:1 (PV 0:0)",
+    "2013-08-26 Oxford City–Brackley Town 0:1 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-19 Hebburn Town–Brackley Town 1:2 (PV 1:1)",
+    "2026-12-12 Dover–Brackley Town 1:0 (PV 0:0)",
+    "2026-12-08 Brackley Town–AFC Telford United 2:4 (PV 2:1)",
+    "2026-12-05 Brackley Town–Marine 2:2 (PV 1:1)",
+    "2026-11-28 Darlington–Brackley Town 1:2 (PV 0:2)",
+    "2026-11-24 Brackley Town–Hereford 3:2 (PV 2:1)",
+    "2026-11-21 Southport–Brackley Town 1:1 (PV 0:1)",
+    "2026-11-07 Brackley Town–Chester FC 0:1 (PV 0:0)",
+    "2026-10-31 Worksop Town–Brackley Town 0:1 (PV 0:1)",
+    "2026-10-27 Spalding United–Brackley Town 2:2 (PV 1:0)",
+    "2026-10-24 Brackley Town–Radcliffe 0:1 (PV 0:1)",
+    "2026-10-17 Hednesford–Brackley Town 3:2 (PV 3:1)",
+    "2026-10-10 Brackley Town–Spennymoor Town FC 2:1 (PV 1:1)",
+    "2026-09-29 Brackley Town–South Shields 3:2 (PV 2:1)",
+    "2026-09-26 Brackley Town–Scarborough Athletic 1:1 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-19 Oxford City–Spalding United 2:1 (PV 2:1)",
+    "2026-12-12 Oxford City–Eastbourne Borough 0:1 (PV 0:1)",
+    "2026-12-08 Bedford Town–Oxford City 1:2 (PV 1:0)",
+    "2026-12-05 Chester FC–Oxford City 0:0 (PV 0:0)",
+    "2026-11-28 Oxford City–Southport 0:1 (PV 0:0)",
+    "2026-11-24 Hednesford–Oxford City 1:0 (PV 0:0)",
+    "2026-11-21 Oxford City–Scarborough Athletic 2:1 (PV 0:1)",
+    "2026-11-17 Oxford City–Macclesfield 1:3 (PV 0:1)",
+    "2026-11-10 Darlington–Oxford City 1:1 (PV 0:1)",
+    "2026-11-06 Oxford City–Leicester 2:4 (PV 1:1)",
+    "2026-10-31 Oxford City–South Shields 1:3 (PV 1:3)",
+    "2026-10-27 Oxford City–Merthyr Town 3:0 (PV 1:0)",
+    "2026-10-24 Marine–Oxford City 1:1 (PV 1:1)",
+    "2026-10-17 Torquay United–Oxford City 0:1 (PV 0:0)",
+    "2026-10-10 Hebburn Town–Oxford City 0:3 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "14:00",
+    "league": "Engleska · National North & South",
+    "home": "Brackley Town",
+    "away": "Oxford City",
+    "pairId": "brackley-town__oxford-city",
+    "venue": "St. James Park",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Preokreti 1/2 u zadnjih 10: Brackley Town 1, Oxford City 2",
+      "src": [
+       "https://www.fotmob.com/matches/brackley-town-vs-oxford-city/njl9o67#5907230"
+      ],
+      "by": "web",
+      "rule": "R3"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Oxford City: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/brackley-town-vs-oxford-city/njl9o67#5907230"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 8,
+     "alt": "2/1"
+    },
+    "reasoning": "Oxford City, preokreti: Bedford Town–Oxford City 1:2 (PV 1:0) 08.12.; protiv Scarborough Athletic 2:1 (PV 0:1) 21.11.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/brackley-town-vs-oxford-city/njl9o67#5907230"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5907230
+    },
+    "fixtureId": 5907230
+   }
+  },
+  {
+   "fixtureId": 1000018254,
+   "docId": "2026-12-26_kanchanaburi-power_nong-bua-pitchaya",
+   "utc": "2026-12-26T11:30+00:00",
+   "league": "Tajland · Thai League 2",
+   "stage": "Thai League 2",
+   "home": "Kanchanaburi Power",
+   "away": "Nong Bua Pitchaya FC",
+   "score": 7,
+   "cand": {
+    "sel": "2/1",
+    "score": 7
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 0
+    }
+   },
+   "h2h": [],
+   "homeLast": [
+    "2026-12-20 Uttaradit FC–Kanchanaburi Power 2:1 (PV 1:0)",
+    "2026-12-13 Kanchanaburi Power–Muang Thong United 2:1 (PV 1:0)",
+    "2026-12-05 Kasetsart–Kanchanaburi Power 2:5 (PV 0:2)",
+    "2026-11-28 Kanchanaburi Power–Chiangmai United 3:0 (PV 1:0)",
+    "2026-11-25 Khonkaen United FC–Kanchanaburi Power 2:2 (PV 1:1)",
+    "2026-11-22 Songkhla United FC–Kanchanaburi Power 0:3 (PV 0:1)",
+    "2026-11-07 Kanchanaburi Power–Nakhon Ratchasima FC 1:0 (PV 1:0)",
+    "2026-11-01 Pattaya Dolphins United–Kanchanaburi Power 2:2 (PV 0:1)",
+    "2026-10-25 Kanchanaburi Power–Chainat FC 6:3 (PV 3:1)",
+    "2026-10-17 Muang Loei United–Kanchanaburi Power 1:1 (PV 0:0)",
+    "2026-10-13 Kanchanaburi Power–Police Tero FC 1:0 (PV 0:0)",
+    "2026-10-09 Phrae United–Kanchanaburi Power 2:1 (PV 1:1)",
+    "2026-09-19 Kanchanaburi Power–Mahasarakham Sam Bai Tao 1:1 (PV 1:0)",
+    "2026-09-16 Nakhon Pathom–Kanchanaburi Power 1:1 (PV 0:0)",
+    "2026-09-13 Kanchanaburi Power–Chanthaburi FC 0:0 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-12-19 Nong Bua Pitchaya FC–Songkhla United FC 1:0 (PV 0:0)",
+    "2026-12-12 Khonkaen United FC–Nong Bua Pitchaya FC 3:2 (PV 1:2)",
+    "2026-12-09 Nong Bua Pitchaya FC–Uthai Thani FC 1:0 (PV 1:0)",
+    "2026-12-06 Nong Bua Pitchaya FC–Nakhon Ratchasima FC 3:2 (PV 3:1)",
+    "2026-11-29 Pattaya Dolphins United–Nong Bua Pitchaya FC 3:1 (PV 1:0)",
+    "2026-11-26 Nong Bua Pitchaya FC–Muang Loei United 2:1 (PV 0:1)",
+    "2026-11-22 Phrae United–Nong Bua Pitchaya FC 2:1 (PV 1:0)",
+    "2026-11-08 Nong Bua Pitchaya FC–Chainat FC 2:2 (PV 1:1)",
+    "2026-11-01 Police Tero FC–Nong Bua Pitchaya FC 0:6 (PV 0:2)",
+    "2026-10-24 Nong Bua Pitchaya FC–Mahasarakham Sam Bai Tao 3:0 (PV 2:0)",
+    "2026-10-21 Bangkok FC–Nong Bua Pitchaya FC 0:2 (PV 0:0)",
+    "2026-10-17 Nakhon Pathom–Nong Bua Pitchaya FC 4:3 (PV 3:2)",
+    "2026-10-14 Nong Bua Pitchaya FC–Chiangmai United 3:1 (PV 0:0)",
+    "2026-10-11 Chanthaburi FC–Nong Bua Pitchaya FC 0:0 (PV 0:0)",
+    "2026-09-19 Nong Bua Pitchaya FC–PT Satun FC 4:3 (PV 2:0)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "12:30",
+    "league": "Tajland · Thai League 2",
+    "home": "Kanchanaburi Power",
+    "away": "Nong Bua Pitchaya FC",
+    "pairId": "kanchanaburi-power__nong-bua-pitchaya",
+    "venue": "Kanchanaburi Province Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Nong Bua Pitchaya FC: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/nong-bua-pitchaya-fc-vs-kanchanaburi-power/t8naj68s#1000018254"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 7
+    },
+    "reasoning": "Nong Bua Pitchaya FC, preokreti: Khonkaen United FC–Nong Bua Pitchaya FC 3:2 (PV 1:2) 12.12.; protiv Muang Loei United 2:1 (PV 0:1) 26.11. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/nong-bua-pitchaya-fc-vs-kanchanaburi-power/t8naj68s#1000018254"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000018254
+    },
+    "fixtureId": 1000018254
+   }
+  },
+  {
+   "fixtureId": 5794786,
+   "docId": "2026-12-26_spartans_edinburgh-city",
+   "utc": "2026-12-26T15:00+00:00",
+   "league": "Škotska · League Two",
+   "stage": "League Two",
+   "home": "Spartans FC",
+   "away": "Edinburgh City",
+   "score": 7,
+   "cand": {
+    "sel": "2/1",
+    "score": 7
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 7
+    }
+   },
+   "h2h": [
+    "2026-10-10 Edinburgh City–Spartans FC 1:3 (PV 1:1)",
+    "2026-08-08 Spartans FC–Edinburgh City 2:2 (PV 0:1)",
+    "2026-04-04 Edinburgh City–Spartans FC 0:3 (PV 0:0)",
+    "2026-02-14 Spartans FC–Edinburgh City 0:0 (PV 0:0)",
+    "2025-12-27 Edinburgh City–Spartans FC 1:3 (PV 1:2)",
+    "2025-10-04 Spartans FC–Edinburgh City 0:1 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-19 Elgin City–Spartans FC 3:3 (PV 1:1)",
+    "2026-12-15 Spartans FC–Dumbarton 3:2 (PV 0:2)",
+    "2026-12-12 Spartans FC–Stirling Albion 4:1 (PV 1:1)",
+    "2026-12-05 Kelty Hearts–Spartans FC 2:1 (PV 0:0)",
+    "2026-11-28 Queen's Park–Spartans FC 4:1 (PV 1:1)",
+    "2026-11-14 Forfar Athletic–Spartans FC 2:1 (PV 1:0)",
+    "2026-11-07 Clyde–Spartans FC 3:2 (PV 1:2)",
+    "2026-11-03 Spartans FC–Livingston 0:2 (PV 0:0)",
+    "2026-10-31 Spartans FC–Annan Athletic 3:2 (PV 1:1)",
+    "2026-10-24 Lochee United–Spartans FC 1:2 (PV 1:2)",
+    "2026-10-17 Spartans FC–Stranraer 0:2 (PV 0:1)",
+    "2026-10-13 Spartans FC–Bonnyrigg Rose 1:1 (PV 0:0)",
+    "2026-10-10 Edinburgh City–Spartans FC 1:3 (PV 1:1)",
+    "2026-10-03 Spartans FC–Kelty Hearts 0:2 (PV 0:1)",
+    "2026-09-25 Spartans FC–Dundee FC B 1:0 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-12-19 Edinburgh City–Stranraer 0:3 (PV 0:0)",
+    "2026-12-12 Annan Athletic–Edinburgh City 1:2 (PV 0:1)",
+    "2026-12-05 Stirling Albion–Edinburgh City 1:2 (PV 1:2)",
+    "2026-11-28 Peterhead–Edinburgh City 2:0 (PV 1:0)",
+    "2026-11-21 Edinburgh City–Kelty Hearts 0:1 (PV 0:0)",
+    "2026-11-14 Edinburgh City–Clyde 2:6 (PV 2:2)",
+    "2026-11-07 Forfar Athletic–Edinburgh City 1:1 (PV 1:1)",
+    "2026-11-03 Edinburgh City–Partick Thistle 0:3 (PV 0:2)",
+    "2026-10-31 Edinburgh City–Dumbarton 2:1 (PV 1:1)",
+    "2026-10-24 Edinburgh City–Kelty Hearts 4:1 (PV 2:0)",
+    "2026-10-17 Elgin City–Edinburgh City 0:0 (PV 0:0)",
+    "2026-10-13 Edinburgh City–St. Mirren B 0:5 (PV 0:1)",
+    "2026-10-10 Edinburgh City–Spartans FC 1:3 (PV 1:1)",
+    "2026-10-03 Stranraer–Edinburgh City 0:0 (PV 0:0)",
+    "2026-09-26 Formartine United–Edinburgh City 2:0 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "16:00",
+    "league": "Škotska · League Two",
+    "home": "Spartans FC",
+    "away": "Edinburgh City",
+    "pairId": "edinburgh-city__spartans",
+    "venue": "The Vanloq Community Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Spartans FC: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/edinburgh-city-vs-spartans-fc/yo6c1#5794786"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 7
+    },
+    "reasoning": "Spartans FC, preokreti: protiv Dumbarton 3:2 (PV 0:2) 15.12.; Clyde–Spartans FC 3:2 (PV 1:2) 07.11. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/edinburgh-city-vs-spartans-fc/yo6c1#5794786"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5794786
+    },
+    "fixtureId": 5794786
+   }
+  },
+  {
+   "fixtureId": 5907749,
+   "docId": "2026-12-26_dorking-wanderers_horsham",
+   "utc": "2026-12-26T15:00+00:00",
+   "league": "Engleska · National North & South",
+   "stage": "National North & South",
+   "home": "Dorking Wanderers",
+   "away": "Horsham",
+   "score": 7,
+   "cand": {
+    "sel": "2/1",
+    "score": 7
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 3
+    }
+   },
+   "h2h": [
+    "2026-04-03 Horsham–Dorking Wanderers 3:0 (PV 1:0)",
+    "2025-12-26 Dorking Wanderers–Horsham 2:0 (PV 0:0)",
+    "2023-10-14 Horsham–Dorking Wanderers 2:0 (PV 2:0)"
+   ],
+   "homeLast": [
+    "2026-12-19 Dorking Wanderers–Maidenhead United 1:4 (PV 0:1)",
+    "2026-12-12 Folkestone Invicta–Dorking Wanderers 1:2 (PV 1:1)",
+    "2026-12-08 Dagenham & Redbridge–Dorking Wanderers 0:3 (PV 0:2)",
+    "2026-12-05 Tonbridge Angels–Dorking Wanderers 5:2 (PV 2:1)",
+    "2026-11-28 Dorking Wanderers–Farnborough 2:1 (PV 0:1)",
+    "2026-11-21 Dorking Wanderers–Ebbsfleet United 2:2 (PV 0:0)",
+    "2026-11-03 Dorking Wanderers–Hampton & Richmond 3:2 (PV 1:1)",
+    "2026-10-31 Dorking Wanderers–Weston Super Mare 2:0 (PV 1:0)",
+    "2026-10-27 Dorking Wanderers–Hemel Hempstead 3:3 (PV 1:2)",
+    "2026-10-24 Slough Town–Dorking Wanderers 1:3 (PV 1:0)",
+    "2026-10-17 Dover–Dorking Wanderers 3:2 (PV 2:1)",
+    "2026-10-10 Dover–Dorking Wanderers 1:1 (PV 0:0)",
+    "2026-09-26 Dorking Wanderers–Braintree Town 4:3 (PV 2:2)",
+    "2026-09-12 Torquay United–Dorking Wanderers 2:2 (PV 1:1)",
+    "2026-09-08 Dorking Wanderers–Chelmsford 3:3 (PV 2:3)"
+   ],
+   "awayLast": [
+    "2026-12-19 Salisbury–Horsham 2:3 (PV 0:1)",
+    "2026-12-12 Horsham–Hashtag United 0:2 (PV 0:1)",
+    "2026-12-08 Horsham–Torquay United 1:3 (PV 1:1)",
+    "2026-12-05 Horsham–Weston Super Mare 2:1 (PV 1:1)",
+    "2026-11-28 Billericay–Horsham 1:0 (PV 0:0)",
+    "2026-11-24 Horsham–Truro City 1:0 (PV 1:0)",
+    "2026-11-21 Dover–Horsham 2:1 (PV 1:1)",
+    "2026-11-07 Horsham–AFC Totton 2:3 (PV 2:2)",
+    "2026-10-31 Farnborough–Horsham 0:5 (PV 0:2)",
+    "2026-10-27 Maidenhead United–Horsham 1:1 (PV 1:1)",
+    "2026-10-24 Horsham–Walton and Hersham 1:0 (PV 0:0)",
+    "2026-10-20 Ebbsfleet United–Horsham 2:2 (PV 0:1)",
+    "2026-10-17 Slough Town–Horsham 1:2 (PV 1:1)",
+    "2026-10-10 Horsham–Maidstone United 1:2 (PV 0:1)",
+    "2026-09-26 Chelmsford–Horsham 0:0 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "16:00",
+    "league": "Engleska · National North & South",
+    "home": "Dorking Wanderers",
+    "away": "Horsham",
+    "pairId": "dorking-wanderers__horsham",
+    "venue": "Meadowbank Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Dorking Wanderers: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/horsham-vs-dorking-wanderers/303bmwqy#5907749"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 7
+    },
+    "reasoning": "Dorking Wanderers, preokreti: protiv Farnborough 2:1 (PV 0:1) 28.11.; Slough Town–Dorking Wanderers 1:3 (PV 1:0) 24.10. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/horsham-vs-dorking-wanderers/303bmwqy#5907749"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5907749
+    },
+    "fixtureId": 5907749
+   }
+  },
+  {
+   "fixtureId": 5794609,
+   "docId": "2026-12-26_cove-rangers_peterhead",
+   "utc": "2026-12-26T15:00+00:00",
+   "league": "Škotska · League One",
+   "stage": "League One",
+   "home": "Cove Rangers",
+   "away": "Peterhead",
+   "score": 6,
+   "cand": {
+    "sel": "2/1",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 7
+    }
+   },
+   "h2h": [
+    "2026-10-17 Peterhead–Cove Rangers 2:0 (PV 0:0)",
+    "2026-08-22 Cove Rangers–Peterhead 3:0 (PV 0:0)",
+    "2026-03-07 Cove Rangers–Peterhead 2:1 (PV 1:1)",
+    "2025-12-27 Peterhead–Cove Rangers 0:4 (PV 0:2)",
+    "2025-11-01 Cove Rangers–Peterhead 1:2 (PV 1:1)",
+    "2025-08-23 Peterhead–Cove Rangers 3:1 (PV 2:0)"
+   ],
+   "homeLast": [
+    "2026-12-19 East Fife–Cove Rangers 0:4 (PV 0:1)",
+    "2026-12-15 Cove Rangers–East Kilbride 1:2 (PV 1:0)",
+    "2026-12-12 Cove Rangers–Queen of the South 1:1 (PV 0:1)",
+    "2026-12-05 Alloa Athletic–Cove Rangers 1:3 (PV 0:2)",
+    "2026-11-28 Inverness–Cove Rangers 5:0 (PV 3:0)",
+    "2026-11-24 Hamilton Academical–Cove Rangers 1:1 (PV 0:1)",
+    "2026-11-21 Ross County–Cove Rangers 5:1 (PV 1:0)",
+    "2026-11-14 Cove Rangers–Montrose 3:0 (PV 0:0)",
+    "2026-11-07 Cove Rangers–Hamilton Academical 4:0 (PV 1:0)",
+    "2026-11-03 Formartine United–Cove Rangers 0:2 (PV 0:1)",
+    "2026-10-31 Airdrieonians–Cove Rangers 0:1 (PV 0:0)",
+    "2026-10-17 Peterhead–Cove Rangers 2:0 (PV 0:0)",
+    "2026-10-13 Cove Rangers–Formartine United 2:1 (PV 2:0)",
+    "2026-10-10 Cove Rangers–East Fife 1:1 (PV 1:0)",
+    "2026-10-03 Queen of the South–Cove Rangers 4:3 (PV 2:0)"
+   ],
+   "awayLast": [
+    "2026-12-19 Queen of the South–Peterhead 1:4 (PV 1:0)",
+    "2026-12-12 Peterhead–Hamilton Academical 0:0 (PV 0:0)",
+    "2026-12-05 Airdrieonians–Peterhead 3:0 (PV 3:0)",
+    "2026-11-28 Peterhead–Edinburgh City 2:0 (PV 1:0)",
+    "2026-11-24 Livingston–Peterhead 3:0 (PV 1:0)",
+    "2026-11-21 Peterhead–East Kilbride 1:0 (PV 0:0)",
+    "2026-11-14 East Fife–Peterhead 1:0 (PV 1:0)",
+    "2026-11-07 Ross County–Peterhead 4:1 (PV 1:0)",
+    "2026-11-03 St. Mirren B–Peterhead 1:2 (PV 0:1)",
+    "2026-10-31 Peterhead–Alloa Athletic 2:1 (PV 1:0)",
+    "2026-10-24 Montrose–Peterhead 3:0 (PV 2:0)",
+    "2026-10-17 Peterhead–Cove Rangers 2:0 (PV 0:0)",
+    "2026-10-13 Peterhead–Rangers B 1:0 (PV 1:0)",
+    "2026-10-10 Peterhead–Queen of the South 0:1 (PV 0:0)",
+    "2026-10-03 Hamilton Academical–Peterhead 2:1 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "16:00",
+    "league": "Škotska · League One",
+    "home": "Cove Rangers",
+    "away": "Peterhead",
+    "pairId": "cove-rangers__peterhead",
+    "venue": "Balmoral Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Peterhead preokret u zadnjem meču, Cove Rangers 1× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/cove-rangers-vs-peterhead/1np3ba#5794609"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 6
+    },
+    "reasoning": "Cove Rangers, preokreti: protiv East Kilbride 1:2 (PV 1:0) 15.12. Peterhead, preokreti: Queen of the South–Peterhead 1:4 (PV 1:0) 19.12.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/cove-rangers-vs-peterhead/1np3ba#5794609"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5794609
+    },
+    "fixtureId": 5794609
+   }
+  },
+  {
+   "fixtureId": 5794610,
+   "docId": "2026-12-26_east-kilbride_queen-of-the-south",
+   "utc": "2026-12-26T15:00+00:00",
+   "league": "Škotska · League One",
+   "stage": "League One",
+   "home": "East Kilbride",
+   "away": "Queen of the South",
+   "score": 6,
+   "cand": {
+    "sel": "2/1",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 5
+    }
+   },
+   "h2h": [
+    "2026-11-07 Queen of the South–East Kilbride 1:2 (PV 1:1)",
+    "2026-08-01 East Kilbride–Queen of the South 5:1 (PV 3:1)",
+    "2025-08-12 East Kilbride–Queen of the South 3:1 (PV 1:1)",
+    "2024-07-23 East Kilbride–Queen of the South 1:3 (PV 1:3)",
+    "2017-07-18 Queen of the South–East Kilbride 0:0 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-19 Montrose–East Kilbride 0:6 (PV 0:4)",
+    "2026-12-15 Cove Rangers–East Kilbride 1:2 (PV 1:0)",
+    "2026-12-12 East Kilbride–East Fife 3:0 (PV 2:0)",
+    "2026-12-05 Hamilton Academical–East Kilbride 1:1 (PV 0:0)",
+    "2026-11-28 East Kilbride–Clyde 4:1 (PV 1:0)",
+    "2026-11-24 East Kilbride–Partick Thistle 3:3 (PV 2:2)",
+    "2026-11-21 Peterhead–East Kilbride 1:0 (PV 0:0)",
+    "2026-11-14 East Kilbride–Alloa Athletic 4:1 (PV 2:0)",
+    "2026-11-07 Queen of the South–East Kilbride 1:2 (PV 1:1)",
+    "2026-11-03 East Kilbride–Stirling Albion 7:3 (PV 4:1)",
+    "2026-10-31 East Kilbride–Ross County 1:2 (PV 0:1)",
+    "2026-10-17 East Kilbride–Montrose 1:1 (PV 0:0)",
+    "2026-10-13 East Kilbride–Kelty Hearts 2:1 (PV 1:0)",
+    "2026-10-10 East Kilbride–Airdrieonians 2:2 (PV 2:1)",
+    "2026-10-03 East Fife–East Kilbride 0:3 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-19 Queen of the South–Peterhead 1:4 (PV 1:0)",
+    "2026-12-12 Cove Rangers–Queen of the South 1:1 (PV 0:1)",
+    "2026-12-05 Queen of the South–Montrose 1:1 (PV 1:0)",
+    "2026-11-28 Queen of the South–Dunfermline Athletic 1:5 (PV 0:3)",
+    "2026-11-21 Queen of the South–Hamilton Academical 1:3 (PV 0:2)",
+    "2026-11-14 Airdrieonians–Queen of the South 2:0 (PV 1:0)",
+    "2026-11-07 Queen of the South–East Kilbride 1:2 (PV 1:1)",
+    "2026-11-03 Arbroath–Queen of the South 1:0 (PV 0:0)",
+    "2026-10-31 East Fife–Queen of the South 2:0 (PV 2:0)",
+    "2026-10-24 Alloa Athletic–Queen of the South 0:1 (PV 0:1)",
+    "2026-10-17 Queen of the South–Ross County 1:7 (PV 0:5)",
+    "2026-10-13 Berwick Rangers–Queen of the South 1:0 (PV 0:0)",
+    "2026-10-10 Peterhead–Queen of the South 0:1 (PV 0:0)",
+    "2026-10-03 Queen of the South–Cove Rangers 4:3 (PV 2:0)",
+    "2026-09-26 Queen of the South–Rangers B 4:2 (PV 2:1)"
+   ],
+   "doc": {
+    "date": "2026-12-26",
+    "kickoff": "16:00",
+    "league": "Škotska · League One",
+    "home": "East Kilbride",
+    "away": "Queen of the South",
+    "pairId": "east-kilbride__queen-of-the-south",
+    "venue": "K-Park Training Academy",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Queen of the South preokret u zadnjem meču, East Kilbride 1× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/queen-south-vs-east-kilbride/26p7n79g#5794610"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 6
+    },
+    "reasoning": "East Kilbride, preokreti: Cove Rangers–East Kilbride 1:2 (PV 1:0) 15.12. Queen of the South, preokreti: protiv Peterhead 1:4 (PV 1:0) 19.12.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/queen-south-vs-east-kilbride/26p7n79g#5794610"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5794610
+    },
+    "fixtureId": 5794610
+   }
+  },
+  {
+   "fixtureId": 6011979,
+   "docId": "2026-12-27_bhayangkara-presisi-lampung_persik",
+   "utc": "2026-12-27T08:30+00:00",
+   "league": "Indonezija · Super League",
+   "stage": "Super League",
+   "home": "Bhayangkara Presisi Lampung FC",
+   "away": "Persik",
+   "score": 6,
+   "cand": {
+    "sel": "2/1",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-02-20 Persik–Bhayangkara Presisi Lampung FC 3:4 (PV 1:2)",
+    "2025-09-19 Bhayangkara Presisi Lampung FC–Persik 1:0 (PV 1:0)",
+    "2024-04-16 Bhayangkara Presisi Lampung FC–Persik 7:0 (PV 2:0)",
+    "2023-09-30 Persik–Bhayangkara Presisi Lampung FC 2:0 (PV 2:0)",
+    "2023-01-19 Bhayangkara Presisi Lampung FC–Persik 2:3 (PV 2:2)",
+    "2022-07-31 Persik–Bhayangkara Presisi Lampung FC 1:1 (PV 1:1)"
+   ],
+   "homeLast": [
+    "2026-12-23 Persib Bandung–Bhayangkara Presisi Lampung FC 0:0 (PV 0:0)",
+    "2026-12-20 Bhayangkara Presisi Lampung FC–Borneo Samarinda 1:0 (PV 0:0)",
+    "2026-12-14 Persita–Bhayangkara Presisi Lampung FC 1:1 (PV 0:0)",
+    "2026-12-09 Bhayangkara Presisi Lampung FC–Garudayaksa FC 2:0 (PV 2:0)",
+    "2026-12-04 Bhayangkara Presisi Lampung FC–Persija Jakarta 0:0 (PV 0:0)",
+    "2026-11-28 Bali United FC–Bhayangkara Presisi Lampung FC 4:0 (PV 1:0)",
+    "2026-11-21 Bhayangkara Presisi Lampung FC–Persijap Jepara 1:0 (PV 1:0)",
+    "2026-11-08 PSS Sleman–Bhayangkara Presisi Lampung FC 1:1 (PV 0:0)",
+    "2026-10-30 Java United F.C.–Bhayangkara Presisi Lampung FC 2:0 (PV 1:0)",
+    "2026-10-26 Bhayangkara Presisi Lampung FC–PSM Makassar 0:0 (PV 0:0)",
+    "2026-10-20 Bhayangkara Presisi Lampung FC–PSIM Yogyakarta 1:0 (PV 0:0)",
+    "2026-10-16 Madura United–Bhayangkara Presisi Lampung FC 3:3 (PV 0:1)",
+    "2026-10-10 Arema–Bhayangkara Presisi Lampung FC 2:2 (PV 0:2)",
+    "2026-09-19 Bhayangkara Presisi Lampung FC–Isenmulang Kalteng 2:0 (PV 0:0)",
+    "2026-09-11 Dewa United FC–Bhayangkara Presisi Lampung FC 2:2 (PV 1:2)"
+   ],
+   "awayLast": [
+    "2026-12-22 Persebaya Surabaya–Persik 0:2 (PV 0:1)",
+    "2026-12-18 Persik–Java United F.C. 2:1 (PV 2:0)",
+    "2026-12-14 Persik–Persijap Jepara 4:1 (PV 3:0)",
+    "2026-12-08 PSM Makassar–Persik 2:1 (PV 0:0)",
+    "2026-12-04 Persik–Isenmulang Kalteng 4:2 (PV 3:0)",
+    "2026-11-29 Borneo Samarinda–Persik 3:2 (PV 0:1)",
+    "2026-11-21 Persik–PSIM Yogyakarta 2:2 (PV 0:0)",
+    "2026-11-08 Bali United FC–Persik 3:0 (PV 3:0)",
+    "2026-10-31 Persik–Persita 1:5 (PV 0:2)",
+    "2026-10-26 Persija Jakarta–Persik 2:1 (PV 0:1)",
+    "2026-10-22 Persik–PSS Sleman 2:1 (PV 2:1)",
+    "2026-10-18 Persib Bandung–Persik 1:0 (PV 0:0)",
+    "2026-10-09 Persik–Madura United 2:0 (PV 2:0)",
+    "2026-09-18 Arema–Persik 1:1 (PV 1:1)",
+    "2026-09-11 Garudayaksa FC–Persik 0:2 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-27",
+    "kickoff": "09:30",
+    "league": "Indonezija · Super League",
+    "home": "Bhayangkara Presisi Lampung FC",
+    "away": "Persik",
+    "pairId": "bhayangkara-presisi-lampung__persik",
+    "venue": "Patriot Candrabhaga Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Persik: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/persik-vs-bhayangkara-presisi-lampung-fc/saga0ug#6011979"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/persik-vs-bhayangkara-presisi-lampung-fc/saga0ug#6011979"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 6
+    },
+    "reasoning": "Persik, preokreti: Borneo Samarinda–Persik 3:2 (PV 0:1) 29.11.; Persija Jakarta–Persik 2:1 (PV 0:1) 26.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/persik-vs-bhayangkara-presisi-lampung-fc/saga0ug#6011979"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6011979
+    },
+    "fixtureId": 6011979
+   }
+  },
+  {
+   "fixtureId": 1000017605,
+   "docId": "2026-12-27_adelaide-united_central-coast",
+   "utc": "2026-12-27T09:00+00:00",
+   "league": "Australija · A-League",
+   "stage": "A-League",
+   "home": "Adelaide United",
+   "away": "Central Coast",
+   "score": 6,
+   "cand": {
+    "sel": "2/1",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-03-14 Central Coast–Adelaide United 1:1 (PV 0:0)",
+    "2026-01-04 Adelaide United–Central Coast 0:4 (PV 0:3)",
+    "2024-12-13 Central Coast Mariners–Adelaide United 0:4 (PV 0:1)",
+    "2024-10-26 Adelaide United–Central Coast Mariners 1:1 (PV 1:0)",
+    "2024-05-01 Central Coast Mariners–Adelaide United 2:0 (PV 1:0)",
+    "2024-02-03 Adelaide United–Central Coast Mariners 0:4 (PV 0:3)"
+   ],
+   "homeLast": [
+    "2026-12-20 Adelaide United–Newcastle Jets 1:1 (PV 0:0)",
+    "2026-12-15 Adelaide United–Brisbane Roar FC 0:1 (PV 0:1)",
+    "2026-12-11 Adelaide United–Macarthur FC 0:1 (PV 0:1)",
+    "2026-12-06 Wellington Phoenix–Adelaide United 2:1 (PV 1:1)",
+    "2026-12-03 Adelaide United–BG Pathum United 1:2 (PV 0:2)",
+    "2026-11-26 Tai Po–Adelaide United 1:7 (PV 0:3)",
+    "2026-11-20 Western Sydney–Adelaide United 4:2 (PV 0:1)",
+    "2026-11-08 Adelaide United–Melbourne Victory 2:2 (PV 1:0)",
+    "2026-11-05 Lion City Sailors FC–Adelaide United 5:0 (PV 3:0)",
+    "2026-11-01 Perth Glory–Adelaide United 4:0 (PV 3:0)",
+    "2026-10-29 Adelaide United–Lion City Sailors FC 0:2 (PV 0:0)",
+    "2026-10-25 Sydney FC–Adelaide United 2:1 (PV 0:1)",
+    "2026-10-15 BG Pathum United–Adelaide United 1:2 (PV 1:1)",
+    "2026-09-17 Adelaide United–Tai Po 3:0 (PV 1:0)",
+    "2026-05-15 Adelaide United–Auckland FC 0:3 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-21 Macarthur FC–Central Coast 2:3 (PV 2:1)",
+    "2026-12-12 Central Coast–Brisbane Roar FC 0:1 (PV 0:1)",
+    "2026-11-28 Central Coast–Auckland FC 2:3 (PV 2:2)",
+    "2026-11-21 Central Coast–Perth Glory 0:0 (PV 0:0)",
+    "2026-11-06 Sydney FC–Central Coast 4:1 (PV 2:0)",
+    "2026-11-01 Melbourne Victory–Central Coast 1:1 (PV 0:0)",
+    "2026-10-25 Wellington Phoenix–Central Coast 2:0 (PV 0:0)",
+    "2026-10-17 Central Coast–Newcastle Jets 2:2 (PV 1:0)",
+    "2026-04-25 Newcastle Jets–Central Coast 4:0 (PV 3:0)",
+    "2026-04-19 Auckland FC–Central Coast 0:1 (PV 0:1)",
+    "2026-04-10 Central Coast–Brisbane Roar FC 2:2 (PV 0:1)",
+    "2026-04-07 Melbourne City FC–Central Coast 2:1 (PV 1:0)",
+    "2026-04-04 Central Coast–Perth Glory 2:2 (PV 1:2)",
+    "2026-03-21 Melbourne Victory–Central Coast 4:1 (PV 0:1)",
+    "2026-03-14 Central Coast–Adelaide United 1:1 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-12-27",
+    "kickoff": "10:00",
+    "league": "Australija · A-League",
+    "home": "Adelaide United",
+    "away": "Central Coast",
+    "pairId": "adelaide-united__central-coast",
+    "venue": "Coopers Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Central Coast preokret u zadnjem meču, Adelaide United 1× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/adelaide-united-vs-central-coast-mariners/25v4ua#1000017605"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 6
+    },
+    "reasoning": "Adelaide United, preokreti: Western Sydney–Adelaide United 4:2 (PV 0:1) 20.11. Central Coast, preokreti: Macarthur FC–Central Coast 2:3 (PV 2:1) 21.12.; Melbourne Victory–Central Coast 4:1 (PV 0:1) 21.03.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/adelaide-united-vs-central-coast-mariners/25v4ua#1000017605"
+    ],
+    "createdAt": "2026-12-26T10:39:29+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000017605
+    },
+    "fixtureId": 1000017605
+   }
+  }
+ ]
+}
