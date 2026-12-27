@@ -1,0 +1,1160 @@
+{
+ "date": "2026-12-27",
+ "generatedAt": "2026-12-27T10:44:51+00:00",
+ "window": [
+  "2026-12-27T10:44+00:00",
+  "2026-12-28T10:44+00:00"
+ ],
+ "rules": {
+  "n": 6459,
+  "base": {
+   "1/2": 0.0223,
+   "2/1": 0.03
+  },
+  "at": "2026-12-27T10:45:30+00:00",
+  "rules": [
+   {
+    "id": "R1",
+    "name": "Preokreti ekipe + isti preokret u međusobnom",
+    "n": 171,
+    "hits": 8,
+    "sel": 8,
+    "any": 15,
+    "both": false,
+    "base": 0.0292,
+    "lift": 1.6,
+    "mult": 0.91
+   },
+   {
+    "id": "R2",
+    "name": "Ponovljeni preokret iz zadnjeg međusobnog",
+    "n": 31,
+    "hits": 1,
+    "sel": 1,
+    "any": 2,
+    "both": false,
+    "base": 0.031,
+    "lift": 1.04,
+    "mult": 0.98
+   },
+   {
+    "id": "R3",
+    "name": "Zbir preokreta obje ekipe (zadnjih 10)",
+    "n": 171,
+    "hits": 6,
+    "sel": 6,
+    "any": 9,
+    "both": false,
+    "base": 0.0307,
+    "lift": 1.14,
+    "mult": 0.95
+   },
+   {
+    "id": "R4",
+    "name": "Ekipa sklona preokretima (zadnjih 15)",
+    "n": 1188,
+    "hits": 72,
+    "sel": 46,
+    "any": 72,
+    "both": true,
+    "base": 0.0598,
+    "lift": 1.01,
+    "mult": 0.68
+   },
+   {
+    "id": "R5",
+    "name": "Gust raspored: kup ili Evropa oko utakmice",
+    "n": 312,
+    "hits": 9,
+    "sel": 9,
+    "any": 15,
+    "both": false,
+    "base": 0.0305,
+    "lift": 0.95,
+    "mult": 0.84
+   },
+   {
+    "id": "R6",
+    "name": "Svjež preokret + preokret kod druge ekipe",
+    "n": 103,
+    "hits": 5,
+    "sel": 3,
+    "any": 5,
+    "both": true,
+    "base": 0.0633,
+    "lift": 0.77,
+    "mult": 0.8
+   },
+   {
+    "id": "R7",
+    "name": "Zadnji međusobni preokret + preokret ekipe u zadnjih 10",
+    "n": 104,
+    "hits": 6,
+    "sel": 6,
+    "any": 8,
+    "both": false,
+    "base": 0.0292,
+    "lift": 1.97,
+    "mult": 1.14
+   }
+  ]
+ },
+ "leagues": 93,
+ "fixturesSeen": 14,
+ "analysed": 14,
+ "upsetStats": {
+  "n": 271,
+  "won": 55,
+  "avgOdds": 4.0
+ },
+ "k2": [
+  {
+   "fixtureId": 5888154,
+   "utc": "2026-12-27T11:00+00:00",
+   "kickoff": "12:00",
+   "date": "2026-12-27",
+   "league": "Portugal · Liga Portugal 2",
+   "home": "Chaves",
+   "away": "Torreense",
+   "pick": "1",
+   "estOdds": 1.88,
+   "both": false,
+   "why": [
+    "Chaves dobio zadnja 2 međusobna kod kuće: 2:0 (11.04.2026); 2:1 (28.09.2024)"
+   ]
+  }
+ ],
+ "k2Stats": {
+  "n": 228,
+  "won": 124
+ },
+ "upsets": [
+  {
+   "fixtureId": 6011980,
+   "utc": "2026-12-27T12:00+00:00",
+   "kickoff": "13:00",
+   "date": "2026-12-27",
+   "league": "Indonezija · Super League",
+   "home": "Persib Bandung",
+   "away": "PSIM Yogyakarta",
+   "pick": "2",
+   "estOdds": 5.08,
+   "flag": true,
+   "why": [
+    "PSIM Yogyakarta u usponu (+0,7), Persib Bandung u padu (−0,5 boda po meču)"
+   ],
+   "dog": "PSIM Yogyakarta"
+  },
+  {
+   "fixtureId": 1000018259,
+   "utc": "2026-12-27T11:30+00:00",
+   "kickoff": "12:30",
+   "date": "2026-12-27",
+   "league": "Tajland · Thai League 2",
+   "home": "Songkhla United FC",
+   "away": "Kasetsart",
+   "pick": "2",
+   "estOdds": 4.42,
+   "flag": true,
+   "why": [
+    "Songkhla United FC slab kod kuće: 0,8 bod po meču u zadnjih 5"
+   ],
+   "dog": "Kasetsart"
+  },
+  {
+   "fixtureId": 5888155,
+   "utc": "2026-12-27T20:30+00:00",
+   "kickoff": "21:30",
+   "date": "2026-12-27",
+   "league": "Portugal · Liga Portugal 2",
+   "home": "Farense",
+   "away": "Portimonense",
+   "pick": "2",
+   "estOdds": 3.58,
+   "flag": true,
+   "why": [
+    "Farense slab kod kuće: 1,2 bod po meču u zadnjih 5"
+   ],
+   "dog": "Portimonense"
+  }
+ ],
+ "screened": [
+  [
+   "28.12. 09:00",
+   "AUS A-League",
+   "Sydney FC – Macarthur FC",
+   37,
+   "2/1 · 1/2"
+  ],
+  [
+   "27.12. 13:00",
+   "IDN Super League",
+   "Persib Bandung – PSIM Yogyakarta",
+   0,
+   ""
+  ],
+  [
+   "28.12. 09:30",
+   "IDN Super League",
+   "Arema – Persita",
+   20,
+   "1/2"
+  ],
+  [
+   "27.12. 16:00",
+   "EGY Premier League",
+   "Al Sharkeyah-ENPPI – National Bank",
+   0,
+   ""
+  ],
+  [
+   "27.12. 19:00",
+   "EGY Premier League",
+   "Pyramids FC – Zamalek SC",
+   0,
+   ""
+  ],
+  [
+   "27.12. 12:00",
+   "POR Liga Portugal 2",
+   "Chaves – Torreense",
+   41,
+   "2/1 · 1/2"
+  ],
+  [
+   "27.12. 15:00",
+   "POR Liga Portugal 2",
+   "AVS Futebol SAD – FC Porto B",
+   0,
+   ""
+  ],
+  [
+   "27.12. 19:00",
+   "POR Liga Portugal 2",
+   "Felgueiras 1932 – Académica",
+   24,
+   "1/2 · 2/1"
+  ],
+  [
+   "27.12. 21:30",
+   "POR Liga Portugal 2",
+   "Farense – Portimonense",
+   0,
+   ""
+  ],
+  [
+   "27.12. 12:00",
+   "THA Thai League 2",
+   "Khonkaen United FC – Uttaradit FC",
+   17,
+   "2/1 · 1/2"
+  ],
+  [
+   "27.12. 12:00",
+   "THA Thai League 2",
+   "Nakhon Ratchasima FC – PT Satun FC",
+   0,
+   ""
+  ],
+  [
+   "27.12. 12:30",
+   "THA Thai League 2",
+   "Songkhla United FC – Kasetsart",
+   0,
+   ""
+  ],
+  [
+   "27.12. 13:00",
+   "THA Thai League 2",
+   "Pattaya Dolphins United – Nakhon Pathom",
+   0,
+   ""
+  ],
+  [
+   "28.12. 07:00",
+   "AUS A-League Women",
+   "Western Sydney Wanderers FC (W) – Canberra United FC (W)",
+   0,
+   ""
+  ]
+ ],
+ "withData": 14,
+ "candidates": 5,
+ "tips": 4,
+ "calls": 269,
+ "detailCalls": 147,
+ "errors": 0,
+ "minutes": 2.1,
+ "notes": [],
+ "matches": [
+  {
+   "fixtureId": 5888154,
+   "docId": "2026-12-27_chaves_torreense",
+   "utc": "2026-12-27T11:00+00:00",
+   "league": "Portugal · Liga Portugal 2",
+   "stage": "Liga Portugal 2",
+   "home": "Chaves",
+   "away": "Torreense",
+   "score": 41,
+   "cand": {
+    "sel": "2/1",
+    "score": 41,
+    "alt": "1/2"
+   },
+   "htftTip": {
+    "sel": "2/1",
+    "score": 41,
+    "alt": "1/2"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 2,
+      "last15": 3
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 5
+    }
+   },
+   "h2h": [
+    "2026-04-11 Chaves–Torreense 2:0 (PV 0:0)",
+    "2025-11-30 Torreense–Chaves 0:2 (PV 0:1)",
+    "2025-02-23 Torreense–Chaves 1:2 (PV 0:2)",
+    "2024-09-28 Chaves–Torreense 2:1 (PV 0:1)",
+    "2016-12-14 Torreense–Chaves 2:3 (PV 1:1)"
+   ],
+   "homeLast": [
+    "2026-12-19 Amarante FC–Chaves 0:2 (PV 0:1)",
+    "2026-12-15 Chaves–FC Porto B 0:1 (PV 0:0)",
+    "2026-12-07 União de Leiria–Chaves 2:4 (PV 0:1)",
+    "2026-11-28 Chaves–Tondela 1:1 (PV 1:1)",
+    "2026-11-21 Marítimo–Chaves 0:0 (PV 0:0)",
+    "2026-11-15 Leixões–Chaves 2:0 (PV 1:0)",
+    "2026-11-07 Chaves–Penafiel 2:3 (PV 1:1)",
+    "2026-10-31 Benfica B–Chaves 3:1 (PV 1:1)",
+    "2026-10-23 Chaves–Vizela 2:1 (PV 0:1)",
+    "2026-10-16 Chaves–CF Marialvas 2:1 (PV 1:0)",
+    "2026-10-11 Lusitânia Lourosa–Chaves 1:1 (PV 0:1)",
+    "2026-10-04 Farense–Chaves 4:0 (PV 2:0)",
+    "2026-09-20 Guarda FC–Chaves 2:3 (PV 0:3)",
+    "2026-09-13 Chaves–Feirense 1:0 (PV 0:0)",
+    "2026-08-30 Felgueiras 1932–Chaves 2:1 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-20 Torreense–Feirense 1:1 (PV 0:0)",
+    "2026-12-14 Felgueiras 1932–Torreense 1:1 (PV 1:1)",
+    "2026-12-10 Real Sociedad–Torreense 3:2 (PV 0:1)",
+    "2026-12-06 Torreense–Sporting CP B 3:2 (PV 1:1)",
+    "2026-11-30 Académica–Torreense 0:0 (PV 0:0)",
+    "2026-11-26 Torreense–Celtic 1:2 (PV 1:1)",
+    "2026-11-22 Torreense–Benfica 1:3 (PV 0:1)",
+    "2026-11-09 Torreense–União de Leiria 2:3 (PV 1:0)",
+    "2026-11-05 Torreense–Ararat Armenia 3:2 (PV 1:1)",
+    "2026-10-31 Portimonense–Torreense 0:0 (PV 0:0)",
+    "2026-10-26 Torreense–Amarante FC 1:0 (PV 1:0)",
+    "2026-10-22 Ferencváros–Torreense 4:1 (PV 1:1)",
+    "2026-10-15 Torreense–Sunderland 1:2 (PV 1:0)",
+    "2026-10-10 Tondela–Torreense 1:0 (PV 0:0)",
+    "2026-09-17 Lillestrøm–Torreense 1:2 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-27",
+    "kickoff": "12:00",
+    "league": "Portugal · Liga Portugal 2",
+    "home": "Chaves",
+    "away": "Torreense",
+    "pairId": "chaves__torreense",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Torreense 3× ispušteno vodstvo s PV (zadnjih 15); međusobni 28.09.2024 2/1",
+      "src": [
+       "https://www.fotmob.com/matches/chaves-vs-torreense/bdpwcfl#5888154"
+      ],
+      "by": "korisnik",
+      "rule": "R1"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Preokreti 2/1 u zadnjih 10: Chaves 1, Torreense 2",
+      "src": [
+       "https://www.fotmob.com/matches/chaves-vs-torreense/bdpwcfl#5888154"
+      ],
+      "by": "web",
+      "rule": "R3"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Torreense: 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/chaves-vs-torreense/bdpwcfl#5888154"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/1",
+     "score": 41,
+     "alt": "1/2"
+    },
+    "cand": {
+     "sel": "2/1",
+     "score": 41,
+     "alt": "1/2"
+    },
+    "reasoning": "Torreense, preokreti: Real Sociedad–Torreense 3:2 (PV 0:1) 10.12.; protiv União de Leiria 2:3 (PV 1:0) 09.11.; protiv Sunderland 1:2 (PV 1:0) 15.10. Međusobni 28.09.2024 kod domaćina: Chaves–Torreense 2:1 (PV 0:1).",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/chaves-vs-torreense/bdpwcfl#5888154"
+    ],
+    "createdAt": "2026-12-27T10:44:51+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5888154
+    },
+    "fixtureId": 5888154
+   }
+  },
+  {
+   "fixtureId": 1000017606,
+   "docId": "2026-12-28_sydney_macarthur",
+   "utc": "2026-12-28T08:00+00:00",
+   "league": "Australija · A-League",
+   "stage": "A-League",
+   "home": "Sydney FC",
+   "away": "Macarthur FC",
+   "score": 37,
+   "cand": {
+    "sel": "2/1",
+    "score": 37,
+    "alt": "1/2"
+   },
+   "htftTip": {
+    "sel": "2/1",
+    "score": 37,
+    "alt": "1/2"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-01-10 Macarthur FC–Sydney FC 0:3 (PV 0:1)",
+    "2025-11-09 Sydney FC–Macarthur FC 2:0 (PV 0:0)",
+    "2025-03-01 Macarthur FC–Sydney FC 0:2 (PV 0:0)",
+    "2024-11-10 Sydney FC–Macarthur FC 1:2 (PV 0:0)",
+    "2024-05-04 Sydney FC–Macarthur FC 4:0 (PV 1:0)",
+    "2024-04-20 Macarthur FC–Sydney FC 1:0 (PV 1:0)"
+   ],
+   "homeLast": [
+    "2026-12-18 Sydney FC–Perth Glory 2:1 (PV 0:0)",
+    "2026-12-12 Auckland FC–Sydney FC 0:1 (PV 0:0)",
+    "2026-12-06 Sydney FC–Melbourne Victory 2:2 (PV 0:2)",
+    "2026-11-21 Brisbane Roar FC–Sydney FC 0:0 (PV 0:0)",
+    "2026-11-06 Sydney FC–Central Coast 4:1 (PV 2:0)",
+    "2026-10-31 Melbourne City FC–Sydney FC 2:1 (PV 0:1)",
+    "2026-10-25 Sydney FC–Adelaide United 2:1 (PV 0:1)",
+    "2026-10-16 Sydney FC–Western Sydney 0:0 (PV 0:0)",
+    "2026-09-09 Sydney FC–Melbourne Victory 0:2 (PV 0:1)",
+    "2026-08-18 SD Raiders FC–Sydney FC 0:1 (PV 0:1)",
+    "2026-05-23 Auckland FC–Sydney FC 1:0 (PV 0:0)",
+    "2026-05-16 Newcastle Jets–Sydney FC 1:1 (PV 0:0)",
+    "2026-05-09 Sydney FC–Newcastle Jets 1:1 (PV 0:0)",
+    "2026-05-02 Melbourne Victory–Sydney FC 0:1 (PV 0:0)",
+    "2026-04-26 Sydney FC–Auckland FC 2:2 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-12-21 Macarthur FC–Central Coast 2:3 (PV 2:1)",
+    "2026-12-11 Adelaide United–Macarthur FC 0:1 (PV 0:1)",
+    "2026-11-27 Macarthur FC–Melbourne City FC 2:0 (PV 2:0)",
+    "2026-11-22 Wellington Phoenix–Macarthur FC 1:2 (PV 0:2)",
+    "2026-11-08 Macarthur FC–Brisbane Roar FC 1:2 (PV 0:0)",
+    "2026-10-31 Macarthur FC–Western Sydney 0:0 (PV 0:0)",
+    "2026-10-24 Newcastle Jets–Macarthur FC 1:1 (PV 1:0)",
+    "2026-10-17 Macarthur FC–Perth Glory 2:1 (PV 0:0)",
+    "2026-04-24 Macarthur FC–Wellington Phoenix 4:0 (PV 3:0)",
+    "2026-04-19 Adelaide United–Macarthur FC 3:1 (PV 0:1)",
+    "2026-04-12 Perth Glory–Macarthur FC 3:1 (PV 0:0)",
+    "2026-04-02 Macarthur FC–Newcastle Jets 3:2 (PV 2:2)",
+    "2026-03-21 Auckland FC–Macarthur FC 1:2 (PV 0:2)",
+    "2026-03-15 Melbourne Victory–Macarthur FC 4:1 (PV 2:1)",
+    "2026-03-04 Macarthur FC–Central Coast 1:3 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-28",
+    "kickoff": "09:00",
+    "league": "Australija · A-League",
+    "home": "Sydney FC",
+    "away": "Macarthur FC",
+    "pairId": "macarthur__sydney",
+    "venue": "Allianz Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Preokreti 2/1 u zadnjih 10: Sydney FC 1, Macarthur FC 2",
+      "src": [
+       "https://www.fotmob.com/matches/sydney-fc-vs-macarthur-fc/9hyi2cpe#1000017606"
+      ],
+      "by": "web",
+      "rule": "R3"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Sydney FC: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/sydney-fc-vs-macarthur-fc/9hyi2cpe#1000017606"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "Macarthur FC: 2 preokreta u zadnjih 15, zadnji meč preokret",
+      "src": [
+       "https://www.fotmob.com/matches/sydney-fc-vs-macarthur-fc/9hyi2cpe#1000017606"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Macarthur FC preokret u zadnjem meču, Sydney FC 2× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/sydney-fc-vs-macarthur-fc/9hyi2cpe#1000017606"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/1",
+     "score": 37,
+     "alt": "1/2"
+    },
+    "cand": {
+     "sel": "2/1",
+     "score": 37,
+     "alt": "1/2"
+    },
+    "reasoning": "Sydney FC, preokreti: Melbourne City FC–Sydney FC 2:1 (PV 0:1) 31.10.; protiv Adelaide United 2:1 (PV 0:1) 25.10. Macarthur FC, preokreti: protiv Central Coast 2:3 (PV 2:1) 21.12.; Adelaide United–Macarthur FC 3:1 (PV 0:1) 19.04. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/sydney-fc-vs-macarthur-fc/9hyi2cpe#1000017606"
+    ],
+    "createdAt": "2026-12-27T10:44:51+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000017606
+    },
+    "fixtureId": 1000017606
+   }
+  },
+  {
+   "fixtureId": 5888157,
+   "docId": "2026-12-27_felgueiras-1932_academica",
+   "utc": "2026-12-27T18:00+00:00",
+   "league": "Portugal · Liga Portugal 2",
+   "stage": "Liga Portugal 2",
+   "home": "Felgueiras 1932",
+   "away": "Académica",
+   "score": 24,
+   "cand": {
+    "sel": "1/2",
+    "score": 24,
+    "alt": "2/1"
+   },
+   "htftTip": {
+    "sel": "1/2",
+    "score": 24,
+    "alt": "2/1"
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 2
+    }
+   },
+   "h2h": [
+    "2024-04-13 Académica–Felgueiras 1932 1:1 (PV 0:1)",
+    "2024-02-17 Felgueiras 1932–Académica 1:1 (PV 0:1)"
+   ],
+   "homeLast": [
+    "2026-12-14 Felgueiras 1932–Torreense 1:1 (PV 1:1)",
+    "2026-12-06 Portimonense–Felgueiras 1932 0:0 (PV 0:0)",
+    "2026-11-29 Felgueiras 1932–FC Porto B 3:3 (PV 2:1)",
+    "2026-11-21 Estoril–Felgueiras 1932 2:3 (PV 0:1)",
+    "2026-11-15 Amarante FC–Felgueiras 1932 1:1 (PV 0:0)",
+    "2026-11-07 Felgueiras 1932–Leixões 3:3 (PV 2:1)",
+    "2026-11-01 Tondela–Felgueiras 1932 3:2 (PV 2:1)",
+    "2026-10-25 Felgueiras 1932–Lusitânia Lourosa 2:2 (PV 1:2)",
+    "2026-10-18 Felgueiras 1932–AD Fafe 1:0 (PV 0:0)",
+    "2026-10-12 Benfica B–Felgueiras 1932 1:0 (PV 1:0)",
+    "2026-09-19 Naval–Felgueiras 1932 0:2 (PV 0:1)",
+    "2026-09-12 Felgueiras 1932–Penafiel 1:2 (PV 0:1)",
+    "2026-09-06 Vizela–Felgueiras 1932 1:0 (PV 1:0)",
+    "2026-08-30 Felgueiras 1932–Chaves 2:1 (PV 1:0)",
+    "2026-08-24 Farense–Felgueiras 1932 1:1 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-18 Académica–AVS Futebol SAD 0:0 (PV 0:0)",
+    "2026-12-13 Sporting CP B–Académica 2:3 (PV 2:1)",
+    "2026-12-05 FC Porto B–Académica 2:3 (PV 1:0)",
+    "2026-11-30 Académica–Torreense 0:0 (PV 0:0)",
+    "2026-11-22 Sanjoanense–Académica 1:2 (PV 1:1)",
+    "2026-11-15 Portimonense–Académica 0:0 (PV 0:0)",
+    "2026-11-07 Académica–Amarante FC 1:1 (PV 1:0)",
+    "2026-11-01 Vizela–Académica 2:1 (PV 1:0)",
+    "2026-10-24 Académica–Leixões 4:0 (PV 2:0)",
+    "2026-10-17 Académica–Amarante FC 3:2 (PV 1:1)",
+    "2026-10-11 União de Leiria–Académica 0:2 (PV 0:1)",
+    "2026-09-18 Real SC–Académica 1:4 (PV 0:2)",
+    "2026-09-11 Académica–Benfica B 0:3 (PV 0:2)",
+    "2026-09-05 Penafiel–Académica 4:1 (PV 2:0)",
+    "2026-08-29 Académica–Lusitânia Lourosa 0:2 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-27",
+    "kickoff": "19:00",
+    "league": "Portugal · Liga Portugal 2",
+    "home": "Felgueiras 1932",
+    "away": "Académica",
+    "pairId": "academica__felgueiras-1932",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 3,
+      "conf": "V",
+      "note": "Académica: 2 preokreta u zadnjih 15, 2 u zadnja 3",
+      "src": [
+       "https://www.fotmob.com/matches/academica-vs-felgueiras-1932/1hxfe96h#5888157"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Felgueiras 1932: Taca de Portugal za 4 dana (umor, rotacija)",
+      "src": [
+       "https://www.fotmob.com/matches/academica-vs-felgueiras-1932/1hxfe96h#5888157"
+      ],
+      "by": "korisnik",
+      "rule": "R5"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "rotacija",
+      "note": "Taca de Portugal za 4 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/academica-vs-felgueiras-1932/1hxfe96h#5888157"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "1/2",
+     "score": 24,
+     "alt": "2/1"
+    },
+    "cand": {
+     "sel": "1/2",
+     "score": 24,
+     "alt": "2/1"
+    },
+    "reasoning": "Académica, preokreti: Sporting CP B–Académica 2:3 (PV 2:1) 13.12.; FC Porto B–Académica 2:3 (PV 1:0) 05.12. Felgueiras 1932: Taca de Portugal za 4 dana.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/academica-vs-felgueiras-1932/1hxfe96h#5888157"
+    ],
+    "createdAt": "2026-12-27T10:44:51+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5888157
+    },
+    "fixtureId": 5888157
+   }
+  },
+  {
+   "fixtureId": 6011977,
+   "docId": "2026-12-28_arema_persita",
+   "utc": "2026-12-28T08:30+00:00",
+   "league": "Indonezija · Super League",
+   "stage": "Super League",
+   "home": "Arema",
+   "away": "Persita",
+   "score": 20,
+   "cand": {
+    "sel": "1/2",
+    "score": 20
+   },
+   "htftTip": {
+    "sel": "1/2",
+    "score": 20
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-04-10 Persita–Arema 0:1 (PV 0:0)",
+    "2025-12-30 Arema–Persita 0:1 (PV 0:0)",
+    "2025-04-20 Persita–Arema 3:2 (PV 1:2)",
+    "2024-12-03 Arema–Persita 3:0 (PV 1:0)",
+    "2024-03-13 Persita–Arema 4:3 (PV 2:2)",
+    "2023-09-16 Arema–Persita 0:0 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-24 Borneo Samarinda–Arema 4:0 (PV 0:0)",
+    "2026-12-20 Arema–Persib Bandung 3:6 (PV 2:2)",
+    "2026-12-14 PSIM Yogyakarta–Arema 2:0 (PV 1:0)",
+    "2026-12-09 Arema–Java United F.C. 0:3 (PV 0:0)",
+    "2026-12-05 Persijap Jepara–Arema 2:4 (PV 2:1)",
+    "2026-11-29 Arema–Persebaya Surabaya 1:0 (PV 1:0)",
+    "2026-11-20 PSS Sleman–Arema 0:3 (PV 0:2)",
+    "2026-11-06 Madura United–Arema 3:0 (PV 2:0)",
+    "2026-10-31 Arema–Bali United FC 1:3 (PV 0:2)",
+    "2026-10-25 Arema–Dewa United FC 4:0 (PV 1:0)",
+    "2026-10-21 Persija Jakarta–Arema 5:1 (PV 2:0)",
+    "2026-10-17 Garudayaksa FC–Arema 3:1 (PV 2:1)",
+    "2026-10-10 Arema–Bhayangkara Presisi Lampung FC 2:2 (PV 0:2)",
+    "2026-09-18 Arema–Persik 1:1 (PV 1:1)",
+    "2026-09-13 PSM Makassar–Arema 3:3 (PV 1:2)"
+   ],
+   "awayLast": [
+    "2026-12-23 Madura United–Persita 1:1 (PV 0:1)",
+    "2026-12-18 Persita–Persebaya Surabaya 1:0 (PV 1:0)",
+    "2026-12-14 Persita–Bhayangkara Presisi Lampung FC 1:1 (PV 0:0)",
+    "2026-12-10 Persijap Jepara–Persita 0:3 (PV 0:2)",
+    "2026-12-06 PSS Sleman–Persita 3:2 (PV 1:2)",
+    "2026-11-29 Persita–Persib Bandung 2:1 (PV 1:1)",
+    "2026-11-26 Borneo Samarinda–Persita 2:3 (PV 1:1)",
+    "2026-11-20 Dewa United FC–Persita 0:1 (PV 0:0)",
+    "2026-11-07 Persita–Isenmulang Kalteng 0:1 (PV 0:0)",
+    "2026-10-31 Persik–Persita 1:5 (PV 0:2)",
+    "2026-10-25 Persita–Bali United FC 1:1 (PV 0:1)",
+    "2026-10-17 Persita–Persija Jakarta 3:2 (PV 1:1)",
+    "2026-10-10 Persita–Garudayaksa FC 2:1 (PV 0:0)",
+    "2026-09-19 PSM Makassar–Persita 2:2 (PV 0:1)",
+    "2026-09-13 Persita–Java United F.C. 3:2 (PV 1:2)"
+   ],
+   "doc": {
+    "date": "2026-12-28",
+    "kickoff": "09:30",
+    "league": "Indonezija · Super League",
+    "home": "Arema",
+    "away": "Persita",
+    "pairId": "arema__persita",
+    "venue": "Kapten I Wayan Dipta Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 2,
+      "conf": "V",
+      "note": "Raniji međusobni 2/1 (20.04.2025); u zadnjih 10: Arema 1×, Persita 1×",
+      "src": [
+       "https://www.fotmob.com/matches/arema-vs-persita/p2q4z23#6011977"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/arema-vs-persita/p2q4z23#6011977"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "1/2",
+     "score": 20
+    },
+    "cand": {
+     "sel": "1/2",
+     "score": 20
+    },
+    "reasoning": "Persita: okrenut minus s PV (zadnjih 15) – protiv Java United F.C. 3:2 (PV 1:2) 13.09. Međusobni 20.04.2025 kod gosta: Persita–Arema 3:2 (PV 1:2). Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/arema-vs-persita/p2q4z23#6011977"
+    ],
+    "createdAt": "2026-12-27T10:44:51+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 6011977
+    },
+    "fixtureId": 6011977
+   }
+  },
+  {
+   "fixtureId": 1000018257,
+   "docId": "2026-12-27_khonkaen-united_uttaradit",
+   "utc": "2026-12-27T11:00+00:00",
+   "league": "Tajland · Thai League 2",
+   "stage": "Thai League 2",
+   "home": "Khonkaen United FC",
+   "away": "Uttaradit FC",
+   "score": 17,
+   "cand": {
+    "sel": "2/1",
+    "score": 17,
+    "alt": "1/2"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 0
+    }
+   },
+   "h2h": [],
+   "homeLast": [
+    "2026-12-19 Nakhon Pathom–Khonkaen United FC 3:2 (PV 2:1)",
+    "2026-12-15 Phetchaburi FC–Khonkaen United FC 1:3 (PV 1:0)",
+    "2026-12-12 Khonkaen United FC–Nong Bua Pitchaya FC 3:2 (PV 1:2)",
+    "2026-12-09 Khonkaen United FC–Sisaket United 0:1 (PV 0:0)",
+    "2026-12-06 Muang Thong United–Khonkaen United FC 3:0 (PV 1:0)",
+    "2026-11-28 Khonkaen United FC–Kasetsart 2:1 (PV 1:1)",
+    "2026-11-25 Khonkaen United FC–Kanchanaburi Power 2:2 (PV 1:1)",
+    "2026-11-22 Nakhon Ratchasima FC–Khonkaen United FC 0:0 (PV 0:0)",
+    "2026-11-07 Khonkaen United FC–Songkhla United FC 3:2 (PV 3:1)",
+    "2026-10-31 Phrae United–Khonkaen United FC 0:3 (PV 0:2)",
+    "2026-10-25 Khonkaen United FC–Muang Loei United 4:2 (PV 2:0)",
+    "2026-10-21 Khonkaen United FC–BG Pathum United 1:0 (PV 1:0)",
+    "2026-10-18 Pattaya Dolphins United–Khonkaen United FC 0:2 (PV 0:0)",
+    "2026-10-15 Khonkaen United FC–Chainat FC 2:1 (PV 1:0)",
+    "2026-10-11 PT Satun FC–Khonkaen United FC 1:0 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-20 Uttaradit FC–Kanchanaburi Power 2:1 (PV 1:0)",
+    "2026-12-13 Pattaya Dolphins United–Uttaradit FC 2:1 (PV 1:0)",
+    "2026-12-05 Uttaradit FC–Phrae United 1:1 (PV 0:1)",
+    "2026-11-29 Nakhon Ratchasima FC–Uttaradit FC 3:1 (PV 2:0)",
+    "2026-11-26 Uttaradit FC–Songkhla United FC 0:2 (PV 0:1)",
+    "2026-11-22 Muang Loei United–Uttaradit FC 2:1 (PV 2:1)",
+    "2026-11-07 Uttaradit FC–Police Tero FC 4:0 (PV 2:0)",
+    "2026-11-01 Chiangmai United–Uttaradit FC 1:1 (PV 1:1)",
+    "2026-10-24 Uttaradit FC–Nakhon Pathom 2:0 (PV 1:0)",
+    "2026-10-18 Chainat FC–Uttaradit FC 3:2 (PV 1:0)",
+    "2026-10-15 Uttaradit FC–PT Satun FC 1:1 (PV 0:1)",
+    "2026-10-11 Mahasarakham Sam Bai Tao–Uttaradit FC 2:3 (PV 0:3)",
+    "2026-09-20 Uttaradit FC–Chanthaburi FC 4:3 (PV 2:1)",
+    "2026-09-16 Uttaradit FC–Nong Bua Pitchaya FC 2:2 (PV 0:2)",
+    "2026-09-13 Kasetsart–Uttaradit FC 0:2 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-27",
+    "kickoff": "12:00",
+    "league": "Tajland · Thai League 2",
+    "home": "Khonkaen United FC",
+    "away": "Uttaradit FC",
+    "pairId": "khonkaen-united__uttaradit",
+    "venue": "Khon Kaen Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 3,
+      "conf": "V",
+      "note": "Khonkaen United FC: 2 preokreta u zadnjih 15, 2 u zadnja 3",
+      "src": [
+       "https://www.fotmob.com/matches/uttaradit-fc-vs-khonkaen-united-fc/9d9u0p6f#1000018257"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 17,
+     "alt": "1/2"
+    },
+    "reasoning": "Khonkaen United FC, preokreti: Phetchaburi FC–Khonkaen United FC 1:3 (PV 1:0) 15.12.; protiv Nong Bua Pitchaya FC 3:2 (PV 1:2) 12.12.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/uttaradit-fc-vs-khonkaen-united-fc/9d9u0p6f#1000018257"
+    ],
+    "createdAt": "2026-12-27T10:44:51+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000018257
+    },
+    "fixtureId": 1000018257
+   }
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "date": "2026-12-26",
+ "updatedAt": "2026-12-27T10:44:51+00:00",
+ "matches": [
+  {
+   "fixtureId": 5907230,
+   "docId": "2026-12-26_brackley-town_oxford-city",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-1",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 5794609,
+   "docId": "2026-12-26_cove-rangers_peterhead",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "1-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5907749,
+   "docId": "2026-12-26_dorking-wanderers_horsham",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "2-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5794783,
+   "docId": "2026-12-26_dumbarton_clyde",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5794610,
+   "docId": "2026-12-26_east-kilbride_queen-of-the-south",
+   "status": "FT",
+   "ht": "3-0",
+   "ft": "7-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5906636,
+   "docId": "2026-12-26_eastleigh_worthing",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5907751,
+   "docId": "2026-12-26_farnborough_farnham-town",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "2-1",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5906637,
+   "docId": "2026-12-26_gateshead_carlisle",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "2-3",
+   "htft": "1/2"
+  },
+  {
+   "fixtureId": 5906638,
+   "docId": "2026-12-26_harrogate-town_halifax-town",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-3",
+   "htft": "1/2"
+  },
+  {
+   "fixtureId": 5906639,
+   "docId": "2026-12-26_hartlepool-united_boston-united",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "3-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 1000018254,
+   "docId": "2026-12-26_kanchanaburi-power_nong-bua-pitchaya",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-2",
+   "htft": "1/2"
+  },
+  {
+   "fixtureId": 5906640,
+   "docId": "2026-12-26_kidderminster-harriers_forest-green",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "0-4",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5837334,
+   "docId": "2026-12-26_mansfield_barnsley",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-3",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 5837023,
+   "docId": "2026-12-26_portsmouth_watford",
+   "status": "FT",
+   "ht": "3-1",
+   "ft": "4-4",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 6011976,
+   "docId": "2026-12-26_pss-sleman_persija-jakarta",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "2-2",
+   "htft": "2/X"
+  },
+  {
+   "fixtureId": 5838108,
+   "docId": "2026-12-26_salford_grimsby",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5906642,
+   "docId": "2026-12-26_solihull-moors_tamworth",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "3-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5906643,
+   "docId": "2026-12-26_southend_hornchurch",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5794786,
+   "docId": "2026-12-26_spartans_edinburgh-city",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "2-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5907241,
+   "docId": "2026-12-26_worksop-town_hednesford",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "2-3",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 1000017604,
+   "docId": "2026-12-27_melbourne-city_auckland",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "3-0",
+   "htft": "1/1"
+  }
+ ]
+}

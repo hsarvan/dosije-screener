@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-25",
+ "updatedAt": "2026-12-27T10:44:51+00:00",
+ "matches": [
+  {
+   "fixtureId": 1000018254,
+   "docId": "2026-12-26_kanchanaburi-power_nong-bua-pitchaya",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-2",
+   "htft": "1/2"
+  },
+  {
+   "fixtureId": 1000017603,
+   "docId": "2026-12-26_western-sydney_newcastle-jets",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "4-2",
+   "htft": "1/1"
+  }
+ ]
+}
