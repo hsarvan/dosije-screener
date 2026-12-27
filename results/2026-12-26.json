@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "updatedAt": "2026-12-27T10:44:51+00:00",
+ "updatedAt": "2026-12-27T11:16:59+00:00",
  "matches": [
   {
    "fixtureId": 5907230,
@@ -161,6 +161,14 @@
    "ht": "1-1",
    "ft": "2-3",
    "htft": "X/2"
+  },
+  {
+   "fixtureId": 6011979,
+   "docId": "2026-12-27_bhayangkara-presisi-lampung_persik",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-0",
+   "htft": "1/1"
   },
   {
    "fixtureId": 1000017604,
