@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "updatedAt": "2026-12-27T11:16:59+00:00",
+ "updatedAt": "2026-12-28T12:32:48+00:00",
  "matches": [
   {
    "fixtureId": 5907230,
@@ -163,12 +163,36 @@
    "htft": "X/2"
   },
   {
+   "fixtureId": 1000017605,
+   "docId": "2026-12-27_adelaide-united_central-coast",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "3-0",
+   "htft": "1/1"
+  },
+  {
    "fixtureId": 6011979,
    "docId": "2026-12-27_bhayangkara-presisi-lampung_persik",
    "status": "FT",
    "ht": "1-0",
    "ft": "2-0",
    "htft": "1/1"
+  },
+  {
+   "fixtureId": 5888154,
+   "docId": "2026-12-27_chaves_torreense",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 1000018257,
+   "docId": "2026-12-27_khonkaen-united_uttaradit",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "3-0",
+   "htft": "X/1"
   },
   {
    "fixtureId": 1000017604,

@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-27",
+ "updatedAt": "2026-12-28T12:32:48+00:00",
+ "matches": [
+  {
+   "fixtureId": 5888154,
+   "docId": "2026-12-27_chaves_torreense",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5888157,
+   "docId": "2026-12-27_felgueiras-1932_academica",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "2-1",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 1000018257,
+   "docId": "2026-12-27_khonkaen-united_uttaradit",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "3-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 6011977,
+   "docId": "2026-12-28_arema_persita",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 1000017606,
+   "docId": "2026-12-28_sydney_macarthur",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "1-1",
+   "htft": "2/X"
+  }
+ ]
+}
