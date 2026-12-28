@@ -1,9 +1,9 @@
 {
  "date": "2026-12-28",
- "generatedAt": "2026-12-28T12:32:48+00:00",
+ "generatedAt": "2026-12-28T13:27:00+00:00",
  "window": [
-  "2026-12-28T12:32+00:00",
-  "2026-12-29T12:32+00:00"
+  "2026-12-28T13:27+00:00",
+  "2026-12-29T13:27+00:00"
  ],
  "rules": {
   "n": 6475,
@@ -11,7 +11,7 @@
    "1/2": 0.0222,
    "2/1": 0.03
   },
-  "at": "2026-12-28T12:32:54+00:00",
+  "at": "2026-12-28T13:27:01+00:00",
   "rules": [
    {
     "id": "R1",
@@ -100,8 +100,8 @@
   ]
  },
  "leagues": 93,
- "fixturesSeen": 39,
- "analysed": 39,
+ "fixturesSeen": 40,
+ "analysed": 40,
  "upsetStats": {
   "n": 274,
   "won": 55,
@@ -292,6 +292,13 @@
    ""
   ],
   [
+   "29.12. 13:45",
+   "KSA Saudi First Division",
+   "Al Akhdoud – Al-Orobah FC",
+   6,
+   "1/2"
+  ],
+  [
    "28.12. 16:00",
    "ENG National North & South",
    "AFC Telford United – Macclesfield",
@@ -453,13 +460,13 @@
    "1/2"
   ]
  ],
- "withData": 39,
- "candidates": 12,
+ "withData": 40,
+ "candidates": 13,
  "tips": 5,
- "calls": 349,
- "detailCalls": 178,
+ "calls": 45,
+ "detailCalls": 43,
  "errors": 0,
- "minutes": 2.8,
+ "minutes": 0.3,
  "notes": [],
  "matches": [
   {
@@ -647,7 +654,7 @@
     "sources": [
      "https://www.fotmob.com/matches/oxford-city-vs-hereford/5w61ocxg#5907248"
     ],
-    "createdAt": "2026-12-28T12:32:48+00:00",
+    "createdAt": "2026-12-28T13:27:00+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -829,7 +836,7 @@
     "sources": [
      "https://www.fotmob.com/matches/hartlepool-united-vs-carlisle-united/2vxi9a#5906648"
     ],
-    "createdAt": "2026-12-28T12:32:48+00:00",
+    "createdAt": "2026-12-28T13:27:00+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1014,7 +1021,7 @@
     "sources": [
      "https://www.fotmob.com/matches/gateshead-fc-vs-afc-fylde/j4nuw56#5906645"
     ],
-    "createdAt": "2026-12-28T12:32:48+00:00",
+    "createdAt": "2026-12-28T13:27:00+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1169,7 +1176,7 @@
     "sources": [
      "https://www.fotmob.com/matches/weston-super-mare-vs-truro-city/7q2ut4h#5907771"
     ],
-    "createdAt": "2026-12-28T12:32:48+00:00",
+    "createdAt": "2026-12-28T13:27:00+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1338,7 +1345,7 @@
     "sources": [
      "https://www.fotmob.com/matches/scunthorpe-united-vs-fc-halifax-town/2v2qdg#5906649"
     ],
-    "createdAt": "2026-12-28T12:32:48+00:00",
+    "createdAt": "2026-12-28T13:27:00+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1488,7 +1495,7 @@
     "sources": [
      "https://www.fotmob.com/matches/southend-united-vs-sutton-united/6ej2h3c#5906652"
     ],
-    "createdAt": "2026-12-28T12:32:48+00:00",
+    "createdAt": "2026-12-28T13:27:00+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1640,7 +1647,7 @@
     "sources": [
      "https://www.fotmob.com/matches/tamworth-vs-kidderminster-harriers/3hkuzf#5906653"
     ],
-    "createdAt": "2026-12-28T12:32:48+00:00",
+    "createdAt": "2026-12-28T13:27:00+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1795,7 +1802,7 @@
     "sources": [
      "https://www.fotmob.com/matches/aldershot-town-vs-worthing/jfcnvv5#5906656"
     ],
-    "createdAt": "2026-12-28T12:32:48+00:00",
+    "createdAt": "2026-12-28T13:27:00+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1943,7 +1950,7 @@
     "sources": [
      "https://www.fotmob.com/matches/farnborough-vs-afc-totton/ie6ckhd#5907760"
     ],
-    "createdAt": "2026-12-28T12:32:48+00:00",
+    "createdAt": "2026-12-28T13:27:00+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2086,7 +2093,7 @@
     "sources": [
      "https://www.fotmob.com/matches/al-mokawloon-al-arab-vs-abo-qir-semad/146md71b#5996805"
     ],
-    "createdAt": "2026-12-28T12:32:48+00:00",
+    "createdAt": "2026-12-28T13:27:00+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2236,7 +2243,7 @@
     "sources": [
      "https://www.fotmob.com/matches/dagenham-redbridge-vs-maidstone-united/25k1w1#5907764"
     ],
-    "createdAt": "2026-12-28T12:32:48+00:00",
+    "createdAt": "2026-12-28T13:27:00+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2382,13 +2389,159 @@
     "sources": [
      "https://www.fotmob.com/matches/worksop-town-vs-scarborough-athletic/281614eo#5907249"
     ],
-    "createdAt": "2026-12-28T12:32:48+00:00",
+    "createdAt": "2026-12-28T13:27:00+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
      "fixtureId": 5907249
     },
     "fixtureId": 5907249
+   }
+  },
+  {
+   "fixtureId": 1000018562,
+   "docId": "2026-12-29_al-akhdoud_al-orobah",
+   "utc": "2026-12-29T12:45+00:00",
+   "league": "Saudijska Arabija · Saudi First Division",
+   "stage": "Saudi First Division",
+   "home": "Al Akhdoud",
+   "away": "Al-Orobah FC",
+   "score": 6,
+   "cand": {
+    "sel": "1/2",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 2,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 2
+    }
+   },
+   "h2h": [
+    "2025-04-04 Al-Orobah FC–Al Akhdoud 0:1 (PV 0:1)",
+    "2024-10-31 Al Akhdoud–Al-Orobah FC 4:0 (PV 1:0)"
+   ],
+   "homeLast": [
+    "2026-12-22 Al-Zulfi–Al Akhdoud 3:2 (PV 2:1)",
+    "2026-12-16 Al Akhdoud–Al Jeel 1:2 (PV 0:0)",
+    "2026-12-11 Al Anwar–Al Akhdoud 2:1 (PV 0:1)",
+    "2026-12-06 Jeddah–Al Akhdoud 0:2 (PV 0:1)",
+    "2026-11-30 Al Akhdoud–Hajer 3:2 (PV 2:2)",
+    "2026-11-24 Al-Raed–Al Akhdoud 1:1 (PV 1:0)",
+    "2026-11-08 Al Akhdoud–Al Jabalain 0:1 (PV 0:0)",
+    "2026-11-03 Damac FC–Al Akhdoud 4:3 (PV 1:2)",
+    "2026-10-20 Al Akhdoud–Al-Adalah 1:3 (PV 1:2)",
+    "2026-10-14 Al-Jandal–Al Akhdoud 1:1 (PV 0:1)",
+    "2026-10-08 Al Akhdoud–Al-Ula FC 1:5 (PV 0:0)",
+    "2026-09-14 Al-Wehda–Al Akhdoud 4:2 (PV 1:1)",
+    "2026-09-07 Al Akhdoud–Al Najma 2:2 (PV 2:1)",
+    "2026-08-31 Al-Saqer FC–Al Akhdoud 0:0 (PV 0:0)",
+    "2026-08-26 Al Bukayriyah–Al Akhdoud 1:1 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-21 Al-Orobah FC–Al-Wehda 2:2 (PV 1:0)",
+    "2026-12-16 Al-Jandal–Al-Orobah FC 1:0 (PV 0:0)",
+    "2026-12-11 Hajer–Al-Orobah FC 0:1 (PV 0:0)",
+    "2026-12-06 Al-Orobah FC–Al Taee 2:1 (PV 2:0)",
+    "2026-11-29 Al-Saqer FC–Al-Orobah FC 0:1 (PV 0:0)",
+    "2026-11-24 Al-Orobah FC–Al Najma 0:0 (PV 0:0)",
+    "2026-11-18 Al-Adalah–Al-Orobah FC 3:3 (PV 2:2)",
+    "2026-11-02 Al-Orobah FC–Al Anwar 0:1 (PV 0:0)",
+    "2026-10-26 Al-Ula FC–Al-Orobah FC 3:1 (PV 0:1)",
+    "2026-10-20 Al-Orobah FC–Al Bukayriyah 1:1 (PV 0:0)",
+    "2026-09-20 Al Jabalain–Al-Orobah FC 0:0 (PV 0:0)",
+    "2026-09-15 Al-Orobah FC–Al Jeel 1:0 (PV 0:0)",
+    "2026-09-09 Jeddah–Al-Orobah FC 2:2 (PV 0:2)",
+    "2026-09-01 Al-Orobah FC–Al-Zulfi 1:1 (PV 1:0)",
+    "2026-08-28 Damac FC–Al-Orobah FC 0:0 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-12-29",
+    "kickoff": "13:45",
+    "league": "Saudijska Arabija · Saudi First Division",
+    "home": "Al Akhdoud",
+    "away": "Al-Orobah FC",
+    "pairId": "al-akhdoud__al-orobah",
+    "venue": "King Fahd Sport City Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Al Akhdoud: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/al-orobah-fc-vs-al-akhdoud/6zbo2rfu#1000018562"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 6
+    },
+    "reasoning": "Al Akhdoud, preokreti: Al Anwar–Al Akhdoud 2:1 (PV 0:1) 11.12.; Damac FC–Al Akhdoud 4:3 (PV 1:2) 03.11.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/al-orobah-fc-vs-al-akhdoud/6zbo2rfu#1000018562"
+    ],
+    "createdAt": "2026-12-28T13:27:00+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000018562
+    },
+    "fixtureId": 1000018562
    }
   }
  ]
