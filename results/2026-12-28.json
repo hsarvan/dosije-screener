@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-28",
+ "updatedAt": "2026-12-29T11:44:51+00:00",
+ "matches": [
+  {
+   "fixtureId": 5996805,
+   "docId": "2026-12-28_al-mokawloon-al-arab_abo-qir-semad",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5906648,
+   "docId": "2026-12-28_carlisle_hartlepool-united",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "1-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5907764,
+   "docId": "2026-12-28_dagenham-redbridge_maidstone-united",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-0",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5906645,
+   "docId": "2026-12-28_fylde_gateshead",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5906649,
+   "docId": "2026-12-28_halifax-town_scunthorpe",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "1-2",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5907248,
+   "docId": "2026-12-28_oxford-city_hereford",
+   "status": "FT",
+   "ht": "3-0",
+   "ft": "4-1",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5907249,
+   "docId": "2026-12-28_scarborough-athletic_worksop-town",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-1",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5906652,
+   "docId": "2026-12-28_sutton-united_southend",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "0-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5906653,
+   "docId": "2026-12-28_tamworth_kidderminster-harriers",
+   "status": "FT",
+   "ht": "1-3",
+   "ft": "2-6",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5907760,
+   "docId": "2026-12-28_totton_farnborough",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "2-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5907771,
+   "docId": "2026-12-28_weston-super-mare_truro-city",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "2-1",
+   "htft": "2/1"
+  },
+  {
+   "fixtureId": 5906656,
+   "docId": "2026-12-28_worthing_aldershot-town",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "3-1",
+   "htft": "2/1"
+  }
+ ]
+}
