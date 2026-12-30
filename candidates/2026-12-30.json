@@ -1,9 +1,9 @@
 {
  "date": "2026-12-30",
- "generatedAt": "2026-12-30T11:21:08+00:00",
+ "generatedAt": "2026-12-30T12:01:05+00:00",
  "window": [
-  "2026-12-30T11:21+00:00",
-  "2026-12-31T11:21+00:00"
+  "2026-12-30T12:01+00:00",
+  "2026-12-31T12:01+00:00"
  ],
  "rules": {
   "n": 6563,
@@ -11,7 +11,7 @@
    "1/2": 0.0224,
    "2/1": 0.0302
   },
-  "at": "2026-12-30T11:21:33+00:00",
+  "at": "2026-12-30T12:01:05+00:00",
   "rules": [
    {
     "id": "R1",
@@ -200,10 +200,10 @@
  "withData": 7,
  "candidates": 3,
  "tips": 0,
- "calls": 191,
- "detailCalls": 84,
+ "calls": 7,
+ "detailCalls": 7,
  "errors": 0,
- "minutes": 1.6,
+ "minutes": 0.1,
  "notes": [],
  "matches": [
   {
@@ -370,7 +370,7 @@
     "sources": [
      "https://www.fotmob.com/matches/uniao-de-leiria-vs-lusitania-lourosa/8zxqzqi#5888158"
     ],
-    "createdAt": "2026-12-30T11:21:08+00:00",
+    "createdAt": "2026-12-30T12:01:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -522,7 +522,7 @@
     "sources": [
      "https://www.fotmob.com/matches/central-coast-mariners-vs-melbourne-city-fc/aaqipdm#1000017609"
     ],
-    "createdAt": "2026-12-30T11:21:08+00:00",
+    "createdAt": "2026-12-30T12:01:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -671,7 +671,7 @@
     "sources": [
      "https://www.fotmob.com/matches/feirense-vs-tondela/8hjyl12#5888156"
     ],
-    "createdAt": "2026-12-30T11:21:08+00:00",
+    "createdAt": "2026-12-30T12:01:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
