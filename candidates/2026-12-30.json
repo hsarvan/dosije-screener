@@ -1,0 +1,684 @@
+{
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T11:21:08+00:00",
+ "window": [
+  "2026-12-30T11:21+00:00",
+  "2026-12-31T11:21+00:00"
+ ],
+ "rules": {
+  "n": 6563,
+  "base": {
+   "1/2": 0.0224,
+   "2/1": 0.0302
+  },
+  "at": "2026-12-30T11:21:33+00:00",
+  "rules": [
+   {
+    "id": "R1",
+    "name": "Preokreti ekipe + isti preokret u međusobnom",
+    "n": 176,
+    "hits": 8,
+    "sel": 8,
+    "any": 16,
+    "both": false,
+    "base": 0.0294,
+    "lift": 1.54,
+    "mult": 0.89
+   },
+   {
+    "id": "R2",
+    "name": "Ponovljeni preokret iz zadnjeg međusobnog",
+    "n": 31,
+    "hits": 1,
+    "sel": 1,
+    "any": 2,
+    "both": false,
+    "base": 0.0312,
+    "lift": 1.03,
+    "mult": 0.98
+   },
+   {
+    "id": "R3",
+    "name": "Zbir preokreta obje ekipe (zadnjih 10)",
+    "n": 177,
+    "hits": 6,
+    "sel": 6,
+    "any": 9,
+    "both": false,
+    "base": 0.0312,
+    "lift": 1.09,
+    "mult": 0.93
+   },
+   {
+    "id": "R4",
+    "name": "Ekipa sklona preokretima (zadnjih 15)",
+    "n": 1210,
+    "hits": 73,
+    "sel": 47,
+    "any": 73,
+    "both": true,
+    "base": 0.0603,
+    "lift": 1.0,
+    "mult": 0.67
+   },
+   {
+    "id": "R5",
+    "name": "Gust raspored: kup ili Evropa oko utakmice",
+    "n": 313,
+    "hits": 9,
+    "sel": 9,
+    "any": 15,
+    "both": false,
+    "base": 0.0305,
+    "lift": 0.94,
+    "mult": 0.84
+   },
+   {
+    "id": "R6",
+    "name": "Svjež preokret + preokret kod druge ekipe",
+    "n": 108,
+    "hits": 5,
+    "sel": 3,
+    "any": 5,
+    "both": true,
+    "base": 0.0642,
+    "lift": 0.72,
+    "mult": 0.77
+   },
+   {
+    "id": "R7",
+    "name": "Zadnji međusobni preokret + preokret ekipe u zadnjih 10",
+    "n": 107,
+    "hits": 6,
+    "sel": 6,
+    "any": 8,
+    "both": false,
+    "base": 0.0291,
+    "lift": 1.93,
+    "mult": 1.13
+   }
+  ]
+ },
+ "leagues": 93,
+ "fixturesSeen": 7,
+ "analysed": 7,
+ "upsetStats": {
+  "n": 283,
+  "won": 57,
+  "avgOdds": 4.0
+ },
+ "k2": [],
+ "k2Stats": {
+  "n": 238,
+  "won": 129
+ },
+ "upsets": [
+  {
+   "fixtureId": 1000018564,
+   "utc": "2026-12-30T12:20+00:00",
+   "kickoff": "13:20",
+   "date": "2026-12-30",
+   "league": "Saudijska Arabija · Saudi First Division",
+   "home": "Al-Saqer FC",
+   "away": "Hajer",
+   "pick": "2",
+   "estOdds": 3.88,
+   "flag": true,
+   "why": [
+    "Al-Saqer FC slab kod kuće: 0,8 bod po meču u zadnjih 5"
+   ],
+   "dog": "Hajer"
+  },
+  {
+   "fixtureId": 1000017609,
+   "utc": "2026-12-31T08:00+00:00",
+   "kickoff": "09:00",
+   "date": "2026-12-31",
+   "league": "Australija · A-League",
+   "home": "Central Coast",
+   "away": "Melbourne City FC",
+   "pick": "1",
+   "estOdds": 3.58,
+   "flag": true,
+   "why": [
+    "Melbourne City FC slab u gostima: 1,0 bod po meču u zadnjih 5"
+   ],
+   "dog": "Central Coast"
+  }
+ ],
+ "screened": [
+  [
+   "31.12. 09:00",
+   "AUS A-League",
+   "Central Coast – Melbourne City FC",
+   12,
+   "1/2 · 2/1"
+  ],
+  [
+   "30.12. 19:00",
+   "POR Liga Portugal 2",
+   "Benfica B – Sporting CP B",
+   0,
+   ""
+  ],
+  [
+   "30.12. 19:00",
+   "POR Liga Portugal 2",
+   "Feirense – Tondela",
+   5,
+   "1/2"
+  ],
+  [
+   "30.12. 21:15",
+   "POR Liga Portugal 2",
+   "Lusitânia Lourosa – União de Leiria",
+   18,
+   "2/1 · 1/2"
+  ],
+  [
+   "30.12. 13:20",
+   "KSA Saudi First Division",
+   "Al-Saqer FC – Hajer",
+   0,
+   ""
+  ],
+  [
+   "30.12. 15:40",
+   "KSA Saudi First Division",
+   "Al-Adalah – Al-Zulfi",
+   0,
+   ""
+  ],
+  [
+   "31.12. 06:15",
+   "AUS A-League Women",
+   "Central Coast Mariners (W) – Melbourne City FC (W)",
+   0,
+   ""
+  ]
+ ],
+ "withData": 7,
+ "candidates": 3,
+ "tips": 0,
+ "calls": 191,
+ "detailCalls": 84,
+ "errors": 0,
+ "minutes": 1.6,
+ "notes": [],
+ "matches": [
+  {
+   "fixtureId": 5888158,
+   "docId": "2026-12-30_lusitania-lourosa_uniao-de-leiria",
+   "utc": "2026-12-30T20:15+00:00",
+   "league": "Portugal · Liga Portugal 2",
+   "stage": "Liga Portugal 2",
+   "home": "Lusitânia Lourosa",
+   "away": "União de Leiria",
+   "score": 18,
+   "cand": {
+    "sel": "2/1",
+    "score": 18,
+    "alt": "1/2"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 3,
+      "last15": 3
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 1,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 2
+    }
+   },
+   "h2h": [
+    "2026-04-05 União de Leiria–Lusitânia Lourosa 0:0 (PV 0:0)",
+    "2025-11-09 Lusitânia Lourosa–União de Leiria 1:1 (PV 1:1)"
+   ],
+   "homeLast": [
+    "2026-12-23 Portimonense–Lusitânia Lourosa 1:0 (PV 0:0)",
+    "2026-12-16 Marítimo–Lusitânia Lourosa 4:1 (PV 2:1)",
+    "2026-12-12 Lusitânia Lourosa–Tondela 4:0 (PV 2:0)",
+    "2026-12-06 Benfica B–Lusitânia Lourosa 2:2 (PV 1:0)",
+    "2026-11-28 Lusitânia Lourosa–Vizela 2:1 (PV 0:1)",
+    "2026-11-22 Vitória de Sernache–Lusitânia Lourosa 0:1 (PV 0:1)",
+    "2026-11-15 Penafiel–Lusitânia Lourosa 1:2 (PV 1:0)",
+    "2026-11-08 Feirense–Lusitânia Lourosa 1:0 (PV 1:0)",
+    "2026-11-01 Lusitânia Lourosa–Farense 1:1 (PV 1:1)",
+    "2026-10-25 Felgueiras 1932–Lusitânia Lourosa 2:2 (PV 1:2)",
+    "2026-10-18 Lusitânia Lourosa–AD Limianos 2:1 (PV 1:0)",
+    "2026-10-11 Lusitânia Lourosa–Chaves 1:1 (PV 0:1)",
+    "2026-09-20 Madalena–Lusitânia Lourosa 1:3 (PV 0:2)",
+    "2026-09-14 Sporting CP B–Lusitânia Lourosa 1:2 (PV 1:1)",
+    "2026-09-07 Lusitânia Lourosa–AVS Futebol SAD 2:1 (PV 1:1)"
+   ],
+   "awayLast": [
+    "2026-12-17 União de Leiria–FC Porto 0:2 (PV 0:0)",
+    "2026-12-12 Feirense–União de Leiria 0:0 (PV 0:0)",
+    "2026-12-07 União de Leiria–Chaves 2:4 (PV 0:1)",
+    "2026-12-02 União de Leiria–Sporting CP B 1:1 (PV 1:0)",
+    "2026-11-28 Farense–União de Leiria 1:0 (PV 1:0)",
+    "2026-11-22 União de Leiria–Leça 2:2 (PV 0:1)",
+    "2026-11-09 Torreense–União de Leiria 2:3 (PV 1:0)",
+    "2026-10-31 União de Leiria–AVS Futebol SAD 2:1 (PV 0:1)",
+    "2026-10-25 FC Porto B–União de Leiria 1:1 (PV 1:0)",
+    "2026-10-17 União de Leiria–Bragança 2:1 (PV 0:1)",
+    "2026-10-11 União de Leiria–Académica 0:2 (PV 0:1)",
+    "2026-09-19 O Elvas–União de Leiria 0:2 (PV 0:0)",
+    "2026-09-13 Amarante FC–União de Leiria 2:2 (PV 1:0)",
+    "2026-09-06 União de Leiria–Portimonense 1:0 (PV 1:0)",
+    "2026-08-28 União de Leiria–Tondela 2:0 (PV 0:0)"
+   ],
+   "doc": {
+    "date": "2026-12-30",
+    "kickoff": "21:15",
+    "league": "Portugal · Liga Portugal 2",
+    "home": "Lusitânia Lourosa",
+    "away": "União de Leiria",
+    "pairId": "lusitania-lourosa__uniao-de-leiria",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Preokreti 1/2 u zadnjih 10: Lusitânia Lourosa 0, União de Leiria 3",
+      "src": [
+       "https://www.fotmob.com/matches/uniao-de-leiria-vs-lusitania-lourosa/8zxqzqi#5888158"
+      ],
+      "by": "web",
+      "rule": "R3"
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Lusitânia Lourosa: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/uniao-de-leiria-vs-lusitania-lourosa/8zxqzqi#5888158"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     },
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 2,
+      "conf": "V",
+      "note": "União de Leiria: 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/uniao-de-leiria-vs-lusitania-lourosa/8zxqzqi#5888158"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 18,
+     "alt": "1/2"
+    },
+    "reasoning": "Lusitânia Lourosa, preokreti: protiv Vizela 2:1 (PV 0:1) 28.11.; Penafiel–Lusitânia Lourosa 1:2 (PV 1:0) 15.11. União de Leiria, preokreti: Torreense–União de Leiria 2:3 (PV 1:0) 09.11.; protiv AVS Futebol SAD 2:1 (PV 0:1) 31.10.; protiv Bragança 2:1 (PV 0:1) 17.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/uniao-de-leiria-vs-lusitania-lourosa/8zxqzqi#5888158"
+    ],
+    "createdAt": "2026-12-30T11:21:08+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5888158
+    },
+    "fixtureId": 5888158
+   }
+  },
+  {
+   "fixtureId": 1000017609,
+   "docId": "2026-12-31_central-coast_melbourne-city",
+   "utc": "2026-12-31T08:00+00:00",
+   "league": "Australija · A-League",
+   "stage": "A-League",
+   "home": "Central Coast",
+   "away": "Melbourne City FC",
+   "score": 12,
+   "cand": {
+    "sel": "1/2",
+    "score": 12,
+    "alt": "2/1"
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 2
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-04-07 Melbourne City FC–Central Coast 2:1 (PV 1:0)",
+    "2025-11-29 Central Coast–Melbourne City FC 0:0 (PV 0:0)",
+    "2025-04-05 Melbourne City FC–Central Coast Mariners 1:0 (PV 1:0)",
+    "2024-12-31 Central Coast Mariners–Melbourne City FC 1:1 (PV 0:1)",
+    "2024-04-02 Central Coast Mariners–Melbourne City FC 2:1 (PV 0:0)",
+    "2024-01-21 Central Coast Mariners–Melbourne City FC 2:1 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-27 Adelaide United–Central Coast 3:0 (PV 1:0)",
+    "2026-12-21 Macarthur FC–Central Coast 2:3 (PV 2:1)",
+    "2026-12-12 Central Coast–Brisbane Roar FC 0:1 (PV 0:1)",
+    "2026-11-28 Central Coast–Auckland FC 2:3 (PV 2:2)",
+    "2026-11-21 Central Coast–Perth Glory 0:0 (PV 0:0)",
+    "2026-11-06 Sydney FC–Central Coast 4:1 (PV 2:0)",
+    "2026-11-01 Melbourne Victory–Central Coast 1:1 (PV 0:0)",
+    "2026-10-25 Wellington Phoenix–Central Coast 2:0 (PV 0:0)",
+    "2026-10-17 Central Coast–Newcastle Jets 2:2 (PV 1:0)",
+    "2026-04-25 Newcastle Jets–Central Coast 4:0 (PV 3:0)",
+    "2026-04-19 Auckland FC–Central Coast 0:1 (PV 0:1)",
+    "2026-04-10 Central Coast–Brisbane Roar FC 2:2 (PV 0:1)",
+    "2026-04-07 Melbourne City FC–Central Coast 2:1 (PV 1:0)",
+    "2026-04-04 Central Coast–Perth Glory 2:2 (PV 1:2)",
+    "2026-03-21 Melbourne Victory–Central Coast 4:1 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-27 Melbourne City FC–Auckland FC 3:0 (PV 1:0)",
+    "2026-12-19 Melbourne City FC–Melbourne Victory 0:0 (PV 0:0)",
+    "2026-12-11 Perth Glory–Melbourne City FC 0:1 (PV 0:0)",
+    "2026-11-27 Macarthur FC–Melbourne City FC 2:0 (PV 2:0)",
+    "2026-11-07 Melbourne City FC–Western Sydney 2:1 (PV 1:1)",
+    "2026-10-31 Melbourne City FC–Sydney FC 2:1 (PV 0:1)",
+    "2026-10-24 Melbourne Victory–Melbourne City FC 1:1 (PV 1:0)",
+    "2026-10-17 Auckland FC–Melbourne City FC 3:1 (PV 1:1)",
+    "2026-05-02 Auckland FC–Melbourne City FC 1:1 (PV 1:0)",
+    "2026-04-26 Melbourne City FC–Adelaide United 1:2 (PV 1:0)",
+    "2026-04-18 Brisbane Roar FC–Melbourne City FC 2:3 (PV 1:0)",
+    "2026-04-12 Melbourne City FC–Wellington Phoenix 2:0 (PV 1:0)",
+    "2026-04-07 Melbourne City FC–Central Coast 2:1 (PV 1:0)",
+    "2026-04-04 Melbourne City FC–Western Sydney 3:0 (PV 2:0)",
+    "2026-03-22 Perth Glory–Melbourne City FC 1:1 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2026-12-31",
+    "kickoff": "09:00",
+    "league": "Australija · A-League",
+    "home": "Central Coast",
+    "away": "Melbourne City FC",
+    "pairId": "central-coast__melbourne-city",
+    "venue": "polytec Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 2,
+      "conf": "V",
+      "note": "Melbourne City FC: 3 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/central-coast-mariners-vs-melbourne-city-fc/aaqipdm#1000017609"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 12,
+     "alt": "2/1"
+    },
+    "reasoning": "Melbourne City FC, preokreti: protiv Sydney FC 2:1 (PV 0:1) 31.10.; protiv Adelaide United 1:2 (PV 1:0) 26.04.; Brisbane Roar FC–Melbourne City FC 2:3 (PV 1:0) 18.04.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/central-coast-mariners-vs-melbourne-city-fc/aaqipdm#1000017609"
+    ],
+    "createdAt": "2026-12-30T11:21:08+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000017609
+    },
+    "fixtureId": 1000017609
+   }
+  },
+  {
+   "fixtureId": 5888156,
+   "docId": "2026-12-30_feirense_tondela",
+   "utc": "2026-12-30T18:00+00:00",
+   "league": "Portugal · Liga Portugal 2",
+   "stage": "Liga Portugal 2",
+   "home": "Feirense",
+   "away": "Tondela",
+   "score": 5,
+   "cand": {
+    "sel": "1/2",
+    "score": 5
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2025-04-05 Tondela–Feirense 2:1 (PV 0:1)",
+    "2024-11-09 Feirense–Tondela 1:1 (PV 0:1)",
+    "2024-04-06 Feirense–Tondela 1:3 (PV 1:0)",
+    "2023-11-18 Tondela–Feirense 2:0 (PV 1:0)",
+    "2023-05-06 Tondela–Feirense 1:1 (PV 0:0)",
+    "2022-12-23 Feirense–Tondela 1:1 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-20 Torreense–Feirense 1:1 (PV 0:0)",
+    "2026-12-12 Feirense–União de Leiria 0:0 (PV 0:0)",
+    "2026-12-04 Leixões–Feirense 0:1 (PV 0:0)",
+    "2026-11-27 Feirense–Portimonense 1:2 (PV 1:1)",
+    "2026-11-22 Vizela–Feirense 2:2 (PV 1:2)",
+    "2026-11-08 Feirense–Lusitânia Lourosa 1:0 (PV 1:0)",
+    "2026-11-02 Penafiel–Feirense 1:0 (PV 0:0)",
+    "2026-10-24 Feirense–Benfica B 0:0 (PV 0:0)",
+    "2026-10-11 Farense–Feirense 2:1 (PV 1:0)",
+    "2026-09-19 Salgueiros–Feirense 1:0 (PV 0:0)",
+    "2026-09-13 Chaves–Feirense 1:0 (PV 0:0)",
+    "2026-09-05 Feirense–Sporting CP B 1:3 (PV 0:1)",
+    "2026-08-30 AVS Futebol SAD–Feirense 2:0 (PV 0:0)",
+    "2026-08-24 Feirense–FC Porto B 0:1 (PV 0:1)",
+    "2026-08-14 Académica–Feirense 1:0 (PV 1:0)"
+   ],
+   "awayLast": [
+    "2026-12-23 Tondela–Benfica B 2:2 (PV 1:1)",
+    "2026-12-17 Benfica–Tondela 3:1 (PV 0:1)",
+    "2026-12-12 Lusitânia Lourosa–Tondela 4:0 (PV 2:0)",
+    "2026-12-05 Tondela–Penafiel 1:1 (PV 1:1)",
+    "2026-11-28 Chaves–Tondela 1:1 (PV 1:1)",
+    "2026-11-21 AVS Futebol SAD–Tondela 1:5 (PV 0:2)",
+    "2026-11-15 Tondela–Farense 2:0 (PV 1:0)",
+    "2026-11-08 Sporting CP B–Tondela 1:1 (PV 0:1)",
+    "2026-11-01 Tondela–Felgueiras 1932 3:2 (PV 2:1)",
+    "2026-10-25 AVS Futebol SAD–Tondela 2:1 (PV 1:0)",
+    "2026-10-18 Tondela–Alverca 0:0 (PV 0:0)",
+    "2026-10-10 Tondela–Torreense 1:0 (PV 0:0)",
+    "2026-09-19 Imortal–Tondela 1:5 (PV 1:3)",
+    "2026-09-12 Portimonense–Tondela 0:2 (PV 0:1)",
+    "2026-09-05 Tondela–FC Porto B 3:0 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2026-12-30",
+    "kickoff": "19:00",
+    "league": "Portugal · Liga Portugal 2",
+    "home": "Feirense",
+    "away": "Tondela",
+    "pairId": "feirense__tondela",
+    "venue": null,
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Zadnji međusobni 2/1 (05.04.2025); u zadnjih 10: Tondela 1×",
+      "src": [
+       "https://www.fotmob.com/matches/feirense-vs-tondela/8hjyl12#5888156"
+      ],
+      "by": "korisnik",
+      "rule": "R7"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 5
+    },
+    "reasoning": "Međusobni 05.04.2025 kod gosta: Tondela–Feirense 2:1 (PV 0:1). Malo golova u mečevima ovih ekipa, a tada je preokret upola rjeđi.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/feirense-vs-tondela/8hjyl12#5888156"
+    ],
+    "createdAt": "2026-12-30T11:21:08+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5888156
+    },
+    "fixtureId": 5888156
+   }
+  }
+ ]
+}

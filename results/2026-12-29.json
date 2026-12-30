@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-29",
+ "updatedAt": "2026-12-30T11:21:08+00:00",
+ "matches": [
+  {
+   "fixtureId": 1000018562,
+   "docId": "2026-12-29_al-akhdoud_al-orobah",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5906647,
+   "docId": "2026-12-29_boston-united_harrogate-town",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "0-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5906650,
+   "docId": "2026-12-29_forest-green_solihull-moors",
+   "status": "FT",
+   "ht": "3-0",
+   "ft": "6-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5838115,
+   "docId": "2026-12-29_grimsby_oldham",
+   "status": "FT",
+   "ht": "2-0",
+   "ft": "2-1",
+   "htft": "1/1"
+  }
+ ]
+}
