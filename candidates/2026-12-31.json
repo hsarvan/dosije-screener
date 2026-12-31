@@ -1,9 +1,9 @@
 {
  "date": "2026-12-31",
- "generatedAt": "2026-12-31T11:39:53+00:00",
+ "generatedAt": "2026-12-31T12:30:56+00:00",
  "window": [
-  "2026-12-31T11:39+00:00",
-  "2027-01-01T11:39+00:00"
+  "2026-12-31T12:30+00:00",
+  "2027-01-01T12:30+00:00"
  ],
  "rules": {
   "n": 6570,
@@ -11,7 +11,7 @@
    "1/2": 0.0224,
    "2/1": 0.0301
   },
-  "at": "2026-12-31T11:39:57+00:00",
+  "at": "2026-12-31T12:30:56+00:00",
   "rules": [
    {
     "id": "R1",
@@ -100,8 +100,8 @@
   ]
  },
  "leagues": 93,
- "fixturesSeen": 5,
- "analysed": 5,
+ "fixturesSeen": 6,
+ "analysed": 6,
  "upsetStats": {
   "n": 285,
   "won": 57,
@@ -129,6 +129,13 @@
    ""
   ],
   [
+   "01.01. 13:30",
+   "ENG Championship",
+   "Millwall – Wolves",
+   0,
+   ""
+  ],
+  [
    "01.01. 05:45",
    "JPN Emperor's Cup",
    "Kashima Antlers – Gamba Osaka",
@@ -150,13 +157,13 @@
    ""
   ]
  ],
- "withData": 5,
+ "withData": 6,
  "candidates": 0,
  "tips": 0,
- "calls": 129,
- "detailCalls": 26,
+ "calls": 8,
+ "detailCalls": 6,
  "errors": 0,
- "minutes": 1.1,
+ "minutes": 0.1,
  "notes": [],
  "matches": []
 }
