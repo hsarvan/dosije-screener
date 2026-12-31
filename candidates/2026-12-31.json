@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T11:39:53+00:00",
+ "window": [
+  "2026-12-31T11:39+00:00",
+  "2027-01-01T11:39+00:00"
+ ],
+ "rules": {
+  "n": 6570,
+  "base": {
+   "1/2": 0.0224,
+   "2/1": 0.0301
+  },
+  "at": "2026-12-31T11:39:57+00:00",
+  "rules": [
+   {
+    "id": "R1",
+    "name": "Preokreti ekipe + isti preokret u međusobnom",
+    "n": 176,
+    "hits": 8,
+    "sel": 8,
+    "any": 16,
+    "both": false,
+    "base": 0.0294,
+    "lift": 1.55,
+    "mult": 0.89
+   },
+   {
+    "id": "R2",
+    "name": "Ponovljeni preokret iz zadnjeg međusobnog",
+    "n": 31,
+    "hits": 1,
+    "sel": 1,
+    "any": 2,
+    "both": false,
+    "base": 0.0312,
+    "lift": 1.03,
+    "mult": 0.98
+   },
+   {
+    "id": "R3",
+    "name": "Zbir preokreta obje ekipe (zadnjih 10)",
+    "n": 178,
+    "hits": 6,
+    "sel": 6,
+    "any": 9,
+    "both": false,
+    "base": 0.0312,
+    "lift": 1.08,
+    "mult": 0.93
+   },
+   {
+    "id": "R4",
+    "name": "Ekipa sklona preokretima (zadnjih 15)",
+    "n": 1213,
+    "hits": 73,
+    "sel": 47,
+    "any": 73,
+    "both": true,
+    "base": 0.0602,
+    "lift": 1.0,
+    "mult": 0.67
+   },
+   {
+    "id": "R5",
+    "name": "Gust raspored: kup ili Evropa oko utakmice",
+    "n": 313,
+    "hits": 9,
+    "sel": 9,
+    "any": 15,
+    "both": false,
+    "base": 0.0305,
+    "lift": 0.94,
+    "mult": 0.84
+   },
+   {
+    "id": "R6",
+    "name": "Svjež preokret + preokret kod druge ekipe",
+    "n": 108,
+    "hits": 5,
+    "sel": 3,
+    "any": 5,
+    "both": true,
+    "base": 0.0641,
+    "lift": 0.72,
+    "mult": 0.77
+   },
+   {
+    "id": "R7",
+    "name": "Zadnji međusobni preokret + preokret ekipe u zadnjih 10",
+    "n": 108,
+    "hits": 6,
+    "sel": 6,
+    "any": 8,
+    "both": false,
+    "base": 0.0291,
+    "lift": 1.91,
+    "mult": 1.13
+   }
+  ]
+ },
+ "leagues": 93,
+ "fixturesSeen": 5,
+ "analysed": 5,
+ "upsetStats": {
+  "n": 285,
+  "won": 57,
+  "avgOdds": 4.0
+ },
+ "k2": [],
+ "k2Stats": {
+  "n": 238,
+  "won": 129
+ },
+ "upsets": [],
+ "screened": [
+  [
+   "01.01. 05:00",
+   "AUS A-League",
+   "Auckland FC – Adelaide United",
+   0,
+   ""
+  ],
+  [
+   "01.01. 09:00",
+   "AUS A-League",
+   "Western Sydney – Macarthur FC",
+   0,
+   ""
+  ],
+  [
+   "01.01. 05:45",
+   "JPN Emperor's Cup",
+   "Kashima Antlers – Gamba Osaka",
+   0,
+   ""
+  ],
+  [
+   "31.12. 13:40",
+   "KSA Saudi First Division",
+   "Damac FC – Al Jabalain",
+   0,
+   ""
+  ],
+  [
+   "01.01. 07:00",
+   "AUS A-League Women",
+   "Newcastle Jets (W) – Wellington Phoenix (W)",
+   0,
+   ""
+  ]
+ ],
+ "withData": 5,
+ "candidates": 0,
+ "tips": 0,
+ "calls": 129,
+ "detailCalls": 26,
+ "errors": 0,
+ "minutes": 1.1,
+ "notes": [],
+ "matches": []
+}

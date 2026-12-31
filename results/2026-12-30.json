@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-30",
+ "updatedAt": "2026-12-31T11:39:53+00:00",
+ "matches": [
+  {
+   "fixtureId": 5888156,
+   "docId": "2026-12-30_feirense_tondela",
+   "status": "FT",
+   "ht": "2-2",
+   "ft": "2-3",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 5888158,
+   "docId": "2026-12-30_lusitania-lourosa_uniao-de-leiria",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "3-3",
+   "htft": "2/X"
+  },
+  {
+   "fixtureId": 1000017609,
+   "docId": "2026-12-31_central-coast_melbourne-city",
+   "status": "FT",
+   "ht": "0-2",
+   "ft": "2-5",
+   "htft": "2/2"
+  }
+ ]
+}
