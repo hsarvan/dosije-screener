@@ -1402,6 +1402,15 @@ def build_board(day, by_id, res_map=None, now=None):
     utc_days = sorted({(dt.datetime.combine(day, dt.time(0), TZ) + dt.timedelta(hours=h)).astimezone(UTC).date()
                        for h in (0, 23)})
     fx = fixtures_for(utc_days, by_id, lambda st, t: t.astimezone(TZ).date() == day and not st.get("cancelled"))
+    # raniji kandidati za prelaz u X (iz jutarnjeg pregleda) za utakmice koje ovaj pregled više ne analizira
+    xold = {}
+    for d_ in (day - dt.timedelta(days=1), day):
+        for xd in (jload(os.path.join(ROOT, "candidates", f"{d_.isoformat()}.json"), {}) or {}).get("xdocs", []):
+            doc = xd.get("doc") or {}
+            xold[xd["fixtureId"]] = {"pick": xd["pick"], "alt": xd.get("alt"), "est": xd.get("est"), "pD": xd.get("pD"),
+                                     "cand": True, "tip": bool(xd.get("tip")),
+                                     "notes": [s_.get("note", "") for s_ in doc.get("signals", [])][:4],
+                                     "text": doc.get("reasoning"), "_at": doc.get("createdAt")}
     leagues = {}
     analysed = 0
     for f in sorted(fx.values(), key=lambda f: f["utc"]):
@@ -1440,6 +1449,11 @@ def build_board(day, by_id, res_map=None, now=None):
             for k in ("x", "pvk", "upset", "k2", "at"):
                 if old.get(k) is not None:
                     m[k] = old[k]
+            if not m.get("x") and f["id"] in xold:
+                xo = dict(xold[f["id"]])
+                m["at"] = m.get("at") or xo.pop("_at", None) or now.isoformat(timespec="minutes")
+                xo.pop("_at", None)
+                m["x"] = xo
         if m.get("at"):
             analysed += 1
         r = HT.get(str(f["id"]))
