@@ -1,9 +1,9 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T10:47:51+00:00",
+ "generatedAt": "2027-01-01T11:35:05+00:00",
  "window": [
-  "2027-01-01T10:47+00:00",
-  "2027-01-02T10:47+00:00"
+  "2027-01-01T11:35+00:00",
+  "2027-01-02T11:35+00:00"
  ],
  "rules": {
   "n": 6574,
@@ -11,7 +11,7 @@
    "1/2": 0.0224,
    "2/1": 0.0301
   },
-  "at": "2027-01-01T10:47:51+00:00",
+  "at": "2027-01-01T11:35:05+00:00",
   "rules": [
    {
     "id": "R1",
@@ -268,7 +268,7 @@
     "sources": [
      "https://www.fotmob.com/matches/bradford-city-vs-wigan-athletic/2e5viq#5837361"
     ],
-    "createdAt": "2027-01-01T10:47:51+00:00",
+    "createdAt": "2027-01-01T11:35:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -363,7 +363,7 @@
     "sources": [
      "https://www.fotmob.com/matches/barnsley-vs-notts-county/2pk38o#5837352"
     ],
-    "createdAt": "2027-01-01T10:47:51+00:00",
+    "createdAt": "2027-01-01T11:35:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -446,7 +446,7 @@
     "sources": [
      "https://www.fotmob.com/matches/blackpool-vs-doncaster-rovers/2sn5bu#5837353"
     ],
-    "createdAt": "2027-01-01T10:47:51+00:00",
+    "createdAt": "2027-01-01T11:35:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -529,7 +529,7 @@
     "sources": [
      "https://www.fotmob.com/matches/leicester-city-vs-wycombe-wanderers/2creg1#5837362"
     ],
-    "createdAt": "2027-01-01T10:47:51+00:00",
+    "createdAt": "2027-01-01T11:35:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -656,7 +656,7 @@
     "sources": [
      "https://www.fotmob.com/matches/barnet-vs-newport-county/2t78ji#5838128"
     ],
-    "createdAt": "2027-01-01T10:47:51+00:00",
+    "createdAt": "2027-01-01T11:35:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -735,7 +735,7 @@
     "sources": [
      "https://www.fotmob.com/matches/blackburn-rovers-vs-derby-county/2xi6v0#5837045"
     ],
-    "createdAt": "2027-01-01T10:47:51+00:00",
+    "createdAt": "2027-01-01T11:35:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -838,7 +838,7 @@
     "sources": [
      "https://www.fotmob.com/matches/tranmere-rovers-vs-grimsby-town/2rwd5u#5838127"
     ],
-    "createdAt": "2027-01-01T10:47:51+00:00",
+    "createdAt": "2027-01-01T11:35:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -929,7 +929,7 @@
     "sources": [
      "https://www.fotmob.com/matches/peterborough-united-vs-afc-wimbledon/6eluorb#5837351"
     ],
-    "createdAt": "2027-01-01T10:47:51+00:00",
+    "createdAt": "2027-01-01T11:35:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1020,7 +1020,7 @@
     "sources": [
      "https://www.fotmob.com/matches/leyton-orient-vs-oxford-united/2e2ymj#5837356"
     ],
-    "createdAt": "2027-01-01T10:47:51+00:00",
+    "createdAt": "2027-01-01T11:35:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1099,7 +1099,7 @@
     "sources": [
      "https://www.fotmob.com/matches/huddersfield-town-vs-sheffield-wednesday/3alk6g#5837359"
     ],
-    "createdAt": "2027-01-01T10:47:51+00:00",
+    "createdAt": "2027-01-01T11:35:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1381,7 +1381,7 @@
  "calls": 36,
  "detailCalls": 36,
  "errors": 0,
- "minutes": 0.1,
+ "minutes": 0.2,
  "notes": [],
  "matches": [
   {
@@ -1547,7 +1547,7 @@
     "sources": [
      "https://www.fotmob.com/matches/barnsley-vs-notts-county/2pk38o#5837352"
     ],
-    "createdAt": "2027-01-01T10:47:51+00:00",
+    "createdAt": "2027-01-01T11:35:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1716,7 +1716,7 @@
     "sources": [
      "https://www.fotmob.com/matches/milton-keynes-dons-vs-reading/2t9n60#5837358"
     ],
-    "createdAt": "2027-01-01T10:47:51+00:00",
+    "createdAt": "2027-01-01T11:35:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1885,7 +1885,7 @@
     "sources": [
      "https://www.fotmob.com/matches/tranmere-rovers-vs-grimsby-town/2rwd5u#5838127"
     ],
-    "createdAt": "2027-01-01T10:47:51+00:00",
+    "createdAt": "2027-01-01T11:35:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2035,7 +2035,7 @@
     "sources": [
      "https://www.fotmob.com/matches/brisbane-roar-fc-vs-sydney-fc/2ri8nx#1000017613"
     ],
-    "createdAt": "2027-01-01T10:47:51+00:00",
+    "createdAt": "2027-01-01T11:35:05+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
