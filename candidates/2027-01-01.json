@@ -1,0 +1,2048 @@
+{
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T10:44:31+00:00",
+ "window": [
+  "2027-01-01T10:44+00:00",
+  "2027-01-02T10:44+00:00"
+ ],
+ "rules": {
+  "n": 6574,
+  "base": {
+   "1/2": 0.0224,
+   "2/1": 0.0301
+  },
+  "at": "2027-01-01T10:44:34+00:00",
+  "rules": [
+   {
+    "id": "R1",
+    "name": "Preokreti ekipe + isti preokret u međusobnom",
+    "n": 176,
+    "hits": 8,
+    "sel": 8,
+    "any": 16,
+    "both": false,
+    "base": 0.0294,
+    "lift": 1.55,
+    "mult": 0.9
+   },
+   {
+    "id": "R2",
+    "name": "Ponovljeni preokret iz zadnjeg međusobnog",
+    "n": 31,
+    "hits": 1,
+    "sel": 1,
+    "any": 2,
+    "both": false,
+    "base": 0.0312,
+    "lift": 1.03,
+    "mult": 0.98
+   },
+   {
+    "id": "R3",
+    "name": "Zbir preokreta obje ekipe (zadnjih 10)",
+    "n": 178,
+    "hits": 6,
+    "sel": 6,
+    "any": 9,
+    "both": false,
+    "base": 0.0311,
+    "lift": 1.08,
+    "mult": 0.93
+   },
+   {
+    "id": "R4",
+    "name": "Ekipa sklona preokretima (zadnjih 15)",
+    "n": 1213,
+    "hits": 73,
+    "sel": 47,
+    "any": 73,
+    "both": true,
+    "base": 0.0602,
+    "lift": 1.0,
+    "mult": 0.67
+   },
+   {
+    "id": "R5",
+    "name": "Gust raspored: kup ili Evropa oko utakmice",
+    "n": 313,
+    "hits": 9,
+    "sel": 9,
+    "any": 15,
+    "both": false,
+    "base": 0.0305,
+    "lift": 0.94,
+    "mult": 0.84
+   },
+   {
+    "id": "R6",
+    "name": "Svjež preokret + preokret kod druge ekipe",
+    "n": 108,
+    "hits": 5,
+    "sel": 3,
+    "any": 5,
+    "both": true,
+    "base": 0.0641,
+    "lift": 0.72,
+    "mult": 0.77
+   },
+   {
+    "id": "R7",
+    "name": "Zadnji međusobni preokret + preokret ekipe u zadnjih 10",
+    "n": 108,
+    "hits": 6,
+    "sel": 6,
+    "any": 8,
+    "both": false,
+    "base": 0.0291,
+    "lift": 1.91,
+    "mult": 1.13
+   }
+  ]
+ },
+ "leagues": 93,
+ "fixturesSeen": 36,
+ "analysed": 36,
+ "upsetStats": {
+  "n": 285,
+  "won": 57,
+  "avgOdds": 4.0
+ },
+ "k2": [
+  {
+   "fixtureId": 5837045,
+   "utc": "2027-01-01T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2027-01-01",
+   "league": "Engleska · Championship",
+   "home": "Derby",
+   "away": "Blackburn",
+   "pick": "1",
+   "estOdds": 2.2,
+   "both": false,
+   "why": [
+    "Derby dobio zadnja 2 međusobna kod kuće: 3:1 (28.02.2026); 2:1 (08.03.2025)"
+   ]
+  }
+ ],
+ "k2Stats": {
+  "n": 238,
+  "won": 129
+ },
+ "upsets": [
+  {
+   "fixtureId": 5838133,
+   "utc": "2027-01-01T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2027-01-01",
+   "league": "Engleska · League Two",
+   "home": "Walsall",
+   "away": "Cheltenham",
+   "pick": "2",
+   "estOdds": 4.42,
+   "flag": true,
+   "why": [
+    "Walsall slab kod kuće: 1,2 bod po meču u zadnjih 5"
+   ],
+   "dog": "Cheltenham"
+  },
+  {
+   "fixtureId": 5837042,
+   "utc": "2027-01-01T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2027-01-01",
+   "league": "Engleska · Championship",
+   "home": "Birmingham",
+   "away": "Portsmouth",
+   "pick": "2",
+   "estOdds": 4.18,
+   "flag": true,
+   "why": [
+    "Birmingham slab kod kuće: 0,8 bod po meču u zadnjih 5"
+   ],
+   "dog": "Portsmouth"
+  },
+  {
+   "fixtureId": 5837050,
+   "utc": "2027-01-01T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2027-01-01",
+   "league": "Engleska · Championship",
+   "home": "Swansea",
+   "away": "Charlton",
+   "pick": "2",
+   "estOdds": 3.88,
+   "flag": true,
+   "why": [
+    "Swansea slab kod kuće: 1,2 bod po meču u zadnjih 5"
+   ],
+   "dog": "Charlton"
+  },
+  {
+   "fixtureId": 5838125,
+   "utc": "2027-01-01T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2027-01-01",
+   "league": "Engleska · League Two",
+   "home": "Crewe",
+   "away": "Oldham",
+   "pick": "2",
+   "estOdds": 3.58,
+   "flag": true,
+   "why": [
+    "Crewe slab kod kuće: 1,2 bod po meču u zadnjih 5"
+   ],
+   "dog": "Oldham"
+  }
+ ],
+ "xdocs": [
+  {
+   "fixtureId": 5837361,
+   "docId": "2027-01-01_wigan_bradford_x",
+   "utc": "2027-01-01T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2027-01-01",
+   "league": "Engleska · League One",
+   "home": "Wigan",
+   "away": "Bradford",
+   "pick": "2/X",
+   "alt": "1/X",
+   "est": 18,
+   "pD": 26,
+   "tip": true,
+   "doc": {
+    "date": "2027-01-01",
+    "kickoff": "16:00",
+    "league": "Engleska · League One",
+    "home": "Wigan",
+    "away": "Bradford",
+    "pairId": "bradford__wigan",
+    "venue": "The Brick Community Stadium",
+    "neutral": false,
+    "mode": "x",
+    "signals": [
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 1,
+      "conf": "V",
+      "note": "Neriješeno: procjena 26% (prosjek lige oko 25%)",
+      "src": [
+       "https://www.fotmob.com/matches/bradford-city-vs-wigan-athletic/2e5viq#5837361"
+      ],
+      "by": "model",
+      "rule": "X1"
+     },
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 3,
+      "conf": "V",
+      "note": "Wigan 3× izvukao remi iz minusa s poluvremena (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/bradford-city-vs-wigan-athletic/2e5viq#5837361"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/X",
+     "alt": "1/X",
+     "score": 18
+    },
+    "cand": {
+     "sel": "2/X",
+     "alt": "1/X",
+     "score": 18
+    },
+    "xDraw": 26,
+    "xEst": 18,
+    "reasoning": "Šansa za neriješeno oko 26% (prosjek 25%). Wigan je u zadnjih 15 3× izvukao remi iz minusa s poluvremena: 1:1 (PV 0:1) 29.12.; 1:1 (PV 0:1) 19.12.; 1:1 (PV 0:1) 28.11.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/bradford-city-vs-wigan-athletic/2e5viq#5837361"
+    ],
+    "createdAt": "2027-01-01T10:44:31+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5837361,
+     "mode": "x"
+    },
+    "fixtureId": 5837361
+   }
+  },
+  {
+   "fixtureId": 5837352,
+   "docId": "2027-01-01_barnsley_notts-county_x",
+   "utc": "2027-01-01T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2027-01-01",
+   "league": "Engleska · League One",
+   "home": "Barnsley",
+   "away": "Notts County",
+   "pick": "2/X",
+   "alt": "1/X",
+   "est": 16,
+   "pD": 26,
+   "tip": true,
+   "doc": {
+    "date": "2027-01-01",
+    "kickoff": "16:00",
+    "league": "Engleska · League One",
+    "home": "Barnsley",
+    "away": "Notts County",
+    "pairId": "barnsley__notts-county",
+    "venue": "Oakwell",
+    "neutral": false,
+    "mode": "x",
+    "signals": [
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 1,
+      "conf": "V",
+      "note": "Neriješeno: procjena 26% (prosjek lige oko 25%)",
+      "src": [
+       "https://www.fotmob.com/matches/barnsley-vs-notts-county/2pk38o#5837352"
+      ],
+      "by": "model",
+      "rule": "X1"
+     },
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 3,
+      "conf": "V",
+      "note": "Notts County 4× vodio na poluvremenu pa remizirao (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/barnsley-vs-notts-county/2pk38o#5837352"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     },
+     {
+      "cat": "X",
+      "dir": "1/X",
+      "s": 2,
+      "conf": "V",
+      "note": "Barnsley 2× vodio na poluvremenu pa remizirao (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/barnsley-vs-notts-county/2pk38o#5837352"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/X",
+     "alt": "1/X",
+     "score": 16
+    },
+    "cand": {
+     "sel": "2/X",
+     "alt": "1/X",
+     "score": 16
+    },
+    "xDraw": 26,
+    "xEst": 16,
+    "reasoning": "Šansa za neriješeno oko 26% (prosjek 25%). Notts County je u zadnjih 15 4× vodio na poluvremenu pa remizirao: 1:1 (PV 0:1) 29.12.; 2:2 (PV 1:0) 22.12.; 1:1 (PV 1:0) 01.12. Barnsley je u zadnjih 15 2× vodio na poluvremenu pa remizirao: 2:2 (PV 1:0) 01.12.; 1:1 (PV 1:0) 31.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/barnsley-vs-notts-county/2pk38o#5837352"
+    ],
+    "createdAt": "2027-01-01T10:44:31+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5837352,
+     "mode": "x"
+    },
+    "fixtureId": 5837352
+   }
+  },
+  {
+   "fixtureId": 5837353,
+   "docId": "2027-01-01_blackpool_doncaster_x",
+   "utc": "2027-01-01T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2027-01-01",
+   "league": "Engleska · League One",
+   "home": "Blackpool",
+   "away": "Doncaster",
+   "pick": "2/X",
+   "alt": "1/X",
+   "est": 16,
+   "pD": 27,
+   "tip": true,
+   "doc": {
+    "date": "2027-01-01",
+    "kickoff": "16:00",
+    "league": "Engleska · League One",
+    "home": "Blackpool",
+    "away": "Doncaster",
+    "pairId": "blackpool__doncaster",
+    "venue": "Bloomfield Road",
+    "neutral": false,
+    "mode": "x",
+    "signals": [
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 1,
+      "conf": "V",
+      "note": "Neriješeno: procjena 27% (prosjek lige oko 25%)",
+      "src": [
+       "https://www.fotmob.com/matches/blackpool-vs-doncaster-rovers/2sn5bu#5837353"
+      ],
+      "by": "model",
+      "rule": "X1"
+     },
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 3,
+      "conf": "V",
+      "note": "Blackpool 3× izvukao remi iz minusa s poluvremena (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/blackpool-vs-doncaster-rovers/2sn5bu#5837353"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/X",
+     "alt": "1/X",
+     "score": 16
+    },
+    "cand": {
+     "sel": "2/X",
+     "alt": "1/X",
+     "score": 16
+    },
+    "xDraw": 27,
+    "xEst": 16,
+    "reasoning": "Šansa za neriješeno oko 27% (prosjek 25%). Blackpool je u zadnjih 15 3× izvukao remi iz minusa s poluvremena: 2:2 (PV 1:0) 22.12.; 1:1 (PV 1:0) 07.11.; 1:1 (PV 1:0) 01.11.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/blackpool-vs-doncaster-rovers/2sn5bu#5837353"
+    ],
+    "createdAt": "2027-01-01T10:44:31+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5837353,
+     "mode": "x"
+    },
+    "fixtureId": 5837353
+   }
+  },
+  {
+   "fixtureId": 5837362,
+   "docId": "2027-01-01_wycombe_leicester_x",
+   "utc": "2027-01-01T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2027-01-01",
+   "league": "Engleska · League One",
+   "home": "Wycombe",
+   "away": "Leicester",
+   "pick": "2/X",
+   "alt": "1/X",
+   "est": 16,
+   "pD": 25,
+   "tip": true,
+   "doc": {
+    "date": "2027-01-01",
+    "kickoff": "16:00",
+    "league": "Engleska · League One",
+    "home": "Wycombe",
+    "away": "Leicester",
+    "pairId": "leicester__wycombe",
+    "venue": "Adams Park",
+    "neutral": false,
+    "mode": "x",
+    "signals": [
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 1,
+      "conf": "V",
+      "note": "Neriješeno: procjena 25% (prosjek lige oko 25%)",
+      "src": [
+       "https://www.fotmob.com/matches/leicester-city-vs-wycombe-wanderers/2creg1#5837362"
+      ],
+      "by": "model",
+      "rule": "X1"
+     },
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 3,
+      "conf": "V",
+      "note": "Wycombe 3× izvukao remi iz minusa s poluvremena (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/leicester-city-vs-wycombe-wanderers/2creg1#5837362"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/X",
+     "alt": "1/X",
+     "score": 16
+    },
+    "cand": {
+     "sel": "2/X",
+     "alt": "1/X",
+     "score": 16
+    },
+    "xDraw": 25,
+    "xEst": 16,
+    "reasoning": "Šansa za neriješeno oko 25% (prosjek 25%). Wycombe je u zadnjih 15 3× izvukao remi iz minusa s poluvremena: 2:2 (PV 1:0) 01.12.; 2:2 (PV 1:2) 28.11.; 1:1 (PV 1:0) 24.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/leicester-city-vs-wycombe-wanderers/2creg1#5837362"
+    ],
+    "createdAt": "2027-01-01T10:44:31+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5837362,
+     "mode": "x"
+    },
+    "fixtureId": 5837362
+   }
+  },
+  {
+   "fixtureId": 5838128,
+   "docId": "2027-01-01_newport_barnet_x",
+   "utc": "2027-01-01T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2027-01-01",
+   "league": "Engleska · League Two",
+   "home": "Newport",
+   "away": "Barnet",
+   "pick": "1/X",
+   "alt": "2/X",
+   "est": 14,
+   "pD": 27,
+   "tip": false,
+   "doc": {
+    "date": "2027-01-01",
+    "kickoff": "16:00",
+    "league": "Engleska · League Two",
+    "home": "Newport",
+    "away": "Barnet",
+    "pairId": "barnet__newport",
+    "venue": "Rodney Parade",
+    "neutral": false,
+    "mode": "x",
+    "signals": [
+     {
+      "cat": "X",
+      "dir": "1/X",
+      "s": 1,
+      "conf": "V",
+      "note": "Neriješeno: procjena 27% (prosjek lige oko 25%)",
+      "src": [
+       "https://www.fotmob.com/matches/barnet-vs-newport-county/2t78ji#5838128"
+      ],
+      "by": "model",
+      "rule": "X1"
+     },
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 2,
+      "conf": "V",
+      "note": "Barnet 2× vodio na poluvremenu pa remizirao (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/barnet-vs-newport-county/2t78ji#5838128"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     },
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 2,
+      "conf": "V",
+      "note": "Newport 2× izvukao remi iz minusa s poluvremena (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/barnet-vs-newport-county/2t78ji#5838128"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     },
+     {
+      "cat": "X",
+      "dir": "1/X",
+      "s": 3,
+      "conf": "V",
+      "note": "Newport 3× vodio na poluvremenu pa remizirao (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/barnet-vs-newport-county/2t78ji#5838128"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     },
+     {
+      "cat": "X",
+      "dir": "1/X",
+      "s": 2,
+      "conf": "V",
+      "note": "Međusobni 29.07.2025 2:2 (PV 0:2): prelaz u X",
+      "src": [
+       "https://www.fotmob.com/matches/barnet-vs-newport-county/2t78ji#5838128"
+      ],
+      "by": "korisnik",
+      "rule": "X2"
+     },
+     {
+      "cat": "X",
+      "dir": "1/X",
+      "s": 2,
+      "conf": "V",
+      "note": "Međusobni 02.12.2023 1:1 (PV 1:0): prelaz u X",
+      "src": [
+       "https://www.fotmob.com/matches/barnet-vs-newport-county/2t78ji#5838128"
+      ],
+      "by": "korisnik",
+      "rule": "X2"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/X",
+     "alt": "2/X",
+     "score": 14
+    },
+    "xDraw": 27,
+    "xEst": 14,
+    "reasoning": "Šansa za neriješeno oko 27% (prosjek 25%). Barnet je u zadnjih 15 2× vodio na poluvremenu pa remizirao: 1:1 (PV 0:1) 31.10.; 1:1 (PV 1:0) 24.10. Newport je u zadnjih 15 2× izvukao remi iz minusa s poluvremena: 2:2 (PV 2:1) 20.10.; 1:1 (PV 0:1) 17.10. Newport je u zadnjih 15 3× vodio na poluvremenu pa remizirao: 2:2 (PV 0:1) 12.12.; 2:2 (PV 2:0) 01.12.; 2:2 (PV 0:2) 14.11. Međusobni 29.07.2025 Barnet–Newport County 2:2 (PV 0:2): prelaz u X. Međusobni 02.12.2023 Newport County–Barnet 1:1 (PV 1:0): prelaz u X.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/barnet-vs-newport-county/2t78ji#5838128"
+    ],
+    "createdAt": "2027-01-01T10:44:31+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5838128,
+     "mode": "x"
+    },
+    "fixtureId": 5838128
+   }
+  },
+  {
+   "fixtureId": 5837045,
+   "docId": "2027-01-01_derby_blackburn_x",
+   "utc": "2027-01-01T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2027-01-01",
+   "league": "Engleska · Championship",
+   "home": "Derby",
+   "away": "Blackburn",
+   "pick": "1/X",
+   "alt": "2/X",
+   "est": 13,
+   "pD": 26,
+   "tip": false,
+   "doc": {
+    "date": "2027-01-01",
+    "kickoff": "16:00",
+    "league": "Engleska · Championship",
+    "home": "Derby",
+    "away": "Blackburn",
+    "pairId": "blackburn__derby",
+    "venue": "Pride Park Stadium",
+    "neutral": false,
+    "mode": "x",
+    "signals": [
+     {
+      "cat": "X",
+      "dir": "1/X",
+      "s": 1,
+      "conf": "V",
+      "note": "Neriješeno: procjena 26% (prosjek lige oko 25%)",
+      "src": [
+       "https://www.fotmob.com/matches/blackburn-rovers-vs-derby-county/2xi6v0#5837045"
+      ],
+      "by": "model",
+      "rule": "X1"
+     },
+     {
+      "cat": "X",
+      "dir": "1/X",
+      "s": 3,
+      "conf": "V",
+      "note": "Derby 3× vodio na poluvremenu pa remizirao (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/blackburn-rovers-vs-derby-county/2xi6v0#5837045"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/X",
+     "alt": "2/X",
+     "score": 13
+    },
+    "xDraw": 26,
+    "xEst": 13,
+    "reasoning": "Šansa za neriješeno oko 26% (prosjek 25%). Derby je u zadnjih 15 3× vodio na poluvremenu pa remizirao: 2:2 (PV 2:0) 29.12.; 1:1 (PV 0:1) 05.12.; 1:1 (PV 0:1) 24.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/blackburn-rovers-vs-derby-county/2xi6v0#5837045"
+    ],
+    "createdAt": "2027-01-01T10:44:31+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5837045,
+     "mode": "x"
+    },
+    "fixtureId": 5837045
+   }
+  },
+  {
+   "fixtureId": 5838127,
+   "docId": "2027-01-01_grimsby_tranmere_x",
+   "utc": "2027-01-01T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2027-01-01",
+   "league": "Engleska · League Two",
+   "home": "Grimsby",
+   "away": "Tranmere",
+   "pick": "2/X",
+   "alt": "1/X",
+   "est": 13,
+   "pD": 25,
+   "tip": false,
+   "doc": {
+    "date": "2027-01-01",
+    "kickoff": "16:00",
+    "league": "Engleska · League Two",
+    "home": "Grimsby",
+    "away": "Tranmere",
+    "pairId": "grimsby__tranmere",
+    "venue": "Blundell Park",
+    "neutral": false,
+    "mode": "x",
+    "signals": [
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 1,
+      "conf": "V",
+      "note": "Neriješeno: procjena 25% (prosjek lige oko 25%)",
+      "src": [
+       "https://www.fotmob.com/matches/tranmere-rovers-vs-grimsby-town/2rwd5u#5838127"
+      ],
+      "by": "model",
+      "rule": "X1"
+     },
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 2,
+      "conf": "V",
+      "note": "Grimsby 2× izvukao remi iz minusa s poluvremena (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/tranmere-rovers-vs-grimsby-town/2rwd5u#5838127"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     },
+     {
+      "cat": "X",
+      "dir": "1/X",
+      "s": 2,
+      "conf": "V",
+      "note": "Međusobni 02.05.2026 1:1 (PV 0:1): prelaz u X",
+      "src": [
+       "https://www.fotmob.com/matches/tranmere-rovers-vs-grimsby-town/2rwd5u#5838127"
+      ],
+      "by": "korisnik",
+      "rule": "X2"
+     },
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 2,
+      "conf": "V",
+      "note": "Međusobni 04.03.2025 1:1 (PV 0:1): prelaz u X",
+      "src": [
+       "https://www.fotmob.com/matches/tranmere-rovers-vs-grimsby-town/2rwd5u#5838127"
+      ],
+      "by": "korisnik",
+      "rule": "X2"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/X",
+     "alt": "1/X",
+     "score": 13
+    },
+    "xDraw": 25,
+    "xEst": 13,
+    "reasoning": "Šansa za neriješeno oko 25% (prosjek 25%). Grimsby je u zadnjih 15 2× izvukao remi iz minusa s poluvremena: 2:2 (PV 2:0) 08.11.; 2:2 (PV 1:0) 20.10. Međusobni 02.05.2026 Tranmere–Grimsby 1:1 (PV 0:1): prelaz u X. Međusobni 04.03.2025 Grimsby Town–Tranmere Rovers 1:1 (PV 0:1): prelaz u X.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/tranmere-rovers-vs-grimsby-town/2rwd5u#5838127"
+    ],
+    "createdAt": "2027-01-01T10:44:31+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5838127,
+     "mode": "x"
+    },
+    "fixtureId": 5838127
+   }
+  },
+  {
+   "fixtureId": 5837351,
+   "docId": "2027-01-01_wimbledon_peterborough_x",
+   "utc": "2027-01-01T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2027-01-01",
+   "league": "Engleska · League One",
+   "home": "Wimbledon",
+   "away": "Peterborough",
+   "pick": "1/X",
+   "alt": "2/X",
+   "est": 12,
+   "pD": 25,
+   "tip": false,
+   "doc": {
+    "date": "2027-01-01",
+    "kickoff": "16:00",
+    "league": "Engleska · League One",
+    "home": "Wimbledon",
+    "away": "Peterborough",
+    "pairId": "peterborough__wimbledon",
+    "venue": "The Cherry Red Records Stadium",
+    "neutral": false,
+    "mode": "x",
+    "signals": [
+     {
+      "cat": "X",
+      "dir": "1/X",
+      "s": 1,
+      "conf": "V",
+      "note": "Neriješeno: procjena 25% (prosjek lige oko 25%)",
+      "src": [
+       "https://www.fotmob.com/matches/peterborough-united-vs-afc-wimbledon/6eluorb#5837351"
+      ],
+      "by": "model",
+      "rule": "X1"
+     },
+     {
+      "cat": "X",
+      "dir": "1/X",
+      "s": 2,
+      "conf": "V",
+      "note": "Peterborough 2× izvukao remi iz minusa s poluvremena (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/peterborough-united-vs-afc-wimbledon/6eluorb#5837351"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     },
+     {
+      "cat": "X",
+      "dir": "1/X",
+      "s": 2,
+      "conf": "V",
+      "note": "Međusobni 21.03.2026 1:1 (PV 1:0): prelaz u X",
+      "src": [
+       "https://www.fotmob.com/matches/peterborough-united-vs-afc-wimbledon/6eluorb#5837351"
+      ],
+      "by": "korisnik",
+      "rule": "X2"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/X",
+     "alt": "2/X",
+     "score": 12
+    },
+    "xDraw": 25,
+    "xEst": 12,
+    "reasoning": "Šansa za neriješeno oko 25% (prosjek 25%). Peterborough je u zadnjih 15 2× izvukao remi iz minusa s poluvremena: 1:1 (PV 0:1) 05.12.; 1:1 (PV 1:0) 24.10. Međusobni 21.03.2026 Wimbledon–Peterborough 1:1 (PV 1:0): prelaz u X.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/peterborough-united-vs-afc-wimbledon/6eluorb#5837351"
+    ],
+    "createdAt": "2027-01-01T10:44:31+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5837351,
+     "mode": "x"
+    },
+    "fixtureId": 5837351
+   }
+  },
+  {
+   "fixtureId": 5837356,
+   "docId": "2027-01-01_leyton-orient_oxford-utd_x",
+   "utc": "2027-01-01T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2027-01-01",
+   "league": "Engleska · League One",
+   "home": "Leyton Orient",
+   "away": "Oxford Utd",
+   "pick": "2/X",
+   "alt": "1/X",
+   "est": 12,
+   "pD": 26,
+   "tip": false,
+   "doc": {
+    "date": "2027-01-01",
+    "kickoff": "16:00",
+    "league": "Engleska · League One",
+    "home": "Leyton Orient",
+    "away": "Oxford Utd",
+    "pairId": "leyton-orient__oxford-utd",
+    "venue": "BetWright Stadium",
+    "neutral": false,
+    "mode": "x",
+    "signals": [
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 1,
+      "conf": "V",
+      "note": "Neriješeno: procjena 26% (prosjek lige oko 25%)",
+      "src": [
+       "https://www.fotmob.com/matches/leyton-orient-vs-oxford-united/2e2ymj#5837356"
+      ],
+      "by": "model",
+      "rule": "X1"
+     },
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 2,
+      "conf": "V",
+      "note": "Oxford Utd 2× vodio na poluvremenu pa remizirao (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/leyton-orient-vs-oxford-united/2e2ymj#5837356"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     },
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 2,
+      "conf": "V",
+      "note": "Leyton Orient 2× izvukao remi iz minusa s poluvremena (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/leyton-orient-vs-oxford-united/2e2ymj#5837356"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/X",
+     "alt": "1/X",
+     "score": 12
+    },
+    "xDraw": 26,
+    "xEst": 12,
+    "reasoning": "Šansa za neriješeno oko 26% (prosjek 25%). Oxford Utd je u zadnjih 15 2× vodio na poluvremenu pa remizirao: 1:1 (PV 0:1) 05.12.; 2:2 (PV 0:1) 28.11. Leyton Orient je u zadnjih 15 2× izvukao remi iz minusa s poluvremena: 1:1 (PV 1:0) 22.12.; 2:2 (PV 2:0) 05.12.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/leyton-orient-vs-oxford-united/2e2ymj#5837356"
+    ],
+    "createdAt": "2027-01-01T10:44:31+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5837356,
+     "mode": "x"
+    },
+    "fixtureId": 5837356
+   }
+  },
+  {
+   "fixtureId": 5837359,
+   "docId": "2027-01-01_sheff-wed_huddersfield_x",
+   "utc": "2027-01-01T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2027-01-01",
+   "league": "Engleska · League One",
+   "home": "Sheff Wed",
+   "away": "Huddersfield",
+   "pick": "1/X",
+   "alt": "2/X",
+   "est": 12,
+   "pD": 25,
+   "tip": false,
+   "doc": {
+    "date": "2027-01-01",
+    "kickoff": "16:00",
+    "league": "Engleska · League One",
+    "home": "Sheff Wed",
+    "away": "Huddersfield",
+    "pairId": "huddersfield__sheff-wed",
+    "venue": "Hillsborough",
+    "neutral": false,
+    "mode": "x",
+    "signals": [
+     {
+      "cat": "X",
+      "dir": "1/X",
+      "s": 1,
+      "conf": "V",
+      "note": "Neriješeno: procjena 25% (prosjek lige oko 25%)",
+      "src": [
+       "https://www.fotmob.com/matches/huddersfield-town-vs-sheffield-wednesday/3alk6g#5837359"
+      ],
+      "by": "model",
+      "rule": "X1"
+     },
+     {
+      "cat": "X",
+      "dir": "1/X",
+      "s": 3,
+      "conf": "V",
+      "note": "Huddersfield 3× izvukao remi iz minusa s poluvremena (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/huddersfield-town-vs-sheffield-wednesday/3alk6g#5837359"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/X",
+     "alt": "2/X",
+     "score": 12
+    },
+    "xDraw": 25,
+    "xEst": 12,
+    "reasoning": "Šansa za neriješeno oko 25% (prosjek 25%). Huddersfield je u zadnjih 15 3× izvukao remi iz minusa s poluvremena: 1:1 (PV 1:0) 29.12.; 1:1 (PV 0:1) 26.12.; 1:1 (PV 0:1) 03.11.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/huddersfield-town-vs-sheffield-wednesday/3alk6g#5837359"
+    ],
+    "createdAt": "2027-01-01T10:44:31+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5837359,
+     "mode": "x"
+    },
+    "fixtureId": 5837359
+   }
+  }
+ ],
+ "xStats": {
+  "n": 0,
+  "tips": 0,
+  "x": 0,
+  "dir": 0,
+  "draw": 0,
+  "tipX": 0,
+  "tipDir": 0,
+  "tipDraw": 0
+ },
+ "xTips": 4,
+ "screened": [
+  [
+   "02.01. 05:00",
+   "AUS A-League",
+   "Wellington Phoenix – Newcastle Jets",
+   0,
+   ""
+  ],
+  [
+   "02.01. 09:40",
+   "AUS A-League",
+   "Sydney FC – Brisbane Roar FC",
+   6,
+   "2/1"
+  ],
+  [
+   "01.01. 13:30",
+   "ENG Championship",
+   "Millwall – Wolves",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG Championship",
+   "Birmingham – Portsmouth",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG Championship",
+   "Bristol City – West Ham",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG Championship",
+   "Derby – Blackburn",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG Championship",
+   "Middlesbrough – Preston",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG Championship",
+   "Norwich – Lincoln",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG Championship",
+   "Southampton – Cardiff",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG Championship",
+   "Swansea – Charlton",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG Championship",
+   "Watford – QPR",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG Championship",
+   "West Brom – Stoke",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG Championship",
+   "Wrexham – Bolton",
+   0,
+   ""
+  ],
+  [
+   "01.01. 18:30",
+   "ENG Championship",
+   "Burnley – Sheff Utd",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG League One",
+   "Wimbledon – Peterborough",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG League One",
+   "Barnsley – Notts County",
+   22,
+   "1/2"
+  ],
+  [
+   "01.01. 16:00",
+   "ENG League One",
+   "Blackpool – Doncaster",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG League One",
+   "Bromley – Stevenage",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG League One",
+   "Leyton Orient – Oxford Utd",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG League One",
+   "Reading – MK Dons",
+   7,
+   "1/2"
+  ],
+  [
+   "01.01. 16:00",
+   "ENG League One",
+   "Sheff Wed – Huddersfield",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG League One",
+   "Wigan – Bradford",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG League One",
+   "Wycombe – Leicester",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG League Two",
+   "Accrington – Shrewsbury",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG League Two",
+   "Colchester – Rotherham",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG League Two",
+   "Crewe – Oldham",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG League Two",
+   "Grimsby – Tranmere",
+   6,
+   "2/1"
+  ],
+  [
+   "01.01. 16:00",
+   "ENG League Two",
+   "Newport – Barnet",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG League Two",
+   "Port Vale – Fleetwood",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG League Two",
+   "Rochdale – Chesterfield",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG League Two",
+   "Swindon – Crawley",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG League Two",
+   "Walsall – Cheltenham",
+   0,
+   ""
+  ],
+  [
+   "01.01. 16:00",
+   "ENG League Two",
+   "York City – Salford",
+   0,
+   ""
+  ],
+  [
+   "02.01. 06:50",
+   "AUS A-League Women",
+   "Sydney FC (W) – Brisbane Roar FC (W)",
+   0,
+   ""
+  ],
+  [
+   "02.01. 07:00",
+   "AUS A-League Women",
+   "Canberra United FC (W) – Melbourne Victory (W)",
+   0,
+   ""
+  ],
+  [
+   "02.01. 08:00",
+   "AUS A-League Women",
+   "Western Sydney Wanderers FC (W) – Adelaide United (W)",
+   0,
+   ""
+  ]
+ ],
+ "withData": 36,
+ "candidates": 4,
+ "tips": 1,
+ "calls": 298,
+ "detailCalls": 133,
+ "errors": 0,
+ "minutes": 2.4,
+ "notes": [],
+ "matches": [
+  {
+   "fixtureId": 5837352,
+   "docId": "2027-01-01_barnsley_notts-county",
+   "utc": "2027-01-01T15:00+00:00",
+   "league": "Engleska · League One",
+   "stage": "League One",
+   "home": "Barnsley",
+   "away": "Notts County",
+   "score": 22,
+   "cand": {
+    "sel": "1/2",
+    "score": 22
+   },
+   "htftTip": {
+    "sel": "1/2",
+    "score": 22
+   },
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 4
+    }
+   },
+   "h2h": [
+    "2025-09-30 Notts County–Barnsley 2:1 (PV 1:0)",
+    "2018-11-10 Barnsley–Notts County 4:0 (PV 0:0)",
+    "2015-04-14 Notts County–Barnsley 1:1 (PV 0:1)",
+    "2014-10-21 Barnsley–Notts County 2:3 (PV 2:1)"
+   ],
+   "homeLast": [
+    "2026-12-29 Barnsley–Burton 4:1 (PV 1:0)",
+    "2026-12-26 Mansfield–Barnsley 1:3 (PV 0:0)",
+    "2026-12-19 Barnsley–Huddersfield 3:4 (PV 2:1)",
+    "2026-12-15 Barnsley–MK Dons 1:1 (PV 1:1)",
+    "2026-12-12 Peterborough–Barnsley 0:0 (PV 0:0)",
+    "2026-12-05 Wigan–Barnsley 2:1 (PV 2:0)",
+    "2026-12-01 Barnsley–Wycombe 2:2 (PV 1:0)",
+    "2026-11-28 Wimbledon–Barnsley 2:0 (PV 1:0)",
+    "2026-11-24 Bradford–Barnsley 3:0 (PV 1:0)",
+    "2026-11-20 Barnsley–Sheff Wed 1:2 (PV 1:2)",
+    "2026-11-14 Wigan–Barnsley 2:1 (PV 1:0)",
+    "2026-11-11 Barnsley–Oldham 5:2 (PV 3:0)",
+    "2026-11-07 Barnsley–Aldershot Town 7:2 (PV 4:0)",
+    "2026-10-31 Barnsley–Oxford Utd 1:1 (PV 1:0)",
+    "2026-10-24 Reading–Barnsley 2:1 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-29 Wigan–Notts County 1:1 (PV 0:1)",
+    "2026-12-26 Notts County–Cambridge 2:0 (PV 1:0)",
+    "2026-12-22 Notts County–Blackpool 2:2 (PV 1:0)",
+    "2026-12-19 Leyton Orient–Notts County 0:1 (PV 0:1)",
+    "2026-12-15 Peterborough–Notts County 1:4 (PV 0:2)",
+    "2026-12-12 Notts County–Plymouth 1:0 (PV 0:0)",
+    "2026-12-07 Guiseley–Notts County 2:4 (PV 0:3)",
+    "2026-12-01 Notts County–Wimbledon 1:1 (PV 1:0)",
+    "2026-11-28 MK Dons–Notts County 0:0 (PV 0:0)",
+    "2026-11-21 Notts County–Stevenage 0:1 (PV 0:0)",
+    "2026-11-10 Burton–Notts County 0:3 (PV 0:1)",
+    "2026-11-07 Altrincham–Notts County 2:2 (PV 1:1)",
+    "2026-10-31 Mansfield–Notts County 0:2 (PV 0:1)",
+    "2026-10-24 Notts County–Stockport County 1:1 (PV 1:0)",
+    "2026-10-20 Notts County–Sheff Wed 2:0 (PV 1:0)"
+   ],
+   "doc": {
+    "date": "2027-01-01",
+    "kickoff": "16:00",
+    "league": "Engleska · League One",
+    "home": "Barnsley",
+    "away": "Notts County",
+    "pairId": "barnsley__notts-county",
+    "venue": "Oakwell",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 3,
+      "conf": "V",
+      "note": "Barnsley 2× ispušteno vodstvo s PV (zadnjih 15); međusobni 21.10.2014 1/2",
+      "src": [
+       "https://www.fotmob.com/matches/barnsley-vs-notts-county/2pk38o#5837352"
+      ],
+      "by": "korisnik",
+      "rule": "R1"
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/barnsley-vs-notts-county/2pk38o#5837352"
+      ]
+     },
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/barnsley-vs-notts-county/2pk38o#5837352"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "1/2",
+     "score": 22
+    },
+    "cand": {
+     "sel": "1/2",
+     "score": 22
+    },
+    "reasoning": "Barnsley: ispušteno vodstvo s PV (zadnjih 15) – protiv Huddersfield 3:4 (PV 2:1) 19.12.; Reading–Barnsley 2:1 (PV 0:1) 24.10. Međusobni 21.10.2014 kod domaćina: Barnsley–Notts County 2:3 (PV 2:1).",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/barnsley-vs-notts-county/2pk38o#5837352"
+    ],
+    "createdAt": "2027-01-01T10:44:31+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5837352
+    },
+    "fixtureId": 5837352
+   }
+  },
+  {
+   "fixtureId": 5837358,
+   "docId": "2027-01-01_reading_mk-dons",
+   "utc": "2027-01-01T15:00+00:00",
+   "league": "Engleska · League One",
+   "stage": "League One",
+   "home": "Reading",
+   "away": "MK Dons",
+   "score": 7,
+   "cand": {
+    "sel": "1/2",
+    "score": 7
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-10-10 MK Dons–Reading 1:5 (PV 0:1)",
+    "2025-10-07 Reading–Milton Keynes Dons 1:0 (PV 0:0)",
+    "2023-11-04 Reading–Milton Keynes Dons 3:2 (PV 1:1)",
+    "2016-08-23 Reading–Milton Keynes Dons 1:1 (PV 0:1)",
+    "2016-01-16 Milton Keynes Dons–Reading 1:0 (PV 0:0)",
+    "2015-08-22 Reading–Milton Keynes Dons 0:0 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-29 Reading–Peterborough 1:2 (PV 1:0)",
+    "2026-12-26 Stevenage–Reading 0:3 (PV 0:0)",
+    "2026-12-19 Reading–Leicester 2:1 (PV 1:1)",
+    "2026-12-12 Burton–Reading 2:5 (PV 1:3)",
+    "2026-12-05 Reading–Stockport County 2:1 (PV 1:0)",
+    "2026-12-01 Reading–Doncaster 1:2 (PV 0:0)",
+    "2026-11-28 Sheff Wed–Reading 1:4 (PV 1:2)",
+    "2026-11-21 Reading–Bromley 0:1 (PV 0:0)",
+    "2026-11-14 Stockport County–Reading 3:1 (PV 2:1)",
+    "2026-11-10 Bristol Rovers–Reading 2:2 (PV 0:1)",
+    "2026-11-07 Peterborough–Reading 0:5 (PV 0:3)",
+    "2026-11-04 Oxford Utd–Reading 2:0 (PV 0:0)",
+    "2026-10-31 Plymouth–Reading 0:0 (PV 0:0)",
+    "2026-10-24 Reading–Barnsley 2:1 (PV 0:1)",
+    "2026-10-21 Reading–Leyton Orient 1:0 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-12-29 Plymouth–MK Dons 1:2 (PV 0:2)",
+    "2026-12-26 MK Dons–Leyton Orient 3:1 (PV 1:1)",
+    "2026-12-19 Stockport County–MK Dons 2:0 (PV 0:0)",
+    "2026-12-15 Barnsley–MK Dons 1:1 (PV 1:1)",
+    "2026-12-12 MK Dons–Cambridge 4:1 (PV 0:1)",
+    "2026-12-08 MK Dons–Chelsea U21 4:1 (PV 3:1)",
+    "2026-12-04 Wycombe–MK Dons 0:2 (PV 0:1)",
+    "2026-12-01 Bradford–MK Dons 1:1 (PV 1:1)",
+    "2026-11-28 MK Dons–Notts County 0:0 (PV 0:0)",
+    "2026-11-21 Mansfield–MK Dons 1:1 (PV 1:0)",
+    "2026-11-14 MK Dons–Burton 6:2 (PV 2:0)",
+    "2026-11-10 Bromley–MK Dons 1:2 (PV 1:1)",
+    "2026-11-07 MK Dons–Swindon 2:1 (PV 2:1)",
+    "2026-10-31 MK Dons–Doncaster 6:1 (PV 2:0)",
+    "2026-10-27 MK Dons–Bromley 4:1 (PV 1:1)"
+   ],
+   "doc": {
+    "date": "2027-01-01",
+    "kickoff": "16:00",
+    "league": "Engleska · League One",
+    "home": "Reading",
+    "away": "MK Dons",
+    "pairId": "mk-dons__reading",
+    "venue": "Select Car Leasing Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "1/2",
+      "s": 1,
+      "conf": "V",
+      "note": "Reading preokret u zadnjem meču, MK Dons 1× u zadnjih 10",
+      "src": [
+       "https://www.fotmob.com/matches/milton-keynes-dons-vs-reading/2t9n60#5837358"
+      ],
+      "by": "korisnik",
+      "rule": "R6",
+      "both": true
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/milton-keynes-dons-vs-reading/2t9n60#5837358"
+      ]
+     },
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/milton-keynes-dons-vs-reading/2t9n60#5837358"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "1/2",
+     "score": 7
+    },
+    "reasoning": "Reading, preokreti: protiv Peterborough 1:2 (PV 1:0) 29.12.; protiv Barnsley 2:1 (PV 0:1) 24.10. MK Dons, preokreti: protiv Cambridge 4:1 (PV 0:1) 12.12. Puno golova u mečevima ovih ekipa, što ide u prilog preokretu.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/milton-keynes-dons-vs-reading/2t9n60#5837358"
+    ],
+    "createdAt": "2027-01-01T10:44:31+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5837358
+    },
+    "fixtureId": 5837358
+   }
+  },
+  {
+   "fixtureId": 5838127,
+   "docId": "2027-01-01_grimsby_tranmere",
+   "utc": "2027-01-01T15:00+00:00",
+   "league": "Engleska · League Two",
+   "stage": "League Two",
+   "home": "Grimsby",
+   "away": "Tranmere",
+   "score": 6,
+   "cand": {
+    "sel": "2/1",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 2,
+      "away5": 0,
+      "last10": 2,
+      "last15": 2
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 6
+    }
+   },
+   "h2h": [
+    "2026-05-02 Tranmere–Grimsby 1:1 (PV 0:1)",
+    "2025-11-27 Grimsby–Tranmere 1:2 (PV 0:1)",
+    "2025-03-04 Grimsby Town–Tranmere Rovers 1:1 (PV 0:1)",
+    "2024-10-22 Tranmere Rovers–Grimsby Town 0:1 (PV 0:0)",
+    "2024-01-27 Grimsby Town–Tranmere Rovers 1:2 (PV 1:1)",
+    "2023-10-07 Tranmere Rovers–Grimsby Town 2:2 (PV 1:2)"
+   ],
+   "homeLast": [
+    "2026-12-29 Grimsby–Oldham 2:1 (PV 2:0)",
+    "2026-12-26 Salford–Grimsby 1:1 (PV 1:1)",
+    "2026-12-19 Grimsby–Barnet 1:1 (PV 1:0)",
+    "2026-12-12 Chesterfield–Grimsby 1:0 (PV 0:0)",
+    "2026-12-05 Grimsby–Oldham 3:2 (PV 0:1)",
+    "2026-12-01 Grimsby–Colchester 2:1 (PV 0:1)",
+    "2026-11-28 Crewe–Grimsby 2:3 (PV 0:2)",
+    "2026-11-21 Grimsby–Rotherham 0:0 (PV 0:0)",
+    "2026-11-14 Swindon–Grimsby 1:4 (PV 0:2)",
+    "2026-11-10 Grimsby–Nottingham Forest U21 0:3 (PV 0:3)",
+    "2026-11-08 Stafford Rangers–Grimsby 2:2 (PV 2:0)",
+    "2026-10-31 Grimsby–York City 5:2 (PV 2:2)",
+    "2026-10-24 Gillingham–Grimsby 1:4 (PV 1:1)",
+    "2026-10-20 Rochdale–Grimsby 2:2 (PV 1:0)",
+    "2026-10-17 Grimsby–Northampton 0:2 (PV 0:1)"
+   ],
+   "awayLast": [
+    "2026-12-29 Crewe–Tranmere 1:0 (PV 1:0)",
+    "2026-12-26 Tranmere–Accrington 3:0 (PV 3:0)",
+    "2026-12-19 Swindon–Tranmere 1:1 (PV 0:0)",
+    "2026-12-12 Tranmere–York City 3:1 (PV 0:0)",
+    "2026-12-08 Accrington–Tranmere 0:3 (PV 0:2)",
+    "2026-12-05 Tranmere–Salford 2:1 (PV 1:0)",
+    "2026-11-28 Bristol Rovers–Tranmere 1:3 (PV 0:3)",
+    "2026-11-24 Tranmere–Everton U21 2:1 (PV 1:1)",
+    "2026-11-21 Tranmere–Colchester 2:1 (PV 1:1)",
+    "2026-11-14 Fleetwood–Tranmere 1:0 (PV 0:0)",
+    "2026-11-10 Stockport County–Tranmere 0:0 (PV 0:0)",
+    "2026-11-07 Barnet–Tranmere 3:0 (PV 0:0)",
+    "2026-10-31 Tranmere–Cheltenham 3:1 (PV 3:1)",
+    "2026-10-24 Crawley–Tranmere 1:1 (PV 0:0)",
+    "2026-10-20 Northampton–Tranmere 0:1 (PV 0:1)"
+   ],
+   "doc": {
+    "date": "2027-01-01",
+    "kickoff": "16:00",
+    "league": "Engleska · League Two",
+    "home": "Grimsby",
+    "away": "Tranmere",
+    "pairId": "grimsby__tranmere",
+    "venue": "Blundell Park",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Grimsby: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/tranmere-rovers-vs-grimsby-town/2rwd5u#5838127"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [
+     {
+      "team": "home",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/tranmere-rovers-vs-grimsby-town/2rwd5u#5838127"
+      ]
+     },
+     {
+      "team": "away",
+      "type": "guzva",
+      "note": "treći meč u 8 dana",
+      "impact": 1,
+      "src": [
+       "https://www.fotmob.com/matches/tranmere-rovers-vs-grimsby-town/2rwd5u#5838127"
+      ]
+     }
+    ],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 6
+    },
+    "reasoning": "Grimsby, preokreti: protiv Oldham 3:2 (PV 0:1) 05.12.; protiv Colchester 2:1 (PV 0:1) 01.12.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/tranmere-rovers-vs-grimsby-town/2rwd5u#5838127"
+    ],
+    "createdAt": "2027-01-01T10:44:31+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5838127
+    },
+    "fixtureId": 5838127
+   }
+  },
+  {
+   "fixtureId": 1000017613,
+   "docId": "2027-01-02_sydney_brisbane-roar",
+   "utc": "2027-01-02T08:40+00:00",
+   "league": "Australija · A-League",
+   "stage": "A-League",
+   "home": "Sydney FC",
+   "away": "Brisbane Roar FC",
+   "score": 6,
+   "cand": {
+    "sel": "2/1",
+    "score": 6
+   },
+   "htftTip": null,
+   "stats": {
+    "1/2": {
+     "h": {
+      "home5": 0,
+      "away5": 1,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 0,
+      "last15": 0
+     }
+    },
+    "2/1": {
+     "h": {
+      "home5": 1,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     },
+     "a": {
+      "home5": 0,
+      "away5": 0,
+      "last10": 1,
+      "last15": 1
+     }
+    },
+    "n": {
+     "h": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "a": {
+      "home5": 5,
+      "away5": 5,
+      "last10": 10,
+      "last15": 15
+     },
+     "h2h": 7
+    }
+   },
+   "h2h": [
+    "2026-11-21 Brisbane Roar FC–Sydney FC 0:0 (PV 0:0)",
+    "2026-08-09 Brisbane Roar FC–Sydney FC 2:4 (PV 1:3)",
+    "2026-04-02 Brisbane Roar FC–Sydney FC 0:0 (PV 0:0)",
+    "2026-02-21 Sydney FC–Brisbane Roar FC 1:0 (PV 0:0)",
+    "2025-01-18 Sydney FC–Brisbane Roar FC 3:4 (PV 1:3)",
+    "2024-11-01 Brisbane Roar FC–Sydney FC 2:3 (PV 0:0)"
+   ],
+   "homeLast": [
+    "2026-12-28 Sydney FC–Macarthur FC 1:1 (PV 0:1)",
+    "2026-12-18 Sydney FC–Perth Glory 2:1 (PV 0:0)",
+    "2026-12-12 Auckland FC–Sydney FC 0:1 (PV 0:0)",
+    "2026-12-06 Sydney FC–Melbourne Victory 2:2 (PV 0:2)",
+    "2026-11-21 Brisbane Roar FC–Sydney FC 0:0 (PV 0:0)",
+    "2026-11-06 Sydney FC–Central Coast 4:1 (PV 2:0)",
+    "2026-10-31 Melbourne City FC–Sydney FC 2:1 (PV 0:1)",
+    "2026-10-25 Sydney FC–Adelaide United 2:1 (PV 0:1)",
+    "2026-10-16 Sydney FC–Western Sydney 0:0 (PV 0:0)",
+    "2026-09-09 Sydney FC–Melbourne Victory 0:2 (PV 0:1)",
+    "2026-08-18 SD Raiders FC–Sydney FC 0:1 (PV 0:1)",
+    "2026-05-23 Auckland FC–Sydney FC 1:0 (PV 0:0)",
+    "2026-05-16 Newcastle Jets–Sydney FC 1:1 (PV 0:0)",
+    "2026-05-09 Sydney FC–Newcastle Jets 1:1 (PV 0:0)",
+    "2026-05-02 Melbourne Victory–Sydney FC 0:1 (PV 0:0)"
+   ],
+   "awayLast": [
+    "2026-12-30 Brisbane Roar FC–Perth Glory 1:3 (PV 1:2)",
+    "2026-12-19 Brisbane Roar FC–Western Sydney 0:3 (PV 0:0)",
+    "2026-12-15 Adelaide United–Brisbane Roar FC 0:1 (PV 0:1)",
+    "2026-12-12 Central Coast–Brisbane Roar FC 0:1 (PV 0:1)",
+    "2026-11-21 Brisbane Roar FC–Sydney FC 0:0 (PV 0:0)",
+    "2026-11-08 Macarthur FC–Brisbane Roar FC 1:2 (PV 0:0)",
+    "2026-10-30 Brisbane Roar FC–Auckland FC 1:1 (PV 0:1)",
+    "2026-10-23 Brisbane Roar FC–Perth Glory 2:1 (PV 2:0)",
+    "2026-04-25 Perth Glory–Brisbane Roar FC 2:1 (PV 1:0)",
+    "2026-04-18 Brisbane Roar FC–Melbourne City FC 2:3 (PV 1:0)",
+    "2026-04-10 Central Coast–Brisbane Roar FC 2:2 (PV 0:1)",
+    "2026-04-02 Brisbane Roar FC–Sydney FC 0:0 (PV 0:0)",
+    "2026-03-21 Brisbane Roar FC–Wellington Phoenix 1:2 (PV 1:1)",
+    "2026-03-13 Brisbane Roar FC–Western Sydney 2:2 (PV 1:2)",
+    "2026-02-28 Brisbane Roar FC–Perth Glory 1:1 (PV 1:1)"
+   ],
+   "doc": {
+    "date": "2027-01-02",
+    "kickoff": "09:40",
+    "league": "Australija · A-League",
+    "home": "Sydney FC",
+    "away": "Brisbane Roar FC",
+    "pairId": "brisbane-roar__sydney",
+    "venue": "Allianz Stadium",
+    "neutral": false,
+    "signals": [
+     {
+      "cat": "K7",
+      "dir": "2/1",
+      "s": 1,
+      "conf": "V",
+      "note": "Sydney FC: 2 preokreta u zadnjih 15",
+      "src": [
+       "https://www.fotmob.com/matches/brisbane-roar-fc-vs-sydney-fc/2ri8nx#1000017613"
+      ],
+      "by": "korisnik",
+      "rule": "R4",
+      "both": true
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": null,
+    "cand": {
+     "sel": "2/1",
+     "score": 6
+    },
+    "reasoning": "Sydney FC, preokreti: Melbourne City FC–Sydney FC 2:1 (PV 0:1) 31.10.; protiv Adelaide United 2:1 (PV 0:1) 25.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/brisbane-roar-fc-vs-sydney-fc/2ri8nx#1000017613"
+    ],
+    "createdAt": "2027-01-01T10:44:31+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 1000017613
+    },
+    "fixtureId": 1000017613
+   }
+  }
+ ]
+}
