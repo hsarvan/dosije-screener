@@ -1,9 +1,9 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T10:44:31+00:00",
+ "generatedAt": "2027-01-01T10:47:51+00:00",
  "window": [
-  "2027-01-01T10:44+00:00",
-  "2027-01-02T10:44+00:00"
+  "2027-01-01T10:47+00:00",
+  "2027-01-02T10:47+00:00"
  ],
  "rules": {
   "n": 6574,
@@ -11,7 +11,7 @@
    "1/2": 0.0224,
    "2/1": 0.0301
   },
-  "at": "2027-01-01T10:44:34+00:00",
+  "at": "2027-01-01T10:47:51+00:00",
   "rules": [
    {
     "id": "R1",
@@ -260,7 +260,7 @@
     },
     "xDraw": 26,
     "xEst": 18,
-    "reasoning": "Šansa za neriješeno oko 26% (prosjek 25%). Wigan je u zadnjih 15 3× izvukao remi iz minusa s poluvremena: 1:1 (PV 0:1) 29.12.; 1:1 (PV 0:1) 19.12.; 1:1 (PV 0:1) 28.11.",
+    "reasoning": "Šansa za neriješeno oko 26% (prosjek 25%). Wigan je u zadnjih 15 3× izvukao remi iz minusa s poluvremena: Wigan–Notts County 1:1 (PV 0:1) 29.12.; Wigan–Peterborough 1:1 (PV 0:1) 19.12.; Wigan–Plymouth 1:1 (PV 0:1) 28.11.",
     "odds": null,
     "htftOdds": null,
     "status": "pending",
@@ -268,7 +268,7 @@
     "sources": [
      "https://www.fotmob.com/matches/bradford-city-vs-wigan-athletic/2e5viq#5837361"
     ],
-    "createdAt": "2027-01-01T10:44:31+00:00",
+    "createdAt": "2027-01-01T10:47:51+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -355,7 +355,7 @@
     },
     "xDraw": 26,
     "xEst": 16,
-    "reasoning": "Šansa za neriješeno oko 26% (prosjek 25%). Notts County je u zadnjih 15 4× vodio na poluvremenu pa remizirao: 1:1 (PV 0:1) 29.12.; 2:2 (PV 1:0) 22.12.; 1:1 (PV 1:0) 01.12. Barnsley je u zadnjih 15 2× vodio na poluvremenu pa remizirao: 2:2 (PV 1:0) 01.12.; 1:1 (PV 1:0) 31.10.",
+    "reasoning": "Šansa za neriješeno oko 26% (prosjek 25%). Notts County je u zadnjih 15 4× vodio na poluvremenu pa remizirao: Wigan–Notts County 1:1 (PV 0:1) 29.12.; Notts County–Blackpool 2:2 (PV 1:0) 22.12.; Notts County–Wimbledon 1:1 (PV 1:0) 01.12. Barnsley je u zadnjih 15 2× vodio na poluvremenu pa remizirao: Barnsley–Wycombe 2:2 (PV 1:0) 01.12.; Barnsley–Oxford Utd 1:1 (PV 1:0) 31.10.",
     "odds": null,
     "htftOdds": null,
     "status": "pending",
@@ -363,7 +363,7 @@
     "sources": [
      "https://www.fotmob.com/matches/barnsley-vs-notts-county/2pk38o#5837352"
     ],
-    "createdAt": "2027-01-01T10:44:31+00:00",
+    "createdAt": "2027-01-01T10:47:51+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -438,7 +438,7 @@
     },
     "xDraw": 27,
     "xEst": 16,
-    "reasoning": "Šansa za neriješeno oko 27% (prosjek 25%). Blackpool je u zadnjih 15 3× izvukao remi iz minusa s poluvremena: 2:2 (PV 1:0) 22.12.; 1:1 (PV 1:0) 07.11.; 1:1 (PV 1:0) 01.11.",
+    "reasoning": "Šansa za neriješeno oko 27% (prosjek 25%). Blackpool je u zadnjih 15 3× izvukao remi iz minusa s poluvremena: Notts County–Blackpool 2:2 (PV 1:0) 22.12.; Hornchurch–Blackpool 1:1 (PV 1:0) 07.11.; Sheff Wed–Blackpool 1:1 (PV 1:0) 01.11.",
     "odds": null,
     "htftOdds": null,
     "status": "pending",
@@ -446,7 +446,7 @@
     "sources": [
      "https://www.fotmob.com/matches/blackpool-vs-doncaster-rovers/2sn5bu#5837353"
     ],
-    "createdAt": "2027-01-01T10:44:31+00:00",
+    "createdAt": "2027-01-01T10:47:51+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -521,7 +521,7 @@
     },
     "xDraw": 25,
     "xEst": 16,
-    "reasoning": "Šansa za neriješeno oko 25% (prosjek 25%). Wycombe je u zadnjih 15 3× izvukao remi iz minusa s poluvremena: 2:2 (PV 1:0) 01.12.; 2:2 (PV 1:2) 28.11.; 1:1 (PV 1:0) 24.10.",
+    "reasoning": "Šansa za neriješeno oko 25% (prosjek 25%). Wycombe je u zadnjih 15 3× izvukao remi iz minusa s poluvremena: Barnsley–Wycombe 2:2 (PV 1:0) 01.12.; Wycombe–Bradford 2:2 (PV 1:2) 28.11.; Wimbledon–Wycombe 1:1 (PV 1:0) 24.10.",
     "odds": null,
     "htftOdds": null,
     "status": "pending",
@@ -529,7 +529,7 @@
     "sources": [
      "https://www.fotmob.com/matches/leicester-city-vs-wycombe-wanderers/2creg1#5837362"
     ],
-    "createdAt": "2027-01-01T10:44:31+00:00",
+    "createdAt": "2027-01-01T10:47:51+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -648,7 +648,7 @@
     },
     "xDraw": 27,
     "xEst": 14,
-    "reasoning": "Šansa za neriješeno oko 27% (prosjek 25%). Barnet je u zadnjih 15 2× vodio na poluvremenu pa remizirao: 1:1 (PV 0:1) 31.10.; 1:1 (PV 1:0) 24.10. Newport je u zadnjih 15 2× izvukao remi iz minusa s poluvremena: 2:2 (PV 2:1) 20.10.; 1:1 (PV 0:1) 17.10. Newport je u zadnjih 15 3× vodio na poluvremenu pa remizirao: 2:2 (PV 0:1) 12.12.; 2:2 (PV 2:0) 01.12.; 2:2 (PV 0:2) 14.11. Međusobni 29.07.2025 Barnet–Newport County 2:2 (PV 0:2): prelaz u X. Međusobni 02.12.2023 Newport County–Barnet 1:1 (PV 1:0): prelaz u X.",
+    "reasoning": "Šansa za neriješeno oko 27% (prosjek 25%). Barnet je u zadnjih 15 2× vodio na poluvremenu pa remizirao: Crewe–Barnet 1:1 (PV 0:1) 31.10.; Barnet–Oldham 1:1 (PV 1:0) 24.10. Newport je u zadnjih 15 2× izvukao remi iz minusa s poluvremena: Rotherham–Newport 2:2 (PV 2:1) 20.10.; Newport–York City 1:1 (PV 0:1) 17.10. Newport je u zadnjih 15 3× vodio na poluvremenu pa remizirao: Crawley–Newport 2:2 (PV 0:1) 12.12.; Newport–Walsall 2:2 (PV 2:0) 01.12.; Crewe–Newport 2:2 (PV 0:2) 14.11. Međusobni 29.07.2025 Barnet–Newport County 2:2 (PV 0:2): prelaz u X. Međusobni 02.12.2023 Newport County–Barnet 1:1 (PV 1:0): prelaz u X.",
     "odds": null,
     "htftOdds": null,
     "status": "pending",
@@ -656,7 +656,7 @@
     "sources": [
      "https://www.fotmob.com/matches/barnet-vs-newport-county/2t78ji#5838128"
     ],
-    "createdAt": "2027-01-01T10:44:31+00:00",
+    "createdAt": "2027-01-01T10:47:51+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -727,7 +727,7 @@
     },
     "xDraw": 26,
     "xEst": 13,
-    "reasoning": "Šansa za neriješeno oko 26% (prosjek 25%). Derby je u zadnjih 15 3× vodio na poluvremenu pa remizirao: 2:2 (PV 2:0) 29.12.; 1:1 (PV 0:1) 05.12.; 1:1 (PV 0:1) 24.10.",
+    "reasoning": "Šansa za neriješeno oko 26% (prosjek 25%). Derby je u zadnjih 15 3× vodio na poluvremenu pa remizirao: Derby–Sheff Utd 2:2 (PV 2:0) 29.12.; Middlesbrough–Derby 1:1 (PV 0:1) 05.12.; Sheff Utd–Derby 1:1 (PV 0:1) 24.10.",
     "odds": null,
     "htftOdds": null,
     "status": "pending",
@@ -735,7 +735,7 @@
     "sources": [
      "https://www.fotmob.com/matches/blackburn-rovers-vs-derby-county/2xi6v0#5837045"
     ],
-    "createdAt": "2027-01-01T10:44:31+00:00",
+    "createdAt": "2027-01-01T10:47:51+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -830,7 +830,7 @@
     },
     "xDraw": 25,
     "xEst": 13,
-    "reasoning": "Šansa za neriješeno oko 25% (prosjek 25%). Grimsby je u zadnjih 15 2× izvukao remi iz minusa s poluvremena: 2:2 (PV 2:0) 08.11.; 2:2 (PV 1:0) 20.10. Međusobni 02.05.2026 Tranmere–Grimsby 1:1 (PV 0:1): prelaz u X. Međusobni 04.03.2025 Grimsby Town–Tranmere Rovers 1:1 (PV 0:1): prelaz u X.",
+    "reasoning": "Šansa za neriješeno oko 25% (prosjek 25%). Grimsby je u zadnjih 15 2× izvukao remi iz minusa s poluvremena: Stafford Rangers–Grimsby 2:2 (PV 2:0) 08.11.; Rochdale–Grimsby 2:2 (PV 1:0) 20.10. Međusobni 02.05.2026 Tranmere–Grimsby 1:1 (PV 0:1): prelaz u X. Međusobni 04.03.2025 Grimsby Town–Tranmere Rovers 1:1 (PV 0:1): prelaz u X.",
     "odds": null,
     "htftOdds": null,
     "status": "pending",
@@ -838,7 +838,7 @@
     "sources": [
      "https://www.fotmob.com/matches/tranmere-rovers-vs-grimsby-town/2rwd5u#5838127"
     ],
-    "createdAt": "2027-01-01T10:44:31+00:00",
+    "createdAt": "2027-01-01T10:47:51+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -921,7 +921,7 @@
     },
     "xDraw": 25,
     "xEst": 12,
-    "reasoning": "Šansa za neriješeno oko 25% (prosjek 25%). Peterborough je u zadnjih 15 2× izvukao remi iz minusa s poluvremena: 1:1 (PV 0:1) 05.12.; 1:1 (PV 1:0) 24.10. Međusobni 21.03.2026 Wimbledon–Peterborough 1:1 (PV 1:0): prelaz u X.",
+    "reasoning": "Šansa za neriješeno oko 25% (prosjek 25%). Peterborough je u zadnjih 15 2× izvukao remi iz minusa s poluvremena: Peterborough–Oxford Utd 1:1 (PV 0:1) 05.12.; Bromley–Peterborough 1:1 (PV 1:0) 24.10. Međusobni 21.03.2026 Wimbledon–Peterborough 1:1 (PV 1:0): prelaz u X.",
     "odds": null,
     "htftOdds": null,
     "status": "pending",
@@ -929,7 +929,7 @@
     "sources": [
      "https://www.fotmob.com/matches/peterborough-united-vs-afc-wimbledon/6eluorb#5837351"
     ],
-    "createdAt": "2027-01-01T10:44:31+00:00",
+    "createdAt": "2027-01-01T10:47:51+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1012,7 +1012,7 @@
     },
     "xDraw": 26,
     "xEst": 12,
-    "reasoning": "Šansa za neriješeno oko 26% (prosjek 25%). Oxford Utd je u zadnjih 15 2× vodio na poluvremenu pa remizirao: 1:1 (PV 0:1) 05.12.; 2:2 (PV 0:1) 28.11. Leyton Orient je u zadnjih 15 2× izvukao remi iz minusa s poluvremena: 1:1 (PV 1:0) 22.12.; 2:2 (PV 2:0) 05.12.",
+    "reasoning": "Šansa za neriješeno oko 26% (prosjek 25%). Oxford Utd je u zadnjih 15 2× vodio na poluvremenu pa remizirao: Peterborough–Oxford Utd 1:1 (PV 0:1) 05.12.; Luton–Oxford Utd 2:2 (PV 0:1) 28.11. Leyton Orient je u zadnjih 15 2× izvukao remi iz minusa s poluvremena: Mansfield–Leyton Orient 1:1 (PV 1:0) 22.12.; Port Vale–Leyton Orient 2:2 (PV 2:0) 05.12.",
     "odds": null,
     "htftOdds": null,
     "status": "pending",
@@ -1020,7 +1020,7 @@
     "sources": [
      "https://www.fotmob.com/matches/leyton-orient-vs-oxford-united/2e2ymj#5837356"
     ],
-    "createdAt": "2027-01-01T10:44:31+00:00",
+    "createdAt": "2027-01-01T10:47:51+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1091,7 +1091,7 @@
     },
     "xDraw": 25,
     "xEst": 12,
-    "reasoning": "Šansa za neriješeno oko 25% (prosjek 25%). Huddersfield je u zadnjih 15 3× izvukao remi iz minusa s poluvremena: 1:1 (PV 1:0) 29.12.; 1:1 (PV 0:1) 26.12.; 1:1 (PV 0:1) 03.11.",
+    "reasoning": "Šansa za neriješeno oko 25% (prosjek 25%). Huddersfield je u zadnjih 15 3× izvukao remi iz minusa s poluvremena: Stockport County–Huddersfield 1:1 (PV 1:0) 29.12.; Huddersfield–Blackpool 1:1 (PV 0:1) 26.12.; Huddersfield–Luton 1:1 (PV 0:1) 03.11.",
     "odds": null,
     "htftOdds": null,
     "status": "pending",
@@ -1099,7 +1099,7 @@
     "sources": [
      "https://www.fotmob.com/matches/huddersfield-town-vs-sheffield-wednesday/3alk6g#5837359"
     ],
-    "createdAt": "2027-01-01T10:44:31+00:00",
+    "createdAt": "2027-01-01T10:47:51+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1378,10 +1378,10 @@
  "withData": 36,
  "candidates": 4,
  "tips": 1,
- "calls": 298,
- "detailCalls": 133,
+ "calls": 36,
+ "detailCalls": 36,
  "errors": 0,
- "minutes": 2.4,
+ "minutes": 0.1,
  "notes": [],
  "matches": [
   {
@@ -1547,7 +1547,7 @@
     "sources": [
      "https://www.fotmob.com/matches/barnsley-vs-notts-county/2pk38o#5837352"
     ],
-    "createdAt": "2027-01-01T10:44:31+00:00",
+    "createdAt": "2027-01-01T10:47:51+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1716,7 +1716,7 @@
     "sources": [
      "https://www.fotmob.com/matches/milton-keynes-dons-vs-reading/2t9n60#5837358"
     ],
-    "createdAt": "2027-01-01T10:44:31+00:00",
+    "createdAt": "2027-01-01T10:47:51+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1885,7 +1885,7 @@
     "sources": [
      "https://www.fotmob.com/matches/tranmere-rovers-vs-grimsby-town/2rwd5u#5838127"
     ],
-    "createdAt": "2027-01-01T10:44:31+00:00",
+    "createdAt": "2027-01-01T10:47:51+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2035,7 +2035,7 @@
     "sources": [
      "https://www.fotmob.com/matches/brisbane-roar-fc-vs-sydney-fc/2ri8nx#1000017613"
     ],
-    "createdAt": "2027-01-01T10:44:31+00:00",
+    "createdAt": "2027-01-01T10:47:51+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
