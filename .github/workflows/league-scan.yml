@@ -1,0 +1,30 @@
+name: Dosije remiji po ligama
+# Koliko remija ima koja liga (zadnje dvije sezone): data/league_draws.json. Pokreće se ručno, npr. jednom mjesečno.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: screener
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Remiji po ligama
+        run: python league_scan.py
+      - name: Spremi rezultate u repozitorij
+        if: always()
+        run: |
+          git config user.name "dosije-bot"
+          git config user.email "dosije-bot@users.noreply.github.com"
+          git add data/league_draws.json
+          if git diff --cached --quiet; then echo "Nema promjena"; exit 0; fi
+          git commit -m "Remiji po ligama $(date -u +%F)"
+          git pull --rebase -X theirs origin main || { git rebase --abort; git pull --no-rebase -X ours --no-edit origin main; }
+          git push
