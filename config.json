@@ -462,6 +462,78 @@
       "id": 10289,
       "cc": "NED",
       "name": "Eredivisie Vrouwen"
+    },
+    {
+      "id": 523,
+      "cc": "IRN",
+      "name": "Persian Gulf Pro League",
+      "x": true
+    },
+    {
+      "id": 530,
+      "cc": "MAR",
+      "name": "Botola Pro",
+      "x": true
+    },
+    {
+      "id": 9039,
+      "cc": "PAN",
+      "name": "LPF",
+      "x": true
+    },
+    {
+      "id": 537,
+      "cc": "RSA",
+      "name": "Premier Soccer League",
+      "x": true
+    },
+    {
+      "id": 524,
+      "cc": "IRQ",
+      "name": "Stars League",
+      "x": true
+    },
+    {
+      "id": 516,
+      "cc": "ALG",
+      "name": "Ligue 1",
+      "x": true
+    },
+    {
+      "id": 86,
+      "cc": "ITA",
+      "name": "Serie B",
+      "x": true
+    },
+    {
+      "id": 335,
+      "cc": "SLV",
+      "name": "Primera Division",
+      "x": true
+    },
+    {
+      "id": 274,
+      "cc": "COL",
+      "name": "Primera A",
+      "x": true
+    },
+    {
+      "id": 9112,
+      "cc": "POR",
+      "name": "Liga 3",
+      "x": true
+    },
+    {
+      "id": 110,
+      "cc": "FRA",
+      "name": "Ligue 2",
+      "x": true
+    },
+    {
+      "id": 232,
+      "cc": "MNE",
+      "name": "1. CFL",
+      "x": true
     }
   ],
   "exclude": []

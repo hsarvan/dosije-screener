@@ -46,6 +46,8 @@ COUNTRY = {
     "INT": "Evropa", "KSA": "Saudijska Arabija", "IRN": "Iran", "AUT": "Austrija", "SUI": "Švicarska",
     "NOR": "Norveška", "SWE": "Švedska", "DEN": "Danska", "ROU": "Rumunija", "COL": "Kolumbija", "CHI": "Čile",
     "URU": "Urugvaj", "SVK": "Slovačka", "HUN": "Mađarska", "CYP": "Kipar", "IND": "Indija", "QAT": "Katar",
+    "MAR": "Maroko", "PAN": "Panama", "RSA": "Južna Afrika", "IRQ": "Irak", "ALG": "Alžir", "SLV": "Salvador",
+    "MNE": "Crna Gora", "TUN": "Tunis", "ALB": "Albanija",
 }
 DROP = set("fc fk nk hnk ofk cf ca cd ac as sc sk afc cr se sv us ssc rc rcd ud sd club 1".split())
 CONT = re.compile(r"champions league|europa league|conference league|uefa|libertadores|sudamericana|recopa|"
@@ -72,6 +74,7 @@ GOALS_LOW, GOALS_HIGH = (0.7, 0.6), (1.3, 1.15)     # (granica omjera prema pros
 CFG = {}
 HT = {}          # matchId -> [htH, htA, ftH, ftA] (htH/htA None bez zapisnika) | "c" otkazano | "n" nema podataka
 MULT = {}        # pravilo -> faktor iz provjere na odigranim utakmicama
+LDRAW = {}       # liga -> remiji zadnje dvije sezone (data/league_draws.json, python league_scan.py)
 NOTES = []
 STATS = {"calls": 0, "details": 0, "errors": 0}
 T0 = time.time()
@@ -649,8 +652,20 @@ def upset(fx, ctx):
 # najmanjih 10% u 18%. Sam prelaz u X je teže pogoditi: najjači znak je gost koji često vodi na poluvremenu
 # pa remizira ili domaćin koji često izvuče remi iz minusa (3+ u zadnjih 15): 17% prelaza u X, 35% remija.
 # Međusobni prelazi u X na tim podacima nisu dizali pogodak, ali se prikazuju i prate u učenju.
+# Lige (data/league_draws.json, zadnje dvije sezone): remiji iz prošle sezone dobro najavljuju ovu (lige s 30%+
+# remija: 31% ove sezone, lige ispod 24%: 22%), ali prelaz u X raste tek malo (10% -> 11%): višak remija su
+# uglavnom X/X. Zato se prelaz u X traži samo u ligama s barem prosječno remija, a "X lige" (28%+) idu prve.
 XSELS = ("1/X", "2/X")
 X_BASE, X_PMEAN, X_DRAW_MIN = 0.11, 0.098, 0.25
+X_LEAGUE_MIN, X_LEAGUE_TOP = 0.25, 0.28
+
+
+def league_draw(lid):
+    """Udio remija u ligi (zadnje dvije sezone), povučen ka 25% kad je mečeva malo; None bez podataka."""
+    r = LDRAW.get(str(lid))
+    if not r or not r.get("n"):
+        return None
+    return (r["draw"] * r["n"] + 50 * 0.25) / (r["n"] + 50)
 
 
 def x_other(sel):
@@ -695,13 +710,17 @@ def x_flip(fx, xf):
     """Kandidat za 1/X ili 2/X: prvo mora biti realna šansa za neriješeno, pa međusobni i sklonost ekipa."""
     if not xf or xf["pd"] < CFG.get("xDrawMin", X_DRAW_MIN):
         return None
+    ld = league_draw(fx["lid"])
+    if ld is not None and ld < CFG.get("xLeagueMin", X_LEAGUE_MIN):
+        return None
     ldh, bdh, lda, bda = (len(xf[k]) for k in ("ldh", "bdh", "lda", "bda"))
     xh, xa = ldh + bdh, lda + bda
     hx1, hx2 = xf["hx1"], xf["hx2"]
     strong = lda >= 3 or bdh >= 3
     f_t = 1.5 if strong else (1.1 if max(xh, xa) >= 3 else 0.95)
     f_p = min(1.12, max(0.85, (xf["p1x"] + xf["p2x"]) / X_PMEAN))
-    est = X_BASE * f_t * f_p
+    f_l = 1.0 if ld is None else (1.05 if ld >= 0.27 else (0.93 if ld < 0.24 else 1.0))   # izmjereno, v. gore
+    est = X_BASE * f_t * f_p * f_l
     if not (max(xh, xa) >= 3 or hx1 or hx2) or est < CFG.get("xListMin", 0.12):
         return None
     e2, e1 = lda + bdh + len(hx2), ldh + bda + len(hx1)
@@ -712,6 +731,9 @@ def x_flip(fx, xf):
                    f"Neriješeno: procjena {pdp}% (prosjek lige oko 25%)", url)]
     signals[0]["cat"] = "X"
     texts = [f"Šansa za neriješeno oko {pdp}% (prosjek 25%)."]
+    top = ld is not None and ld >= CFG.get("xLeagueTop", X_LEAGUE_TOP)
+    if ld is not None:
+        texts.append(f"Liga ima {round(ld * 100)}% remija u zadnje dvije sezone" + (" (X liga)." if top else "."))
 
     def ex(ms):
         return "; ".join(f"{m['hn']}–{m['an']} {score_txt(m)} {dmy(m['t'], False)}" for m in ms[:3])
@@ -732,6 +754,7 @@ def x_flip(fx, xf):
         signals.append(x)
         texts.append(f"Međusobni {dmy(m['t'])} {m['hn']}–{m['an']} {score_txt(m)}: prelaz u X.")
     return {"pick": sel, "alt": x_other(sel), "est": round(est * 100), "pD": pdp,
+            "lD": None if ld is None else round(ld * 100), "xLeague": top,
             "tip": est >= CFG.get("xTipMin", 0.15), "signals": signals, "text": " ".join(texts)[:900]}
 
 
@@ -1282,7 +1305,8 @@ def make_xdoc(f, x, lg, now):
         "home": f["hn"], "away": f["an"], "pairId": "__".join(sorted([slug(f["hn"]), slug(f["an"])])),
         "venue": f.get("venue"), "neutral": False, "mode": "x", "signals": x["signals"], "warnings": [],
         "tip": "PASS", "score": None, "htftTip": cand if x["tip"] else None, "cand": cand,
-        "xDraw": x["pD"], "xEst": x["est"], "reasoning": x["text"],
+        "xDraw": x["pD"], "xEst": x["est"], "xLeagueDraw": x.get("lD"), "xLeague": bool(x.get("xLeague")),
+        "reasoning": x["text"],
         "odds": None, "htftOdds": None, "status": "pending", "fbPending": False,
         "sources": [f["url"]], "createdAt": now.isoformat(timespec="seconds"),
         "run": {"screener": True, "source": "fotmob", "fixtureId": f["id"], "mode": "x"}, "fixtureId": f["id"],
@@ -1290,7 +1314,8 @@ def make_xdoc(f, x, lg, now):
     return {"fixtureId": f["id"], "docId": f"{local.date().isoformat()}_{slug(f['hn'])}_{slug(f['an'])}_x",
             "utc": f["utc"].isoformat(timespec="minutes"), "kickoff": local.strftime("%H:%M"),
             "date": local.date().isoformat(), "league": league, "home": f["hn"], "away": f["an"],
-            "pick": x["pick"], "alt": x["alt"], "est": x["est"], "pD": x["pD"], "tip": x["tip"], "doc": doc}
+            "pick": x["pick"], "alt": x["alt"], "est": x["est"], "pD": x["pD"], "lD": x.get("lD"),
+            "xLeague": bool(x.get("xLeague")), "tip": x["tip"], "doc": doc}
 
 
 def x_stats():
@@ -1420,6 +1445,7 @@ def main():
     global CFG, HT
     CFG = jload(os.path.join(ROOT, "config.json"), {})
     HT = jload(os.path.join(DATA, "ht.json"), {})
+    LDRAW.update(jload(os.path.join(DATA, "league_draws.json"), {}).get("leagues", {}))
     if "--backtest" in sys.argv:
         try:
             return run_backtest()
@@ -1504,7 +1530,7 @@ def main():
                     k["won"] += int(smp["o"][2] == "1")
         report["k2Stats"] = k
         report["upsets"] = upsets[: CFG.get("upsetMax", 12)]
-        xdocs.sort(key=lambda m: (not m["tip"], -m["est"], m["utc"]))
+        xdocs.sort(key=lambda m: (not m["tip"], not m["xLeague"], -m["est"], m["utc"]))
         report["xdocs"] = xdocs[: CFG.get("xMax", 12)]
         report["xStats"] = x_stats()
         report["xTips"] = sum(1 for m in report["xdocs"] if m["tip"])

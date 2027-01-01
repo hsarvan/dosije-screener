@@ -168,14 +168,15 @@ def build_x(today):
     xs = cand.get("xdocs") or []
     if not xs:
         return None
-    tips = sorted([x for x in xs if x.get("tip")], key=kick)
-    rest = sorted([x for x in xs if not x.get("tip")], key=kick)
+    tips = sorted([x for x in xs if x.get("tip")], key=lambda x: (not x.get("xLeague"), kick(x)))
+    rest = sorted([x for x in xs if not x.get("tip")], key=lambda x: (not x.get("xLeague"), kick(x)))
     out = [f"🤝 <b>Prelaz u X · {DAYS[today.weekday()]} {today:%d.%m.}</b>",
            "1/X = domaćin vodi na poluvremenu, kraj neriješeno · 2/X = gost vodi, kraj neriješeno"]
 
     def row(x):
-        return (f"• <b>{e(x['kickoff'])} {e(x['home'])} – {e(x['away'])}</b>\n"
-                f"  {e(x['league'])} · <b>{e(x['pick'])}</b> ili {e(x['alt'])} · prelaz u X ~{x['est']}% · remi ~{x['pD']}%")
+        lg = f" ({x['lD']}% remija)" if x.get("lD") is not None else ""
+        return (f"• <b>{e(x['kickoff'])} {e(x['home'])} – {e(x['away'])}</b>{' ⭐' if x.get('xLeague') else ''}\n"
+                f"  {e(x['league'])}{lg} · <b>{e(x['pick'])}</b> ili {e(x['alt'])} · prelaz u X ~{x['est']}% · remi ~{x['pD']}%")
     if tips:
         out.append("\n🎯 <b>Prijedlozi</b>")
         out += [row(x) for x in tips]
@@ -189,6 +190,7 @@ def build_x(today):
     else:
         out.append("\nProsjek: 1/X ili 2/X završi oko 11% utakmica. Na odigranim utakmicama prijedlozi su imali "
                    "prelaz u X u oko 17% i remi u 35% slučajeva; smjer (1/X ili 2/X) pogađa oko pola tih.")
+    out.append("⭐ = X liga: 28%+ remija u zadnje dvije sezone.")
     out.append(f'<a href="{APP}">Otvori Dosije</a>')
     text = "\n".join(out)
     return text if len(text) <= 4000 else text[:3990] + "…"
