@@ -714,7 +714,7 @@ def x_flip(fx, xf):
     texts = [f"Šansa za neriješeno oko {pdp}% (prosjek 25%)."]
 
     def ex(ms):
-        return "; ".join(f"{score_txt(m)} {dmy(m['t'], False)}" for m in ms[:3])
+        return "; ".join(f"{m['hn']}–{m['an']} {score_txt(m)} {dmy(m['t'], False)}" for m in ms[:3])
     for cnt, ms, who, what, d in ((lda, xf["lda"], an, "vodio na poluvremenu pa remizirao", "2/X"),
                                   (bdh, xf["bdh"], hn, "izvukao remi iz minusa s poluvremena", "2/X"),
                                   (ldh, xf["ldh"], hn, "vodio na poluvremenu pa remizirao", "1/X"),
