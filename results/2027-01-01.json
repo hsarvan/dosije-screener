@@ -1,0 +1,110 @@
+{
+ "date": "2027-01-01",
+ "updatedAt": "2027-01-01T18:15:11+00:00",
+ "matches": [
+  {
+   "fixtureId": 5837352,
+   "docId": "2027-01-01_barnsley_notts-county",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-2",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 5837352,
+   "docId": "2027-01-01_barnsley_notts-county_x",
+   "status": "FT",
+   "ht": "1-1",
+   "ft": "1-2",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 5837353,
+   "docId": "2027-01-01_blackpool_doncaster_x",
+   "status": "FT",
+   "ht": "2-1",
+   "ft": "2-2",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 5837045,
+   "docId": "2027-01-01_derby_blackburn_x",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "1-1",
+   "htft": "2/X"
+  },
+  {
+   "fixtureId": 5838127,
+   "docId": "2027-01-01_grimsby_tranmere",
+   "status": "FT",
+   "ht": "1-2",
+   "ft": "3-2",
+   "htft": "2/1"
+  },
+  {
+   "fixtureId": 5838127,
+   "docId": "2027-01-01_grimsby_tranmere_x",
+   "status": "FT",
+   "ht": "1-2",
+   "ft": "3-2",
+   "htft": "2/1"
+  },
+  {
+   "fixtureId": 5837356,
+   "docId": "2027-01-01_leyton-orient_oxford-utd_x",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-0",
+   "htft": "X/1"
+  },
+  {
+   "fixtureId": 5838128,
+   "docId": "2027-01-01_newport_barnet_x",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "2-0",
+   "htft": "1/1"
+  },
+  {
+   "fixtureId": 5837358,
+   "docId": "2027-01-01_reading_mk-dons",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "0-1",
+   "htft": "X/2"
+  },
+  {
+   "fixtureId": 5837359,
+   "docId": "2027-01-01_sheff-wed_huddersfield_x",
+   "status": "FT",
+   "ht": "0-0",
+   "ft": "1-1",
+   "htft": "X/X"
+  },
+  {
+   "fixtureId": 5837361,
+   "docId": "2027-01-01_wigan_bradford_x",
+   "status": "FT",
+   "ht": "1-0",
+   "ft": "1-1",
+   "htft": "1/X"
+  },
+  {
+   "fixtureId": 5837351,
+   "docId": "2027-01-01_wimbledon_peterborough_x",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-3",
+   "htft": "2/2"
+  },
+  {
+   "fixtureId": 5837362,
+   "docId": "2027-01-01_wycombe_leicester_x",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "0-2",
+   "htft": "2/2"
+  }
+ ]
+}

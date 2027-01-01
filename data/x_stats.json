@@ -1,12 +1,29 @@
 {
- "at": "2027-01-01T12:58:14+00:00",
- "n": 0,
- "hits": 0,
- "exp": 0.0,
- "cal": 1.0,
+ "at": "2027-01-01T18:15:23+00:00",
+ "n": 10,
+ "hits": 3,
+ "exp": 1.4,
+ "cal": 1.17,
  "all": [
-  0,
-  0
+  29,
+  3
  ],
- "signals": {}
+ "signals": {
+  "ekipa s 3+ prelaza u X u zadnjih 15": {
+   "n": 14,
+   "hits": 1
+  },
+  "prelaz u X u zadnjih 5 međusobnih": {
+   "n": 10,
+   "hits": 0
+  },
+  "jaka sklonost (gost vodi pa remi ili domaćin izvuče remi, 3+)": {
+   "n": 5,
+   "hits": 2
+  },
+  "model: remi 28%+": {
+   "n": 2,
+   "hits": 0
+  }
+ }
 }
