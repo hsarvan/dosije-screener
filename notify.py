@@ -11,6 +11,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
@@ -33,8 +34,14 @@ def load(path, default=None):
 def tg(token, method, **params):
     data = urllib.parse.urlencode(params).encode()
     req = urllib.request.Request(f"https://api.telegram.org/bot{token}/{method}", data=data)
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read().decode())
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.loads(r.read().decode())
+    except urllib.error.HTTPError as err:
+        # npr. 403 "Forbidden: bot was blocked by the user": u Telegramu otvori bota i dodirni Start / Unblock
+        body = err.read().decode(errors="replace")[:300]
+        print(f"Telegram {method} odbijen: {err.code} {body}")
+        return {"ok": False, "error_code": err.code, "description": body}
 
 
 def chat_id(token):
