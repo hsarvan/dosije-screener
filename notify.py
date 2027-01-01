@@ -156,6 +156,37 @@ def build_k2(today):
     return text if len(text) <= 4000 else text[:3990] + "…"
 
 
+def build_x(today):
+    cand = load(os.path.join(ROOT, "candidates", f"{today.isoformat()}.json"), {}) or {}
+    xs = cand.get("xdocs") or []
+    if not xs:
+        return None
+    tips = sorted([x for x in xs if x.get("tip")], key=kick)
+    rest = sorted([x for x in xs if not x.get("tip")], key=kick)
+    out = [f"🤝 <b>Prelaz u X · {DAYS[today.weekday()]} {today:%d.%m.}</b>",
+           "1/X = domaćin vodi na poluvremenu, kraj neriješeno · 2/X = gost vodi, kraj neriješeno"]
+
+    def row(x):
+        return (f"• <b>{e(x['kickoff'])} {e(x['home'])} – {e(x['away'])}</b>\n"
+                f"  {e(x['league'])} · <b>{e(x['pick'])}</b> ili {e(x['alt'])} · prelaz u X ~{x['est']}% · remi ~{x['pD']}%")
+    if tips:
+        out.append("\n🎯 <b>Prijedlozi</b>")
+        out += [row(x) for x in tips]
+    if rest:
+        out.append(f"\n👀 <b>Kandidati</b> ({len(rest)})")
+        out += [row(x) for x in rest[:10]]
+    st = cand.get("xStats") or {}
+    if st.get("tips"):
+        out.append(f"\nDosad prijedlozi: prelaz u X {st['tipX']} od {st['tips']}, tačan smjer {st['tipDir']}, "
+                   f"neriješeno {st['tipDraw']}.")
+    else:
+        out.append("\nProsjek: 1/X ili 2/X završi oko 11% utakmica. Na odigranim utakmicama prijedlozi su imali "
+                   "prelaz u X u oko 17% i remi u 35% slučajeva; smjer (1/X ili 2/X) pogađa oko pola tih.")
+    out.append(f'<a href="{APP}">Otvori Dosije</a>')
+    text = "\n".join(out)
+    return text if len(text) <= 4000 else text[:3990] + "…"
+
+
 def main():
     raw = os.environ.get("TELEGRAM_BOT_TOKEN", "")
     m = re.search(r"\d{6,}:[A-Za-z0-9_-]{30,}", raw)
@@ -173,6 +204,14 @@ def main():
     if not cid:
         print("Chat nije pronađen: pošalji botu bilo koju poruku (npr. /start) pa pokreni ponovo.")
         return 0
+    # NOTIFY_MODE: all (jutarnji pregled), prelazi (dugme 1/2 · 2/1), x (dugme 1/X · 2/X)
+    mode = os.environ.get("NOTIFY_MODE", "all").strip() or "all"
+    if mode == "x":
+        txt = build_x(today) or (f"🤝 <b>Prelaz u X · {DAYS[today.weekday()]} {today:%d.%m.}</b>\n"
+                                 "Danas nema kandidata za 1/X ili 2/X.")
+        r = tg(token, "sendMessage", chat_id=cid, text=txt, parse_mode="HTML", disable_web_page_preview="true")
+        print("Prelaz u X poslan:", r.get("ok"))
+        return 0
     r = tg(token, "sendMessage", chat_id=cid, text=build(today), parse_mode="HTML", disable_web_page_preview="true")
     print("Poslano:", r.get("ok"))
     up = build_upsets(today)
@@ -183,6 +222,11 @@ def main():
     if k2:
         r3 = tg(token, "sendMessage", chat_id=cid, text=k2, parse_mode="HTML", disable_web_page_preview="true")
         print("3 za 3 poslano:", r3.get("ok"))
+    if mode == "all":
+        xm = build_x(today)
+        if xm:
+            r4 = tg(token, "sendMessage", chat_id=cid, text=xm, parse_mode="HTML", disable_web_page_preview="true")
+            print("Prelaz u X poslan:", r4.get("ok"))
     if r.get("ok"):
         with open(mark, "w", encoding="utf-8") as f:
             json.dump({"date": today.isoformat()}, f)
@@ -191,6 +235,7 @@ def main():
 
 if __name__ == "__main__":
     if "--preview" in sys.argv:
-        print(build(dt.date.fromisoformat(sys.argv[-1]) if sys.argv[-1][:2] == "20" else dt.datetime.now(TZ).date()))
+        day = dt.date.fromisoformat(sys.argv[-1]) if sys.argv[-1][:2] == "20" else dt.datetime.now(TZ).date()
+        print(build_x(day) if "--x" in sys.argv else build(day))
     else:
         sys.exit(main())

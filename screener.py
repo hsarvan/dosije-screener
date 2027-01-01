@@ -472,8 +472,8 @@ def pois(k, lam):
     return math.exp(-lam) * lam ** k / math.factorial(k)
 
 
-def goal_model(fx, h15, means):
-    """Šansa za 1/2 i 2/1 iz golova obje ekipe po poluvremenima (nezavisni Poisson). -> (p12, p21)"""
+def half_lams(fx, h15, means):
+    """Očekivani golovi po poluvremenima: (domaćin 1., gost 1., domaćin 2., gost 2.) iz zadnjih 15 obje ekipe."""
     m1, m2, hf = means
 
     def rates(rows, team):
@@ -490,7 +490,12 @@ def goal_model(fx, h15, means):
     ha1, hd1, ha2, hd2 = rates(h15["h"], fx["h"])
     aa1, ad1, aa2, ad2 = rates(h15["a"], fx["a"])
     s = hf ** 0.5
-    lam = (ha1 * ad1 / m1 * s, aa1 * hd1 / m1 / s, ha2 * ad2 / m2 * s, aa2 * hd2 / m2 / s)
+    return ha1 * ad1 / m1 * s, aa1 * hd1 / m1 / s, ha2 * ad2 / m2 * s, aa2 * hd2 / m2 / s
+
+
+def goal_model(fx, h15, means):
+    """Šansa za 1/2 i 2/1 iz golova obje ekipe po poluvremenima (nezavisni Poisson). -> (p12, p21)"""
+    lam = half_lams(fx, h15, means)
     n = 9
     h1, a1_, h2, a2_ = ([pois(i, x) for i in range(n)] for x in lam)
 
@@ -501,6 +506,23 @@ def goal_model(fx, h15, means):
         p12 += sum(h1[i] * a1_[i - lead] for i in range(lead, n)) * tail(a2_, h2, lead)
         p21 += sum(a1_[i] * h1[i - lead] for i in range(lead, n)) * tail(h2, a2_, lead)
     return p12, p21
+
+
+def x_probs(lam, n=9):
+    """Iz istih očekivanih golova: šansa za neriješeno, 1/X i 2/X. -> (pX, p1X, p2X)"""
+    h1, a1, h2, a2 = ([pois(i, x) for i in range(n)] for x in lam)
+
+    def diff(p, q):
+        d = {}
+        for i in range(n):
+            for j in range(n):
+                d[i - j] = d.get(i - j, 0.0) + p[i] * q[j]
+        return d
+    d1, d2 = diff(h1, a1), diff(h2, a2)
+    pd = sum(v * d2.get(-k, 0.0) for k, v in d1.items())
+    p1x = sum(v * d2.get(-k, 0.0) for k, v in d1.items() if k > 0)
+    p2x = sum(v * d2.get(-k, 0.0) for k, v in d1.items() if k < 0)
+    return pd, p1x, p2x
 
 
 def congestion(team, allm, f):
@@ -619,6 +641,106 @@ def upset(fx, ctx):
                    f"{fx['hn'] if fav == 'h' else fx['an']} u padu (−{fav_down:.1f} boda po meču)".replace(".", ","))
     return {"pick": "1" if dog == "h" else "2", "estOdds": odds, "flag": bool(why), "why": why,
             "dog": fx["hn"] if dog == "h" else fx["an"]}
+
+
+# ---------- prelaz u X (1/X i 2/X) ----------
+# Izmjereno na 3.552 utakmice (25.9.–8.11.2026): 1/X 5,7%, 2/X 5,3% (zajedno 11%), neriješeno 25%.
+# Šansa za neriješeno iz modela golova je pouzdana: najvećih 10% procjena završi remijem u 31% slučajeva,
+# najmanjih 10% u 18%. Sam prelaz u X je teže pogoditi: najjači znak je gost koji često vodi na poluvremenu
+# pa remizira ili domaćin koji često izvuče remi iz minusa (3+ u zadnjih 15): 17% prelaza u X, 35% remija.
+# Međusobni prelazi u X na tim podacima nisu dizali pogodak, ali se prikazuju i prate u učenju.
+XSELS = ("1/X", "2/X")
+X_BASE, X_PMEAN, X_DRAW_MIN = 0.11, 0.098, 0.25
+
+
+def x_other(sel):
+    return "2/X" if sel == "1/X" else "1/X"
+
+
+def x_features(fx, ctx, a):
+    """Sve što treba za prelaz u X (računa se za svaku utakmicu, i bez prijedloga, radi učenja)."""
+    h15, h2h = a["hist"], a["h2hRows"]
+    if min(len(h15["h"]), len(h15["a"])) < 8 or not ctx.get("means"):
+        return None
+    H, A = fx["h"], fx["a"]
+
+    def tally(rows, team):
+        ld, bd, d = [], [], 0
+        for m in rows[:15]:
+            r = HT[str(m["id"])]
+            hf_, ha_, ff_, fa_ = (r[0], r[1], r[2], r[3]) if m["h"] == team else (r[1], r[0], r[3], r[2])
+            if ff_ == fa_:
+                d += 1
+                if hf_ > ha_:
+                    ld.append(m)
+                elif hf_ < ha_:
+                    bd.append(m)
+        return ld, bd, d
+    ldh, bdh, dh = tally(h15["h"], H)
+    lda, bda, da = tally(h15["a"], A)
+    pd, p1x, p2x = x_probs(half_lams(fx, h15, ctx["means"]))
+    lim = (fx["utc"] - dt.timedelta(days=1500)).strftime("%Y-%m-%dT%H:%M")
+    hx = [m for m in h2h[:5] if m["t"][:16] >= lim and htft_of(m) in XSELS]
+
+    def leader(m):
+        r = HT[str(m["id"])]
+        return m["h"] if r[0] > r[1] else m["a"]
+    return {"ldh": ldh, "bdh": bdh, "lda": lda, "bda": bda, "dh": dh, "da": da,
+            "nh": len(h15["h"][:15]), "na": len(h15["a"][:15]),
+            "hx1": [m for m in hx if leader(m) == H], "hx2": [m for m in hx if leader(m) == A],
+            "pd": pd, "p1x": p1x, "p2x": p2x}
+
+
+def x_flip(fx, xf):
+    """Kandidat za 1/X ili 2/X: prvo mora biti realna šansa za neriješeno, pa međusobni i sklonost ekipa."""
+    if not xf or xf["pd"] < CFG.get("xDrawMin", X_DRAW_MIN):
+        return None
+    ldh, bdh, lda, bda = (len(xf[k]) for k in ("ldh", "bdh", "lda", "bda"))
+    xh, xa = ldh + bdh, lda + bda
+    hx1, hx2 = xf["hx1"], xf["hx2"]
+    strong = lda >= 3 or bdh >= 3
+    f_t = 1.5 if strong else (1.1 if max(xh, xa) >= 3 else 0.95)
+    f_p = min(1.12, max(0.85, (xf["p1x"] + xf["p2x"]) / X_PMEAN))
+    est = X_BASE * f_t * f_p
+    if not (max(xh, xa) >= 3 or hx1 or hx2) or est < CFG.get("xListMin", 0.12):
+        return None
+    e2, e1 = lda + bdh + len(hx2), ldh + bda + len(hx1)
+    sel = "2/X" if e2 > e1 else ("1/X" if e1 > e2 else ("2/X" if xf["p2x"] > xf["p1x"] else "1/X"))
+    hn, an, url = fx["hn"], fx["an"], fx.get("url")
+    pdp = round(xf["pd"] * 100)
+    signals = [sig("X1", sel, 3 if xf["pd"] >= 0.31 else (2 if xf["pd"] >= 0.28 else 1), "model",
+                   f"Neriješeno: procjena {pdp}% (prosjek lige oko 25%)", url)]
+    signals[0]["cat"] = "X"
+    texts = [f"Šansa za neriješeno oko {pdp}% (prosjek 25%)."]
+
+    def ex(ms):
+        return "; ".join(f"{score_txt(m)} {dmy(m['t'], False)}" for m in ms[:3])
+    for cnt, ms, who, what, d in ((lda, xf["lda"], an, "vodio na poluvremenu pa remizirao", "2/X"),
+                                  (bdh, xf["bdh"], hn, "izvukao remi iz minusa s poluvremena", "2/X"),
+                                  (ldh, xf["ldh"], hn, "vodio na poluvremenu pa remizirao", "1/X"),
+                                  (bda, xf["bda"], an, "izvukao remi iz minusa s poluvremena", "1/X")):
+        if cnt >= 2:
+            note = f"{who} {cnt}× {what} (zadnjih 15)"
+            x = sig("X3", d, 3 if cnt >= 3 else 2, "korisnik", note, url)
+            x["cat"] = "X"
+            signals.append(x)
+            texts.append(f"{who} je u zadnjih 15 {cnt}× {what}: {ex(ms).rstrip('.')}.")
+    for m in (hx1 + hx2)[:3]:
+        d = "1/X" if m in hx1 else "2/X"
+        x = sig("X2", d, 2, "korisnik", f"Međusobni {dmy(m['t'])} {score_txt(m)}: prelaz u X", url)
+        x["cat"] = "X"
+        signals.append(x)
+        texts.append(f"Međusobni {dmy(m['t'])} {m['hn']}–{m['an']} {score_txt(m)}: prelaz u X.")
+    return {"pick": sel, "alt": x_other(sel), "est": round(est * 100), "pD": pdp,
+            "tip": est >= CFG.get("xTipMin", 0.15), "signals": signals, "text": " ".join(texts)[:900]}
+
+
+def x_feat_row(xf):
+    """Kratki zapis za uzorke: [ispušteno/izvučeno domaćin, gost, remiji, međusobni, model]."""
+    if not xf:
+        return None
+    return [len(xf["ldh"]), len(xf["bdh"]), len(xf["lda"]), len(xf["bda"]), xf["dh"], xf["da"], xf["nh"], xf["na"],
+            len(xf["hx1"]), len(xf["hx2"]), round(xf["pd"], 3), round(xf["p1x"], 3), round(xf["p2x"], 3)]
 
 
 def analyse(fx, ctx):
@@ -978,15 +1100,15 @@ def settle(now):
     for back in range(0, CFG.get("settleDays", 4)):
         d = (today - dt.timedelta(days=back)).isoformat()
         cand = jload(os.path.join(ROOT, "candidates", f"{d}.json"), None)
-        if not cand or not cand.get("matches"):
+        if not cand or not (cand.get("matches") or cand.get("xdocs")):
             continue
         path = os.path.join(ROOT, "results", f"{d}.json")
-        old = {m["fixtureId"]: m for m in jload(path, {"matches": []}).get("matches", [])}
+        old = {m.get("docId") or m["fixtureId"]: m for m in jload(path, {"matches": []}).get("matches", [])}
         due = []
-        for c in cand["matches"]:
-            fid = c["fixtureId"]
+        for c in cand.get("matches", []) + cand.get("xdocs", []):
+            key = c.get("docId") or c["fixtureId"]
             ko = parse_utc(c.get("utc"))
-            if (fid in old and old[fid]["status"] in ("FT", "NOHT", "VOID")) or \
+            if (key in old and old[key]["status"] in ("FT", "NOHT", "VOID")) or \
                     (ko and now < ko + dt.timedelta(hours=2, minutes=30)):
                 continue
             due.append(c)
@@ -1009,7 +1131,7 @@ def settle(now):
             else:
                 row = {"status": "FT", "ht": f"{r[0]}-{r[1]}", "ft": f"{r[2]}-{r[3]}",
                        "htft": res(r[0], r[1]) + "/" + res(r[2], r[3])}
-            old[fid] = {"fixtureId": fid, "docId": c.get("docId"), **row}
+            old[c.get("docId") or fid] = {"fixtureId": fid, "docId": c.get("docId"), **row}
             changed = True
         if changed:
             jsave(path, {"date": d, "updatedAt": now.isoformat(timespec="seconds"),
@@ -1101,6 +1223,8 @@ def screen(fx_list, by_id, live):
         a = analyse(f, ctx)
         a["upset"] = upset(f, ctx)
         a["k2"] = three_for_three(f, ctx)
+        a["xf"] = x_features(f, ctx, a)
+        a["xflip"] = x_flip(f, a["xf"])
         out.append((f, a))
     return out, pools, complete
 
@@ -1114,6 +1238,11 @@ def sample_of(f, a, o=None, bt=False):
         s["u"] = [u["pick"], u["estOdds"], int(u["flag"])]
     if a.get("k2"):
         s["k2"] = [1, int(a["k2"]["both"])]
+    if a.get("xf"):
+        s["xf"] = x_feat_row(a["xf"])
+    x = a.get("xflip")
+    if x:
+        s["xp"] = [x["pick"], x["est"], int(x["tip"]), x["pD"]]
     if bt:
         s["bt"] = 1
     return s
@@ -1141,6 +1270,48 @@ def make_doc(f, a, lg, now):
             "utc": f["utc"].isoformat(timespec="minutes"), "league": league, "stage": f.get("stage"),
             "home": f["hn"], "away": f["an"], "score": a["score"], "cand": a["cand"], "htftTip": a["htftTip"],
             "stats": a["stats"], "h2h": a["h2h"], "homeLast": a["homeLast"], "awayLast": a["awayLast"], "doc": doc}
+
+
+def make_xdoc(f, x, lg, now):
+    """Dokument za tab 1/X · 2/X u Dosijeu (analyses/{datum}_{domaćin}_{gost}_x, mode "x")."""
+    local = f["utc"].astimezone(TZ)
+    league = f"{COUNTRY.get(lg['cc'], lg['cc'])} · {lg['name']}"
+    cand = {"sel": x["pick"], "alt": x["alt"], "score": x["est"]}
+    doc = {
+        "date": local.date().isoformat(), "kickoff": local.strftime("%H:%M"), "league": league,
+        "home": f["hn"], "away": f["an"], "pairId": "__".join(sorted([slug(f["hn"]), slug(f["an"])])),
+        "venue": f.get("venue"), "neutral": False, "mode": "x", "signals": x["signals"], "warnings": [],
+        "tip": "PASS", "score": None, "htftTip": cand if x["tip"] else None, "cand": cand,
+        "xDraw": x["pD"], "xEst": x["est"], "reasoning": x["text"],
+        "odds": None, "htftOdds": None, "status": "pending", "fbPending": False,
+        "sources": [f["url"]], "createdAt": now.isoformat(timespec="seconds"),
+        "run": {"screener": True, "source": "fotmob", "fixtureId": f["id"], "mode": "x"}, "fixtureId": f["id"],
+    }
+    return {"fixtureId": f["id"], "docId": f"{local.date().isoformat()}_{slug(f['hn'])}_{slug(f['an'])}_x",
+            "utc": f["utc"].isoformat(timespec="minutes"), "kickoff": local.strftime("%H:%M"),
+            "date": local.date().isoformat(), "league": league, "home": f["hn"], "away": f["an"],
+            "pick": x["pick"], "alt": x["alt"], "est": x["est"], "pD": x["pD"], "tip": x["tip"], "doc": doc}
+
+
+def x_stats():
+    """Kako su prošli raniji prijedlozi za prelaz u X (uživo, ne iz provjere unazad)."""
+    st = {"n": 0, "tips": 0, "x": 0, "dir": 0, "draw": 0, "tipX": 0, "tipDir": 0, "tipDraw": 0}
+    for path in glob.glob(os.path.join(DATA, "samples", "*.json")):
+        for smp in jload(path, {}).values():
+            xp, o = smp.get("xp"), str(smp.get("o") or "")
+            if not xp or smp.get("bt") or not re.fullmatch(r"[12X]/[12X]", o):
+                continue
+            hit_x, hit_d, drw = o in XSELS, o == xp[0], o[2] == "X"
+            st["n"] += 1
+            st["x"] += int(hit_x)
+            st["dir"] += int(hit_d)
+            st["draw"] += int(drw)
+            if xp[2]:
+                st["tips"] += 1
+                st["tipX"] += int(hit_x)
+                st["tipDir"] += int(hit_d)
+                st["tipDraw"] += int(drw)
+    return st
 
 
 def run_backtest():
@@ -1219,6 +1390,17 @@ def run_backtest():
                 "hitAlt": sum(1 for t in g if t["alt"] and t["o"] == t["alt"]),
                 "anyReversal": sum(1 for t in g if t["o"] in SELS)}
     t_min, l_min = CFG.get("htftMin", 20), CFG.get("listMin", 8)
+    xs = [(a["xflip"], outcome_of(f["id"])) for f, a in res_ if a.get("xflip")]
+    xs = [(x, o) for x, o in xs if re.fullmatch(r"[12X]/[12X]", str(o or ""))]
+
+    def xband(g):
+        return {"n": len(g), "prelazX": sum(1 for _, o in g if o in XSELS), "smjer": sum(1 for x, o in g if o == x["pick"]),
+                "remi": sum(1 for _, o in g if o[2] == "X")}
+    report["xflip"] = {"prosjek": {"n": len(ok), "prelazX": sum(1 for t in ok if t["o"] in XSELS),
+                                   "remi": sum(1 for t in ok if t["o"][2] == "X")},
+                       "prijedlozi": xband([t for t in xs if t[0]["tip"]]),
+                       "kandidati": xband([t for t in xs if not t[0]["tip"]]),
+                       "lista": [{"m": f"{x['pick']} · {x['est']}%", "o": o, "why": x["text"][:160]} for x, o in xs][:200]}
     report.update({
         "withOutcome": len(ok),
         "reversals": {sel: sum(1 for t in ok if t["o"] == sel) for sel in SELS},
@@ -1274,7 +1456,7 @@ def main():
                                 "at": today}
         jsave(os.path.join(DATA, "league_stats.json"), ls, pretty=True)
 
-        screened, rows, nominal, upsets, k2s = [], {}, 0, [], []
+        screened, rows, nominal, upsets, k2s, xdocs = [], {}, 0, [], [], []
         for f, a in res_:
             lg = by_id[f["lid"]]
             if min(a["stats"]["n"][r]["last15"] for r in ("h", "a")) >= 8:
@@ -1286,6 +1468,8 @@ def main():
                              (c.get("sel") or "") + (" · " + c["alt"] if c.get("alt") else "")])
             if a["score"] >= CFG.get("listMin", 8):
                 matches.append(make_doc(f, a, lg, now))
+            if a.get("xflip"):
+                xdocs.append(make_xdoc(f, a["xflip"], lg, now))
             if a.get("k2"):
                 k2s.append({"fixtureId": f["id"], "utc": f["utc"].isoformat(timespec="minutes"),
                             "kickoff": f["utc"].astimezone(TZ).strftime("%H:%M"),
@@ -1320,6 +1504,10 @@ def main():
                     k["won"] += int(smp["o"][2] == "1")
         report["k2Stats"] = k
         report["upsets"] = upsets[: CFG.get("upsetMax", 12)]
+        xdocs.sort(key=lambda m: (not m["tip"], -m["est"], m["utc"]))
+        report["xdocs"] = xdocs[: CFG.get("xMax", 12)]
+        report["xStats"] = x_stats()
+        report["xTips"] = sum(1 for m in report["xdocs"] if m["tip"])
         save_samples(rows)
         matches.sort(key=lambda m: (-m["score"], m["utc"]))
         matches = matches[: CFG.get("listMax", 40)]
@@ -1338,8 +1526,13 @@ def main():
                    "minutes": round((time.time() - T0) / 60, 1), "notes": NOTES})
     path = os.path.join(ROOT, "candidates", f"{today}.json")
     new_ids = {m["fixtureId"] for m in matches}
-    earlier = [m for m in jload(path, {}).get("matches", []) if m["fixtureId"] not in new_ids]
-    jsave(path, {**report, "matches": matches + earlier}, pretty=True)
+    prev = jload(path, {})
+    earlier = [m for m in prev.get("matches", []) if m["fixtureId"] not in new_ids]
+    out = {**report, "matches": matches + earlier}
+    if "xdocs" in report or prev.get("xdocs"):
+        new_x = {m["fixtureId"] for m in report.get("xdocs", [])}
+        out["xdocs"] = report.get("xdocs", []) + [m for m in prev.get("xdocs", []) if m["fixtureId"] not in new_x]
+    jsave(path, out, pretty=True)
     print(json.dumps({k: v for k, v in report.items() if k != "screened"}, ensure_ascii=False))
     return 0
 

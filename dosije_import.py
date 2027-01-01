@@ -48,9 +48,9 @@ def main():
 
     cand = load(os.path.join(ROOT, "candidates", f"{today}.json"))
     if cand:
-        for m in cand.get("matches", []):
+        for m in cand.get("matches", []) + cand.get("xdocs", []):
             plan["create"].append({"path": f"analyses/{m['docId']}", "fixtureId": m["fixtureId"], "data": m["doc"]})
-        plan["dates"] = sorted({m["doc"]["date"] for m in cand.get("matches", [])})
+        plan["dates"] = sorted({m["doc"]["date"] for m in cand.get("matches", []) + cand.get("xdocs", [])})
         w = cand.get("window") or []
         win = [dt.datetime.fromisoformat(x).astimezone(TZ).date().isoformat() for x in w[:2]]
         tips = cand.get("tips", 0)
@@ -66,6 +66,9 @@ def main():
                            "window": win, "source": "screener", "notes": " ".join(notes)[:600]}
         if cand.get("rules"):
             plan["scanner"]["rules"] = cand["rules"]
+        if "xdocs" in cand:
+            plan["scanner"].update({"xCandidates": len(cand["xdocs"]), "xTips": sum(1 for x in cand["xdocs"] if x.get("tip")),
+                                    "xStats": cand.get("xStats")})
 
     seen = set()
     stamp = now.isoformat(timespec="seconds")
@@ -73,19 +76,22 @@ def main():
         d = (dt.date.fromisoformat(today) - dt.timedelta(days=back)).isoformat()
         res = load(os.path.join(ROOT, "results", f"{d}.json"))
         cnd = load(os.path.join(ROOT, "candidates", f"{d}.json")) or {}
-        tips = {m["fixtureId"]: (m.get("htftTip") or {}).get("sel") for m in cnd.get("matches", [])}
+        tips = {m["docId"]: (m.get("htftTip") or m["doc"].get("htftTip") or {}).get("sel")
+                for m in cnd.get("matches", []) + cnd.get("xdocs", []) if m.get("docId")}
         for r in (res or {}).get("matches", []):
             fid, doc_id = r["fixtureId"], r.get("docId")
-            if not doc_id or fid in seen:
+            if not doc_id or doc_id in seen:
                 continue
-            seen.add(fid)
+            seen.add(doc_id)
             if r["status"] == "VOID":
                 fields = {"status": "void", "settledAt": stamp}
             elif r["status"] in ("FT", "NOHT") and r.get("ft"):
-                sel = tips.get(fid)
+                sel = tips.get(doc_id)
                 fields = {"result": r["ft"], "htResult": r.get("ht"), "htft": r.get("htft"), "outcome": outcome(r["ft"]),
                           "tipWon": None, "htftWon": (r["htft"] == sel) if sel and r.get("htft") else None,
                           "status": "settled", "settledAt": stamp}
+                if doc_id.endswith("_x"):
+                    fields["xHit"] = r.get("htft") in ("1/X", "2/X") if r.get("htft") else None
             else:
                 continue
             plan["settle"].append({"path": f"analyses/{doc_id}", "fixtureId": fid, "fields": fields})
@@ -95,7 +101,7 @@ def main():
     print(json.dumps({
         "today": today, "create": len(plan["create"]), "settle": len(plan["settle"]), "dates": plan["dates"],
         "tips": [f"{c['data']['home']} – {c['data']['away']} {c['data']['date']} {c['data']['kickoff']} "
-                 f"PV/K {c['data']['htftTip']['sel']}"
+                 f"{'prelaz u X' if c['data'].get('mode') == 'x' else 'PV/K'} {c['data']['htftTip']['sel']}"
                  f"{' ili ' + c['data']['htftTip']['alt'] if c['data']['htftTip'].get('alt') else ''} "
                  f"({c['data']['htftTip']['score']})"
                  for c in plan["create"] if c["data"].get("htftTip")],

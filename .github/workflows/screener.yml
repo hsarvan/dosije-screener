@@ -42,6 +42,8 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          # jutarnji pregled šalje sve poruke, dugme "1/2 · 2/1" samo prelaze, velike kvote i 3 za 3
+          NOTIFY_MODE: ${{ github.event_name == 'schedule' && 'all' || 'prelazi' }}
         run: python notify.py
       - name: Sačuvaj keš
         if: always()
