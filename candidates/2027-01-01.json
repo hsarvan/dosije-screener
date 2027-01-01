@@ -1,8 +1,8 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T18:15:11+00:00",
+ "generatedAt": "2027-01-01T18:25:40+00:00",
  "window": [
-  "2027-01-01T18:15+00:00",
+  "2027-01-01T18:25+00:00",
   "2027-01-02T23:00+00:00"
  ],
  "rules": {
@@ -11,7 +11,7 @@
    "1/2": 0.0224,
    "2/1": 0.0304
   },
-  "at": "2027-01-01T18:15:23+00:00",
+  "at": "2027-01-01T18:25:40+00:00",
   "rules": [
    {
     "id": "R1",
@@ -411,7 +411,7 @@
     "sources": [
      "https://www.fotmob.com/matches/forli-vs-sambenedettese/1r216v#5990999"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -510,7 +510,7 @@
     "sources": [
      "https://www.fotmob.com/matches/latina-vs-pineto/667wqsju#5991003"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -609,7 +609,7 @@
     "sources": [
      "https://www.fotmob.com/matches/boulogne-vs-dunkerque/lu14h6#5803347"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -696,7 +696,7 @@
     "sources": [
      "https://www.fotmob.com/matches/nantes-vs-dijon/3754vr#5803346"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -783,7 +783,7 @@
     "sources": [
      "https://www.fotmob.com/matches/salernitana-vs-sorrento/23dt7ir#5991583"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -870,7 +870,7 @@
     "sources": [
      "https://www.fotmob.com/matches/logrones-vs-unionistas-de-salamanca/3yssafvw#5883410"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -957,7 +957,7 @@
     "sources": [
      "https://www.fotmob.com/matches/mansfield-town-vs-cambridge-united/36z8ic#5837355"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1052,7 +1052,7 @@
     "sources": [
      "https://www.fotmob.com/matches/cultural-leonesa-vs-cd-mirandes/9ysp1#5883407"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1147,7 +1147,7 @@
     "sources": [
      "https://www.fotmob.com/matches/gimnastic-vs-rayo-majadahonda/90fbakf#5883791"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1230,7 +1230,7 @@
     "sources": [
      "https://www.fotmob.com/matches/us-biskra-vs-olympique-akbou/oxw2jepk#5989916"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1313,7 +1313,7 @@
     "sources": [
      "https://www.fotmob.com/matches/mat-tetouan-vs-renaissance-club-zemamra/729fs0u9#6930617"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1396,7 +1396,7 @@
     "sources": [
      "https://www.fotmob.com/matches/exeter-city-vs-gillingham/3b5owe#5838126"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3158,10 +3158,10 @@
  "withData": 98,
  "candidates": 21,
  "tips": 5,
- "calls": 807,
- "detailCalls": 639,
+ "calls": 100,
+ "detailCalls": 100,
  "errors": 0,
- "minutes": 5.9,
+ "minutes": 0.6,
  "notes": [],
  "matches": [
   {
@@ -3380,7 +3380,7 @@
     "sources": [
      "https://www.fotmob.com/matches/carlisle-united-vs-solihull-moors/6smm5b0#5906660"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3616,7 +3616,7 @@
     "sources": [
      "https://www.fotmob.com/matches/kidderminster-harriers-vs-worthing/jo4rf1l#5906668"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3820,7 +3820,7 @@
     "sources": [
      "https://www.fotmob.com/matches/southend-united-vs-fc-halifax-town/2xr2m4#5906661"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4024,7 +4024,7 @@
     "sources": [
      "https://www.fotmob.com/matches/aldershot-town-vs-wealdstone/6nr9s28#5906666"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4216,7 +4216,7 @@
     "sources": [
      "https://www.fotmob.com/matches/radcliffe-vs-south-shields/8eheeiyk#5907263"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4374,7 +4374,7 @@
     "sources": [
      "https://www.fotmob.com/matches/truro-city-vs-afc-totton/1ay49dn8#5907772"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4525,7 +4525,7 @@
     "sources": [
      "https://www.fotmob.com/matches/campobasso-vs-pianese/41t0l0uh#5991002"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4674,7 +4674,7 @@
     "sources": [
      "https://www.fotmob.com/matches/grosseto-vs-spezia/27xuak#5991005"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4845,7 +4845,7 @@
     "sources": [
      "https://www.fotmob.com/matches/gateshead-fc-vs-tamworth/28htef#5906665"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5009,7 +5009,7 @@
     "sources": [
      "https://www.fotmob.com/matches/afc-telford-united-vs-marine/6hr2yq9#5907254"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5161,7 +5161,7 @@
     "sources": [
      "https://www.fotmob.com/matches/boulogne-vs-dunkerque/lu14h6#5803347"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5313,7 +5313,7 @@
     "sources": [
      "https://www.fotmob.com/matches/rodez-vs-red-star/ww0rj#5803352"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5484,7 +5484,7 @@
     "sources": [
      "https://www.fotmob.com/matches/harrogate-town-vs-sutton-united/6cl188n#5906664"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5646,7 +5646,7 @@
     "sources": [
      "https://www.fotmob.com/matches/farnborough-vs-torquay-united/2q1j54#5907782"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5814,7 +5814,7 @@
     "sources": [
      "https://www.fotmob.com/matches/altrincham-vs-yeovil-town/3cfp5g#5906658"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5974,7 +5974,7 @@
     "sources": [
      "https://www.fotmob.com/matches/barrow-vs-forest-green-rovers/25x90f#5906662"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6124,7 +6124,7 @@
     "sources": [
      "https://www.fotmob.com/matches/spartans-fc-vs-annan-athletic/myostm#5794788"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6274,7 +6274,7 @@
     "sources": [
      "https://www.fotmob.com/matches/brisbane-roar-fc-vs-sydney-fc/2ri8nx#1000017613"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6441,7 +6441,7 @@
     "sources": [
      "https://www.fotmob.com/matches/kings-lynn-town-vs-oxford-city/9w9nnwb#5907260"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6606,7 +6606,7 @@
     "sources": [
      "https://www.fotmob.com/matches/worksop-town-vs-spennymoor-town-fc/21udm0w4#5907265"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6756,7 +6756,7 @@
     "sources": [
      "https://www.fotmob.com/matches/grenoble-vs-sochaux/37vqgb#5803348"
     ],
-    "createdAt": "2027-01-01T18:15:11+00:00",
+    "createdAt": "2027-01-01T18:25:40+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
