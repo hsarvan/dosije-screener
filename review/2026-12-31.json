@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-31",
+ "generatedAt": "2027-01-01T12:14:30+00:00",
+ "totals": {
+  "pvkTips": {
+   "n": 0,
+   "hit": 0,
+   "alt": 0,
+   "draw": 0
+  },
+  "pvkCand": {
+   "n": 0,
+   "hit": 0,
+   "alt": 0,
+   "draw": 0
+  },
+  "xTips": {
+   "n": 0,
+   "hit": 0,
+   "alt": 0,
+   "draw": 0
+  },
+  "xCand": {
+   "n": 0,
+   "hit": 0,
+   "alt": 0,
+   "draw": 0
+  },
+  "upsets": {
+   "n": 0,
+   "hit": 0,
+   "alt": 0,
+   "draw": 0
+  },
+  "k2": {
+   "n": 0,
+   "hit": 0,
+   "alt": 0,
+   "draw": 0
+  }
+ },
+ "rolling30": {
+  "pvkTips": {
+   "n": 100,
+   "hit": 5,
+   "alt": 3,
+   "draw": 23
+  },
+  "pvkCand": {
+   "n": 185,
+   "hit": 10,
+   "alt": 2,
+   "draw": 46
+  },
+  "xTips": {
+   "n": 0,
+   "hit": 0,
+   "alt": 0,
+   "draw": 0
+  },
+  "xCand": {
+   "n": 0,
+   "hit": 0,
+   "alt": 0,
+   "draw": 0
+  },
+  "upsets": {
+   "n": 108,
+   "hit": 27,
+   "alt": 0,
+   "draw": 24
+  },
+  "k2": {
+   "n": 100,
+   "hit": 59,
+   "alt": 0,
+   "draw": 19
+  }
+ },
+ "items": [],
+ "lessons": [
+  "PV/K, zadnjih 30 dana: promašaji – niko nije vodio na poluvremenu 44%, na poluvremenu je vodila druga ekipa 35%, vodstvo s poluvremena zadržano 17% (od 265)."
+ ],
+ "pending": 0
+}
