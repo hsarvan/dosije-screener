@@ -272,11 +272,47 @@ def rows_of(fixtures, lid=None):
             continue
         tour = m.get("tournament") or m.get("league") or {}
         can = bool(st.get("cancelled") or m.get("cancelled"))
-        rows.append({"id": mid, "t": t, "h": h, "hn": tname(m.get("home")), "a": a, "an": tname(m.get("away")),
-                     "fin": bool(st.get("finished") or m.get("finished")) and not can and not st.get("awarded"),
-                     "can": can, "url": m.get("pageUrl"),
-                     "lg": lid or as_int(tour.get("leagueId") or tour.get("id")), "ln": tour.get("name")})
+        fin = bool(st.get("finished") or m.get("finished")) and not can and not st.get("awarded")
+        row = {"id": mid, "t": t, "h": h, "hn": tname(m.get("home")), "a": a, "an": tname(m.get("away")),
+               "fin": fin, "can": can, "url": m.get("pageUrl"),
+               "lg": lid or as_int(tour.get("leagueId") or tour.get("id")), "ln": tour.get("name")}
+        sc = SCORE_RE.match(str(st.get("scoreStr") or "")) if fin else None
+        if sc:
+            row["sc"] = [int(sc[1]), int(sc[2])]
+        rows.append(row)
     return rows
+
+
+SCORE_RE = re.compile(r"^\s*(\d+)\s*-\s*(\d+)\s*$")
+
+
+def league_season_stats(lg):
+    """Remiji u ligi: prošla i tekuća sezona (tekuća se osvježava s rasporedom, svakih 18 h).
+    Gdje keš još nema rezultata, uzima mjesečni pregled (data/league_draws.json). -> {"prev": [n, remiji], "cur": [...]}"""
+    def stat(rows):
+        n = d = 0
+        for r in rows or []:
+            if r.get("fin") and r.get("sc"):
+                n += 1
+                d += r["sc"][0] == r["sc"][1]
+        return n, d
+    out = {}
+    cur = (jload(os.path.join(CACHE, f"lgb_{lg['id']}.json"), None) or {}).get("v") or {}
+    n, d = stat(cur.get("rows"))
+    if n >= 10:
+        out["cur"] = [n, d]
+    seasons = cur.get("seasons") or []
+    if len(seasons) > 1:
+        prev = (jload(os.path.join(CACHE, f"lgb_{lg['id']}_{slug(seasons[1])}.json"), None) or {}).get("v") or {}
+        n, d = stat(prev.get("rows"))
+        if n >= 30:
+            out["prev"] = [n, d]
+    ld = LDRAW.get(str(lg["id"])) or {}
+    for k in ("cur", "prev"):
+        x = ld.get(k) or {}
+        if k not in out and x.get("n", 0) >= (10 if k == "cur" else 30):
+            out[k] = [x["n"], x["d"]]
+    return out
 
 
 def league_pool(lg):
@@ -708,8 +744,14 @@ def x_features(fx, ctx, a):
 
 
 def x_flip(fx, xf):
-    """Kandidat za 1/X ili 2/X: prvo mora biti realna šansa za neriješeno, pa međusobni i sklonost ekipa."""
-    if not xf or xf["pd"] < CFG.get("xDrawMin", X_DRAW_MIN):
+    """Kandidat za 1/X ili 2/X (ili None): prvo realna šansa za neriješeno, pa međusobni i sklonost ekipa."""
+    r = x_eval(fx, xf)
+    return r if r and r["cand"] else None
+
+
+def x_eval(fx, xf):
+    """Procjena prelaza u X za svaku analiziranu utakmicu (za dnevnu listu), s oznakom je li kandidat."""
+    if not xf:
         return None
     ld = league_draw(fx["lid"])
     ldh, bdh, lda, bda = (len(xf[k]) for k in ("ldh", "bdh", "lda", "bda"))
@@ -720,8 +762,8 @@ def x_flip(fx, xf):
     f_p = min(1.12, max(0.85, (xf["p1x"] + xf["p2x"]) / X_PMEAN))
     f_l = 1.0 if ld is None else (1.05 if ld >= 0.27 else (0.93 if ld < 0.24 else 1.0))   # izmjereno, v. gore
     est = X_BASE * f_t * f_p * f_l * X_CAL[0]
-    if not (max(xh, xa) >= 3 or hx1 or hx2) or est < CFG.get("xListMin", 0.12):
-        return None
+    cand = xf["pd"] >= CFG.get("xDrawMin", X_DRAW_MIN) and bool(max(xh, xa) >= 3 or hx1 or hx2) \
+        and est >= CFG.get("xListMin", 0.12)
     e2, e1 = lda + bdh + len(hx2), ldh + bda + len(hx1)
     sel = "2/X" if e2 > e1 else ("1/X" if e1 > e2 else ("2/X" if xf["p2x"] > xf["p1x"] else "1/X"))
     hn, an, url = fx["hn"], fx["an"], fx.get("url")
@@ -753,8 +795,8 @@ def x_flip(fx, xf):
         signals.append(x)
         texts.append(f"Međusobni {dmy(m['t'])} {m['hn']}–{m['an']} {score_txt(m)}: prelaz u X.")
     return {"pick": sel, "alt": x_other(sel), "est": round(est * 100), "pD": pdp,
-            "lD": None if ld is None else round(ld * 100), "xLeague": top,
-            "tip": est >= CFG.get("xTipMin", 0.15), "signals": signals, "text": " ".join(texts)[:900]}
+            "lD": None if ld is None else round(ld * 100), "xLeague": top, "cand": cand,
+            "tip": cand and est >= CFG.get("xTipMin", 0.15), "signals": signals, "text": " ".join(texts)[:900]}
 
 
 def x_feat_row(xf):
@@ -1246,7 +1288,8 @@ def screen(fx_list, by_id, live):
         a["upset"] = upset(f, ctx)
         a["k2"] = three_for_three(f, ctx)
         a["xf"] = x_features(f, ctx, a)
-        a["xflip"] = x_flip(f, a["xf"])
+        a["xeval"] = x_eval(f, a["xf"])
+        a["xflip"] = a["xeval"] if a["xeval"] and a["xeval"]["cand"] else None
         out.append((f, a))
     return out, pools, complete
 
@@ -1336,6 +1379,100 @@ def x_stats():
                 st["tipDir"] += int(hit_d)
                 st["tipDraw"] += int(drw)
     return st
+
+
+def board_x(x):
+    """Sažetak procjene prelaza u X za dnevnu listu."""
+    if not x:
+        return None
+    out = {"pick": x["pick"], "alt": x["alt"], "est": x["est"], "pD": x["pD"], "cand": x["cand"], "tip": x["tip"],
+           "notes": [s["note"] for s in x["signals"]][:4]}
+    if x["cand"]:
+        out["text"] = x["text"]
+    return out
+
+
+def build_board(day, by_id, res_map=None, now=None):
+    """Sve utakmice iz pregleda za jedan dan, po ligama: X lige (⭐) prve, remiji lige prošle i ove sezone,
+    procjena za 1/X i 2/X (kad je analiza urađena) i rezultat kad je utakmica završena. -> board/DAN.json"""
+    now = now or dt.datetime.now(UTC)
+    res_map = res_map or {}
+    path = os.path.join(ROOT, "board", f"{day.isoformat()}.json")
+    prev = {m["fid"]: m for lg in (jload(path, {}) or {}).get("leagues", []) for m in lg.get("matches", [])}
+    utc_days = sorted({(dt.datetime.combine(day, dt.time(0), TZ) + dt.timedelta(hours=h)).astimezone(UTC).date()
+                       for h in (0, 23)})
+    fx = fixtures_for(utc_days, by_id, lambda st, t: t.astimezone(TZ).date() == day and not st.get("cancelled"))
+    leagues = {}
+    analysed = 0
+    for f in sorted(fx.values(), key=lambda f: f["utc"]):
+        lg = by_id[f["lid"]]
+        L = leagues.get(lg["id"])
+        if L is None:
+            st = league_season_stats(lg)
+            pn = (st.get("prev") or [0, 0])[0] + (st.get("cur") or [0, 0])[0]
+            pd_ = (st.get("prev") or [0, 0])[1] + (st.get("cur") or [0, 0])[1]
+            pooled = (pd_ + 50 * 0.25) / (pn + 50) if pn else league_draw(lg["id"])
+            L = leagues[lg["id"]] = {
+                "id": lg["id"], "name": f"{COUNTRY.get(lg['cc'], lg['cc'])} · {lg['name']}",
+                "star": bool(pooled is not None and pooled >= CFG.get("xLeagueTop", X_LEAGUE_TOP)),
+                "drawPrev": round(st["prev"][1] / st["prev"][0] * 100, 1) if st.get("prev") else None,
+                "nPrev": (st.get("prev") or [None])[0],
+                "drawCur": round(st["cur"][1] / st["cur"][0] * 100, 1) if st.get("cur") else None,
+                "nCur": (st.get("cur") or [None])[0], "matches": []}
+        m = {"fid": f["id"], "t": f["utc"].astimezone(TZ).strftime("%H:%M"), "utc": f["utc"].isoformat(timespec="minutes"),
+             "h": f["hn"], "a": f["an"], "url": f.get("url")}
+        old = prev.get(f["id"]) or {}
+        fa = res_map.get(f["id"])
+        if fa:
+            a = fa[1]
+            m["x"] = board_x(a.get("xeval"))
+            c = a.get("cand") or {}
+            if a.get("score", 0) >= CFG.get("listMin", 8) and c.get("sel"):
+                m["pvk"] = {"sel": c["sel"], "alt": c.get("alt"), "score": a["score"],
+                            "tip": a["score"] >= CFG.get("htftMin", 20)}
+            u = a.get("upset")
+            if u and u.get("flag"):
+                m["upset"] = {"pick": u["pick"], "odds": u.get("estOdds")}
+            if a.get("k2"):
+                m["k2"] = True
+            m["at"] = now.isoformat(timespec="minutes")
+        else:
+            for k in ("x", "pvk", "upset", "k2", "at"):
+                if old.get(k) is not None:
+                    m[k] = old[k]
+        if m.get("at"):
+            analysed += 1
+        r = HT.get(str(f["id"]))
+        if isinstance(r, list) and r[2] is not None:
+            res_ = {"ft": f"{r[2]}-{r[3]}"}
+            if r[0] is not None:
+                htft = res(r[0], r[1]) + "/" + res(r[2], r[3])
+                res_.update({"ht": f"{r[0]}-{r[1]}", "htft": htft})
+                if m.get("x") and m["x"].get("cand"):
+                    res_["xHit"] = htft == m["x"]["pick"]
+                    res_["xAny"] = htft in XSELS
+                if m.get("pvk"):
+                    res_["pvkHit"] = htft == m["pvk"]["sel"]
+            m["res"] = res_
+        elif f["utc"] <= now:
+            m["live"] = True
+        L["matches"].append(m)
+    lst = sorted(leagues.values(), key=lambda L: (not L["star"], -((L["drawCur"] if L["drawCur"] is not None
+                                                                     else L["drawPrev"]) or 0), L["name"]))
+    xs = [m["x"] for L in lst for m in L["matches"] if m.get("x")]
+    bd = {"date": day.isoformat(), "generatedAt": now.isoformat(timespec="seconds"), "leagues": lst,
+          "counts": {"matches": sum(len(L["matches"]) for L in lst), "analysed": analysed,
+                     "xTips": sum(1 for x in xs if x["tip"]), "xCand": sum(1 for x in xs if x["cand"]),
+                     "stars": sum(1 for L in lst if L["star"])}}
+    # baza prima do 256 KB po dokumentu: obrazloženja ostaju samo uz prijedloge
+    if len(json.dumps(bd, ensure_ascii=False)) > 220_000:
+        for L in lst:
+            for m in L["matches"]:
+                if m.get("x") and not m["x"].get("tip"):
+                    m["x"].pop("text", None)
+                    m["x"]["notes"] = m["x"]["notes"][:2]
+    jsave(path, bd, pretty=False)
+    return bd
 
 
 def x_calibrate():
@@ -1541,6 +1678,13 @@ def run_settle():
     stats = calibrate()
     xst = x_calibrate()
     rev = build_review(day, before, stats, xst)
+    try:
+        by_id = {lg["id"]: lg for lg in resolve_leagues()}
+        loc = now.astimezone(TZ).date()
+        for d_ in sorted({day, loc, loc + dt.timedelta(days=1)}):
+            build_board(d_, by_id, None, now)
+    except Exception as e:  # noqa: BLE001
+        print("Dnevna lista nije osvježena:", repr(e)[:200])
     print(json.dumps({"dan": day.isoformat(), "analiza": bool(rev), "ukupno": (rev or {}).get("totals"),
                       "ceka": (rev or {}).get("pending")}, ensure_ascii=False))
     return 0
@@ -1665,7 +1809,11 @@ def main():
             jsave(os.path.join(DATA, "ht.json"), HT)
     now = dt.datetime.now(UTC)
     today = now.astimezone(TZ).date().isoformat()
-    end = now + dt.timedelta(hours=CFG.get("windowHours", 24))
+    loc_today = now.astimezone(TZ).date()
+    # ostatak današnjeg dana i cijeli sutrašnji, da lista za sutra već ima analizu
+    end = dt.datetime.combine(loc_today + dt.timedelta(days=2), dt.time(0), TZ).astimezone(UTC)
+    if CFG.get("windowHours"):
+        end = max(end, now + dt.timedelta(hours=CFG["windowHours"]))
     report = {"date": today, "generatedAt": now.isoformat(timespec="seconds"),
               "window": [now.isoformat(timespec="minutes"), end.isoformat(timespec="minutes")]}
     matches = []
@@ -1759,6 +1907,12 @@ def main():
         report["screened"] = screened
         report.update({"withData": nominal, "candidates": len(matches),
                        "tips": sum(1 for m in matches if m["htftTip"])})
+        res_map = {f["id"]: (f, a) for f, a in res_}
+        for d_ in (loc_today, loc_today + dt.timedelta(days=1)):
+            try:
+                build_board(d_, by_id, res_map, now)
+            except Exception as e:  # noqa: BLE001
+                NOTES.append(f"Dnevna lista {d_} nije napravljena: {e!r}"[:160])
     except Blocked as e:
         NOTES.append(str(e))
     except Exception as e:  # noqa: BLE001

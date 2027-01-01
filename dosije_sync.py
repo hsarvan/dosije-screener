@@ -2,7 +2,7 @@
 """Upis u Dosije preko fajlova (jeftino za Claude zadatak: ne prepisuje dokumente, samo šalje putanje).
 
 1) Claude sačuva trenutno stanje baze: db_list analyses / meta / reviews s as_file=true (svaka strana jedan fajl).
-2) python3 dosije_sync.py --analyses F1 [F2 ...] --meta F --reviews F
+2) python3 dosije_sync.py --analyses F1 [F2 ...] --meta F --reviews F --xdays F
    -> .sync/NNN_*.json (dokumenti) i .sync/manifest.json: serije za db_write_files (do 40 fajlova po seriji)
 3) Claude za svaku seriju pozove db_write_files s tačno tim stavkama.
 """
@@ -44,12 +44,14 @@ def main():
     ap.add_argument("--analyses", nargs="*", default=[])
     ap.add_argument("--meta", nargs="*", default=[])
     ap.add_argument("--reviews", nargs="*", default=[])
+    ap.add_argument("--xdays", nargs="*", default=[])
     ap.add_argument("--today")
     a = ap.parse_args()
     plan = DI.build_plan(a.today)
     have = read_list(a.analyses)
     meta = read_list(a.meta)
     revs = read_list(a.reviews)
+    xdays = read_list(a.xdays)
     shutil.rmtree(OUT, ignore_errors=True)
     os.makedirs(OUT)
     ops, n = [], [0]
@@ -96,7 +98,21 @@ def main():
             continue
         put("set", f"reviews/{day}", rv, cur["version"] if cur else None)
         nrev += 1
-    status = f"ok: {created} upisano, {updated} osvježeno, {closed} zatvoreno, {nrev} analiza"
+    # dnevne liste za tab 1/X · 2/X: jučer (rezultati), danas, sutra
+    nday = 0
+    for back in (-1, 0, 1):
+        day = (today + dt.timedelta(days=back)).isoformat()
+        p = os.path.join(ROOT, "board", f"{day}.json")
+        if not os.path.exists(p):
+            continue
+        with open(p, encoding="utf-8") as f:
+            bd = json.load(f)
+        cur = xdays.get(day)
+        if cur and cur["data"].get("generatedAt") == bd.get("generatedAt"):
+            continue
+        put("set", f"xdays/{day}", bd, cur["version"] if cur else None)
+        nday += 1
+    status = f"ok: {created} upisano, {updated} osvježeno, {closed} zatvoreno, {nrev} analiza, {nday} dnevnih lista"
     sc = meta.get("scanner")
     fields = dict(plan["scanner"] or {})
     fields.update({"importAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),

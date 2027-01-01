@@ -1,6 +1,6 @@
 {
-  "windowHours": 24,
-  "maxFixtures": 200,
+  "windowHours": 0,
+  "maxFixtures": 400,
   "listMax": 40,
   "listMin": 5,
   "htftMin": 20,
