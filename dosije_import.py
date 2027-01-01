@@ -40,9 +40,9 @@ def outcome(ft):
     return "H" if h > a else ("A" if h < a else "D")
 
 
-def main():
+def build_plan(today=None):
     now = dt.datetime.now(TZ)
-    today = sys.argv[1] if len(sys.argv) > 1 else now.date().isoformat()
+    today = today or now.date().isoformat()
     days = int(os.environ.get("DOSIJE_DAYS", "5"))
     plan = {"today": today, "create": [], "settle": [], "scanner": None, "dates": []}
 
@@ -95,7 +95,12 @@ def main():
             else:
                 continue
             plan["settle"].append({"path": f"analyses/{doc_id}", "fixtureId": fid, "fields": fields})
+    return plan
 
+
+def main():
+    plan = build_plan(sys.argv[1] if len(sys.argv) > 1 else None)
+    today = plan["today"]
     with open("/tmp/dosije_plan.json", "w", encoding="utf-8") as f:
         json.dump(plan, f, ensure_ascii=False)
     print(json.dumps({

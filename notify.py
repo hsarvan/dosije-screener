@@ -196,6 +196,64 @@ def build_x(today):
     return text if len(text) <= 4000 else text[:3990] + "…"
 
 
+def build_review(day=None):
+    """Večernja analiza: ponuđene utakmice dana, pogođeno ili promašeno i zašto, i šta je model naučio."""
+    files = sorted(f for f in os.listdir(os.path.join(ROOT, "review")) if f.endswith(".json")) \
+        if os.path.isdir(os.path.join(ROOT, "review")) else []
+    if day:
+        files = [f for f in files if f[:10] <= day.isoformat()]
+    if not files:
+        return None, None
+    rev = load(os.path.join(ROOT, "review", files[-1]), {}) or {}
+    d = dt.date.fromisoformat(rev["date"])
+    T, R = rev.get("totals") or {}, rev.get("rolling30") or {}
+    its = rev.get("items") or []
+    if not any(i["status"] in ("pogođen", "promašen", "drugi smjer") for i in its):
+        return rev["date"], None        # još nijedan rezultat: ništa za analizu
+    icon = {"pogođen": "✅", "promašen": "❌", "drugi smjer": "↔️", "čeka": "⏳", "odgođeno": "⏸", "bez poluvremena": "❔"}
+
+    def res_txt(i):
+        if not i.get("ft"):
+            return ""
+        return f" → {i['ft'].replace('-', ':')}" + (f" (PV {i['ht'].replace('-', ':')})" if i.get("ht") else "")
+
+    def line(i, why=True):
+        w = f" · {e(i['why'])}" if why and i.get("why") and i["status"] != "pogođen" else ""
+        return f"{icon.get(i['status'], '•')} <b>{e(i['match'])}</b> {e(i['sel'])}{res_txt(i)}{w}"
+
+    def frac(t):
+        return f"{t.get('hit', 0)}/{t.get('n', 0)}" if t.get("n") else "—"
+    out = [f"📊 <b>Analiza dana · {DAYS[d.weekday()]} {d:%d.%m.}</b>"]
+    for cat, head, tk, ck in (("pvk", "🎯 PV/K", "pvkTips", "pvkCand"), ("x", "🤝 Prelaz u X", "xTips", "xCand")):
+        g = [i for i in its if i["cat"] == cat]
+        if not g:
+            continue
+        extra = f" · remi {T[tk]['draw'] + T[ck]['draw']}" if cat == "x" and (T[tk]["n"] + T[ck]["n"]) else ""
+        out.append(f"\n{head}: prijedlozi {frac(T[tk])} · kandidati {frac(T[ck])}{extra}")
+        out += [line(i) for i in g if i["tip"]]
+        shown = [i for i in g if not i["tip"] and i["status"] in ("pogođen", "drugi smjer")]
+        out += [line(i) for i in shown]
+        rest = [i for i in g if not i["tip"] and i not in shown and i["status"] == "promašen"]
+        if rest:
+            out.append(f"   ostali kandidati: {len(rest)} promašeno")
+    for cat, head, key in (("upset", "💰 Velike kvote", "upsets"), ("k2", "🏠 3 za 3", "k2")):
+        g = [i for i in its if i["cat"] == cat]
+        if g:
+            hits = [i for i in g if i["status"] == "pogođen"]
+            out.append(f"\n{head}: {frac(T[key])}" + ("".join(f"\n{line(i, False)}" for i in hits)))
+    if rev.get("pending"):
+        out.append(f"\n⏳ Još bez rezultata: {rev['pending']} (upisuje se pri sljedećem pregledu)")
+    if rev.get("lessons"):
+        out.append("\n📚 <b>Šta je naučio</b>")
+        out += [f"• {e(x)}" for x in rev["lessons"][:7]]
+    if R:
+        out.append(f"\n📈 Zadnjih 30 dana: PV/K prijedlozi {frac(R.get('pvkTips', {}))} · prelaz u X {frac(R.get('xTips', {}))}"
+                   f" · velike kvote {frac(R.get('upsets', {}))} · 3 za 3 {frac(R.get('k2', {}))}")
+    out.append(f'<a href="{APP}">Otvori Dosije</a>')
+    text = "\n".join(out)
+    return rev["date"], (text if len(text) <= 4000 else text[:3990] + "…")
+
+
 def main():
     raw = os.environ.get("TELEGRAM_BOT_TOKEN", "")
     m = re.search(r"\d{6,}:[A-Za-z0-9_-]{30,}", raw)
@@ -206,15 +264,31 @@ def main():
     today = dt.datetime.now(TZ).date()
     mark = os.path.join(ROOT, "data", "telegram_sent.json")
     manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" or "--force" in sys.argv
-    if not manual and (load(mark, {}) or {}).get("date") == today.isoformat():
+    review = (os.environ.get("NOTIFY_MODE", "").strip() == "review")
+    if not review and not manual and (load(mark, {}) or {}).get("date") == today.isoformat():
         print("Poruka za danas je već poslana.")
         return 0
     cid = chat_id(token)
     if not cid:
         print("Chat nije pronađen: pošalji botu bilo koju poruku (npr. /start) pa pokreni ponovo.")
         return 0
-    # NOTIFY_MODE: all (jutarnji pregled), prelazi (dugme 1/2 · 2/1), x (dugme 1/X · 2/X)
+    # NOTIFY_MODE: all (jutarnji pregled), prelazi (dugme 1/2 · 2/1), x (dugme 1/X · 2/X), review (analiza dana)
     mode = os.environ.get("NOTIFY_MODE", "all").strip() or "all"
+    if mode == "review":
+        rmark = os.path.join(ROOT, "data", "review_sent.json")
+        day, txt = build_review()
+        if not txt:
+            print("Nema analize dana.")
+            return 0
+        if not manual and (load(rmark, {}) or {}).get("date") == day:
+            print("Analiza za", day, "je već poslana.")
+            return 0
+        r = tg(token, "sendMessage", chat_id=cid, text=txt, parse_mode="HTML", disable_web_page_preview="true")
+        print("Analiza dana poslana:", r.get("ok"))
+        if r.get("ok"):
+            with open(rmark, "w", encoding="utf-8") as f:
+                json.dump({"date": day}, f)
+        return 0
     if mode == "x":
         txt = build_x(today) or (f"🤝 <b>Prelaz u X · {DAYS[today.weekday()]} {today:%d.%m.}</b>\n"
                                  "Danas nema kandidata za 1/X ili 2/X.")
@@ -245,6 +319,6 @@ def main():
 if __name__ == "__main__":
     if "--preview" in sys.argv:
         day = dt.date.fromisoformat(sys.argv[-1]) if sys.argv[-1][:2] == "20" else dt.datetime.now(TZ).date()
-        print(build_x(day) if "--x" in sys.argv else build(day))
+        print(build_review(day)[1] if "--review" in sys.argv else (build_x(day) if "--x" in sys.argv else build(day)))
     else:
         sys.exit(main())

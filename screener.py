@@ -654,10 +654,11 @@ def upset(fx, ctx):
 # Međusobni prelazi u X na tim podacima nisu dizali pogodak, ali se prikazuju i prate u učenju.
 # Lige (data/league_draws.json, zadnje dvije sezone): remiji iz prošle sezone dobro najavljuju ovu (lige s 30%+
 # remija: 31% ove sezone, lige ispod 24%: 22%), ali prelaz u X raste tek malo (10% -> 11%): višak remija su
-# uglavnom X/X. Zato se prelaz u X traži samo u ligama s barem prosječno remija, a "X lige" (28%+) idu prve.
+# uglavnom X/X. Prelaz u X se traži u svim ligama; "X lige" (28%+) su označene zvjezdicom i idu prve.
 XSELS = ("1/X", "2/X")
 X_BASE, X_PMEAN, X_DRAW_MIN = 0.11, 0.098, 0.25
-X_LEAGUE_MIN, X_LEAGUE_TOP = 0.25, 0.28
+X_LEAGUE_TOP = 0.28
+X_CAL = [1.0]    # korekcija procjene iz uživo rezultata (x_calibrate)
 
 
 def league_draw(lid):
@@ -711,8 +712,6 @@ def x_flip(fx, xf):
     if not xf or xf["pd"] < CFG.get("xDrawMin", X_DRAW_MIN):
         return None
     ld = league_draw(fx["lid"])
-    if ld is not None and ld < CFG.get("xLeagueMin", X_LEAGUE_MIN):
-        return None
     ldh, bdh, lda, bda = (len(xf[k]) for k in ("ldh", "bdh", "lda", "bda"))
     xh, xa = ldh + bdh, lda + bda
     hx1, hx2 = xf["hx1"], xf["hx2"]
@@ -720,7 +719,7 @@ def x_flip(fx, xf):
     f_t = 1.5 if strong else (1.1 if max(xh, xa) >= 3 else 0.95)
     f_p = min(1.12, max(0.85, (xf["p1x"] + xf["p2x"]) / X_PMEAN))
     f_l = 1.0 if ld is None else (1.05 if ld >= 0.27 else (0.93 if ld < 0.24 else 1.0))   # izmjereno, v. gore
-    est = X_BASE * f_t * f_p * f_l
+    est = X_BASE * f_t * f_p * f_l * X_CAL[0]
     if not (max(xh, xa) >= 3 or hx1 or hx2) or est < CFG.get("xListMin", 0.12):
         return None
     e2, e1 = lda + bdh + len(hx2), ldh + bda + len(hx1)
@@ -1339,6 +1338,214 @@ def x_stats():
     return st
 
 
+def x_calibrate():
+    """Uči iz uživo rezultata: koliko su se procjene prelaza u X ostvarile, i koji znakovi zaista pogađaju.
+    Korekcija = (pogoci + 8) / (očekivano + 8), između 0,6 i 1,6: treba nekoliko desetina prijedloga da se pomjeri."""
+    n = hits = 0
+    exp = 0.0
+    sig = {}
+
+    def add(key, hit):
+        c = sig.setdefault(key, [0, 0])
+        c[0] += 1
+        c[1] += int(hit)
+    allx = [0, 0]
+    for path in glob.glob(os.path.join(DATA, "samples", "*.json")):
+        for smp in jload(path, {}).values():
+            o = str(smp.get("o") or "")
+            if smp.get("bt") or not re.fullmatch(r"[12X]/[12X]", o):
+                continue
+            hit = o in XSELS
+            xf = smp.get("xf")
+            if xf:
+                allx[0] += 1
+                allx[1] += int(hit)
+                ldh, bdh, lda, bda = xf[0], xf[1], xf[2], xf[3]
+                if lda >= 3 or bdh >= 3:
+                    add("jaka sklonost (gost vodi pa remi ili domaćin izvuče remi, 3+)", hit)
+                elif max(ldh + bdh, lda + bda) >= 3:
+                    add("ekipa s 3+ prelaza u X u zadnjih 15", hit)
+                if xf[8] + xf[9]:
+                    add("prelaz u X u zadnjih 5 međusobnih", hit)
+                if xf[10] >= 0.28:
+                    add("model: remi 28%+", hit)
+            xp = smp.get("xp")
+            if xp:
+                n += 1
+                hits += int(hit)
+                exp += xp[1] / 100
+    cal = round(min(1.6, max(0.6, (hits + 8) / (exp + 8))), 2) if n else 1.0
+    X_CAL[0] = cal
+    st = {"at": dt.datetime.now(UTC).isoformat(timespec="seconds"), "n": n, "hits": hits, "exp": round(exp, 1),
+          "cal": cal, "all": allx, "signals": {k: {"n": v[0], "hits": v[1]} for k, v in sig.items()}}
+    jsave(os.path.join(DATA, "x_stats.json"), st, pretty=True)
+    return st
+
+
+def review_day(now):
+    """Dan za analizu: večernji pregled gleda današnje utakmice, jutarnji (poslije 7 h) jučerašnje."""
+    return (now.astimezone(TZ) - dt.timedelta(hours=7)).date()
+
+
+def why_miss(sel, htft, ht, ft):
+    """Zašto tip nije prošao (poluvrijeme i kraj u odnosu na traženo). -> (opis, vrsta promašaja)"""
+    a, b = sel.split("/")
+    h, f = htft.split("/")
+    who = {"1": "domaćin", "2": "gost"}
+    if h != a:
+        if h == "X":
+            return (f"na poluvremenu {ht.replace('-', ':')}, niko nije vodio" + (", remi je bio" if f == "X" else ""),
+                    "niko nije vodio na poluvremenu")
+        return f"na poluvremenu je vodio {who[h]} ({ht.replace('-', ':')})", "na poluvremenu je vodila druga ekipa"
+    if f == a:
+        return f"{who[a]} je poveo i zadržao vodstvo ({ft.replace('-', ':')})", "vodstvo s poluvremena zadržano"
+    if f == "X":
+        return f"{who[a]} je poveo, drugi su izjednačili, ali nisu okrenuli ({ft.replace('-', ':')})", "izjednačeno, bez preokreta"
+    return f"{who[a]} je poveo, ali je izgubio ({ft.replace('-', ':')})", "vodeća ekipa je izgubila"
+
+
+def review_items(day):
+    """Ponuđene utakmice jednog dana s ishodom: PV/K, prelaz u X, velike kvote, 3 za 3. -> (stavke, vrste promašaja)"""
+    d = day.isoformat()
+    cand = jload(os.path.join(ROOT, "candidates", f"{d}.json"), None)
+    if not cand:
+        return None, {}
+    rows = {r.get("docId"): r for r in jload(os.path.join(ROOT, "results", f"{d}.json"), {"matches": []}).get("matches", [])}
+
+    def outcome(fid, doc_id=None):
+        r = rows.get(doc_id) if doc_id else None
+        if r:
+            return r.get("status"), r.get("ht"), r.get("ft"), r.get("htft")
+        o = HT.get(str(fid))
+        if o == "c":
+            return "VOID", None, None, None
+        if isinstance(o, list) and o[2] is not None:
+            if o[0] is None:
+                return "NOHT", None, f"{o[2]}-{o[3]}", None
+            return "FT", f"{o[0]}-{o[1]}", f"{o[2]}-{o[3]}", res(o[0], o[1]) + "/" + res(o[2], o[3])
+        return None, None, None, None
+    items, miss_kinds = [], {}
+
+    def item(cat, m, sel, alt, tip, score, notes, doc_id=None):
+        st, ht, ft, htft = outcome(m["fixtureId"], doc_id)
+        it = {"cat": cat, "tip": bool(tip), "match": f"{m['home']} – {m['away']}", "league": m.get("league"),
+              "kickoff": m.get("kickoff") or (m.get("doc") or {}).get("kickoff"), "sel": sel, "alt": alt,
+              "score": score, "ht": ht, "ft": ft, "htft": htft, "docId": doc_id}
+        if st is None:
+            it["status"] = "čeka"
+        elif st == "VOID":
+            it["status"] = "odgođeno"
+        elif st == "NOHT" or not htft:
+            it["status"] = "bez poluvremena"
+        elif cat in ("pvk", "x"):
+            if htft == sel:
+                it["status"], it["why"] = "pogođen", "pogođeno: " + "; ".join(n for n in notes[:2] if n)
+            elif alt and htft == alt:
+                it["status"], it["why"] = "drugi smjer", f"prošao drugi smjer ({alt})"
+            else:
+                it["status"] = "promašen"
+                it["why"], k = why_miss(sel, htft, ht, ft)
+                if htft in (SELS if cat == "pvk" else XSELS):
+                    it["why"], k = f"prelaz je bio, ali u drugom smjeru ({htft})", "prelaz u drugom smjeru"
+                miss_kinds.setdefault(cat, {}).setdefault(k, 0)
+                miss_kinds[cat][k] += 1
+        else:  # velike kvote (1 ili 2) i 3 za 3 (1): konačan ishod
+            f = htft.split("/")[1]
+            it["status"] = "pogođen" if f == sel else "promašen"
+            it["why"] = ("pogođeno: " + "; ".join(notes[:1])) if f == sel else \
+                {"1": "pobijedio domaćin", "2": "pobijedio gost", "X": "remi"}[f] + f" ({ft.replace('-', ':')})"
+        items.append(it)
+    for m in cand.get("matches", []):
+        c = m.get("htftTip") or m.get("cand") or {}
+        if c.get("sel"):
+            item("pvk", m, c["sel"], c.get("alt"), m.get("htftTip"), c.get("score"),
+                 [x.get("note", "") for x in (m.get("doc") or {}).get("signals", []) if x.get("dir") == c["sel"]],
+                 m.get("docId"))
+    for m in cand.get("xdocs", []):
+        item("x", m, m["pick"], m.get("alt"), m.get("tip"), m.get("est"),
+             [x.get("note", "") for x in (m.get("doc") or {}).get("signals", [])], m.get("docId"))
+    for u in cand.get("upsets", []):
+        item("upset", u, u["pick"], None, True, u.get("estOdds"), u.get("why") or [])
+    for k in cand.get("k2", []):
+        item("k2", k, "1", None, True, k.get("estOdds"), k.get("why") or [])
+    return items, miss_kinds
+
+
+def tally(items, cat, tip=None):
+    g = [i for i in items if i["cat"] == cat and (tip is None or i["tip"] == tip)
+         and i["status"] in ("pogođen", "promašen", "drugi smjer")]
+    return {"n": len(g), "hit": sum(1 for i in g if i["status"] == "pogođen"),
+            "alt": sum(1 for i in g if i["status"] == "drugi smjer"),
+            "draw": sum(1 for i in g if (i.get("htft") or "  X")[2] == "X")}
+
+
+def build_review(day, before=None, stats=None, xst=None):
+    """Analiza ponuđenih utakmica za dan: pogođeno/promašeno i zašto, zadnjih 30 dana, i šta je model naučio."""
+    items, miss_kinds = review_items(day)
+    if items is None:
+        return None
+    cats = (("pvkTips", "pvk", True), ("pvkCand", "pvk", False), ("xTips", "x", True), ("xCand", "x", False),
+            ("upsets", "upset", None), ("k2", "k2", None))
+    totals = {k: tally(items, c, t) for k, c, t in cats}
+    # zadnjih 30 dana: koliko prolazi i gdje najčešće griješi
+    roll, roll_kinds = [], {}
+    for back in range(0, 30):
+        its, mk = review_items(day - dt.timedelta(days=back))
+        if its:
+            roll += its
+            for cat, kinds in mk.items():
+                for k, v in kinds.items():
+                    roll_kinds.setdefault(cat, {}).setdefault(k, 0)
+                    roll_kinds[cat][k] += v
+    rolling = {k: tally(roll, c, t) for k, c, t in cats}
+    lessons = []
+    for cat, label in (("pvk", "PV/K"), ("x", "Prelaz u X")):
+        mk = sorted((miss_kinds.get(cat) or {}).items(), key=lambda kv: -kv[1])
+        tot = sum(v for _, v in mk)
+        if tot:
+            lessons.append(f"{label} danas: najčešći promašaj – {mk[0][0]} ({mk[0][1]} od {tot}).")
+        rk = sorted((roll_kinds.get(cat) or {}).items(), key=lambda kv: -kv[1])
+        rt = sum(v for _, v in rk)
+        if rt >= 5:
+            lessons.append(f"{label}, zadnjih 30 dana: promašaji – " +
+                           ", ".join(f"{k} {round(v / rt * 100)}%" for k, v in rk[:3]) + f" (od {rt}).")
+    if before and stats:
+        for rid, name in RULES.items():
+            b, a = (before.get("rules") or {}).get(rid), (stats.get("rules") or {}).get(rid)
+            if a and b and abs(a["mult"] - b["mult"]) >= 0.01:
+                lessons.append(f"Pravilo {rid} ({name}): faktor {b['mult']:.2f} → {a['mult']:.2f}, "
+                               f"pogađa {a['hits']} od {a['n']}.".replace(".", ",", 2))
+    if xst and xst.get("n"):
+        lessons.append(f"Prelaz u X: do sada {xst['hits']} od {xst['n']} kandidata (očekivano {xst['exp']:.1f}), "
+                       f"korekcija procjene {xst['cal']:.2f}.".replace(".", ",", 2))
+    if xst:
+        base = round(xst["all"][1] / xst["all"][0] * 100) if xst.get("all") and xst["all"][0] else None
+        for k, v in sorted((xst.get("signals") or {}).items(), key=lambda kv: -kv[1]["n"]):
+            if v["n"] >= 30 and base is not None:
+                lessons.append(f"Znak „{k}”: prelaz u X {round(v['hits'] / v['n'] * 100)}% od {v['n']} utakmica "
+                               f"(sve utakmice {base}%).")
+    rev = {"date": day.isoformat(), "generatedAt": dt.datetime.now(UTC).isoformat(timespec="seconds"),
+           "totals": totals, "rolling30": rolling, "items": items, "lessons": lessons[:12],
+           "pending": sum(1 for i in items if i["status"] == "čeka")}
+    jsave(os.path.join(ROOT, "review", f"{day.isoformat()}.json"), rev, pretty=True)
+    return rev
+
+
+def run_settle():
+    """Večernji pregled: zatvori rezultate, nauči iz njih i napiši analizu dana (bez novog skeniranja)."""
+    now = dt.datetime.now(UTC)
+    before = jload(os.path.join(DATA, "rule_stats.json"), None)
+    settle(now)
+    day = review_day(now)
+    fill_outcomes(now)          # ishodi svih pregledanih utakmica (i velike kvote, 3 za 3)
+    stats = calibrate()
+    xst = x_calibrate()
+    rev = build_review(day, before, stats, xst)
+    print(json.dumps({"dan": day.isoformat(), "analiza": bool(rev), "ukupno": (rev or {}).get("totals"),
+                      "ceka": (rev or {}).get("pending")}, ensure_ascii=False))
+    return 0
+
+
 def run_backtest():
     """Provjera unazad: za odigrane utakmice u periodu izračunaj šta bi pravila rekla prije početka i uporedi s ishodom."""
     req = jload(os.path.join(ROOT, "backtest_request.json"), None) or {}
@@ -1451,6 +1658,11 @@ def main():
             return run_backtest()
         finally:
             jsave(os.path.join(DATA, "ht.json"), HT)
+    if "--settle" in sys.argv:
+        try:
+            return run_settle()
+        finally:
+            jsave(os.path.join(DATA, "ht.json"), HT)
     now = dt.datetime.now(UTC)
     today = now.astimezone(TZ).date().isoformat()
     end = now + dt.timedelta(hours=CFG.get("windowHours", 24))
@@ -1458,9 +1670,16 @@ def main():
               "window": [now.isoformat(timespec="minutes"), end.isoformat(timespec="minutes")]}
     matches = []
     try:
+        before = jload(os.path.join(DATA, "rule_stats.json"), None)
         settle(now)
         fill_outcomes(now)
-        report["rules"] = rules_brief(calibrate())
+        stats = calibrate()
+        report["rules"] = rules_brief(stats)
+        xst = x_calibrate()
+        try:   # analiza jučerašnjeg dana (ako večernji pregled nije stigao)
+            build_review(now.astimezone(TZ).date() - dt.timedelta(days=1), before, stats, xst)
+        except Exception as e:  # noqa: BLE001
+            NOTES.append(f"Analiza dana nije uspjela: {e!r}"[:160])
         leagues = resolve_leagues()
         by_id = {lg["id"]: lg for lg in leagues}
         days = sorted({now.date(), end.date(), now.astimezone(TZ).date(), end.astimezone(TZ).date()})
