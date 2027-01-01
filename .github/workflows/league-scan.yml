@@ -1,6 +1,8 @@
 name: Dosije remiji po ligama
-# Koliko remija ima koja liga (zadnje dvije sezone): data/league_draws.json. Pokreće se ručno, npr. jednom mjesečno.
+# Koliko remija ima koja liga (zadnje dvije sezone): data/league_draws.json. Svakog ponedjeljka, i ručno.
 on:
+  schedule:
+    - cron: "10 1 * * 1"
   workflow_dispatch:
 permissions:
   contents: write

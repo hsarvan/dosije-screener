@@ -39,6 +39,36 @@ def read_list(paths):
     return out
 
 
+def xleagues_doc():
+    """Tabela liga s najviše remija (meta/xleagues) iz data/league_draws.json; None bez podataka."""
+    p = os.path.join(ROOT, "data", "league_draws.json")
+    if not os.path.exists(p):
+        return None
+    import screener as S
+    with open(p, encoding="utf-8") as f:
+        d = json.load(f)
+    with open(os.path.join(ROOT, "config.json"), encoding="utf-8") as f:
+        cfg = json.load(f).get("leagues", [])
+    scanned = {int(l["id"]) for l in cfg if l.get("id")} | {(l.get("cc"), (l.get("name") or "").lower()) for l in cfg}
+    rows = []
+    for r in (d.get("leagues") or {}).values():
+        n = r.get("n") or 0
+        if n < 100 or r.get("draw") is None:
+            continue
+        shr = (r["draw"] * n + 50 * 0.25) / (n + 50)
+        cc = r.get("cc") or ""
+        rows.append({"id": r["id"], "name": f"{S.COUNTRY.get(cc, cc)} · {r.get('name', '')}",
+                     "draw": round(shr * 100, 1), "scoreDraw": round((r["draw"] - (r.get("nil") or 0)) * 100, 1),
+                     "goals": r.get("goals"), "x": round(r["x"] * 100, 1) if r.get("x") is not None else None,
+                     "xN": r.get("xN"), "n": n,
+                     "scan": int(r["id"]) in scanned or (cc, (r.get("name") or "").lower()) in scanned})
+    if not rows:
+        return None
+    avg = round(sum(x["draw"] for x in rows) / len(rows), 1)
+    rows.sort(key=lambda x: -x["draw"])
+    return {"leagues": rows[:40], "count": len(rows), "avg": avg, "topDraw": 28, "source": d.get("at")}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--analyses", nargs="*", default=[])
@@ -112,7 +142,15 @@ def main():
             continue
         put("set", f"xdays/{day}", bd, cur["version"] if cur else None)
         nday += 1
-    status = f"ok: {created} upisano, {updated} osvježeno, {closed} zatvoreno, {nrev} analiza, {nday} dnevnih lista"
+    nlg = 0
+    xl = xleagues_doc()
+    curx = meta.get("xleagues")
+    if xl and (not curx or curx["data"].get("source") != xl["source"]
+               or [l.get("scan") for l in curx["data"].get("leagues", [])] != [l["scan"] for l in xl["leagues"]]):
+        put("set", "meta/xleagues", xl, curx["version"] if curx else None)
+        nlg = 1
+    status = (f"ok: {created} upisano, {updated} osvježeno, {closed} zatvoreno, {nrev} analiza, {nday} dnevnih lista"
+              + (", lige osvježene" if nlg else ""))
     sc = meta.get("scanner")
     fields = dict(plan["scanner"] or {})
     fields.update({"importAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
