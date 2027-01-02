@@ -1,16 +1,16 @@
 {
- "at": "2027-01-01T18:25:40+00:00",
+ "at": "2027-01-02T02:16:57+00:00",
  "n": 10,
  "hits": 3,
  "exp": 1.4,
  "cal": 1.17,
  "all": [
-  29,
+  30,
   3
  ],
  "signals": {
   "ekipa s 3+ prelaza u X u zadnjih 15": {
-   "n": 14,
+   "n": 15,
    "hits": 1
   },
   "prelaz u X u zadnjih 5 međusobnih": {
