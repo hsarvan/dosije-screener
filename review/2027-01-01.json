@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2027-01-02T02:16:57+00:00",
+ "generatedAt": "2027-01-02T10:54:09+00:00",
  "totals": {
   "pvkTips": {
    "n": 1,
@@ -997,7 +997,7 @@
   "PV/K, zadnjih 30 dana: promašaji – niko nije vodio na poluvremenu 44%, na poluvremenu je vodila druga ekipa 35%, vodstvo s poluvremena zadržano 16% (od 267).",
   "Prelaz u X danas: najčešći promašaj – niko nije vodio na poluvremenu (3 od 7).",
   "Prelaz u X, zadnjih 30 dana: promašaji – niko nije vodio na poluvremenu 43%, vodstvo s poluvremena zadržano 29%, vodeća ekipa je izgubila 14% (od 7).",
-  "Pravilo R3 (Zbir preokreta obje ekipe (zadnjih 10)): faktor 0,93 → 0,92, pogađa 6 od 178.",
+  "Pravilo R3 (Zbir preokreta obje ekipe (zadnjih 10)): faktor 0,92 → 0,93, pogađa 6 od 178.",
   "Prelaz u X: do sada 3 od 10 kandidata (očekivano 1,4), korekcija procjene 1,17."
  ],
  "pending": 47
