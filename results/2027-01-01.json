@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "updatedAt": "2027-01-01T18:15:11+00:00",
+ "updatedAt": "2027-01-02T11:37:42+00:00",
  "matches": [
   {
    "fixtureId": 5837352,
@@ -105,6 +105,22 @@
    "ht": "0-1",
    "ft": "0-2",
    "htft": "2/2"
+  },
+  {
+   "fixtureId": 1000017613,
+   "docId": "2027-01-02_sydney_brisbane-roar",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "1-1",
+   "htft": "2/X"
+  },
+  {
+   "fixtureId": 1000017613,
+   "docId": "2027-01-02_sydney_brisbane-roar_x",
+   "status": "FT",
+   "ht": "0-1",
+   "ft": "1-1",
+   "htft": "2/X"
   }
  ]
 }

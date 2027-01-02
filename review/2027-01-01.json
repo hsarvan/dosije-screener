@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2027-01-02T10:54:09+00:00",
+ "generatedAt": "2027-01-02T11:37:43+00:00",
  "totals": {
   "pvkTips": {
    "n": 1,
@@ -9,10 +9,10 @@
    "draw": 0
   },
   "pvkCand": {
-   "n": 2,
+   "n": 3,
    "hit": 1,
    "alt": 0,
-   "draw": 0
+   "draw": 1
   },
   "xTips": {
    "n": 4,
@@ -21,10 +21,10 @@
    "draw": 2
   },
   "xCand": {
-   "n": 6,
-   "hit": 0,
+   "n": 7,
+   "hit": 1,
    "alt": 1,
-   "draw": 2
+   "draw": 3
   },
   "upsets": {
    "n": 0,
@@ -47,10 +47,10 @@
    "draw": 23
   },
   "pvkCand": {
-   "n": 187,
+   "n": 188,
    "hit": 11,
    "alt": 2,
-   "draw": 46
+   "draw": 47
   },
   "xTips": {
    "n": 4,
@@ -59,10 +59,10 @@
    "draw": 2
   },
   "xCand": {
-   "n": 6,
-   "hit": 0,
+   "n": 7,
+   "hit": 1,
    "alt": 1,
-   "draw": 2
+   "draw": 3
   },
   "upsets": {
    "n": 108,
@@ -342,11 +342,12 @@
    "sel": "2/1",
    "alt": null,
    "score": 6,
-   "ht": null,
-   "ft": null,
-   "htft": null,
+   "ht": "0-1",
+   "ft": "1-1",
+   "htft": "2/X",
    "docId": "2027-01-02_sydney_brisbane-roar",
-   "status": "čeka"
+   "status": "promašen",
+   "why": "gost je poveo, drugi su izjednačili, ali nisu okrenuli (1:1)"
   },
   {
    "cat": "pvk",
@@ -790,11 +791,12 @@
    "sel": "2/X",
    "alt": "1/X",
    "score": 12,
-   "ht": null,
-   "ft": null,
-   "htft": null,
+   "ht": "0-1",
+   "ft": "1-1",
+   "htft": "2/X",
    "docId": "2027-01-02_sydney_brisbane-roar_x",
-   "status": "čeka"
+   "status": "pogođen",
+   "why": "pogođeno: Neriješeno: procjena 27% (prosjek lige oko 25%); Sydney FC 2× izvukao remi iz minusa s poluvremena (zadnjih 15)"
   },
   {
    "cat": "upset",
@@ -993,12 +995,11 @@
   }
  ],
  "lessons": [
-  "PV/K danas: najčešći promašaj – niko nije vodio na poluvremenu (2 od 2).",
-  "PV/K, zadnjih 30 dana: promašaji – niko nije vodio na poluvremenu 44%, na poluvremenu je vodila druga ekipa 35%, vodstvo s poluvremena zadržano 16% (od 267).",
+  "PV/K danas: najčešći promašaj – niko nije vodio na poluvremenu (2 od 3).",
+  "PV/K, zadnjih 30 dana: promašaji – niko nije vodio na poluvremenu 44%, na poluvremenu je vodila druga ekipa 35%, vodstvo s poluvremena zadržano 16% (od 268).",
   "Prelaz u X danas: najčešći promašaj – niko nije vodio na poluvremenu (3 od 7).",
   "Prelaz u X, zadnjih 30 dana: promašaji – niko nije vodio na poluvremenu 43%, vodstvo s poluvremena zadržano 29%, vodeća ekipa je izgubila 14% (od 7).",
-  "Pravilo R3 (Zbir preokreta obje ekipe (zadnjih 10)): faktor 0,92 → 0,93, pogađa 6 od 178.",
-  "Prelaz u X: do sada 3 od 10 kandidata (očekivano 1,4), korekcija procjene 1,17."
+  "Prelaz u X: do sada 4 od 11 kandidata (očekivano 1,6), korekcija procjene 1,26."
  ],
- "pending": 47
+ "pending": 45
 }

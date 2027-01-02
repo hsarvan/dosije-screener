@@ -1,17 +1,17 @@
 {
  "date": "2027-01-02",
- "generatedAt": "2027-01-02T10:54:07+00:00",
+ "generatedAt": "2027-01-02T11:37:42+00:00",
  "window": [
-  "2027-01-02T10:54+00:00",
+  "2027-01-02T11:37+00:00",
   "2027-01-03T23:00+00:00"
  ],
  "rules": {
-  "n": 6608,
+  "n": 6609,
   "base": {
    "1/2": 0.0224,
    "2/1": 0.0306
   },
-  "at": "2027-01-02T10:54:09+00:00",
+  "at": "2027-01-02T11:37:43+00:00",
   "rules": [
    {
     "id": "R1",
@@ -22,7 +22,7 @@
     "any": 16,
     "both": false,
     "base": 0.0296,
-    "lift": 1.52,
+    "lift": 1.53,
     "mult": 0.89
    },
    {
@@ -52,7 +52,7 @@
    {
     "id": "R4",
     "name": "Ekipa sklona preokretima (zadnjih 15)",
-    "n": 1214,
+    "n": 1215,
     "hits": 74,
     "sel": 48,
     "any": 74,
@@ -397,7 +397,7 @@
    "away": "Sambenedettese",
    "pick": "2/X",
    "alt": "1/X",
-   "est": 22,
+   "est": 23,
    "pD": 26,
    "lD": 31,
    "xLeague": true,
@@ -456,15 +456,15 @@
     "htftTip": {
      "sel": "2/X",
      "alt": "1/X",
-     "score": 22
+     "score": 23
     },
     "cand": {
      "sel": "2/X",
      "alt": "1/X",
-     "score": 22
+     "score": 23
     },
     "xDraw": 26,
-    "xEst": 22,
+    "xEst": 23,
     "xLeagueDraw": 31,
     "xLeague": true,
     "reasoning": "Šansa za neriješeno oko 26% (prosjek 25%). Liga ima 31% remija u zadnje dvije sezone (X liga). Sambenedettese je u zadnjih 15 2× vodio na poluvremenu pa remizirao: Vado–Sambenedettese 2:2 (PV 0:1) 17.10.; Pianese–Sambenedettese 1:1 (PV 0:1) 21.09. Forlì je u zadnjih 15 4× izvukao remi iz minusa s poluvremena: Forlì–Perugia 1:1 (PV 0:1) 12.12.; Forlì–Reggiana 1:1 (PV 0:1) 22.11.; Forlì–Livorno 1:1 (PV 0:1) 11.10.",
@@ -475,7 +475,7 @@
     "sources": [
      "https://www.fotmob.com/matches/forli-vs-sambenedettese/1r216v#5990999"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -483,105 +483,6 @@
      "mode": "x"
     },
     "fixtureId": 5990999
-   }
-  },
-  {
-   "fixtureId": 5991003,
-   "docId": "2027-01-02_pineto_latina_x",
-   "utc": "2027-01-02T16:30+00:00",
-   "kickoff": "17:30",
-   "date": "2027-01-02",
-   "league": "Italija · Serie C",
-   "home": "Pineto",
-   "away": "Latina",
-   "pick": "2/X",
-   "alt": "1/X",
-   "est": 19,
-   "pD": 30,
-   "lD": 31,
-   "xLeague": true,
-   "tip": true,
-   "doc": {
-    "date": "2027-01-02",
-    "kickoff": "17:30",
-    "league": "Italija · Serie C",
-    "home": "Pineto",
-    "away": "Latina",
-    "pairId": "latina__pineto",
-    "venue": "Stadio Comunale Mimmo Pavone",
-    "neutral": false,
-    "mode": "x",
-    "signals": [
-     {
-      "cat": "X",
-      "dir": "2/X",
-      "s": 2,
-      "conf": "V",
-      "note": "Neriješeno: procjena 30% (prosjek lige oko 25%)",
-      "src": [
-       "https://www.fotmob.com/matches/latina-vs-pineto/667wqsju#5991003"
-      ],
-      "by": "model",
-      "rule": "X1"
-     },
-     {
-      "cat": "X",
-      "dir": "2/X",
-      "s": 3,
-      "conf": "V",
-      "note": "Latina 3× vodio na poluvremenu pa remizirao (zadnjih 15)",
-      "src": [
-       "https://www.fotmob.com/matches/latina-vs-pineto/667wqsju#5991003"
-      ],
-      "by": "korisnik",
-      "rule": "X3"
-     },
-     {
-      "cat": "X",
-      "dir": "2/X",
-      "s": 3,
-      "conf": "V",
-      "note": "Pineto 3× izvukao remi iz minusa s poluvremena (zadnjih 15)",
-      "src": [
-       "https://www.fotmob.com/matches/latina-vs-pineto/667wqsju#5991003"
-      ],
-      "by": "korisnik",
-      "rule": "X3"
-     }
-    ],
-    "warnings": [],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": {
-     "sel": "2/X",
-     "alt": "1/X",
-     "score": 19
-    },
-    "cand": {
-     "sel": "2/X",
-     "alt": "1/X",
-     "score": 19
-    },
-    "xDraw": 30,
-    "xEst": 19,
-    "xLeagueDraw": 31,
-    "xLeague": true,
-    "reasoning": "Šansa za neriješeno oko 30% (prosjek 25%). Liga ima 31% remija u zadnje dvije sezone (X liga). Latina je u zadnjih 15 3× vodio na poluvremenu pa remizirao: Pescara–Latina 1:1 (PV 0:1) 19.12.; Sambenedettese–Latina 1:1 (PV 0:1) 11.10.; Latina–Guidonia Montecelio 1:1 (PV 1:0) 16.09. Pineto je u zadnjih 15 3× izvukao remi iz minusa s poluvremena: Vado–Pineto 1:1 (PV 1:0) 19.12.; Atalanta U23–Pineto 1:1 (PV 1:0) 25.11.; Campobasso–Pineto 2:2 (PV 2:0) 20.09.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/latina-vs-pineto/667wqsju#5991003"
-    ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 5991003,
-     "mode": "x"
-    },
-    "fixtureId": 5991003
    }
   },
   {
@@ -595,7 +496,7 @@
    "away": "JS Saoura",
    "pick": "2/X",
    "alt": "1/X",
-   "est": 19,
+   "est": 21,
    "pD": 30,
    "lD": 30,
    "xLeague": true,
@@ -654,15 +555,15 @@
     "htftTip": {
      "sel": "2/X",
      "alt": "1/X",
-     "score": 19
+     "score": 21
     },
     "cand": {
      "sel": "2/X",
      "alt": "1/X",
-     "score": 19
+     "score": 21
     },
     "xDraw": 30,
-    "xEst": 19,
+    "xEst": 21,
     "xLeagueDraw": 30,
     "xLeague": true,
     "reasoning": "Šansa za neriješeno oko 30% (prosjek 25%). Liga ima 30% remija u zadnje dvije sezone (X liga). ASO Chlef je u zadnjih 15 3× izvukao remi iz minusa s poluvremena: USM Alger–ASO Chlef 2:2 (PV 1:0) 15.12.; ASO Chlef–MC Alger 1:1 (PV 0:1) 13.10.; ASO Chlef–CR Bélouizdad 3:3 (PV 2:3) 05.09. Međusobni 13.12.2024 JS Saoura–ASO Chlef 1:1 (PV 1:0): prelaz u X.",
@@ -673,7 +574,7 @@
     "sources": [
      "https://www.fotmob.com/matches/aso-chlef-vs-js-saoura/1450cz71#5989914"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -681,6 +582,192 @@
      "mode": "x"
     },
     "fixtureId": 5989914
+   }
+  },
+  {
+   "fixtureId": 5991003,
+   "docId": "2027-01-02_pineto_latina_x",
+   "utc": "2027-01-02T16:30+00:00",
+   "kickoff": "17:30",
+   "date": "2027-01-02",
+   "league": "Italija · Serie C",
+   "home": "Pineto",
+   "away": "Latina",
+   "pick": "2/X",
+   "alt": "1/X",
+   "est": 20,
+   "pD": 30,
+   "lD": 31,
+   "xLeague": true,
+   "tip": true,
+   "doc": {
+    "date": "2027-01-02",
+    "kickoff": "17:30",
+    "league": "Italija · Serie C",
+    "home": "Pineto",
+    "away": "Latina",
+    "pairId": "latina__pineto",
+    "venue": "Stadio Comunale Mimmo Pavone",
+    "neutral": false,
+    "mode": "x",
+    "signals": [
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 2,
+      "conf": "V",
+      "note": "Neriješeno: procjena 30% (prosjek lige oko 25%)",
+      "src": [
+       "https://www.fotmob.com/matches/latina-vs-pineto/667wqsju#5991003"
+      ],
+      "by": "model",
+      "rule": "X1"
+     },
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 3,
+      "conf": "V",
+      "note": "Latina 3× vodio na poluvremenu pa remizirao (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/latina-vs-pineto/667wqsju#5991003"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     },
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 3,
+      "conf": "V",
+      "note": "Pineto 3× izvukao remi iz minusa s poluvremena (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/latina-vs-pineto/667wqsju#5991003"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/X",
+     "alt": "1/X",
+     "score": 20
+    },
+    "cand": {
+     "sel": "2/X",
+     "alt": "1/X",
+     "score": 20
+    },
+    "xDraw": 30,
+    "xEst": 20,
+    "xLeagueDraw": 31,
+    "xLeague": true,
+    "reasoning": "Šansa za neriješeno oko 30% (prosjek 25%). Liga ima 31% remija u zadnje dvije sezone (X liga). Latina je u zadnjih 15 3× vodio na poluvremenu pa remizirao: Pescara–Latina 1:1 (PV 0:1) 19.12.; Sambenedettese–Latina 1:1 (PV 0:1) 11.10.; Latina–Guidonia Montecelio 1:1 (PV 1:0) 16.09. Pineto je u zadnjih 15 3× izvukao remi iz minusa s poluvremena: Vado–Pineto 1:1 (PV 1:0) 19.12.; Atalanta U23–Pineto 1:1 (PV 1:0) 25.11.; Campobasso–Pineto 2:2 (PV 2:0) 20.09.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/latina-vs-pineto/667wqsju#5991003"
+    ],
+    "createdAt": "2027-01-02T11:37:42+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5991003,
+     "mode": "x"
+    },
+    "fixtureId": 5991003
+   }
+  },
+  {
+   "fixtureId": 5883411,
+   "docId": "2027-01-03_zamora_real-union_x",
+   "utc": "2027-01-03T17:15+00:00",
+   "kickoff": "18:15",
+   "date": "2027-01-03",
+   "league": "Španija · Primera Federacion",
+   "home": "Zamora",
+   "away": "Real Unión",
+   "pick": "2/X",
+   "alt": "1/X",
+   "est": 20,
+   "pD": 29,
+   "lD": 28,
+   "xLeague": true,
+   "tip": true,
+   "doc": {
+    "date": "2027-01-03",
+    "kickoff": "18:15",
+    "league": "Španija · Primera Federacion",
+    "home": "Zamora",
+    "away": "Real Unión",
+    "pairId": "real-union__zamora",
+    "venue": "Estadio Ruta de la Plata",
+    "neutral": false,
+    "mode": "x",
+    "signals": [
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 2,
+      "conf": "V",
+      "note": "Neriješeno: procjena 29% (prosjek lige oko 25%)",
+      "src": [
+       "https://www.fotmob.com/matches/zamora-vs-real-union/19v1ja#5883411"
+      ],
+      "by": "model",
+      "rule": "X1"
+     },
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 3,
+      "conf": "V",
+      "note": "Real Unión 3× vodio na poluvremenu pa remizirao (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/zamora-vs-real-union/19v1ja#5883411"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/X",
+     "alt": "1/X",
+     "score": 20
+    },
+    "cand": {
+     "sel": "2/X",
+     "alt": "1/X",
+     "score": 20
+    },
+    "xDraw": 29,
+    "xEst": 20,
+    "xLeagueDraw": 28,
+    "xLeague": true,
+    "reasoning": "Šansa za neriješeno oko 29% (prosjek 25%). Liga ima 28% remija u zadnje dvije sezone (X liga). Real Unión je u zadnjih 15 3× vodio na poluvremenu pa remizirao: Mérida–Real Unión 1:1 (PV 0:1) 22.11.; CD Extremadura–Real Unión 2:2 (PV 0:2) 17.10.; Real Unión–UD Ourense 1:1 (PV 1:0) 03.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/zamora-vs-real-union/19v1ja#5883411"
+    ],
+    "createdAt": "2027-01-02T11:37:42+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5883411,
+     "mode": "x"
+    },
+    "fixtureId": 5883411
    }
   },
   {
@@ -694,7 +781,7 @@
    "away": "Arenas Getxo",
    "pick": "1/X",
    "alt": "2/X",
-   "est": 18,
+   "est": 19,
    "pD": 28,
    "lD": 28,
    "xLeague": true,
@@ -753,15 +840,15 @@
     "htftTip": {
      "sel": "1/X",
      "alt": "2/X",
-     "score": 18
+     "score": 19
     },
     "cand": {
      "sel": "1/X",
      "alt": "2/X",
-     "score": 18
+     "score": 19
     },
     "xDraw": 28,
-    "xEst": 18,
+    "xEst": 19,
     "xLeagueDraw": 28,
     "xLeague": true,
     "reasoning": "Šansa za neriješeno oko 28% (prosjek 25%). Liga ima 28% remija u zadnje dvije sezone (X liga). Arenas Getxo je u zadnjih 15 3× vodio na poluvremenu pa remizirao: Arenas Getxo–Unionistas de Salamanca 2:2 (PV 2:0) 20.12.; Real Unión–Arenas Getxo 1:1 (PV 0:1) 28.11.; Logroñés–Arenas Getxo 2:2 (PV 0:1) 15.11. Ponferradina je u zadnjih 15 3× vodio na poluvremenu pa remizirao: Ponferradina–Logroñés 1:1 (PV 1:0) 06.12.; Cultural Leonesa–Ponferradina 1:1 (PV 0:1) 08.11.; UD Llanera–Ponferradina 1:1 (PV 0:1) 27.10.",
@@ -772,7 +859,7 @@
     "sources": [
      "https://www.fotmob.com/matches/ponferradina-vs-arenas-getxo/8yzpufj#5883408"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -780,93 +867,6 @@
      "mode": "x"
     },
     "fixtureId": 5883408
-   }
-  },
-  {
-   "fixtureId": 5883411,
-   "docId": "2027-01-03_zamora_real-union_x",
-   "utc": "2027-01-03T17:15+00:00",
-   "kickoff": "18:15",
-   "date": "2027-01-03",
-   "league": "Španija · Primera Federacion",
-   "home": "Zamora",
-   "away": "Real Unión",
-   "pick": "2/X",
-   "alt": "1/X",
-   "est": 18,
-   "pD": 29,
-   "lD": 28,
-   "xLeague": true,
-   "tip": true,
-   "doc": {
-    "date": "2027-01-03",
-    "kickoff": "18:15",
-    "league": "Španija · Primera Federacion",
-    "home": "Zamora",
-    "away": "Real Unión",
-    "pairId": "real-union__zamora",
-    "venue": "Estadio Ruta de la Plata",
-    "neutral": false,
-    "mode": "x",
-    "signals": [
-     {
-      "cat": "X",
-      "dir": "2/X",
-      "s": 2,
-      "conf": "V",
-      "note": "Neriješeno: procjena 29% (prosjek lige oko 25%)",
-      "src": [
-       "https://www.fotmob.com/matches/zamora-vs-real-union/19v1ja#5883411"
-      ],
-      "by": "model",
-      "rule": "X1"
-     },
-     {
-      "cat": "X",
-      "dir": "2/X",
-      "s": 3,
-      "conf": "V",
-      "note": "Real Unión 3× vodio na poluvremenu pa remizirao (zadnjih 15)",
-      "src": [
-       "https://www.fotmob.com/matches/zamora-vs-real-union/19v1ja#5883411"
-      ],
-      "by": "korisnik",
-      "rule": "X3"
-     }
-    ],
-    "warnings": [],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": {
-     "sel": "2/X",
-     "alt": "1/X",
-     "score": 18
-    },
-    "cand": {
-     "sel": "2/X",
-     "alt": "1/X",
-     "score": 18
-    },
-    "xDraw": 29,
-    "xEst": 18,
-    "xLeagueDraw": 28,
-    "xLeague": true,
-    "reasoning": "Šansa za neriješeno oko 29% (prosjek 25%). Liga ima 28% remija u zadnje dvije sezone (X liga). Real Unión je u zadnjih 15 3× vodio na poluvremenu pa remizirao: Mérida–Real Unión 1:1 (PV 0:1) 22.11.; CD Extremadura–Real Unión 2:2 (PV 0:2) 17.10.; Real Unión–UD Ourense 1:1 (PV 1:0) 03.10.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/zamora-vs-real-union/19v1ja#5883411"
-    ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 5883411,
-     "mode": "x"
-    },
-    "fixtureId": 5883411
    }
   },
   {
@@ -880,7 +880,7 @@
    "away": "Boulogne",
    "pick": "2/X",
    "alt": "1/X",
-   "est": 17,
+   "est": 18,
    "pD": 26,
    "lD": 29,
    "xLeague": true,
@@ -939,15 +939,15 @@
     "htftTip": {
      "sel": "2/X",
      "alt": "1/X",
-     "score": 17
+     "score": 18
     },
     "cand": {
      "sel": "2/X",
      "alt": "1/X",
-     "score": 17
+     "score": 18
     },
     "xDraw": 26,
-    "xEst": 17,
+    "xEst": 18,
     "xLeagueDraw": 29,
     "xLeague": true,
     "reasoning": "Šansa za neriješeno oko 26% (prosjek 25%). Liga ima 29% remija u zadnje dvije sezone (X liga). Boulogne je u zadnjih 15 2× vodio na poluvremenu pa remizirao: Boulogne–Reims 1:1 (PV 1:0) 26.10.; Boulogne–Dijon 1:1 (PV 1:0) 04.09. Boulogne je u zadnjih 15 2× izvukao remi iz minusa s poluvremena: Sochaux–Boulogne 1:1 (PV 1:0) 09.10.; Boulogne–Red Star 1:1 (PV 0:1) 21.08.",
@@ -958,7 +958,7 @@
     "sources": [
      "https://www.fotmob.com/matches/boulogne-vs-dunkerque/lu14h6#5803347"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -979,7 +979,7 @@
    "away": "Nantes",
    "pick": "2/X",
    "alt": "1/X",
-   "est": 16,
+   "est": 17,
    "pD": 27,
    "lD": 29,
    "xLeague": true,
@@ -1026,15 +1026,15 @@
     "htftTip": {
      "sel": "2/X",
      "alt": "1/X",
-     "score": 16
+     "score": 17
     },
     "cand": {
      "sel": "2/X",
      "alt": "1/X",
-     "score": 16
+     "score": 17
     },
     "xDraw": 27,
-    "xEst": 16,
+    "xEst": 17,
     "xLeagueDraw": 29,
     "xLeague": true,
     "reasoning": "Šansa za neriješeno oko 27% (prosjek 25%). Liga ima 29% remija u zadnje dvije sezone (X liga). Nantes je u zadnjih 15 2× vodio na poluvremenu pa remizirao: Montpellier–Nantes 1:1 (PV 0:1) 04.12.; Nantes–Clermont Foot 1:1 (PV 1:0) 30.10.",
@@ -1045,7 +1045,7 @@
     "sources": [
      "https://www.fotmob.com/matches/nantes-vs-dijon/3754vr#5803346"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1066,7 +1066,7 @@
    "away": "Paços de Ferreira",
    "pick": "1/X",
    "alt": "2/X",
-   "est": 16,
+   "est": 17,
    "pD": 26,
    "lD": 30,
    "xLeague": true,
@@ -1137,15 +1137,15 @@
     "htftTip": {
      "sel": "1/X",
      "alt": "2/X",
-     "score": 16
+     "score": 17
     },
     "cand": {
      "sel": "1/X",
      "alt": "2/X",
-     "score": 16
+     "score": 17
     },
     "xDraw": 26,
-    "xEst": 16,
+    "xEst": 17,
     "xLeagueDraw": 30,
     "xLeague": true,
     "reasoning": "Šansa za neriješeno oko 26% (prosjek 25%). Liga ima 30% remija u zadnje dvije sezone (X liga). SC João Ver je u zadnjih 15 2× vodio na poluvremenu pa remizirao: Paços de Ferreira–SC João Ver 1:1 (PV 0:1) 13.09.; Leça–SC João Ver 1:1 (PV 0:1) 09.08. Paços de Ferreira je u zadnjih 15 2× izvukao remi iz minusa s poluvremena: Paços de Ferreira–SC João Ver 1:1 (PV 0:1) 13.09.; Vianense–Paços de Ferreira 2:2 (PV 1:0) 05.09. Međusobni 13.09.2026 Paços de Ferreira–SC João Ver 1:1 (PV 0:1): prelaz u X.",
@@ -1156,7 +1156,7 @@
     "sources": [
      "https://www.fotmob.com/matches/pacos-de-ferreira-vs-sc-joao-ver/dshpclm#5991261"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1177,7 +1177,7 @@
    "away": "Salernitana",
    "pick": "2/X",
    "alt": "1/X",
-   "est": 15,
+   "est": 16,
    "pD": 27,
    "lD": 31,
    "xLeague": true,
@@ -1224,15 +1224,15 @@
     "htftTip": {
      "sel": "2/X",
      "alt": "1/X",
-     "score": 15
+     "score": 16
     },
     "cand": {
      "sel": "2/X",
      "alt": "1/X",
-     "score": 15
+     "score": 16
     },
     "xDraw": 27,
-    "xEst": 15,
+    "xEst": 16,
     "xLeagueDraw": 31,
     "xLeague": true,
     "reasoning": "Šansa za neriješeno oko 27% (prosjek 25%). Liga ima 31% remija u zadnje dvije sezone (X liga). Salernitana je u zadnjih 15 2× vodio na poluvremenu pa remizirao: Salernitana–Audace Cerignola 1:1 (PV 1:0) 11.12.; Casertana–Salernitana 2:2 (PV 0:1) 20.11.",
@@ -1243,7 +1243,7 @@
     "sources": [
      "https://www.fotmob.com/matches/salernitana-vs-sorrento/23dt7ir#5991583"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1264,7 +1264,7 @@
    "away": "Logroñés",
    "pick": "1/X",
    "alt": "2/X",
-   "est": 15,
+   "est": 16,
    "pD": 26,
    "lD": 28,
    "xLeague": true,
@@ -1311,15 +1311,15 @@
     "htftTip": {
      "sel": "1/X",
      "alt": "2/X",
-     "score": 15
+     "score": 16
     },
     "cand": {
      "sel": "1/X",
      "alt": "2/X",
-     "score": 15
+     "score": 16
     },
     "xDraw": 26,
-    "xEst": 15,
+    "xEst": 16,
     "xLeagueDraw": 28,
     "xLeague": true,
     "reasoning": "Šansa za neriješeno oko 26% (prosjek 25%). Liga ima 28% remija u zadnje dvije sezone (X liga). Logroñés je u zadnjih 15 4× izvukao remi iz minusa s poluvremena: CD Coria–Logroñés 1:1 (PV 1:0) 12.12.; Ponferradina–Logroñés 1:1 (PV 1:0) 06.12.; Logroñés–Arenas Getxo 2:2 (PV 0:1) 15.11.",
@@ -1330,7 +1330,7 @@
     "sources": [
      "https://www.fotmob.com/matches/logrones-vs-unionistas-de-salamanca/3yssafvw#5883410"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -1338,6 +1338,192 @@
      "mode": "x"
     },
     "fixtureId": 5883410
+   }
+  },
+  {
+   "fixtureId": 5883404,
+   "docId": "2027-01-03_coria_racing-de-ferrol_x",
+   "utc": "2027-01-03T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2027-01-03",
+   "league": "Španija · Primera Federacion",
+   "home": "CD Coria",
+   "away": "Racing de Ferrol",
+   "pick": "2/X",
+   "alt": "1/X",
+   "est": 16,
+   "pD": 28,
+   "lD": 28,
+   "xLeague": true,
+   "tip": true,
+   "doc": {
+    "date": "2027-01-03",
+    "kickoff": "16:00",
+    "league": "Španija · Primera Federacion",
+    "home": "CD Coria",
+    "away": "Racing de Ferrol",
+    "pairId": "coria__racing-de-ferrol",
+    "venue": "Estadio La Isla",
+    "neutral": false,
+    "mode": "x",
+    "signals": [
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 1,
+      "conf": "V",
+      "note": "Neriješeno: procjena 28% (prosjek lige oko 25%)",
+      "src": [
+       "https://www.fotmob.com/matches/racing-de-ferrol-vs-cd-coria/913qk1z#5883404"
+      ],
+      "by": "model",
+      "rule": "X1"
+     },
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 2,
+      "conf": "V",
+      "note": "CD Coria 2× izvukao remi iz minusa s poluvremena (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/racing-de-ferrol-vs-cd-coria/913qk1z#5883404"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     },
+     {
+      "cat": "X",
+      "dir": "1/X",
+      "s": 2,
+      "conf": "V",
+      "note": "CD Coria 2× vodio na poluvremenu pa remizirao (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/racing-de-ferrol-vs-cd-coria/913qk1z#5883404"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/X",
+     "alt": "1/X",
+     "score": 16
+    },
+    "cand": {
+     "sel": "2/X",
+     "alt": "1/X",
+     "score": 16
+    },
+    "xDraw": 28,
+    "xEst": 16,
+    "xLeagueDraw": 28,
+    "xLeague": true,
+    "reasoning": "Šansa za neriješeno oko 28% (prosjek 25%). Liga ima 28% remija u zadnje dvije sezone (X liga). CD Coria je u zadnjih 15 2× izvukao remi iz minusa s poluvremena: UD Ourense–CD Coria 1:1 (PV 1:0) 06.12.; Cultural Leonesa–CD Coria 2:2 (PV 2:0) 26.09. CD Coria je u zadnjih 15 2× vodio na poluvremenu pa remizirao: CD Coria–Logroñés 1:1 (PV 1:0) 12.12.; San Sebastian de los Reyes–CD Coria 1:1 (PV 0:1) 29.10.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/racing-de-ferrol-vs-cd-coria/913qk1z#5883404"
+    ],
+    "createdAt": "2027-01-02T11:37:42+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5883404,
+     "mode": "x"
+    },
+    "fixtureId": 5883404
+   }
+  },
+  {
+   "fixtureId": 5991353,
+   "docId": "2027-01-03_vitoria-de-sernache_caldas_x",
+   "utc": "2027-01-03T15:00+00:00",
+   "kickoff": "16:00",
+   "date": "2027-01-03",
+   "league": "Portugal · Liga 3",
+   "home": "Vitória de Sernache",
+   "away": "Caldas",
+   "pick": "2/X",
+   "alt": "1/X",
+   "est": 16,
+   "pD": 29,
+   "lD": 30,
+   "xLeague": true,
+   "tip": true,
+   "doc": {
+    "date": "2027-01-03",
+    "kickoff": "16:00",
+    "league": "Portugal · Liga 3",
+    "home": "Vitória de Sernache",
+    "away": "Caldas",
+    "pairId": "caldas__vitoria-de-sernache",
+    "venue": null,
+    "neutral": false,
+    "mode": "x",
+    "signals": [
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 2,
+      "conf": "V",
+      "note": "Neriješeno: procjena 29% (prosjek lige oko 25%)",
+      "src": [
+       "https://www.fotmob.com/matches/caldas-vs-vitoria-de-sernache/20qdkhmk#5991353"
+      ],
+      "by": "model",
+      "rule": "X1"
+     },
+     {
+      "cat": "X",
+      "dir": "2/X",
+      "s": 2,
+      "conf": "V",
+      "note": "Caldas 2× vodio na poluvremenu pa remizirao (zadnjih 15)",
+      "src": [
+       "https://www.fotmob.com/matches/caldas-vs-vitoria-de-sernache/20qdkhmk#5991353"
+      ],
+      "by": "korisnik",
+      "rule": "X3"
+     }
+    ],
+    "warnings": [],
+    "tip": "PASS",
+    "score": null,
+    "htftTip": {
+     "sel": "2/X",
+     "alt": "1/X",
+     "score": 16
+    },
+    "cand": {
+     "sel": "2/X",
+     "alt": "1/X",
+     "score": 16
+    },
+    "xDraw": 29,
+    "xEst": 16,
+    "xLeagueDraw": 30,
+    "xLeague": true,
+    "reasoning": "Šansa za neriješeno oko 29% (prosjek 25%). Liga ima 30% remija u zadnje dvije sezone (X liga). Caldas je u zadnjih 15 2× vodio na poluvremenu pa remizirao: Caldas–Mafra 3:3 (PV 2:0) 24.10.; Caldas–Sporting Covilhã 1:1 (PV 1:0) 25.04.",
+    "odds": null,
+    "htftOdds": null,
+    "status": "pending",
+    "fbPending": false,
+    "sources": [
+     "https://www.fotmob.com/matches/caldas-vs-vitoria-de-sernache/20qdkhmk#5991353"
+    ],
+    "createdAt": "2027-01-02T11:37:42+00:00",
+    "run": {
+     "screener": true,
+     "source": "fotmob",
+     "fixtureId": 5991353,
+     "mode": "x"
+    },
+    "fixtureId": 5991353
    }
   },
   {
@@ -1426,114 +1612,19 @@
     },
     "fixtureId": 5837355
    }
-  },
-  {
-   "fixtureId": 5883404,
-   "docId": "2027-01-03_coria_racing-de-ferrol_x",
-   "utc": "2027-01-03T15:00+00:00",
-   "kickoff": "16:00",
-   "date": "2027-01-03",
-   "league": "Španija · Primera Federacion",
-   "home": "CD Coria",
-   "away": "Racing de Ferrol",
-   "pick": "2/X",
-   "alt": "1/X",
-   "est": 15,
-   "pD": 28,
-   "lD": 28,
-   "xLeague": true,
-   "tip": false,
-   "doc": {
-    "date": "2027-01-03",
-    "kickoff": "16:00",
-    "league": "Španija · Primera Federacion",
-    "home": "CD Coria",
-    "away": "Racing de Ferrol",
-    "pairId": "coria__racing-de-ferrol",
-    "venue": "Estadio La Isla",
-    "neutral": false,
-    "mode": "x",
-    "signals": [
-     {
-      "cat": "X",
-      "dir": "2/X",
-      "s": 1,
-      "conf": "V",
-      "note": "Neriješeno: procjena 28% (prosjek lige oko 25%)",
-      "src": [
-       "https://www.fotmob.com/matches/racing-de-ferrol-vs-cd-coria/913qk1z#5883404"
-      ],
-      "by": "model",
-      "rule": "X1"
-     },
-     {
-      "cat": "X",
-      "dir": "2/X",
-      "s": 2,
-      "conf": "V",
-      "note": "CD Coria 2× izvukao remi iz minusa s poluvremena (zadnjih 15)",
-      "src": [
-       "https://www.fotmob.com/matches/racing-de-ferrol-vs-cd-coria/913qk1z#5883404"
-      ],
-      "by": "korisnik",
-      "rule": "X3"
-     },
-     {
-      "cat": "X",
-      "dir": "1/X",
-      "s": 2,
-      "conf": "V",
-      "note": "CD Coria 2× vodio na poluvremenu pa remizirao (zadnjih 15)",
-      "src": [
-       "https://www.fotmob.com/matches/racing-de-ferrol-vs-cd-coria/913qk1z#5883404"
-      ],
-      "by": "korisnik",
-      "rule": "X3"
-     }
-    ],
-    "warnings": [],
-    "tip": "PASS",
-    "score": null,
-    "htftTip": null,
-    "cand": {
-     "sel": "2/X",
-     "alt": "1/X",
-     "score": 15
-    },
-    "xDraw": 28,
-    "xEst": 15,
-    "xLeagueDraw": 28,
-    "xLeague": true,
-    "reasoning": "Šansa za neriješeno oko 28% (prosjek 25%). Liga ima 28% remija u zadnje dvije sezone (X liga). CD Coria je u zadnjih 15 2× izvukao remi iz minusa s poluvremena: UD Ourense–CD Coria 1:1 (PV 1:0) 06.12.; Cultural Leonesa–CD Coria 2:2 (PV 2:0) 26.09. CD Coria je u zadnjih 15 2× vodio na poluvremenu pa remizirao: CD Coria–Logroñés 1:1 (PV 1:0) 12.12.; San Sebastian de los Reyes–CD Coria 1:1 (PV 0:1) 29.10.",
-    "odds": null,
-    "htftOdds": null,
-    "status": "pending",
-    "fbPending": false,
-    "sources": [
-     "https://www.fotmob.com/matches/racing-de-ferrol-vs-cd-coria/913qk1z#5883404"
-    ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
-    "run": {
-     "screener": true,
-     "source": "fotmob",
-     "fixtureId": 5883404,
-     "mode": "x"
-    },
-    "fixtureId": 5883404
-   }
   }
  ],
  "xStats": {
-  "n": 10,
+  "n": 11,
   "tips": 4,
-  "x": 3,
-  "dir": 0,
-  "draw": 4,
+  "x": 4,
+  "dir": 1,
+  "draw": 5,
   "tipX": 2,
   "tipDir": 0,
   "tipDraw": 2
  },
- "xTips": 11,
+ "xTips": 12,
  "screened": [
   [
    "03.01. 07:00",
@@ -2484,10 +2575,10 @@
  "withData": 134,
  "candidates": 28,
  "tips": 10,
- "calls": 763,
- "detailCalls": 544,
+ "calls": 138,
+ "detailCalls": 138,
  "errors": 0,
- "minutes": 4.6,
+ "minutes": 0.9,
  "notes": [],
  "matches": [
   {
@@ -2706,7 +2797,7 @@
     "sources": [
      "https://www.fotmob.com/matches/carlisle-united-vs-solihull-moors/6smm5b0#5906660"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -2942,7 +3033,7 @@
     "sources": [
      "https://www.fotmob.com/matches/kidderminster-harriers-vs-worthing/jo4rf1l#5906668"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3135,7 +3226,7 @@
     "sources": [
      "https://www.fotmob.com/matches/varzim-vs-vianense/4rk52#5991262"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3339,7 +3430,7 @@
     "sources": [
      "https://www.fotmob.com/matches/southend-united-vs-fc-halifax-town/2xr2m4#5906661"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3501,7 +3592,7 @@
     "sources": [
      "https://www.fotmob.com/matches/louletano-vs-santarem/7e283si5#5991352"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3680,7 +3771,7 @@
     "sources": [
      "https://www.fotmob.com/matches/real-jaen-vs-sant-andreu/24hfy3#5883795"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -3835,7 +3926,7 @@
     "sources": [
      "https://www.fotmob.com/matches/foggia-vs-crotone/27l7m5#5991578"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4039,7 +4130,7 @@
     "sources": [
      "https://www.fotmob.com/matches/aldershot-town-vs-wealdstone/6nr9s28#5906666"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4211,7 +4302,7 @@
     "sources": [
      "https://www.fotmob.com/matches/torreense-vs-fc-porto-b/1xrn5a5u#5888112"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4392,7 +4483,7 @@
     "sources": [
      "https://www.fotmob.com/matches/oliveirense-vs-mafra/k45lpf#5991351"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4550,7 +4641,7 @@
     "sources": [
      "https://www.fotmob.com/matches/truro-city-vs-afc-totton/1ay49dn8#5907772"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4714,7 +4805,7 @@
     "sources": [
      "https://www.fotmob.com/matches/atletico-vs-cf-os-belenenses/at35vdq4#5991349"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -4865,7 +4956,7 @@
     "sources": [
      "https://www.fotmob.com/matches/campobasso-vs-pianese/41t0l0uh#5991002"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5014,7 +5105,7 @@
     "sources": [
      "https://www.fotmob.com/matches/grosseto-vs-spezia/27xuak#5991005"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5185,7 +5276,7 @@
     "sources": [
      "https://www.fotmob.com/matches/gateshead-fc-vs-tamworth/28htef#5906665"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5349,7 +5440,7 @@
     "sources": [
      "https://www.fotmob.com/matches/afc-telford-united-vs-marine/6hr2yq9#5907254"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5501,7 +5592,7 @@
     "sources": [
      "https://www.fotmob.com/matches/boulogne-vs-dunkerque/lu14h6#5803347"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5649,7 +5740,7 @@
     "sources": [
      "https://www.fotmob.com/matches/juventud-torremolinos-cf-vs-ud-ibiza/e98eylcj#5883797"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5813,7 +5904,7 @@
     "sources": [
      "https://www.fotmob.com/matches/lecco-vs-arzignano-valchiampo/28327vlx#5990608"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -5963,7 +6054,7 @@
     "sources": [
      "https://www.fotmob.com/matches/union-brescia-vs-carpi/10gkqvf5#5990609"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6115,7 +6206,7 @@
     "sources": [
      "https://www.fotmob.com/matches/rodez-vs-red-star/ww0rj#5803352"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6286,7 +6377,7 @@
     "sources": [
      "https://www.fotmob.com/matches/harrogate-town-vs-sutton-united/6cl188n#5906664"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6448,7 +6539,7 @@
     "sources": [
      "https://www.fotmob.com/matches/farnborough-vs-torquay-united/2q1j54#5907782"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6616,7 +6707,7 @@
     "sources": [
      "https://www.fotmob.com/matches/altrincham-vs-yeovil-town/3cfp5g#5906658"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6766,7 +6857,7 @@
     "sources": [
      "https://www.fotmob.com/matches/spartans-fc-vs-annan-athletic/myostm#5794788"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -6924,7 +7015,7 @@
     "sources": [
      "https://www.fotmob.com/matches/trento-vs-treviso/23wwjj#5990616"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -7074,7 +7165,7 @@
     "sources": [
      "https://www.fotmob.com/matches/grenoble-vs-sochaux/37vqgb#5803348"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
@@ -7217,7 +7308,7 @@
     "sources": [
      "https://www.fotmob.com/matches/atletico-madrileno-vs-cda-aguilas-fc/18l0mf9p#5883788"
     ],
-    "createdAt": "2027-01-02T10:54:07+00:00",
+    "createdAt": "2027-01-02T11:37:42+00:00",
     "run": {
      "screener": true,
      "source": "fotmob",
